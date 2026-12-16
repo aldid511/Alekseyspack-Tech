@@ -770,6 +770,11 @@ hash = "55c21e0159f5509b84d1e1fa42c2e478a3600c43007ede829cad5839aaa1b8da"
 metafile = true
 
 [[files]]
+file = "mods/fusion-connected-textures.pw.toml"
+hash = "ed3ea4a28a0e9c706c4d69a9cec0211caa51883068a9df631c53176fc06a4096"
+metafile = true
+
+[[files]]
 file = "mods/guideme.pw.toml"
 hash = "afbf995d300c4337cc36704087731f5c9a3d7bc49f9110bcfe72b9c345f24bd7"
 metafile = true
@@ -870,6 +875,11 @@ hash = "d14630719675db51eb4d04288b9cccbc35d04fab6def7dea89e769b19623c2c6"
 metafile = true
 
 [[files]]
+file = "mods/rechiseled.pw.toml"
+hash = "440c4c5250aff45a46601eaedf2a45d6f96f1ccdbce6c535d39248b4fa749697"
+metafile = true
+
+[[files]]
 file = "mods/reconstructed-wands.pw.toml"
 hash = "2c3d9668a1cdf10804af038138d2b02478b877e764725c4a9c177e4b7d77f642"
 metafile = true
@@ -927,6 +937,16 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
 hash = "082d6240dde738b17d1d928400884455e3e5c04c2f67e25af131d89bcd871628"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "62bd7012826fdcccf17a089055be67f87fb7335c88e73efc52bc9e51a1bf3188"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "82f1baf56347ea529f44fecc494d7814be75673e2fe140e27b9bbde7a8181a16"
 metafile = true
 
 [[files]]
