@@ -1,0 +1,67 @@
+# AGENTS.md — Alekseyspack: Tech
+
+Canonical engineering & orchestration guide for AI coding agents (Antigravity, Orchestrator, `/swarm`, subagents, and Claude Code via `CLAUDE.md`).
+
+## 1. Stack & Pinned Versions
+- **Minecraft:** `1.21.1` (do **not** migrate to `26.x`; core tech mods — Create, IE, Mekanism, AE2, Draconic Evolution, RFTools Dimensions, FTB Quests — are anchored on `1.21.1` NeoForge).
+- **Mod Loader:** NeoForge `21.1.268` (pinned in `pack.toml` and `custom-mods/alekseysprestige/gradle.properties`).
+- **Java / Build:** Java `21`, Gradle `8.14.3`, `net.neoforged.moddev` `2.0.150`.
+- **Pack Manager:** `packwiz` (`pack.toml` and `index.toml` live at the **repository root**).
+- **Sibling Repo:** The 7D2D blood-moon defense modpack lives separately in [`aldid511/Alekseyspack`](https://github.com/aldid511/Alekseyspack).
+
+## 2. Generated Files — NEVER Edit by Hand
+The following paths are **overwritten by generators**. Always edit the generator scripts and re-run them:
+
+| Generated Output (DO NOT HAND-EDIT) | Source of Truth to Edit | Regenerate Command |
+|---|---|---|
+| `config/ftbquests/quests/**` & `kubejs/assets/alekseyspack/textures/quests/*.png` | `scripts/quests/{book,text,layout,pixelart}.py` | `python3 scripts/gen-quests.py` |
+| `kubejs/data/alekseyspack/agricraft/mutations/*.json`, `kubejs/client_scripts/hide_ma_crops.js`, `docs/ma-crop-tree.md` | `scripts/gen-ma-mutations.py` | `python3 scripts/gen-ma-mutations.py` |
+| `config/skyblockbuilder/templates/islands/*.nbt` & `templates.json5` | `scripts/islands/gen_islands.py` | `python3 scripts/islands/gen_islands.py` |
+| `index.toml` & `pack.toml` `[index] hash` | `.packwizignore` + tracked pack files | `packwiz refresh` (plus `preserve.py` if `saves/` changed) |
+
+### Critical FTB Quests Invariants
+- **Quest ID stability:** IDs derive from `chapter_filename + quest_key`. Never rename an existing quest key or chapter filename once players have progress, or their progress resets.
+- **Signed 64-bit Hex Parse Bug:** FTB Quests `2101.1.x` parses hex IDs with `Long.parseLong(hex, 16)`, which rejects leading digits `8–F` and silently assigns random IDs (breaking `lang/en_us.snbt`). `gen-quests.py` clears the top bit (`& 0x7FFFFFFFFFFFFFFF`); keep that logic intact.
+- **Progression order:** `kubejs/server_scripts/progression.js` hard-gates each tier's entry machine on the previous tier (`Create → IE → Mekanism/Powah → AE2 → Draconic → RFTools Dimensions`). Keep quest dependencies aligned with recipe gates.
+
+## 3. Multi-Agent Orchestration & `/swarm` Partitioning
+When splitting tasks across parallel workers (`/swarm`, `/teamwork`, or background subagents), assign **non-overlapping file ownership**:
+
+| Worker Role | Owned Paths | Must NOT Touch |
+|---|---|---|
+| `@prestige-mod` | `custom-mods/alekseysprestige/src/**`, `build.gradle` | `gradle.properties` (`mod_version`), `index.toml`, `pack.toml` |
+| `@quests` | `scripts/quests/**`, `scripts/gen-quests.py`, `docs/QUESTS.md` | `kubejs/server_scripts/**`, `index.toml`, `pack.toml` |
+| `@progression` | `kubejs/server_scripts/**`, `kubejs/data/alekseyspack/{recipe,questshop}/**`, `config/questshop-common.toml` | `scripts/quests/**`, `index.toml`, `pack.toml` |
+| `@crops-islands` | `scripts/gen-ma-mutations.py`, `scripts/islands/**`, `docs/ISLANDS.md` | `index.toml`, `pack.toml` |
+| `@verifier` | Runs builds, executes generators, runs `packwiz refresh`, bumps `mod_version` once at integration time | Feature logic unless fixing a reported build/index failure |
+
+### Conflict-Free Versioning Rules
+1. **Always compile locally before committing/PRing:** Never push uncompiled Java changes. Run `(cd custom-mods/alekseysprestige && ./gradlew build)` locally to verify compilation.
+2. **Defer `packwiz refresh` and `mod_version` bumps to the final integration/verifier step:** Parallel workers touching `index.toml`, `pack.toml`, or `mod_version` will collide. Let `@verifier` (or the final commit before PR) run generators + `packwiz refresh` once.
+3. **Preserve test-world flags:** If `saves/TechTest/` is touched, run:
+   ```bash
+   packwiz refresh
+   python3 scripts/test-worlds/preserve.py index.toml "saves/TechTest/"
+   packwiz refresh
+   ```
+   so `preserve = true` stays set on `saves/TechTest/**` (preventing Prism Launcher from wiping player test worlds).
+4. **Keep `.packwizignore` strict:** Repo-level dev files (`AGENTS.md`, `CLAUDE.md`, `.agents/**`, `custom-mods/**`, `scripts/**`, `docs/**`) must stay in `.packwizignore` so they never leak into players' `.minecraft/` folders via `index.toml`.
+
+## 4. Verification Checklist Before Opening/Merging a PR
+```bash
+# 1. Compile custom mod (if custom-mods/ changed)
+(cd custom-mods/alekseysprestige && ./gradlew build)
+
+# 2. Re-run any modified generators
+python3 scripts/gen-quests.py
+python3 scripts/gen-ma-mutations.py
+python3 scripts/islands/gen_islands.py
+
+# 3. Refresh Packwiz index and preserve TechTest world entries
+packwiz refresh
+python3 scripts/test-worlds/preserve.py index.toml "saves/TechTest/"
+packwiz refresh
+
+# 4. Sanity-check index.toml contains zero dev/agent paths
+! grep -E '^(file = ")(custom-mods|scripts|docs|\.agents|\.github|AGENTS|CLAUDE)' index.toml
+```

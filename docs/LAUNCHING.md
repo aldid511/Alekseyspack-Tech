@@ -1,0 +1,41 @@
+# Launching Alekseyspack: Tech
+
+Use **[Prism Launcher](https://prismlauncher.org/)** (free, open source, Windows/macOS/Linux). The CurseForge app and Modrinth App can also import the exports below, but Prism is the easiest for auto-updating.
+
+Needs **Minecraft 1.21.1 + NeoForge** (version pinned in `pack.toml`) and **Java 21** (Prism downloads it for you). Give the instance 6–8 GB of RAM: *Edit → Settings → Java*.
+
+## Route A: auto-update from GitHub (best while developing)
+
+Every time you press Play, the instance pulls the latest mods/configs/scripts from the `main` branch.
+
+1. In Prism: **Add Instance → Vanilla → 1.21.1**, then under *Mod loader* pick **NeoForge** (same version as in `pack.toml`). Name it e.g. `Alekseyspack Tech`.
+2. Download [`packwiz-installer-bootstrap.jar`](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest) and put it in the instance's **`.minecraft`** folder (*right-click instance → Folder*, then open `.minecraft` or `minecraft`).
+3. *Edit instance → Settings → Custom commands*, tick the box, and set **Pre-launch command** to:
+   ```text
+   "$INST_JAVA" -Djava.net.preferIPv6Addresses=true -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/aldid511/Alekseyspack-Tech/main/pack.toml
+   ```
+4. Press Play. A small window downloads the mods, then the game starts.
+
+To test a branch instead of `main`, swap `main` in the URL for the branch name.
+
+## Route B: import a built pack file (best for sharing / a frozen version)
+
+1. Get a build: **Actions → Build pack → latest run → Artifacts → `modpack`**, or a **Release** once tagged.
+2. In Prism: **Add Instance → Import** and pick `alekseyspack-tech-<ver>.mrpack` (or `-curseforge.zip`).
+
+## Multiplayer server
+
+On a server with Java 21:
+
+1. Install the NeoForge server (installer from neoforged.net, `--installServer`), same NeoForge version as `pack.toml`.
+2. Put `packwiz-installer-bootstrap.jar` next to it and run, before each server start:
+   ```text
+   java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/aldid511/Alekseyspack-Tech/main/pack.toml
+   ```
+3. Start the server as usual.
+
+## Test world (`Tech Test`)
+
+The pack ships `saves/TechTest` (a Skyblock Builder spawn island, creative, cheats on, noon, no weather).
+* **Auto-join on Play:** *Edit instance → Settings → Game / Minecraft* → tick **Enable Auto-join** → **Singleplayer world** → `TechTest`.
+* **Reset to a fresh copy:** delete the world in Singleplayer; the next pack update puts a fresh copy back (`preserve = true` prevents overwriting a world you've played in).

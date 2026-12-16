@@ -1,0 +1,81 @@
+name: Build custom mods
+
+# Compiles Aleksey's Prestige in custom-mods/alekseysprestige/ and uploads the jar as an artifact.
+# On main, a new mod_version (gradle.properties) is published as a GitHub release and added
+# to the pack at the repo root with packwiz. Bump mod_version to ship a change to players.
+on:
+  push:
+    paths: ['custom-mods/**', '.github/workflows/custom-mods.yml']
+  pull_request:
+    paths: ['custom-mods/**', '.github/workflows/custom-mods.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: custom-mods/alekseysprestige
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build
+        run: ./gradlew build --stacktrace
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alekseysprestige
+          path: custom-mods/alekseysprestige/build/libs/*.jar
+
+  release:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read version
+        id: v
+        run: |
+          ver=$(grep '^mod_version=' custom-mods/alekseysprestige/gradle.properties | cut -d= -f2)
+          echo "tag=alekseysprestige-v$ver" >> "$GITHUB_OUTPUT"
+          if gh release view "alekseysprestige-v$ver" >/dev/null 2>&1; then
+            echo "Release alekseysprestige-v$ver already exists; bump mod_version to publish."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/download-artifact@v4
+        if: steps.v.outputs.skip != 'true'
+        with:
+          name: alekseysprestige
+          path: dist
+      - name: Publish release
+        if: steps.v.outputs.skip != 'true'
+        run: |
+          jar=$(ls dist/*.jar | grep -v -- '-sources' | head -1)
+          gh release create "${{ steps.v.outputs.tag }}" "$jar" --target "$GITHUB_SHA" \
+            --title "Aleksey's Prestige ${{ steps.v.outputs.tag }}" --notes "Built from $GITHUB_SHA."
+          echo "JAR_URL=https://github.com/${{ github.repository }}/releases/download/${{ steps.v.outputs.tag }}/$(basename "$jar")" >> "$GITHUB_ENV"
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+      - name: Add to pack
+        run: |
+          JAR_URL="${JAR_URL:-https://github.com/${{ github.repository }}/releases/download/${{ steps.v.outputs.tag }}/$(gh release view "${{ steps.v.outputs.tag }}" --json assets --jq '.assets[0].name')}"
+          go install github.com/packwiz/packwiz@latest
+          export PATH="$PATH:$(go env GOPATH)/bin"
+          packwiz -y url add "Aleksey's Prestige" "$JAR_URL" --force --meta-folder mods
+          packwiz refresh
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mods index.toml pack.toml
+          git diff --cached --quiet && { echo "Pack already has this version."; exit 0; }
+          git commit -m "Add Aleksey's Prestige ${{ steps.v.outputs.tag }} to the pack"
+          git pull --rebase origin main
+          git push origin HEAD:main

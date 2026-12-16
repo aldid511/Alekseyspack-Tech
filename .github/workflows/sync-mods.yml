@@ -1,0 +1,47 @@
+name: Sync mods
+
+# Run from the Actions tab after editing mods.txt. It adds the listed mods
+# with packwiz and commits the new .pw.toml files to the branch you ran it on.
+on:
+  workflow_dispatch:
+    inputs:
+      bump_neoforge:
+        description: "Also move NeoForge to the latest 1.21.1 build"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+      - name: Install packwiz
+        run: |
+          go install github.com/packwiz/packwiz@latest
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+      - name: Bump NeoForge
+        if: inputs.bump_neoforge
+        run: packwiz -y migrate loader latest
+      - name: Add mods
+        id: add
+        continue-on-error: true
+        run: bash scripts/sync-mods.sh
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mods index.toml pack.toml
+          git diff --cached --quiet && { echo "Nothing new."; exit 0; }
+          git commit -m "Sync mods"
+          git push
+      - name: Report mods that failed
+        if: steps.add.outcome == 'failure'
+        run: |
+          echo "::error::Some mods could not be added. See the 'Add mods' step log for the list."
+          exit 1

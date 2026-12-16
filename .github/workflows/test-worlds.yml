@@ -1,0 +1,61 @@
+name: Generate test worlds
+
+# Runs the pack on a headless server to build its ready-made test world (saves/TechTest),
+# then commits the world to the branch it ran on.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: test-worlds-${{ github.ref }}
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+      - name: Install tools
+        run: |
+          go install github.com/packwiz/packwiz@latest
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+          pip install nbtlib
+      - name: Generate
+        run: bash scripts/test-worlds/gen.sh out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: testworld-tech
+          path: out/
+
+  commit:
+    needs: generate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+      - run: |
+          go install github.com/packwiz/packwiz@latest
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+      - uses: actions/download-artifact@v4
+        with:
+          name: testworld-tech
+          path: out
+      - name: Copy world into pack and commit
+        run: |
+          bash scripts/test-worlds/install.sh out
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add saves index.toml pack.toml scripts/test-worlds/logs
+          git diff --cached --quiet && { echo "No changes"; exit 0; }
+          git commit -m "Regenerate TechTest world"
+          git push
