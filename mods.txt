@@ -55,3 +55,6 @@ mr iron-jetpacks
 cf building-gadgets
 mr reconstructed-wands
 mr quest-shop
+# Decoration: Chisel has no 1.21.1 build; Rechiseled is the closest match (Fusion = connected textures)
+mr rechiseled
+mr fusion-connected-textures
