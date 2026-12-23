@@ -9,6 +9,7 @@ ProjectE 1.1.0 adds EMC: burn items into it, buy learned items back with it.
 | Philosopher's Stone, so the Transmutation Table (`projecte:transmutation_table`) | Early | Create (andesite alloy) |
 | Condensers, Relays, Klein Stars, alchemical chest, furnaces | Open | Their own recipes (those using the stone come with Create) |
 | Dark Matter (`projecte:dark_matter`), so all matter gear | Gated | AE2 engineering processors and a draconium core |
+| Red Matter (`projecte:red_matter`), so Red Matter and Gem gear | No EMC, gated | 1 Worldsalt each ([LATE-GAME.md](LATE-GAME.md)) |
 | Energy Collectors (`projecte:collector_mk1` to `mk3`), the only source of free EMC | Locked | Endless mode: the Athanor Sigil |
 | Tome of Knowledge (`projecte:tome`), teaches every item | Locked | Endless mode: the Athanor Sigil |
 | Alchemical Bags | Removed | They would carry items through a prestige |
@@ -17,7 +18,7 @@ ProjectE 1.1.0 adds EMC: burn items into it, buy learned items back with it.
 
 ## No EMC value
 
-`config/ProjectE/custom_emc.json` sets these to zero, so they can't be learned, bought or condensed, and anything crafted from them gets no value either: collectors, the Tome, the sigil, the Creative and Nitro Energy Cells, Wyvern / Awakened / Chaotic Cores, chaos shards, awakened draconium, the Extended Crafting ultimate, ender star and crystaltine materials, antimatter pellets, the Ultimate Energy Cube, insanium blocks and supremium blocks.
+`config/ProjectE/custom_emc.json` sets these to zero, so they can't be learned, bought or condensed, and anything crafted from them gets no value either: collectors, the Tome, the sigil, the Creative and Nitro Energy Cells, Wyvern / Awakened / Chaotic Cores, chaos shards, awakened draconium, the Extended Crafting ultimate, ender star and crystaltine materials, antimatter pellets, the Ultimate Energy Cube, insanium blocks and supremium blocks, Worldsalt, Worldhearts, Red Matter and its blocks.
 
 The file ships with the pack, so an update replaces values set in game with `/projecte setemc`.
 
