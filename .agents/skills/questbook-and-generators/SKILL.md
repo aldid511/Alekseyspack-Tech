@@ -10,6 +10,8 @@ description: >-
 
 All FTB Quests SNBT files, AgriCraft mutation JSONs, and Skyblock Builder island `.nbt` files are **generated** from Python scripts in `scripts/`. Never hand-edit the generated output folders.
 
+Read `docs/VISION.md` for the story and `docs/PRESTIGE.md` for how quests pay prestige points and check keys. Don't add prestige XP rewards; they do nothing.
+
 ## 1. FTB Quests Book (`scripts/gen-quests.py`)
 
 1. Edit the source modules:
