@@ -1,0 +1,83 @@
+package dev.aleksey.prestige.data;
+
+import java.util.Collection;
+import java.util.LinkedHashSet;
+import java.util.Set;
+import net.minecraft.core.BlockPos;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.nbt.ListTag;
+import net.minecraft.nbt.StringTag;
+import net.minecraft.nbt.Tag;
+
+/** One team's prestige state. Plain mutable data; PrestigeData saves it. */
+public final class TeamPrestige {
+    /** Spendable points. Kept through a prestige. */
+    public long points;
+    /** Prestiges done. */
+    public int runs;
+    /** Points earned since the last prestige. The Triumvirate judges this. */
+    public long runPoints;
+    /** Prestige quests already paid in this run, so each pays the team once per run. */
+    public final Set<String> runQuests = new LinkedHashSet<>();
+    /** Every prestige quest ever finished, and how many times in total. Kept for the ending. */
+    public final Set<String> questsEver = new LinkedHashSet<>();
+    public int questsTotal;
+    /** Bought chapter keys and islands. Kept through a prestige. */
+    public final Set<String> keys = new LinkedHashSet<>();
+    public final Set<String> islands = new LinkedHashSet<>();
+    /** The key shop is open: from a prestige until the leader closes it. */
+    public boolean shopOpen;
+    /** The island of this run. Home is null while the team still has to pick one. */
+    public String island = "";
+    public BlockPos home;
+    public float homeYaw;
+
+    public CompoundTag save() {
+        CompoundTag t = new CompoundTag();
+        t.putLong("points", points);
+        t.putInt("runs", runs);
+        t.putLong("runPoints", runPoints);
+        t.put("runQuests", strings(runQuests));
+        t.put("questsEver", strings(questsEver));
+        t.putInt("questsTotal", questsTotal);
+        t.put("keys", strings(keys));
+        t.put("islands", strings(islands));
+        t.putBoolean("shopOpen", shopOpen);
+        t.putString("island", island);
+        if (home != null) {
+            t.putLong("home", home.asLong());
+            t.putFloat("homeYaw", homeYaw);
+        }
+        return t;
+    }
+
+    public static TeamPrestige load(CompoundTag t) {
+        TeamPrestige p = new TeamPrestige();
+        p.points = t.getLong("points");
+        p.runs = t.getInt("runs");
+        p.runPoints = t.getLong("runPoints");
+        read(t, "runQuests", p.runQuests);
+        read(t, "questsEver", p.questsEver);
+        p.questsTotal = t.getInt("questsTotal");
+        read(t, "keys", p.keys);
+        read(t, "islands", p.islands);
+        p.shopOpen = t.getBoolean("shopOpen");
+        p.island = t.getString("island");
+        if (t.contains("home")) {
+            p.home = BlockPos.of(t.getLong("home"));
+            p.homeYaw = t.getFloat("homeYaw");
+        }
+        return p;
+    }
+
+    private static ListTag strings(Collection<String> values) {
+        ListTag list = new ListTag();
+        for (String s : values) list.add(StringTag.valueOf(s));
+        return list;
+    }
+
+    private static void read(CompoundTag t, String key, Set<String> into) {
+        ListTag list = t.getList(key, Tag.TAG_STRING);
+        for (int i = 0; i < list.size(); i++) into.add(list.getString(i));
+    }
+}

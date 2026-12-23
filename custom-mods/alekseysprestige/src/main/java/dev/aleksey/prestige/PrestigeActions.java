@@ -1,132 +1,313 @@
 package dev.aleksey.prestige;
 
-import dev.aleksey.prestige.data.PlayerPrestige;
 import dev.aleksey.prestige.data.PrestigeData;
+import dev.aleksey.prestige.data.TeamPrestige;
+import dev.aleksey.prestige.hub.Hub;
 import dev.aleksey.prestige.island.IslandPlacer;
+import dev.aleksey.prestige.net.CutscenePayload;
+import dev.aleksey.prestige.net.OpenScreenPayload;
 import dev.aleksey.prestige.net.PrestigeSync;
-import dev.aleksey.prestige.perk.Perk;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
-import net.minecraft.world.level.ItemLike;
+import java.io.IOException;
+import java.util.List;
+import java.util.Optional;
+import java.util.stream.Collectors;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.neoforged.neoforge.network.PacketDistributor;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-/** The prestige itself: pay out points, wipe the run, reset quests, and move to a fresh island. */
+/**
+ * Everything a team can do with prestige: earn points, prestige, buy keys and islands while the shop is open, and
+ * pick an island at the gates. All checks happen here, on the server.
+ */
 public final class PrestigeActions {
     private static final Logger LOGGER = LoggerFactory.getLogger(AlekseysPrestige.MODID);
 
-    /** Island preset the fresh island uses until the preset perks exist. */
-    private static final String PRESET = "Classic";
-    /** Fresh islands go in a line, this far apart, away from the Skyblock Builder spawn spiral. */
-    private static final int ISLAND_SPACING = 1000;
+    /** The screen is black after this many ticks; CutsceneScreen fades in the same time. */
+    public static final int FADE_TICKS = 40;
+    /** Fresh islands go in a line, this far apart, away from the Skyblock Builder islands. */
+    private static final int ISLAND_SPACING = 5000;
     private static final int ISLAND_Z = 4000;
     private static final int ISLAND_Y = 64;
 
     private PrestigeActions() {}
 
-    public static void prestige(ServerPlayer player) {
-        MinecraftServer server = player.server;
-        PrestigeData data = PrestigeData.get(server);
-        PlayerPrestige s = data.of(player.getUUID());
-        if (s.pendingPoints < 1) {
-            player.displayClientMessage(Component.literal("Fill the prestige bar at least once before you prestige."), false);
-            return;
-        }
+    private static Component msg(String key, Object... args) {
+        return Component.translatable("msg.alekseysprestige." + key, args);
+    }
 
-        // Place the island first, so a failure leaves the run untouched.
-        ServerLevel level = server.overworld();
-        int slot = data.islandCounter + 1;
-        IslandPlacer.Placed placed;
+    private static void tell(ServerPlayer player, String key, Object... args) {
+        player.displayClientMessage(msg(key, args), false);
+    }
+
+    // ---- earning ----
+
+    /** Pays the player's team. With a quest id it pays once per run and counts toward the ending. */
+    public static boolean award(ServerPlayer player, long points, String quest) {
+        Teams.Mine mine = Teams.of(player).orElse(null);
+        if (mine == null) return false;
+        TeamPrestige team = mine.data();
+        if (quest != null) {
+            if (!team.runQuests.add(quest)) return false;
+            team.questsEver.add(quest);
+            team.questsTotal++;
+        }
+        team.points += points;
+        team.runPoints += points;
+        changed(mine);
+        for (ServerPlayer member : mine.online()) member.displayClientMessage(msg("earned", points), true);
+        return true;
+    }
+
+    // ---- the prestige ----
+
+    /** Starts the fade. The run ends once every screen is black, so a leader who drops out before that loses nothing. */
+    public static void prestige(ServerPlayer leader) {
+        Teams.Mine mine = Teams.of(leader).orElse(null);
+        if (mine == null || !canPrestige(leader, mine)) return;
+        // Placing the hub can fail, and takes a moment. Do it before anything is lost.
         try {
-            placed = IslandPlacer.place(level, new BlockPos(slot * ISLAND_SPACING, ISLAND_Y, ISLAND_Z), PRESET);
-        } catch (Exception e) {
-            LOGGER.error("Prestige island failed", e);
-            player.displayClientMessage(Component.literal("Prestige failed: could not build a new island (" + e.getMessage() + "). Nothing was changed."), false);
+            Hub.ensurePlaced(leader.server.overworld());
+        } catch (IOException e) {
+            LOGGER.error("Hub placement failed", e);
+            tell(leader, "hub_failed", e.getMessage());
             return;
         }
-        data.islandCounter = slot;
+        List<Component> lines = Judgement.of(mine.data(), leader.getRandom());
+        for (ServerPlayer member : mine.online()) PacketDistributor.sendToPlayer(member, new CutscenePayload(lines));
+        MinecraftServer server = leader.server;
+        PrestigeEvents.later(FADE_TICKS, () -> {
+            ServerPlayer still = server.getPlayerList().getPlayer(leader.getUUID());
+            if (still == null) return;
+            Teams.of(still).filter(now -> canPrestige(still, now)).ifPresent(now -> endRun(still, now));
+        });
+    }
 
-        long earned = s.earnedPreview();
-        s.points += earned;
-        s.rank++;
-        s.pendingPoints = 0;
-        s.xp = 0;
+    private static boolean canPrestige(ServerPlayer player, Teams.Mine mine) {
+        if (!mine.isLeader(player)) {
+            tell(player, "leader_only");
+        } else if (mine.data().shopOpen) {
+            tell(player, "shop_first");
+        } else if (mine.data().runPoints < 1) {
+            tell(player, "nothing_earned");
+        } else {
+            return true;
+        }
+        return false;
+    }
+
+    private static void endRun(ServerPlayer leader, Teams.Mine mine) {
+        TeamPrestige team = mine.data();
+        team.runs++;
+        team.runPoints = 0;
+        team.runQuests.clear();
+        team.shopOpen = true;
+        team.island = "";
+        team.home = null;
+        PrestigeData.get(leader.server).setDirty();
+
+        // Belongings first, then the quests, so held items can't complete a quest again.
+        for (ServerPlayer member : mine.online()) catchUp(member, mine);
+        run(leader.server, "ftbquests change_progress " + leader.getGameProfile().getName() + " reset-all");
+        changed(mine);
+    }
+
+    /** Wipes a player whose belongings are from an earlier run of their team, also if they were offline or dead for it. */
+    public static void catchUp(ServerPlayer player, Teams.Mine mine) {
+        if (player.isDeadOrDying()) return;     // the respawn calls this again
+        PrestigeData data = PrestigeData.get(player.server);
+        PrestigeData.Member now = new PrestigeData.Member(mine.team().getId(), mine.data().runs);
+        PrestigeData.Member before = data.members.put(player.getUUID(), now);
+        if (now.equals(before)) return;
         data.setDirty();
+        // Someone new to the team keeps what they bring.
+        if (before == null || !before.team().equals(now.team()) || before.run() > now.run()) return;
 
-        // Wipe the run.
+        player.closeContainer();
         player.getInventory().clearContent();
         player.getEnderChestInventory().clearContent();
+        if (player.server.getCommands().getDispatcher().getRoot().getChild("curios") != null) {
+            run(player.server, "curios clear " + player.getGameProfile().getName());
+        }
         player.setExperienceLevels(0);
         player.setExperiencePoints(0);
         player.removeAllEffects();
+        player.clearFire();
         player.setHealth(player.getMaxHealth());
         player.getFoodData().setFoodLevel(20);
-
-        // Reset the quest book (FTB Quests) for this player's team.
-        try {
-            server.getCommands().performPrefixedCommand(server.createCommandSourceStack().withSuppressedOutput(),
-                    "ftbquests change_progress " + player.getGameProfile().getName() + " reset-all");
-        } catch (Exception e) {
-            LOGGER.error("Quest reset failed", e);
+        player.removeTag("end_access");         // from the Twelve Eyes quest, which is reset too
+        if (mine.data().home == null) {
+            toHub(player, true);
+        } else {
+            player.setRespawnPosition(player.server.overworld().dimension(), null, 0f, false, false);  // not the old bed
+            goHome(player, mine.data());
         }
-
-        BlockPos spawn = placed.spawn();
-        player.setRespawnPosition(level.dimension(), spawn, placed.yaw(), true, false);
-        player.teleportTo(level, spawn.getX() + 0.5, spawn.getY(), spawn.getZ() + 0.5, placed.yaw(), 0f);
-
-        giveStartKit(player, s);
-        player.sendSystemMessage(Component.literal("Prestige complete! +" + earned + " prestige points. Rank " + s.rank + "."));
-        PrestigeSync.send(player);
     }
 
-    /** Buys the next level of a perk if the player can afford it. */
-    public static void buyPerk(ServerPlayer player, int ordinal) {
-        Perk[] perks = Perk.values();
-        if (ordinal < 0 || ordinal >= perks.length) return;
-        Perk perk = perks[ordinal];
-        PrestigeData data = PrestigeData.get(player.server);
-        PlayerPrestige s = data.of(player.getUUID());
-        int level = s.perks[ordinal];
-        if (level >= perk.maxLevel()) return;
-        int cost = perk.costOfNext(level);
-        if (s.points < cost) {
-            player.displayClientMessage(Component.literal("Not enough prestige points: " + perk.displayName + " costs " + cost + "."), true);
+    private static void run(MinecraftServer server, String command) {
+        try {
+            server.getCommands().performPrefixedCommand(server.createCommandSourceStack().withSuppressedOutput(), command);
+        } catch (Exception e) {
+            LOGGER.error("Command failed: {}", command, e);
+        }
+    }
+
+    // ---- the shop, open from a prestige until the leader closes it ----
+
+    public static void buy(ServerPlayer player, boolean island, String id) {
+        Teams.Mine mine = Teams.of(player).orElse(null);
+        if (mine == null) return;
+        TeamPrestige team = mine.data();
+        if (!team.shopOpen) {
+            tell(player, "shop_closed");
             return;
         }
-        s.points -= cost;
-        s.perks[ordinal] = level + 1;
-        data.setDirty();
-        PrestigeSync.send(player);
-        player.displayClientMessage(Component.literal(perk.displayName + " is now level " + (level + 1) + "."), true);
+        if (!mine.isLeader(player)) {
+            tell(player, "leader_only");
+            return;
+        }
+        Catalogue catalogue = Catalogue.load(player.server);
+        Optional<Integer> price = island ? catalogue.island(id).map(Catalogue.Island::price) : catalogue.key(id).map(Catalogue.Key::price);
+        var owned = island ? team.islands : team.keys;
+        if (price.isEmpty() || island && price.get() == 0 || owned.contains(id) || team.points < price.get()) return;
+        team.points -= price.get();
+        owned.add(id);
+        changed(mine);
     }
 
-    /** Gives the Outfitter perks' starting items after a prestige. */
-    private static void giveStartKit(ServerPlayer player, PlayerPrestige s) {
-        switch (s.perk(Perk.TOOLBOX)) {
-            case 1 -> give(player, Items.STONE_PICKAXE, 1, Items.STONE_AXE, 1, Items.STONE_SHOVEL, 1, Items.STONE_HOE, 1);
-            case 2 -> give(player, Items.IRON_PICKAXE, 1, Items.IRON_AXE, 1, Items.IRON_SHOVEL, 1, Items.IRON_HOE, 1);
-            case 3 -> give(player, Items.IRON_PICKAXE, 1, Items.IRON_AXE, 1, Items.IRON_SHOVEL, 1, Items.IRON_HOE, 1,
-                    Items.COOKED_BEEF, 32);
-            default -> { }
-        }
-        switch (s.perk(Perk.SEED_BAG)) {
-            case 1 -> give(player, Items.OAK_SAPLING, 4, Items.BONE_MEAL, 8);
-            case 2 -> give(player, Items.OAK_SAPLING, 8, Items.BONE_MEAL, 24, Items.WHEAT_SEEDS, 16);
-            case 3 -> give(player, Items.OAK_SAPLING, 16, Items.BONE_MEAL, 64, Items.WHEAT_SEEDS, 32, Items.CARROT, 8);
-            default -> { }
+    public static void closeShop(ServerPlayer player) {
+        Teams.Mine mine = Teams.of(player).orElse(null);
+        if (mine == null || !mine.data().shopOpen || !mine.isLeader(player)) return;
+        mine.data().shopOpen = false;
+        changed(mine);
+        for (ServerPlayer member : mine.online()) tell(member, "shop_done");
+    }
+
+    /** The tribunal seal: the key shop while it is open, otherwise the prestige window. */
+    public static void useSeal(ServerPlayer player) {
+        boolean shop = Teams.of(player).map(mine -> mine.data().shopOpen).orElse(false);
+        PacketDistributor.sendToPlayer(player, new OpenScreenPayload(shop ? OpenScreenPayload.SHOP : OpenScreenPayload.PRESTIGE));
+    }
+
+    // ---- hub, gates and islands ----
+
+    /** A gate leads home. Without a home it lets the leader pick the island for this run. */
+    public static void useGate(ServerPlayer player) {
+        Teams.Mine mine = Teams.of(player).orElse(null);
+        if (mine == null) return;
+        TeamPrestige team = mine.data();
+        if (team.home != null) {
+            goHome(player, team);
+        } else if (!mine.isLeader(player)) {
+            tell(player, team.shopOpen ? "wait_shop" : "wait_island");
+        } else {
+            PacketDistributor.sendToPlayer(player, new OpenScreenPayload(team.shopOpen ? OpenScreenPayload.SHOP : OpenScreenPayload.ISLANDS));
         }
     }
 
-    /** Gives alternating (item, count) pairs. */
-    private static void give(ServerPlayer player, Object... pairs) {
-        for (int i = 0; i < pairs.length; i += 2) {
-            ItemStack stack = new ItemStack((ItemLike) pairs[i], (Integer) pairs[i + 1]);
-            if (!player.getInventory().add(stack)) player.drop(stack, false);
+    /** Names what is behind the sealed gates, and nothing more than the name. */
+    public static void describeSealed(ServerPlayer player) {
+        Teams.Mine mine = Teams.of(player).orElse(null);
+        if (mine == null) return;
+        String names = Catalogue.load(player.server).islands().stream()
+                .filter(i -> i.price() > 0 && !mine.data().islands.contains(i.id()))
+                .map(Catalogue.Island::chapter).collect(Collectors.joining(", "));
+        if (names.isEmpty()) {
+            tell(player, "sealed_empty");
+        } else {
+            tell(player, "sealed", names);
         }
+    }
+
+    public static void chooseIsland(ServerPlayer player, String id) {
+        Teams.Mine mine = Teams.of(player).orElse(null);
+        if (mine == null || !Hub.contains(player)) return;
+        TeamPrestige team = mine.data();
+        if (team.home != null || team.shopOpen || !mine.isLeader(player)) {
+            useGate(player);
+            return;
+        }
+        Catalogue.Island island = Catalogue.load(player.server).island(id).orElse(null);
+        if (island == null || island.price() > 0 && !team.islands.contains(id)) return;
+
+        PrestigeData data = PrestigeData.get(player.server);
+        int slot = data.islandCounter + 1;
+        IslandPlacer.Placed placed;
+        try {
+            placed = IslandPlacer.place(player.server.overworld(), new BlockPos(slot * ISLAND_SPACING, ISLAND_Y, ISLAND_Z), island.source());
+        } catch (IOException | RuntimeException e) {
+            LOGGER.error("Could not place island {}", id, e);
+            tell(player, "island_failed", String.valueOf(e.getMessage()));
+            return;
+        }
+        data.islandCounter = slot;
+        team.island = id;
+        team.home = placed.spawn();
+        team.homeYaw = placed.yaw();
+        changed(mine);
+        for (ServerPlayer member : mine.online()) {
+            if (Hub.contains(member)) goHome(member, team);
+        }
+    }
+
+    private static void goHome(ServerPlayer player, TeamPrestige team) {
+        ServerLevel level = player.server.overworld();
+        // A bed on the island stays the respawn point. Only one in the hub, or none, is replaced.
+        BlockPos respawn = player.getRespawnPosition();
+        if (respawn == null || Hub.contains(player) && Hub.contains(level, respawn.getX(), respawn.getZ())) {
+            player.setRespawnPosition(level.dimension(), team.home, team.homeYaw, true, false);
+        }
+        player.stopRiding();
+        player.teleportTo(level, team.home.getX() + 0.5, team.home.getY(), team.home.getZ() + 0.5, team.homeYaw, 0f);
+        player.resetFallDistance();
+    }
+
+    /** /hub. Worlds from before this version have no home saved, so the island the player leaves from becomes it. */
+    public static void visitHub(ServerPlayer player) {
+        Teams.Mine mine = Teams.of(player).orElse(null);
+        if (mine == null) return;
+        TeamPrestige team = mine.data();
+        if (team.home == null && team.runs == 0 && !Hub.contains(player) && !PrestigeData.get(player.server).startInHub) {
+            if (player.level() != player.server.overworld() || !player.onGround()) {
+                tell(player, "stand_at_home");
+                return;
+            }
+            team.home = player.blockPosition();
+            team.homeYaw = player.getYRot();
+            changed(mine);
+        }
+        toHub(player, false);
+    }
+
+    /** Moves a player to the hub. Without an island to go back to, they also respawn there. */
+    public static void toHub(ServerPlayer player, boolean tribunal) {
+        try {
+            if (tribunal) {
+                Hub.toTribunal(player);
+            } else {
+                Hub.toArrival(player);
+            }
+            if (Teams.of(player).map(mine -> mine.data().home == null).orElse(true)) {
+                player.setRespawnPosition(player.level().dimension(), player.blockPosition(), 180f, true, false);
+            }
+        } catch (IOException | RuntimeException e) {
+            LOGGER.error("Could not reach the hub", e);
+            tell(player, "hub_failed", String.valueOf(e.getMessage()));
+        }
+    }
+
+    /** Saves, updates the quest book's stages and tells every member's client. */
+    static void changed(Teams.Mine mine) {
+        MinecraftServer server = null;
+        Teams.syncStages(mine);
+        for (ServerPlayer member : mine.online()) {
+            server = member.server;
+            PrestigeSync.send(member, mine);
+        }
+        if (server != null) PrestigeData.get(server).setDirty();
     }
 }
