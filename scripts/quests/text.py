@@ -453,3 +453,41 @@ DESC.update({
     'echo_antimatter': 'Sixteen antimatter pellets.',
     'echo_cubes': 'Eight ultimate energy cubes.',
 })
+
+# Living Stock
+DESC.update({
+    'chickens': 'Resource chickens live in roosts and lay what they are. Build a roost: a ring of planks around a hay bale. Here are two ordinary birds to begin with.',
+    'catcher': 'An egg, a stick and a feather make a catcher. Use it on a chicken to carry it as an item, then put it in a roost.',
+    'chicken_breeder': 'Two chickens and some seeds go in the breeder. Which two decides what hatches. Roosters refuse to take part.',
+    'iron_chicken': 'Flint and White make Iron. Flint chickens spawn in the wild, and so do White ones. Hand one over to see it, you keep it.',
+    'gold_chicken': 'Iron and Yellow. Yellow comes from an egg and yellow dye.',
+    'diamond_chicken': 'Glass and Gold. Glass is Quartz and Redstone, so this one takes a family tree.',
+    'bees': 'An advanced beehive is where the real work happens. Planks, comb and another hive, with shears in the middle of the bottom row.',
+    'bee_cage': 'Plank, honey bottle, plank. Four cages. A caged bee travels quietly.',
+    'centrifuge': 'Comb is only potential. The centrifuge turns it into wax and whatever the bee was made of.',
+    'bee_breeding': 'A Crystalline bee and an Ashy Mining bee make an Iron bee. Crystalline bees come from nether quartz nests, the mining bee from dirt and gravel nests. Bring eight iron combs.',
+    'redstone_bee': 'A Glowing bee and a Chocolate Mining bee. Eight combs.',
+    'diamond_bee': 'Lapis is Redstone with Blue Banded. Diamond is Ender with Lapis. Eight combs.',
+    'tally_eggs': "A stack of eggs, for the faction's breakfast.",
+    'tally_feathers': 'A stack of feathers. Somebody still writes with a quill.',
+    'tally_honey': 'Sixteen honey bottles.',
+    'tally_treats': 'Sixteen honey treats. Honeycomb and a honey bottle make one.',
+})
+STORY.update({
+    'chickens': 'When the sentence fell, the Ninth Athanor was given one night to leave. The apprentices saved two things from the courtyard: the hens and the hives.',
+    'catcher': 'The old keeper of the yard did not make the crossing. Their notes did, mostly about how to pick up a hen.',
+    'chicken_breeder': 'The Concordance banned the breeding of matter into living things. It was the eleventh charge against us, and the one the faction is proudest of.',
+    'iron_chicken': 'An egg with metal in it. The Founder showed the first one to the Triumvirate, who asked whether it could be taxed.',
+    'gold_chicken': 'The quartermaster insists this is research.',
+    'diamond_chicken': "There is a page in the keeper's notes that says only: it worked, tell no one.",
+    'bees': "The faction's banners carry a bee. The notes finally explain it: a hive takes what is scattered and returns it gathered. That is the whole art.",
+    'bee_cage': 'The keeper carried a queen across the void in their sleeve. These are kinder.',
+    'centrifuge': 'Separation is the first operation of the art. Everything else is putting it back together better.',
+    'bee_breeding': 'Iron from a living thing, with no furnace and no fire. The Concordance called it theft from nature. Nature has not filed a complaint.',
+    'redstone_bee': 'The hive remembers what you teach it.',
+    'diamond_bee': 'The banner was never a joke.',
+    'tally_eggs': 'Every exile eats. Keep the count.',
+    'tally_feathers': "Someone is writing the faction's side of the story.",
+    'tally_honey': 'The quartermaster insists this is also research.',
+    'tally_treats': "The keeper's last note: be good to them.",
+})

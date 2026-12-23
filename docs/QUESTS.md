@@ -70,7 +70,7 @@ Players open the shop with the sidebar button or `/hqs shop`. Mob coin drops are
 
 - The last quest of each chapter's main line pays points once per run (`POINTS` in `scripts/quests/book.py`), with
   `/prestige award <points> <chapter>.<quest>`. Each paid quest also counts toward the ending.
-- Every chapter except Living Stock has a second line (`second_line` in `book.py`). Chapters 1 to 4 have theirs open.
+- Every chapter has a second line (`second_line` in `book.py`). Chapters 1 to 5 have theirs open.
   Chapters 6 to 13 are sealed until the team buys that chapter's key in the prestige shop.
 - A full first run pays 27 points from the main lines and 16 from second lines. The numbers are estimates and haven't been played.
 
