@@ -405,6 +405,33 @@ def trophy_island(x, y, z):
     return m
 
 
+def ending_returned(x, y, z):
+    """The Concordance takes the exiles back: its laurel around its sun, standing on a white foot."""
+    X, Y, Z = x - .5, y - .55, z - .5
+    r, a, m = np.hypot(X, Y), np.arctan2(X, Y), np.zeros(X.shape, np.uint8)
+    paint(m, (y < .08) & (np.maximum(abs(X), abs(Z)) < .28), PALE)
+    paint(m, (y >= .08) & (y < .2) & (abs(X) < .12) & (abs(Z) < .1), PALE)
+    leaves = .06 + .045 * (np.sin(abs(a) * 13) > 0)
+    paint(m, (abs(r - .37) < leaves) & (abs(Z) < .07) & (abs(a) > .4), GOLD)
+    paint(m, (r < .2) & (abs(Z) < .05), PALE)
+    paint(m, (r < .11) & (abs(Z) < .1), GOLD)
+    return m
+
+
+def ending_replaced(x, y, z):
+    """The exiles replace the Concordance: a crown with a point for each of the four thrones, around a violet flame."""
+    X, Z = x - .5, z - .5
+    r, a, m = np.hypot(X, Z), np.arctan2(X, Z), np.zeros(X.shape, np.uint8)
+    point = abs((a + math.pi / 4) % (math.pi / 2) - math.pi / 4)      # angle to the nearest of four points
+    paint(m, (y >= .06) & (y < .2) & (r < .36), ROBE)
+    paint(m, (y >= .04) & (y < .3) & (r >= .33) & (r < .46), GOLD)
+    paint(m, (y >= .3) & (y < .74) & (r >= .33) & (r < .44) & (point < .6 * (.8 - y)), GOLD)
+    paint(m, (y >= .7) & (y < .84) & (r >= .3) & (r < .48) & (point < .19), GLOW)
+    paint(m, (y >= .12) & (y < .22) & (r >= .42) & (r < .49) & (abs(point - .4) < .12), GLOW)
+    paint(m, np.hypot(r / .15, (y - .46) / .24) < 1, GLOW)
+    return m
+
+
 def bench(x, y, z):
     U, W, m = z - .5, x, np.zeros(x.shape, np.uint8)
     paint(m, (abs(abs(U) - 1.1) < .16) & (y < .4) & (W > .2) & (W < .85), STEEL)
@@ -585,6 +612,8 @@ SCULPTURES = {
     "planet_pale": (planet(PALE, SEA), 16, (0, 0, 0), (1, 1, 1), 0, False),
     "planet_dark": (planet(STEEL, STONE), 16, (0, 0, 0), (1, 1, 1), 0, False),
     "trophy_island": (trophy_island, 16, (0, 0, 0), (1, 1, 1), 0, False),
+    "ending_returned": (ending_returned, 16, (0, 0, 0), (1, 1, 1), 0, False),
+    "ending_replaced": (ending_replaced, 16, (0, 0, 0), (1, 1, 1), 0, False),
     "orbit_inner": (orbit(3.4, .3, 20, ((0, .55, GLOW, COPPER), (190, .45, PALE, STEEL))), 8, (-5, -3, -5), (11, 7, 11), 0, False),
     "orbit_middle": (orbit(5.2, -.22, 75, ((40, .85, MOSS, SEA), (210, .6, GOLD, COPPER))), 8, (-7, -3, -7), (15, 7, 15), 0, False),
     "orbit_outer": (orbit(7.1, .16, 140, ((100, 1.05, SEA, MOSS), (230, .7, SEAL, GLOW), (340, .8, PALE, SEA))), 8, (-9, -3, -9), (19, 7, 19), 0, False),

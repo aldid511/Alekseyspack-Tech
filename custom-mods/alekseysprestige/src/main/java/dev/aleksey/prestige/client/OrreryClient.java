@@ -115,15 +115,22 @@ public final class OrreryClient {
             String model;
             String name;
             boolean lit = true;
-            if (index < StandBlock.WORLDS) {
+            float size = 1;
+            if (index < StandBlock.ISLANDS) {
                 if (index >= state.worlds().size()) return;
                 OrreryPayload.Sphere world = state.worlds().get(index);
                 lit = world.power() > 0;
                 name = world.name();
                 model = lit ? PLANETS[Math.floorMod(world.id().hashCode(), PLANETS.length)] : "planet_dark";
+            } else if (index >= StandBlock.ENDINGS) {
+                String ending = StandBlock.ENDING_ORDER.get(index - StandBlock.ENDINGS);
+                if (!state.endings().contains(ending)) return;
+                name = Component.translatable("ending.alekseysprestige." + ending + ".title").getString();
+                model = "ending_" + ending;
+                size = 1.5F;
             } else {
-                if (index - StandBlock.WORLDS >= state.islands().size()) return;
-                name = state.islands().get(index - StandBlock.WORLDS);
+                if (index - StandBlock.ISLANDS >= state.islands().size()) return;
+                name = state.islands().get(index - StandBlock.ISLANDS);
                 model = "trophy_island";
             }
             float time = entity.getLevel().getGameTime() % 72000L + partialTick;
@@ -131,6 +138,7 @@ public final class OrreryClient {
             pose.pushPose();
             pose.translate(0.5, 0.05 * Math.sin(time / 20 + index), 0.5);
             pose.mulPose(Axis.YP.rotationDegrees((time + index * 45) % 360F));
+            pose.scale(size, size, size);
             pose.translate(-0.5, 0, -0.5);
             blocks.getModelRenderer().renderModel(pose.last(), buffers.getBuffer(Sheets.cutoutBlockSheet()), shown,
                     blocks.getBlockModel(shown), 1F, 1F, 1F, lit ? LightTexture.FULL_BRIGHT : light, overlay,
@@ -140,7 +148,7 @@ public final class OrreryClient {
             var camera = Minecraft.getInstance().gameRenderer.getMainCamera();
             if (camera.getPosition().distanceTo(entity.getBlockPos().getCenter()) > NAME_DISTANCE) return;
             pose.pushPose();
-            pose.translate(0.5, 1.3, 0.5);
+            pose.translate(0.5, size + 0.3, 0.5);
             pose.mulPose(camera.rotation());
             pose.scale(0.02F, -0.02F, 0.02F);
             // NORMAL text is hidden behind walls, like the hub's other labels

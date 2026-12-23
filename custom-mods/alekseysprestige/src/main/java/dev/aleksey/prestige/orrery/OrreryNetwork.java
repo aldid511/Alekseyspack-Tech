@@ -14,7 +14,7 @@ public final class OrreryNetwork {
 
     @SubscribeEvent
     public static void register(RegisterPayloadHandlersEvent event) {
-        var registrar = event.registrar("orrery-1");
+        var registrar = event.registrar("orrery-2");
         registrar.playToClient(OrreryPayload.TYPE, OrreryPayload.CODEC,
                 (payload, context) -> context.enqueueWork(() -> OrreryClient.update(payload)));
         registrar.playToServer(TravelPayload.TYPE, TravelPayload.CODEC,

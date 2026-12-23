@@ -36,7 +36,8 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 /**
  * The Orrery of Worlds in the hub. Each world the team made with RFTools Dimensions gets a sphere on a pedestal, and
- * a right click on it travels there. The orrery itself opens the full list. Finished islands stand there as trophies.
+ * a right click on it travels there. The orrery itself opens the full list. Finished islands and endings stand there
+ * as trophies.
  */
 @EventBusSubscriber(modid = AlekseysPrestige.MODID)
 public final class Orrery {
@@ -79,7 +80,8 @@ public final class Orrery {
             return mine.data().finishedIslands.stream()
                     .map(id -> catalogue.island(id).map(Catalogue.Island::name).orElseGet(() -> Worlds.title(id))).toList();
         }).orElse(List.of());
-        return new OrreryPayload(worlds, islands, open);
+        List<String> endings = Teams.of(player).map(mine -> List.copyOf(mine.data().endings)).orElse(List.of());
+        return new OrreryPayload(worlds, islands, endings, open);
     }
 
     @SubscribeEvent
@@ -122,9 +124,15 @@ public final class Orrery {
     }
 
     private static void useStand(ServerPlayer player, int index) {
-        if (index >= StandBlock.WORLDS) {
+        if (index >= StandBlock.ENDINGS) {
+            String ending = StandBlock.ENDING_ORDER.get(index - StandBlock.ENDINGS);
+            boolean reached = Teams.of(player).map(mine -> mine.data().endings.contains(ending)).orElse(false);
+            tell(player, reached ? "orrery_ending_" + ending : "orrery_no_ending");
+            return;
+        }
+        if (index >= StandBlock.ISLANDS) {
             List<String> islands = look(player, false).islands();
-            int i = index - StandBlock.WORLDS;
+            int i = index - StandBlock.ISLANDS;
             if (i < islands.size()) tell(player, "orrery_island", islands.get(i));
             else tell(player, "orrery_no_island");
             return;
