@@ -54,7 +54,7 @@ hash = "86be2ca178801fe5dccd3b339dc0bbad374d274d74853ce33fabdcaa919f6700"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/resource_animals.snbt"
-hash = "32468b170dcdce2886dc229d59cf601dc95667d7297dc7106ccf263952633dfa"
+hash = "4edad11f57406381ce02721571aa01e48ceaa53600df91fc3013a4ac89257676"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
@@ -66,7 +66,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "587cbc3801d4d969082abb17734b104abeaabe89ea8c095fd7d91b7602944910"
+hash = "b84af4a8c4a546c92ed1891e63a3943bfc7438f86fc1d9e8d586bca1b894bac2"
 
 [[files]]
 file = "config/questshop-common.toml"
@@ -267,6 +267,10 @@ hash = "c0b74cfb19b94d5d55ffa2c66e1f7e95aac19ed99fb9b2e3d7d71f580524c722"
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/resource_animals_label1.png"
 hash = "77be4046675df00309bbec339bf267d7c685ccc66f783cf10c1a6a26cdcffcd9"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/resource_animals_label2.png"
+hash = "fd99c2e89e95dac1b642e431b52218cd1fa5a15a8e644c1de836312fa86c4fbf"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/storage_banner.png"

@@ -19,6 +19,12 @@
 		"A nether star goes a long way."
 	]
 	quest.00375F87DBA63184.title: "No End to It"
+	quest.0109AD3480AF2D71.quest_desc: [
+		"The quartermaster insists this is also research."
+		""
+		"Sixteen honey bottles."
+	]
+	quest.0109AD3480AF2D71.title: "Honey for the Quartermaster"
 	quest.014E2854DB5DD399.quest_desc: [
 		"Plates, rods, gears. Everything wants plates."
 		""
@@ -26,11 +32,11 @@
 	]
 	quest.014E2854DB5DD399.title: "Metal Press"
 	quest.032C7DF9A960F086.quest_desc: [
-		"Bees, but make it genetics."
+		"Iron from a living thing, with no furnace and no fire. The Concordance called it theft from nature. Nature has not filed a complaint."
 		""
-		"Some pairs make new species. Some bees sting. Dress for the occasion. Click the checkmark when you breed a new one."
+		"A Crystalline bee and an Ashy Mining bee make an Iron bee. Crystalline bees come from nether quartz nests, the mining bee from dirt and gravel nests. Bring eight iron combs."
 	]
-	quest.032C7DF9A960F086.title: "Bee Genetics"
+	quest.032C7DF9A960F086.title: "A Bee That Makes Iron"
 	quest.038AF2DD37301DD9.quest_desc: [
 		"A stack of sea lanterns. Prismarine has to come from somewhere."
 	]
@@ -97,6 +103,12 @@
 		"Andesite hides in the sieve too. Mix it with a bit of iron. Hold W over almost any Create item to see a Ponder scene that shows how it works."
 	]
 	quest.078495D9254D900B.title: "Andesite Alloy"
+	quest.07E7411EA7166035.quest_desc: [
+		"The keeper carried a queen across the void in their sleeve. These are kinder."
+		""
+		"Plank, honey bottle, plank. Four cages. A caged bee travels quietly."
+	]
+	quest.07E7411EA7166035.title: "Bee Cages"
 	quest.088215DD3C16256C.quest_desc: [
 		"The Descent. The Athanor's records of what waits below are short, and the last page is scorched."
 		""
@@ -203,6 +215,12 @@
 		"Grass spreads. A second tree is cheap insurance against one bad swing."
 	]
 	quest.1166D4D863A54401.title: "Classic: Lawn Care"
+	quest.1373FE3B63E32A8C.quest_desc: [
+		"Someone is writing the faction's side of the story."
+		""
+		"A stack of feathers. Somebody still writes with a quill."
+	]
+	quest.1373FE3B63E32A8C.title: "Feathers for the Archive"
 	quest.1395D414C52007AE.quest_desc: [
 		"Five measures from one. The Concordance calls it impossible without fraud. Show them the fraud is excellent."
 		""
@@ -275,12 +293,16 @@
 		"It's a crop, of course. One parent comes from the Nether side of things, the other from the sand."
 	]
 	quest.1919BE58AF5DC635.title: "Certus Quartz"
+	quest.1D3CC2D7B030FD59.quest_desc: [
+		"Every exile eats. Keep the count."
+		""
+		"A stack of eggs, for the faction's breakfast."
+	]
+	quest.1D3CC2D7B030FD59.title: "The Egg Tally"
 	quest.1D519FA55521EA45.quest_desc: [
-		"The quartermaster insists this is research."
+		"The Concordance banned the breeding of matter into living things. It was the eleventh charge against us, and the one the faction is proudest of."
 		""
-		"Chicken matchmaking. Romance is in the air. So are feathers."
-		""
-		"Two parents, one new kind of chicken. They have stats too, just like your crops. Click the checkmark when you get a new one."
+		"Two chickens and some seeds go in the breeder. Which two decides what hatches. Roosters refuse to take part."
 	]
 	quest.1D519FA55521EA45.title: "Chicken Matchmaking"
 	quest.1E310B523930CF1F.quest_desc: [
@@ -392,13 +414,11 @@
 	]
 	quest.27E5A184C4AEE1DF.title: "Drawers"
 	quest.281963B7CBFEDD3A.quest_desc: [
-		"Even exiles need eggs."
+		"When the sentence fell, the Ninth Athanor was given one night to leave. The apprentices saved two things from the courtyard: the hens and the hives."
 		""
-		"Some of these chickens lay iron. Don't ask how."
-		""
-		"Everyone has to start with a normal chicken. Here are two. Check EMI for how plain chickens become fancy ones. Click the checkmark once something useful is laying."
+		"Resource chickens live in roosts and lay what they are. Build a roost: a ring of planks around a hay bale. Here are two ordinary birds to begin with."
 	]
-	quest.281963B7CBFEDD3A.title: "Chickens"
+	quest.281963B7CBFEDD3A.title: "A Place to Roost"
 	quest.29100D3A78AACD69.quest_desc: [
 		"The Athanor's sieves were famous once. This is how they were strung."
 		""
@@ -567,6 +587,12 @@
 		"Most of the big multiblocks need both kinds. Make a pile. Your Create workshop is about to pay off."
 	]
 	quest.38539B6734AE64E9.title: "Engineering Blocks"
+	quest.38A9D2818280BD29.quest_desc: [
+		"The hive remembers what you teach it."
+		""
+		"A Glowing bee and a Chocolate Mining bee. Eight combs."
+	]
+	quest.38A9D2818280BD29.title: "Redstone"
 	quest.38ADD6B37A3594A7.quest_desc: [
 		"The last table the Athanor will ever need. Or so it has said about every table."
 		""
@@ -657,6 +683,12 @@
 		"If something's spinning too slowly or overloaded, these will tell you."
 	]
 	quest.41DDF6384AE8A872.title: "Goggles"
+	quest.42E2E61DC96F0E46.quest_desc: [
+		"The quartermaster insists this is research."
+		""
+		"Iron and Yellow. Yellow comes from an egg and yellow dye."
+	]
+	quest.42E2E61DC96F0E46.title: "Gold"
 	quest.436C40AF5061F071.quest_desc: [
 		"Silk, from worms, from leaves, from one tree. Very sustainable."
 		""
@@ -779,12 +811,30 @@
 		"Ore pieces, ore chunks, ingots. Patience is a resource too."
 	]
 	quest.4C01183E8773242E.title: "Iron"
+	quest.4C1665C837378868.quest_desc: [
+		"The old keeper of the yard did not make the crossing. Their notes did, mostly about how to pick up a hen."
+		""
+		"An egg, a stick and a feather make a catcher. Use it on a chicken to carry it as an item, then put it in a roost."
+	]
+	quest.4C1665C837378868.title: "Catch One"
+	quest.4C32DCC68D14AD7B.quest_desc: [
+		"An egg with metal in it. The Founder showed the first one to the Triumvirate, who asked whether it could be taxed."
+		""
+		"Flint and White make Iron. Flint chickens spawn in the wild, and so do White ones. Hand one over to see it, you keep it."
+	]
+	quest.4C32DCC68D14AD7B.title: "A Hen That Lays Iron"
 	quest.4C63A7C2F89BCCB7.quest_desc: [
 		"Swap a whole wall of cobble for something pretty."
 		""
 		"Pick the new block, point at the old wall."
 	]
 	quest.4C63A7C2F89BCCB7.title: "Exchanging Gadget"
+	quest.4C677428FCBDC141.quest_desc: [
+		"The keeper's last note: be good to them."
+		""
+		"Sixteen honey treats. Honeycomb and a honey bottle make one."
+	]
+	quest.4C677428FCBDC141.title: "Treats"
 	quest.4CC4DD705132BF8A.quest_desc: [
 		"Science time."
 		""
@@ -844,13 +894,11 @@
 	]
 	quest.504F80DB7D216741.title: "Brass"
 	quest.519B0BE445D0FC9E.quest_desc: [
-		"The faction's banners carry a bee. Nobody remembers why. Keep some anyway."
+		"The faction's banners carry a bee. The notes finally explain it: a hive takes what is scattered and returns it gathered. That is the whole art."
 		""
-		"Bees that make ore. Nature is weird out here."
-		""
-		"Here are a couple of ordinary bees to get you started. They need a proper home before they'll make anything interesting. Click the checkmark when you've got a comb."
+		"An advanced beehive is where the real work happens. Planks, comb and another hive, with shears in the middle of the bottom row."
 	]
-	quest.519B0BE445D0FC9E.title: "Bees"
+	quest.519B0BE445D0FC9E.title: "A Proper Hive"
 	quest.51CF3A9745432676.quest_desc: [
 		"Please store it carefully."
 		""
@@ -925,6 +973,18 @@
 		"Wood runs out faster than you think. Plant more than one tree."
 	]
 	quest.599554F6E2F4D241.title: "Timber Stores"
+	quest.5A01CBEF127E0E1F.quest_desc: [
+		"The banner was never a joke."
+		""
+		"Lapis is Redstone with Blue Banded. Diamond is Ender with Lapis. Eight combs."
+	]
+	quest.5A01CBEF127E0E1F.title: "Diamond Comb"
+	quest.5A90FBFCE37A4D2D.quest_desc: [
+		"Separation is the first operation of the art. Everything else is putting it back together better."
+		""
+		"Comb is only potential. The centrifuge turns it into wax and whatever the bee was made of."
+	]
+	quest.5A90FBFCE37A4D2D.title: "Spin the Comb"
 	quest.5AA6D7750D177A7D.quest_desc: [
 		"Absurd power. It can also delete a good chunk of your base."
 		""
@@ -1143,6 +1203,12 @@
 		"A locked line. The key to Movement is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own."
 	]
 	quest.6FA298F885A90BD5.title: "Under Seal"
+	quest.6FCF5DB88C05D377.quest_desc: [
+		"There is a page in the keeper's notes that says only: it worked, tell no one."
+		""
+		"Glass and Gold. Glass is Quartz and Redstone, so this one takes a family tree."
+	]
+	quest.6FCF5DB88C05D377.title: "Diamond"
 	quest.702159AF05644A9F.quest_desc: [
 		"Brass, gears and patience. The Concordance signs its instruments. Don't bother."
 		""

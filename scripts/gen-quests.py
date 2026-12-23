@@ -47,7 +47,8 @@ def dump(value, indent=0):
             return "{ }"
         lines = ["{"]
         for k in sorted(value):
-            lines.append(f"{pad}\t{k}: {dump(value[k], indent + 1)}")
+            key = s(k) if ":" in k else k  # SNBT needs ids quoted when used as keys
+            lines.append(f"{pad}\t{key}: {dump(value[k], indent + 1)}")
         lines.append(pad + "}")
         return "\n".join(lines)
     if isinstance(value, list):
@@ -73,8 +74,11 @@ class Long(int):
     pass
 
 
-def item_stack(id):
-    return {"count": 1, "id": id}
+def item_stack(id, components=None):
+    stack = {"count": 1, "id": id}
+    if components:
+        stack["components"] = components
+    return stack
 
 
 def layout(quests):
@@ -196,7 +200,9 @@ def build(known_ids):
             for n, t in enumerate(q.tasks):
                 task = {"id": qid(filename, q.key, "task", str(n)), "type": t["type"]}
                 if t["type"] == "item":
-                    task["item"] = item_stack(check_id(t["id"]))
+                    task["item"] = item_stack(check_id(t["id"]), t.get("components"))
+                    if t.get("components"):
+                        task["match_components"] = "fuzzy"
                     if t["count"] > 1:
                         task["count"] = Long(t["count"])
                     if t.get("consume"):

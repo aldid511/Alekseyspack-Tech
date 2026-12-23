@@ -33,6 +33,19 @@ def item(id, count=1):
     return {"type": "item", "id": id, "count": count}
 
 
+def part(id, components, count=1):
+    """Item task for one variant of an item (a chicken type, a comb type). Extra components are ignored."""
+    return {"type": "item", "id": id, "count": count, "components": components}
+
+
+def chicken(number):
+    return part("chickens:chicken", {"minecraft:custom_model_data": number})
+
+
+def comb(bee, count=1):
+    return part("productivebees:configurable_honeycomb", {"productivebees:bee_type": f"productivebees:{bee}"}, count)
+
+
 def check():
     return {"type": "checkmark"}
 
@@ -208,10 +221,20 @@ c += [
 # ---------------------------------------------------------------- 5
 c = chapter("resource_animals", "5. Living Stock", "minecraft:egg")
 c += [
-    Q("chickens", "Chickens", [check()], ["iron"], shape="hexagon", rewards=[give("minecraft:chicken_spawn_egg", 2)]),
-    Q("chicken_breeder", "Chicken Matchmaking", [check()], ["chickens"]),
-    Q("bees", "Bees", [check()], ["iron"], shape="hexagon", rewards=[give("minecraft:bee_spawn_egg", 2)]),
-    Q("bee_breeding", "Bee Genetics", [check()], ["bees"], optional=True),
+    Q("chickens", "A Place to Roost", [item("chickens:roost")], ["iron"], shape="hexagon",
+      rewards=[give("minecraft:chicken_spawn_egg", 2)]),
+    Q("catcher", "Catch One", [item("chickens:catcher")], ["chickens"]),
+    Q("chicken_breeder", "Chicken Matchmaking", [item("chickens:breeder")], ["catcher"]),
+    Q("iron_chicken", "A Hen That Lays Iron", [chicken(203)], ["chicken_breeder"], shape="diamond", size=1.5),
+    Q("gold_chicken", "Gold", [chicken(300)], ["iron_chicken"], optional=True),
+    Q("diamond_chicken", "Diamond", [chicken(301)], ["gold_chicken"], optional=True),
+    Q("bees", "A Proper Hive", [item("productivebees:advanced_oak_beehive")], ["iron"], shape="hexagon",
+      rewards=[give("minecraft:bee_spawn_egg", 2)]),
+    Q("bee_cage", "Bee Cages", [item("productivebees:bee_cage", 4)], ["bees"]),
+    Q("centrifuge", "Spin the Comb", [item("productivebees:centrifuge")], ["bees"]),
+    Q("bee_breeding", "A Bee That Makes Iron", [comb("iron", 8)], ["bee_cage", "centrifuge"], shape="diamond", size=1.5),
+    Q("redstone_bee", "Redstone", [comb("redstone", 8)], ["bee_breeding"], optional=True),
+    Q("diamond_bee", "Diamond Comb", [comb("diamond", 8)], ["redstone_bee"], optional=True),
 ]
 
 # ---------------------------------------------------------------- 6
@@ -407,6 +430,12 @@ second_line("create", "andesite_alloy", False, 1, [
     ("shop_cogs", "Every Cog", [item(f"{CR}:cogwheel", 64)]),
     ("shop_brass", "Brass Fittings", [item(f"{CR}:brass_ingot", 32)]),
     ("shop_precision", "Eight Mechanisms", [item(f"{CR}:precision_mechanism", 8)]),
+])
+second_line("resource_animals", "chickens", False, 0, [
+    ("tally_eggs", "The Egg Tally", [item("minecraft:egg", 64)]),
+    ("tally_feathers", "Feathers for the Archive", [item("minecraft:feather", 64)]),
+    ("tally_honey", "Honey for the Quartermaster", [item("minecraft:honey_bottle", 16)]),
+    ("tally_treats", "Treats", [item("productivebees:honey_treat", 16)]),
 ])
 second_line("immersive_engineering", "manual", True, 1, [
     ("levy_coke", "Coke for the Levy", [item(f"{IE}:coal_coke", 256)]),
