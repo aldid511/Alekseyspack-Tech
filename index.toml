@@ -6,7 +6,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/atelier.snbt"
-hash = "b376b33d3a4a7a4bcbb2f748b0dc16159670577ddee3434ae2ae6f5c6c4a055b"
+hash = "f6c6ce8ff97a22ccb5f10d9be1b4aae3bc5213ae956cbc2422ae06ca8c64dbb5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_wither.snbt"
@@ -30,7 +30,7 @@ hash = "65d42cbb189c8467d631bc1f32c93eea670397941e107bdadfa0dde0bb047bb7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magnum_opus.snbt"
-hash = "6b7d9c9b702167e5688a38ef21d7df5f37fcdd552d98cd66cd0e159dbf27d7ec"
+hash = "0ea2a3b6664b8f0241d57c6d3c304b3b65e784fd8a60161851f4c5118d2165e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
@@ -101,6 +101,10 @@ file = "kubejs/assets/alekseyspack/textures/quests/atelier_banner.png"
 hash = "5436fd2a7a79e9a895e7a763169836a890fddf01c767419fab504670212a22ad"
 
 [[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/atelier_bg.png"
+hash = "07454373f5195bb393bac474740d7f23e1dbc5f57b2b04c8ce4e9b1b502d4156"
+
+[[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/beyond_the_wither_banner.png"
 hash = "f48990f9dd673fad10f77250f6249ccf4b421cae4cd77c3845d44fd2c3ad7761"
 
@@ -155,6 +159,10 @@ hash = "036afc0713c1caebdc5ea0c7c0519baf2119a9f6e3f2819896a043f7fb15c5aa"
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/magnum_opus_banner.png"
 hash = "278363bf8f561395522432519c5c0f31b420327cc26cfacf15cf9ea72bc950fd"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/magnum_opus_bg.png"
+hash = "77e1e3ef83e0178356e5538bd0940e2546815840b80276d913fd71e8d788c6a9"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/mekanism_banner.png"

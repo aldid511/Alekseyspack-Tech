@@ -9,6 +9,15 @@
 	id: "725BF27F58EB4992"
 	images: [
 		{
+			height: 20.3d
+			image: "alekseyspack:textures/quests/magnum_opus_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 27.17d
+			x: 0.0d
+			y: 0.35d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/magnum_opus_banner.png"
 			order: 1

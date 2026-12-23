@@ -9,6 +9,15 @@
 	id: "416E1D1677E9D70F"
 	images: [
 		{
+			height: 14.3d
+			image: "alekseyspack:textures/quests/atelier_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 19.14d
+			x: 0.0d
+			y: 0.35d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/atelier_banner.png"
 			order: 1
