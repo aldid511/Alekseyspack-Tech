@@ -1,5 +1,6 @@
 package dev.aleksey.prestige;
 
+import dev.aleksey.prestige.hub.Sculptures;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
@@ -15,6 +16,7 @@ public class AlekseysPrestige {
     public static final String MODID = "alekseysprestige";
 
     public AlekseysPrestige(IEventBus modBus) {
+        Sculptures.register(modBus);
         // Everything else registers itself through @EventBusSubscriber classes.
     }
 
