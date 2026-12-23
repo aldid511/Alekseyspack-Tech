@@ -7,5 +7,6 @@
   {"item": "minecraft:magma_cream", "amount": 4, "cost": 23, "category": "alekseyspack:nether"},
   {"item": "minecraft:blaze_rod", "amount": 1, "cost": 30, "category": "alekseyspack:nether"},
   {"item": "minecraft:ghast_tear", "amount": 1, "cost": 40, "category": "alekseyspack:nether"},
-  {"item": "minecraft:wither_skeleton_skull", "amount": 1, "cost": 250, "category": "alekseyspack:nether"}
+  {"item": "minecraft:wither_skeleton_skull", "amount": 1, "cost": 250, "category": "alekseyspack:nether"},
+  {"item": "minecraft:netherite_upgrade_smithing_template", "amount": 1, "cost": 250, "category": "alekseyspack:nether"}
 ]

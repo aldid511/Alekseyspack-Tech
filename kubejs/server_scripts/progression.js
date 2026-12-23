@@ -5,7 +5,8 @@
 
 ServerEvents.recipes(function (event) {
   function gate(output, count, pattern, key) {
-    var id = String(output).split(':')[1]
+    // Keep the mod's name in the id: two mods have a crafting_core, and of two equal ids only the last one loads.
+    var id = String(output).replace(':', '/')
     // Remove by output only: Mekanism machines use their own shaped type (mekanism:mek_data).
     event.remove({ output: output })
     event.shaped(Item.of(output, count), pattern, key).id('alekseyspack:gate/' + id)
