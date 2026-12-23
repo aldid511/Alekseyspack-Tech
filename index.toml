@@ -101,17 +101,12 @@ file = "config/skyblockbuilder/templates/islands/sapling.nbt"
 hash = "d6eb00897cbb72088379651d4cd3e652e65e17f9df25c047c42b5650812baaf8"
 
 [[files]]
-<<<<<<< HEAD
 file = "kubejs/assets/alekseyspack/textures/item/athanor_sigil.png"
 hash = "7b5fa9a0ee9398d23816fb2c6357a58760ee06d2343b80ad9acfd970a11d24eb"
 
 [[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/beyond_the_wither_banner.png"
-hash = "4c55b9ff651d6338680d20917019e2a5e09df6b1c0d263331d45537c45b01c44"
-=======
 file = "kubejs/assets/alekseyspack/textures/quests/atelier_banner.png"
 hash = "5436fd2a7a79e9a895e7a763169836a890fddf01c767419fab504670212a22ad"
->>>>>>> origin/main
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/atelier_bg.png"
