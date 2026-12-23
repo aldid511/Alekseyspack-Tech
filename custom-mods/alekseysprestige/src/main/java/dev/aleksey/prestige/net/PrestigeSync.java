@@ -1,50 +1,60 @@
 package dev.aleksey.prestige.net;
 
 import dev.aleksey.prestige.AlekseysPrestige;
+import dev.aleksey.prestige.Catalogue;
 import dev.aleksey.prestige.PrestigeActions;
+import dev.aleksey.prestige.Teams;
+import dev.aleksey.prestige.client.ClientSetup;
 import dev.aleksey.prestige.client.PrestigeState;
-import dev.aleksey.prestige.data.PlayerPrestige;
-import dev.aleksey.prestige.data.PrestigeData;
+import dev.aleksey.prestige.data.TeamPrestige;
+import java.util.List;
 import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.network.PacketDistributor;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 
-/** Sends a player's prestige numbers to their client on login and after every change. */
+/** The mod's network messages. The client classes named here only load when a client receives something. */
+@EventBusSubscriber(modid = AlekseysPrestige.MODID, bus = EventBusSubscriber.Bus.MOD)
 public final class PrestigeSync {
     private PrestigeSync() {}
 
-    public static void send(ServerPlayer player) {
-        PlayerPrestige p = PrestigeData.get(player.server).of(player.getUUID());
-        PacketDistributor.sendToPlayer(player, new PrestigeSyncPayload(p.xp, p.xpNeeded(), p.rank, p.points,
-                p.pendingPoints, p.highestTier, p.currentTier, p.earnedPreview(), p.perks.clone()));
+    public static void send(ServerPlayer player, Teams.Mine mine) {
+        TeamPrestige team = mine.data();
+        Catalogue catalogue = Catalogue.load(player.server);
+        List<PrestigeSyncPayload.Entry> keys = catalogue.keys().stream()
+                .map(k -> new PrestigeSyncPayload.Entry(k.id(), k.name(), k.desc(), k.price(), team.keys.contains(k.id())))
+                .toList();
+        List<PrestigeSyncPayload.Entry> islands = catalogue.islands().stream().map(i -> {
+            boolean open = i.price() == 0 || team.islands.contains(i.id());
+            return new PrestigeSyncPayload.Entry(i.id(), open ? i.name() : i.chapter(), open ? i.desc() : "", i.price(), open);
+        }).toList();
+        PacketDistributor.sendToPlayer(player, new PrestigeSyncPayload(team.points, team.runs, team.runPoints,
+                team.runQuests.size(), team.questsTotal, mine.isLeader(player), team.shopOpen, keys, islands));
     }
 
-    @EventBusSubscriber(modid = AlekseysPrestige.MODID)
-    public static final class GameEvents {
-        @SubscribeEvent
-        public static void onLogin(PlayerEvent.PlayerLoggedInEvent event) {
-            if (event.getEntity() instanceof ServerPlayer sp) send(sp);
-        }
+    @SubscribeEvent
+    public static void register(RegisterPayloadHandlersEvent event) {
+        var registrar = event.registrar("2");
+        registrar.playToClient(PrestigeSyncPayload.TYPE, PrestigeSyncPayload.CODEC,
+                (payload, context) -> context.enqueueWork(() -> PrestigeState.update(payload)));
+        registrar.playToClient(CutscenePayload.TYPE, CutscenePayload.CODEC,
+                (payload, context) -> context.enqueueWork(() -> ClientSetup.startCutscene(payload.lines())));
+        registrar.playToClient(OpenScreenPayload.TYPE, OpenScreenPayload.CODEC,
+                (payload, context) -> context.enqueueWork(() -> ClientSetup.open(payload.screen())));
+        registrar.playToServer(ActionPayload.TYPE, ActionPayload.CODEC,
+                (payload, context) -> context.enqueueWork(() -> {
+                    if (context.player() instanceof ServerPlayer player) handle(player, payload);
+                }));
     }
 
-    @EventBusSubscriber(modid = AlekseysPrestige.MODID, bus = EventBusSubscriber.Bus.MOD)
-    public static final class ModEvents {
-        @SubscribeEvent
-        public static void register(RegisterPayloadHandlersEvent event) {
-            var registrar = event.registrar("1");
-            registrar.playToClient(PrestigeSyncPayload.TYPE, PrestigeSyncPayload.CODEC,
-                    (payload, context) -> context.enqueueWork(() -> PrestigeState.update(payload)));
-            registrar.playToServer(BuyPerkPayload.TYPE, BuyPerkPayload.CODEC,
-                    (payload, context) -> context.enqueueWork(() -> {
-                        if (context.player() instanceof ServerPlayer sp) PrestigeActions.buyPerk(sp, payload.perk());
-                    }));
-            registrar.playToServer(PrestigeRequestPayload.TYPE, PrestigeRequestPayload.CODEC,
-                    (payload, context) -> context.enqueueWork(() -> {
-                        if (context.player() instanceof ServerPlayer sp) PrestigeActions.prestige(sp);
-                    }));
+    private static void handle(ServerPlayer player, ActionPayload payload) {
+        switch (payload.action()) {
+            case PRESTIGE -> PrestigeActions.prestige(player);
+            case BUY_KEY -> PrestigeActions.buy(player, false, payload.id());
+            case BUY_ISLAND -> PrestigeActions.buy(player, true, payload.id());
+            case CLOSE_SHOP -> PrestigeActions.closeShop(player);
+            case CHOOSE_ISLAND -> PrestigeActions.chooseIsland(player, payload.id());
         }
     }
 }

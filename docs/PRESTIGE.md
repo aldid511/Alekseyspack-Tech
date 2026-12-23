@@ -1,0 +1,39 @@
+# Prestige
+
+Quests pay prestige points into one pool per FTB team. A prestige ends the run and opens the key shop once; then the team picks its next island at the hub's gates. The rules are in `PrestigeActions.java`.
+
+## What a prestige does
+
+1. The team leader presses Prestige (P, `/prestige`, or the tribunal seal). The team must have earned at least one point in this run.
+2. Every member online sees the fade and the Triumvirate's verdict, which depends on the points earned in this run (`Judgement.java`; the lines are in `en_us.json`).
+3. Items, ender chest, Curios, XP and all quest progress are wiped. Members who are offline are wiped when they next log in. Points, keys, unlocked islands and coins stay.
+4. The team stands in the tribunal and the leader's key shop opens. It survives a crash or a disconnect. Once the leader closes it, it stays closed until the next prestige.
+5. The leader picks an island at a gate. After that every gate leads the whole team there.
+
+The old island is not deleted. It is thousands of blocks away.
+
+## For quests
+
+| Need | Use |
+|---|---|
+| Pay points once per run | Command reward `/prestige award <points> <quest_id>`, permission level 2, silent, team reward |
+| Pay points every time (repeatable turn-in) | The same without the quest id. It doesn't count toward the ending |
+| Lock a line behind a key | A `gamestage` task with stage `prestige_key_<key id>` and `team_stage: true` |
+| Follow the island of this run | The same with stage `prestige_island_<island id>` |
+
+Quest ids are one word: letters, digits, `_`, `.`, `-`, `+`. `/prestige addxp` is left over from the old XP bar and does nothing.
+
+## What the shop sells
+
+`kubejs/data/alekseysprestige/prestige_shop.json`. An island with price 0 is open from the start. A paid island shows only its `chapter` until it is bought:
+
+```json
+{"id": "ruin", "name": "Ruin", "desc": "...", "chapter": "What the Rift Left", "price": 4,
+ "structure": "alekseyspack:islands/ruin", "spawn": [5, 4, 5], "yaw": 0}
+```
+
+`template` instead of `structure` uses one of the Skyblock Builder islands. Those also show on the world creation screen, so use `structure` for islands that are sold.
+
+## Operator commands
+
+`/prestige award <points>`, `/prestige closeshop`, `/prestige reset` (points, keys, islands and count of your team), `/prestige rebuildhub`.

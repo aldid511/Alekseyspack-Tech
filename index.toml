@@ -641,6 +641,10 @@ file = "kubejs/data/alekseyspack/recipe/sieve/gravel_netherite_prosperity.json"
 hash = "1b0e157ff4ca8dee9f3fac57018f43571f6c3b206afa231f5e5b1d9f317a375c"
 
 [[files]]
+file = "kubejs/data/alekseysprestige/prestige_shop.json"
+hash = "bd19b1564e188eda9c9531cc19cf1eb5fc16923e063b4b1113388ea267715bcb"
+
+[[files]]
 file = "kubejs/server_scripts/end_teleport.js"
 hash = "60e0c580185ecd5579622261f3da72bd7d2b68f8d14b440cea953474b2abcdc3"
 
