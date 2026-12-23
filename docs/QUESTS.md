@@ -13,28 +13,33 @@ Renaming a key or a chapter file name gives the quest a new id and players lose 
 `--ids <index.json>` checks every item id against a map of known ids and fails on unknown ones.
 
 ## Chapters
-1. Stranded: Ex Deorum basics, sieve, crucibles, cobble generator
+1. Exile: Ex Deorum basics, sieve, crucibles, cobble generator
 2. Sifting: meshes, ore chunks, diamonds, prosperity shards
 3. Crop Sticks: inferium, crop sticks, analyzer, the crop tree up to diamond
-4. Create
-5. Chickens and Bees (side chapter)
-6. Immersive Engineering: steel, power grid, multiblocks
-7. Mekanism: 5x ore processing, Powah
-8. Storage: backpacks, drawers, pipes, AE2
-9. Getting Around: jetpacks, Angel Ring, Building Gadgets, MekaSuit
-10. After the Wither: Wither, Dragon, Draconic Evolution, Chaos Guardian
-11. Making Worlds: RFTools Dimensions, Extended Crafting, creative power
+4. The Athanor: Create
+5. Living Stock: chickens and bees (side chapter)
+6. The Foundry: Immersive Engineering
+7. The Refinery: Mekanism 5x ore processing, Powah
+8. The Lattice: backpacks, drawers, pipes, AE2
+9. Movement: jetpacks, Angel Ring, Building Gadgets, MekaSuit
+10. The Atelier: Rechiseled, building wands, RFTools Builder (side chapter)
+11. The Descent: Wither, Dragon, Draconic Evolution, Chaos Guardian
+12. Rifts: RFTools Dimensions, Extended Crafting, the Creative Energy Cell
+13. Magnum Opus: everything the Creative Energy Cell is made of
+
+The story is the exiled Ninth Athanor (docs/VISION.md). Story lines live in `STORY` in `text.py` and are shown above
+a quest's hint. Prestige keys, the two quest lines, the Sacrifice chapter and EMC quests are not in the book yet,
+because the prestige rework and the EMC mod do not exist.
 
 ## Not done yet
 - AStages gating (quests only guide for now; items are not locked).
-- The recipe that makes the final Creative Energy Cell craftable (planned: Extended Crafting Ultimate table).
 - Chicken and bee quests use checkmarks until their item ids are confirmed.
 
 ## Layout and art
-- `scripts/quests/layout.py` places every quest by hand and sets each chapter's colour, subtitle and section labels.
+- `scripts/quests/layout.py` places every quest by hand and sets each chapter's subtitle and section labels.
 - `scripts/quests/pixelart.py` draws the chapter banners and labels in a built-in 5x7 pixel font. The generator
   writes them to `kubejs/assets/alekseyspack/textures/quests/`, which KubeJS loads as a resource pack.
-- To use your own picture instead, drop a PNG in that folder and add it to the chapter's images in the generator.
+- A chapter's painted background is `scripts/quests/art/<chapter file name>.jpg`; the generator dims it and places it behind the quests.
 
 ## Quest ids
 
