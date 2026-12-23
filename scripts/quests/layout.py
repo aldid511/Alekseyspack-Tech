@@ -2,151 +2,149 @@
 
 POS: quest key -> (x, y) in quest-book units (one quest icon is about 1 unit; y grows downwards).
 LABELS: (text, x, y) section labels drawn as pixel-art images.
-COLOR: banner and label colour for the chapter.
 Quests missing from POS fall back to the automatic column layout.
 """
 
 CHAPTERS = {
     "island_life": {
-        "color": "5a8f3c",
+        # a broken Roman arch over the island choices
         "subtitle": "don't drop the sapling",
         "pos": {
-            "welcome": (0, 0),
-            "start_pick": (-2, 0),
-            "start_classic": (-4.5, -3), "start_lone_tree": (-4.5, -1.5), "start_sapling": (-4.5, 0),
-            "start_pond": (-4.5, 1.5), "start_old_school": (-4.5, 3),
-            "crook": (2, -1.5), "barrel": (2, 1.5),
-            "silkworm": (4, -3), "water_crucible": (4, -0.5), "dirt": (4, 1.5),
-            "string": (6, -3),
-            "sieve": (8, 0),
-            "cobble": (10, 1.5), "hammer": (12, 1.5), "gravel": (14, 1.5),
-            "porcelain": (14, -0.5), "lava_crucible": (16, -0.5),
-            "cobblegen": (18, -1.5),
+            "welcome": (0, 6), "crook": (0, 4), "silkworm": (0, 2), "string": (0.6, 0.2),
+            "barrel": (1.8, 4.8), "dirt": (1.8, 2.8), "water_crucible": (7.4, 2.2), "sieve": (4.8, -1.6),
+            "cobble": (7.2, -1.2), "hammer": (9, 0), "gravel": (9.8, 1.6), "porcelain": (9.8, 3.4),
+            "lava_crucible": (9.8, 5.2), "cobblegen": (9.8, 7), "start_pick": (4.8, 4.4), "start_classic": (2.4, 6.2),
+            "start_lone_tree": (3.4, 7.6), "start_sapling": (4.8, 8.2), "start_pond": (6.2, 7.6), "start_old_school": (7.2, 6.2),
         },
-        "labels": [("Your Island", -4.5, -4.6), ("Wood and Leaves", 4, -4.6), ("Stone", 12, 3.1)],
+        "labels": [("Your Island", 4.8, 9.8)],
     },
     "ores_from_dust": {
-        "color": "8c8c94",
+        # dust falling through a funnel
         "subtitle": "there's ore in that",
         "pos": {
-            "flint_mesh": (0, 0),
-            "iron": (2, -1.5), "copper": (2, 0), "gold": (2, 1.5),
-            "stone_hammer": (4, -3), "iron_mesh": (4, -1.5),
-            "redstone": (6, -3), "diamond": (6, -1.5), "prosperity": (6, 0), "compressed": (6, 1.5),
-            "mech_sieve": (8, -3),
+            "flint_mesh": (0, 0), "iron": (-2, 1.6), "copper": (0, 2), "gold": (2, 1.6),
+            "stone_hammer": (-4, 3), "iron_mesh": (-2, 4), "redstone": (-4.6, 5.8), "diamond": (-2.9, 6.6),
+            "prosperity": (-1.1, 6.6), "compressed": (0.6, 5.8), "mech_sieve": (-4.6, 7.8),
         },
-        "labels": [("Gems", 6, -4.6)],
+        "labels": [],
     },
     "mystical_breeding": {
-        "color": "7b3fa0",
+        # a tree, grown from the root up
         "subtitle": "no free seeds",
         "pos": {
-            "inferium_essence": (0, 0),
-            "inferium_seeds": (2, -1), "crop_sticks": (2, 1),
-            "analyzer": (4, 1),
-            "first_cross": (6, 0),
-            "tier1": (8, -1), "farmland": (8, 1.5),
-            "infusion_crystal": (10, -1),
-            "prudentium": (12, 0),
-            "tier2": (14, 0),
-            "harvester": (16, -2), "iron_crop": (16, 0), "stats": (16, 2),
-            "gold_crop": (18, 0),
-            "diamond_crop": (20, 0),
+            "inferium_essence": (0, 8), "inferium_seeds": (-1.4, 6.4), "crop_sticks": (1.4, 6.4), "analyzer": (2.4, 4.8),
+            "first_cross": (0, 4.6), "farmland": (-2.6, 2.4), "tier1": (0, 2.8), "infusion_crystal": (0, 1),
+            "prudentium": (-1.4, -0.4), "tier2": (0, -1.8), "iron_crop": (0, -3.6), "harvester": (-2.8, -4.4),
+            "stats": (2.8, -4.4), "gold_crop": (0, -5.6), "diamond_crop": (0, -7.4),
         },
-        "labels": [("First Steps", 2, -3), ("The Crop Tree", 13, -3.4)],
+        "labels": [],
     },
     "create": {
-        "color": "c69c5d",
-        "subtitle": "make it spin",
+        # two meshed gears
+        "subtitle": "create: make it spin",
         "pos": {
-            "andesite_alloy": (0, 0),
-            "goggles": (2, -2), "water_wheel": (2, 0),
-            "press": (4, -1.5), "fan": (4, 0), "millstone": (4, 1.5),
-            "mixer": (6, -1.5), "auto_sieve": (6, 1),
-            "zinc": (8, -1.5),
-            "precision": (10, -1.5),
-            "crafter": (12, -3), "steam": (12, 0),
+            "water_wheel": (0, 0), "andesite_alloy": (0, 3.6), "goggles": (-3.1, 1.9), "millstone": (-3.6, -0.4),
+            "fan": (-2.4, -2.6), "auto_sieve": (0, -3.6), "press": (2.4, -2.6), "mixer": (3.6, -0.4),
+            "zinc": (3.2, 1.9), "precision": (5.2, 2.8), "crafter": (7, 1.6), "steam": (7, 4),
         },
-        "labels": [("Processing", 4, -3.4), ("Brass", 9, -3.4)],
+        "labels": [],
     },
     "resource_animals": {
-        "color": "d9b443",
-        "subtitle": "optional but fun",
+        # two nests
+        "subtitle": "chickens and bees",
         "pos": {
-            "chickens": (0, -1.5), "chicken_breeder": (2, -1.5),
-            "bees": (0, 1.5), "bee_breeding": (2, 1.5),
+            "chickens": (-2.6, 1), "chicken_breeder": (-1.2, -1), "bees": (2.6, 1), "bee_breeding": (1.2, -1),
         },
-        "labels": [("Chickens", 1, -3), ("Bees", 1, 3)],
+        "labels": [("Chickens", -2.6, 2.5), ("Bees", 2.6, 2.5)],
     },
     "immersive_engineering": {
-        "color": "c0571b",
-        "subtitle": "steel and copper wire",
+        # the arches of an aqueduct
+        "subtitle": "immersive engineering",
         "pos": {
-            "manual": (0, 0), "hammer_ie": (2, 0), "coke_oven": (4, 0), "coke": (6, 0),
-            "blast_furnace": (8, 0), "steel": (10, 0),
-            "dynamo": (12, -1.5), "engineering": (12, 1.5),
-            "wires": (14, -1.5),
-            "cloche": (16, -3), "crusher": (16, -0.25), "metal_press": (16, 1.5),
-            "arc_furnace": (18, 0.6),
+            "manual": (0, 3.4), "hammer_ie": (0.8, 1.2), "coke_oven": (2.6, 0), "coke": (4.4, 1.2),
+            "blast_furnace": (5.2, 3.4), "steel": (6, 1.2), "dynamo": (7.8, 0), "engineering": (7.6, 2.6),
+            "wires": (9.6, 1.2), "cloche": (10.4, 3.4), "crusher": (11.4, 0), "metal_press": (12.4, 2),
+            "arc_furnace": (13.4, 0),
         },
-        "labels": [("Steel", 5, -1.8), ("Power and Multiblocks", 15, -4.6)],
+        "labels": [],
     },
     "mekanism": {
-        "color": "3f86c7",
-        "subtitle": "more ore per ore",
+        # an alchemist's flask
+        "subtitle": "mekanism: five for one",
         "pos": {
-            "osmium": (0, 0), "casing": (2, 0),
-            "enrichment": (4, -1.5), "purification": (6, -1.5), "injection": (8, -1.5),
-            "five_x": (10, -1.5), "fission": (12, -1.5),
-            "energy_cube": (4, 0.5), "gas_gen": (6, 0.5),
-            "powah_orb": (4, 3), "powah_crystals": (6, 3), "powah_reactor": (8, 3),
+            "osmium": (0, -5.2), "casing": (0, -3.2), "enrichment": (-1.8, -1.4), "purification": (-3.2, 0.4),
+            "injection": (-2.8, 2.6), "five_x": (-1, 3.8), "fission": (1.2, 3.8), "energy_cube": (1.8, -1.4),
+            "gas_gen": (3.2, 0.4), "powah_orb": (2, -3.6), "powah_crystals": (3.9, -3.4), "powah_reactor": (5.4, -2.2),
         },
-        "labels": [("Ore Processing", 7, -3.2), ("Powah", 6, 4.4)],
+        "labels": [("Powah", 5.6, -4.4)],
     },
     "storage": {
-        "color": "6a4fc9",
-        "subtitle": "clean up that mess",
+        # the columns of a temple
+        "subtitle": "storage and ae2",
         "pos": {
-            "backpack": (0, 0), "drawers": (2, -1.5), "pipez": (2, 1.5),
-            "certus": (4, 1.5), "inscriber": (6, 1.5), "processors": (8, 1.5),
-            "me_network": (10, 0.5), "autocraft": (12, 0.5),
+            "backpack": (0, 6), "drawers": (-2.6, 6), "pipez": (2.6, 6), "certus": (2.6, 4),
+            "inscriber": (2.6, 2), "processors": (2.6, 0), "me_network": (0, -2), "autocraft": (-2.6, 0),
         },
-        "labels": [("Applied Energistics", 8, -1)],
+        "labels": [],
     },
     "gear": {
-        "color": "3fb0c9",
-        "subtitle": "fly and build big",
+        # a pair of wings
+        "subtitle": "fly and fly further",
         "pos": {
-            "jetpack": (0, -1.5), "angel_ring": (2, -1.5), "meka": (4, -1.5),
-            "building_gadget": (0, 1.5), "exchanger": (2, 1.5), "copy_paste": (4, 1.5), "wands": (2, 3),
+            "jetpack": (-1, 0), "angel_ring": (-3, -1.2), "meka": (-5, -2.8), "building_gadget": (1, 0),
+            "exchanger": (3, -1.2), "copy_paste": (5, -2.8), "wands": (2.4, 1.8),
         },
-        "labels": [("Flight", 2, -3), ("Building", 2, 4.4)],
+        "labels": [("Flight", -3.6, 1), ("Building", 4.4, 1)],
     },
     "beyond_the_wither": {
-        "color": "8a2b3a",
-        "subtitle": "the fun part",
+        # a dragon, tail to wings
+        "subtitle": "nether to draconic",
         "pos": {
-            "nether": (0, 0), "blaze": (2, -1.5), "wither_skulls": (2, 1.5), "wither": (4, 0),
-            "end_eyes": (6, -1), "end": (8, -1), "star_crop": (6, 2),
-            "dragon": (10, -3), "draconium": (10, -1),
-            "fusion": (12, -1), "draconium_core": (14, -1), "wyvern_core": (16, -1),
-            "wyvern_chest": (18, -3), "awakened": (18, -1), "energy_core": (18, 1),
-            "draconic_core": (20, -1),
-            "draconic_chest": (22, -3.5), "chaos": (23, -1),
-            "reactor": (25.5, 0.5),
+            "nether": (0, 6), "blaze": (1.6, 4.8), "wither_skulls": (1.6, 7.2), "wither": (3.2, 6),
+            "star_crop": (4.2, 7.8), "end_eyes": (4.8, 4.6), "end": (6.2, 3.2), "dragon": (6.2, 1),
+            "draconium": (8, 3.6), "fusion": (9.8, 3), "draconium_core": (11, 1.4), "wyvern_core": (11, -0.6),
+            "wyvern_chest": (9.2, -2.6), "energy_core": (12.8, -2.6), "awakened": (13, 0), "draconic_core": (14.8, 1.2),
+            "draconic_chest": (14.8, 3.2), "chaos": (16.4, 0), "reactor": (16.4, -2.4),
         },
-        "labels": [("Draconic Evolution", 15, -4.6)],
+        "labels": [],
+    },
+    "atelier": {
+        # a column with its capital and base
+        "subtitle": "build something worth seeing",
+        "pos": {
+            "chisel": (0, 6), "stone_wand": (0, 4), "iron_wand": (0, 2), "diamond_wand": (-2, 0),
+            "infinity_wand": (-3.6, -1.8), "quarry_builder": (2, 0), "shape_card": (3.6, -1.8),
+        },
+        "labels": [],
     },
     "new_worlds": {
-        "color": "2f9e8f",
-        "subtitle": "the last page",
+        # a ring gate
+        "subtitle": "rftools dimensions",
         "pos": {
-            "shards": (0, -2), "machine_frame": (2, -2), "researcher": (4, -2), "dimlets": (6, -2),
-            "builder": (8, -2), "power": (10, -2), "first_dim": (12, -2),
-            "ec_tables": (0, 2), "ec_components": (3, 1.25), "chaos_link": (3, 2.75),
-            "ultimate": (14, 0),
-            "creative": (17, 0),
+            "shards": (0, 4.6), "machine_frame": (-2.8, 3.6), "researcher": (-4.4, 1.4), "dimlets": (-4.4, -1.4),
+            "builder": (-2.8, -3.6), "power": (0, -4.6), "first_dim": (2.8, -3.6), "ec_tables": (2.8, 3.6),
+            "ec_components": (4.4, 1.4), "chaos_link": (4.4, -1.4), "ultimate": (0, 1.2), "creative": (0, -1.2),
         },
-        "labels": [("RFTools Dimensions", 6, -3.8), ("Extended Crafting", 1.5, 4.2)],
+        "labels": [],
+    },
+    "magnum_opus": {
+        # the red stone at the centre of an alchemical circle
+        "subtitle": "the last recipe",
+        "pos": {
+            "opus_begin": (0, 8),
+            "opus_table": (0, 0),
+            "opus_ready": (0, -8),
+            "opus_awakened": (-1.5, 4.8),
+            "opus_crystaltine": (-4.0, 2.9),
+            "opus_supremium": (-5.0, 0.0),
+            "opus_insanium": (-4.0, -2.9),
+            "opus_ultimate_block": (-1.5, -4.8),
+            "opus_ender_star": (1.5, -4.8),
+            "opus_chaotic": (4.0, -2.9),
+            "opus_nitro": (5.0, -0.0),
+            "opus_antimatter": (4.0, 2.9),
+            "opus_cube": (1.5, 4.8),
+        },
+        "labels": [],
     },
 }

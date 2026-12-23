@@ -24,6 +24,7 @@ class Q:
     size: float = 0.0
     optional: bool = False
     any_dep: bool = False  # True: any one dependency unlocks it (default: all of them)
+    hide_lines: bool = False  # don't draw the lines into this quest (for quests with many requirements)
     max_dependents: int = 0  # >0: only this many of the quests behind this one can be completed; the rest lock
 
 
@@ -72,7 +73,7 @@ def unlock(category):
 
 
 # Automatic coin reward: base by chapter number (1-based), times a shape bonus.
-CHAPTER_COINS = [5, 8, 10, 12, 12, 15, 20, 20, 25, 30, 40]
+CHAPTER_COINS = [5, 8, 10, 12, 12, 15, 20, 20, 25, 25, 30, 40, 40]
 SHAPE_BONUS = {"diamond": 3, "gear": 4}
 
 
@@ -116,7 +117,7 @@ def chapter(filename, title, icon):
 
 
 # ---------------------------------------------------------------- 1
-c = chapter("island_life", "1. Stranded", f"{ED}:crook")
+c = chapter("island_life", "1. Exile", f"{ED}:crook")
 c += [
     Q("welcome", "Well, Here We Are", [check()], shape="gear", size=2.0,
       rewards=[give("minecraft:bread", 8)]),
@@ -191,7 +192,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 4
-c = chapter("create", "4. Create", f"{CR}:cogwheel")
+c = chapter("create", "4. The Athanor", f"{CR}:cogwheel")
 c += [
     Q("andesite_alloy", "Andesite Alloy", [item(f"{CR}:andesite_alloy", 16)], ["iron"], shape="hexagon"),
     Q("water_wheel", "Make It Spin", [item(f"{CR}:water_wheel"), item(f"{CR}:shaft", 8), item(f"{CR}:cogwheel", 4)],
@@ -210,7 +211,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 5
-c = chapter("resource_animals", "5. Chickens and Bees", "minecraft:egg")
+c = chapter("resource_animals", "5. Living Stock", "minecraft:egg")
 c += [
     Q("chickens", "Chickens", [check()], ["iron"], shape="hexagon", rewards=[give("minecraft:chicken_spawn_egg", 2)]),
     Q("chicken_breeder", "Chicken Matchmaking", [check()], ["chickens"]),
@@ -219,7 +220,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 6
-c = chapter("immersive_engineering", "6. Immersive Engineering", f"{IE}:hammer")
+c = chapter("immersive_engineering", "6. The Foundry", f"{IE}:hammer")
 c += [
     Q("manual", "Read the Manual", [item(f"{IE}:manual")], ["auto_sieve"], shape="hexagon"),
     Q("hammer_ie", "Engineer's Hammer", [item(f"{IE}:hammer")], ["manual"]),
@@ -238,7 +239,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 7
-c = chapter("mekanism", "7. Mekanism", f"{MEK}:steel_casing")
+c = chapter("mekanism", "7. The Refinery", f"{MEK}:steel_casing")
 c += [
     Q("osmium", "Osmium", [item(f"{MEK}:ingot_osmium", 16)], ["arc_furnace"], shape="hexagon"),
     Q("casing", "Steel Casing", [item(f"{MEK}:steel_casing")], ["osmium"]),
@@ -256,7 +257,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 8
-c = chapter("storage", "8. Storage", "ae2:controller")
+c = chapter("storage", "8. The Lattice", "ae2:controller")
 c += [
     Q("backpack", "Backpack", [item("sophisticatedbackpacks:backpack")], ["iron"], shape="hexagon"),
     Q("drawers", "Drawers", [item("functionalstorage:oak_1", 4), item("functionalstorage:storage_controller")], ["backpack"]),
@@ -271,7 +272,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 9
-c = chapter("gear", "9. Getting Around", "angelring:angel_ring")
+c = chapter("gear", "9. Movement", "angelring:angel_ring")
 c += [
     Q("jetpack", "Jetpack", [item("ironjetpacks:strap"), item("ironjetpacks:basic_coil")], ["steel"], shape="hexagon"),
     Q("angel_ring", "Angel Ring", [item("angelring:angel_ring")], ["jetpack"], shape="diamond", size=1.5, rewards=[xp(10)]),
@@ -283,7 +284,19 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 10
-c = chapter("beyond_the_wither", "10. After the Wither", "minecraft:nether_star")
+c = chapter("atelier", "10. The Atelier", "rechiseled:chisel")
+c += [
+    Q("chisel", "Chisel", [item("rechiseled:chisel")], ["iron"], shape="hexagon"),
+    Q("stone_wand", "First Wand", [item("reconstructedwands:stone_wand")], ["chisel"]),
+    Q("iron_wand", "Longer Reach", [item("reconstructedwands:iron_wand")], ["stone_wand"]),
+    Q("diamond_wand", "Longer Still", [item("reconstructedwands:diamond_wand")], ["iron_wand", "diamond"]),
+    Q("infinity_wand", "No End to It", [item("reconstructedwands:infinity_wand")], ["diamond_wand", "wither"], optional=True),
+    Q("quarry_builder", "Let It Build Itself", [item("rftoolsbuilder:builder")], ["iron_wand", "shards"], shape="diamond", size=1.5),
+    Q("shape_card", "Draw the Shape", [item("rftoolsbuilder:shape_card_def")], ["quarry_builder"]),
+]
+
+# ---------------------------------------------------------------- 11
+c = chapter("beyond_the_wither", "11. The Descent", "minecraft:nether_star")
 c += [
     Q("nether", "The Nether", [dim("minecraft:the_nether")], ["me_network"], shape="hexagon",
       rewards=[unlock("nether")]),
@@ -312,8 +325,8 @@ c += [
       ["chaos", "energy_core"], optional=True),
 ]
 
-# ---------------------------------------------------------------- 11
-c = chapter("new_worlds", "11. Making Worlds", "rftoolsdim:dimension_builder")
+# ---------------------------------------------------------------- 12
+c = chapter("new_worlds", "12. Rifts", "rftoolsdim:dimension_builder")
 c += [
     Q("shards", "Dimensional Shards", [item("rftoolsbase:dimensionalshard", 16)], ["me_network", "wither"], shape="hexagon"),
     Q("machine_frame", "Machine Frame", [item("rftoolsbase:machine_frame")], ["shards"]),
@@ -327,17 +340,36 @@ c += [
                                                  item("extendedcrafting:crystaltine_ingot", 8)], ["ec_tables"]),
     Q("ultimate", "The Ultimate Catalyst", [item("extendedcrafting:the_ultimate_catalyst")],
       ["ec_components", "first_dim", "chaos_link", "chaos"], shape="gear", size=1.5),
-    Q("chaos_link", "Chaotic Core", [item("draconicevolution:chaotic_core")], ["ec_tables"]),
-    Q("creative", "Unlimited Power", [item("powah:energy_cell_creative")], ["ultimate"], shape="gear", size=3.0,
+    Q("chaos_link", "Chaotic Core", [item("draconicevolution:chaotic_core")], ["ec_tables", "chaos"]),
+    Q("creative", "Unlimited Power", [item("powah:energy_cell_creative")], ["ultimate", "opus_ready"], shape="gear", size=3.0,
       rewards=[xp(100)]),
+]
+
+# ---------------------------------------------------------------- 13
+# What the Creative Energy Cell is made of. The cell itself stays in chapter 12 so its quest id is unchanged.
+c = chapter("magnum_opus", "13. Magnum Opus", "extendedcrafting:the_ultimate_catalyst")
+c += [
+    Q("opus_begin", "The Great Work", [check()], ["first_dim", "chaos"], shape="hexagon", size=1.5),
+    Q("opus_table", "A Table Big Enough", [item("extendedcrafting:ultimate_table")], ["opus_begin"], shape="diamond"),
+    Q("opus_awakened", "The Dragon's Share", [item("draconicevolution:awakened_draconium_block", 24)], ["opus_table"]),
+    Q("opus_crystaltine", "Sixteen Crystals", [item("extendedcrafting:crystaltine_block", 16)], ["opus_table"]),
+    Q("opus_supremium", "Twelve Harvests", [item("mysticalagriculture:supremium_block", 12)], ["opus_table"]),
+    Q("opus_insanium", "Past Supremium", [item("mysticalagradditions:insanium_block", 4)], ["opus_table"]),
+    Q("opus_ultimate_block", "The Ultimate Block", [item("extendedcrafting:the_ultimate_block", 4)], ["opus_table"]),
+    Q("opus_ender_star", "Ender Stars", [item("extendedcrafting:ender_star", 4)], ["opus_table"]),
+    Q("opus_chaotic", "Four Hearts of Chaos", [item("draconicevolution:chaotic_core", 4)], ["opus_table"]),
+    Q("opus_nitro", "Nitro", [item("powah:energy_cell_nitro", 4)], ["opus_table"]),
+    Q("opus_antimatter", "Antimatter", [item("mekanism:pellet_antimatter", 4)], ["opus_table"]),
+    Q("opus_cube", "The Ultimate Cube", [item("mekanism:ultimate_energy_cube", 4)], ["opus_table"]),
+    Q("opus_ready", "All Things Gathered", [check()], ["opus_awakened", "opus_crystaltine", "opus_supremium", "opus_insanium", "opus_ultimate_block", "opus_ender_star", "opus_chaotic", "opus_nitro", "opus_antimatter", "opus_cube"], shape="gear", size=2.0, rewards=[xp(50)], hide_lines=True),
 ]
 
 
 # ---------------------------------------------------------------- descriptions
-from text import DESC  # noqa: E402
+from text import DESC, STORY  # noqa: E402
 
 for _f, _t, _i, _qs in CHAPTERS:
     for _q in _qs:
         if _q.key not in DESC:
             raise SystemExit(f"quest '{_q.key}' has no description in scripts/quests/text.py")
-        _q.desc = DESC[_q.key]
+        _q.desc = "\n\n".join(filter(None, (STORY.get(_q.key), DESC[_q.key])))
