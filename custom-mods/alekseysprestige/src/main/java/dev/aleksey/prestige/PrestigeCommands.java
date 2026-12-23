@@ -34,7 +34,7 @@ public final class PrestigeCommands {
         }));
         event.getDispatcher().register(Commands.literal("prestige")
                 .executes(ctx -> {
-                    PacketDistributor.sendToPlayer(ctx.getSource().getPlayerOrException(), new OpenScreenPayload(OpenScreenPayload.PRESTIGE));
+                    PacketDistributor.sendToPlayer(ctx.getSource().getPlayerOrException(), new OpenScreenPayload(OpenScreenPayload.PRESTIGE, ""));
                     return 1;
                 })
                 .then(Commands.literal("award").requires(s -> s.hasPermission(2))

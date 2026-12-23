@@ -15,7 +15,7 @@ import java.util.UUID;
 import net.minecraft.server.level.ServerPlayer;
 
 /**
- * The link to FTB Teams: whose pool a player uses, who leads, and the team stages the quest book checks.
+ * The link to FTB Teams: whose pool a player uses, who decides for the team, and the team stages the quest book checks.
  * A player alone is a team of one. When they start a party, their pool moves into it, and it comes back to the
  * last owner when the party is gone. Someone who joins a party uses the party's pool; their own waits for them.
  */
@@ -27,8 +27,9 @@ public final class Teams {
 
     /** The player's team as this mod sees it. */
     public record Mine(Team team, TeamPrestige data) {
-        public boolean isLeader(ServerPlayer player) {
-            return !team.isPartyTeam() || team.getOwner().equals(player.getUUID());
+        /** The leader and the officers start a prestige, spend the points and pick the island. */
+        public boolean canDecide(ServerPlayer player) {
+            return !team.isPartyTeam() || team.getRankForPlayer(player.getUUID()).isOfficerOrBetter();
         }
 
         public Collection<ServerPlayer> online() {

@@ -73,7 +73,7 @@ public class CutsceneScreen extends Screen {
         } else if (age >= FADE_IN) {
             running = false;
             onClose();
-            if (PrestigeState.get().shopOpen() && PrestigeState.get().leader()) minecraft.setScreen(new ShopScreen());
+            if (PrestigeState.get().shopOpen() && PrestigeState.get().canDecide()) minecraft.setScreen(new ShopScreen());
         }
     }
 

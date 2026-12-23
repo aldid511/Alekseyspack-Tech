@@ -2,19 +2,25 @@ package dev.aleksey.prestige.client;
 
 import dev.aleksey.prestige.net.ActionPayload;
 import dev.aleksey.prestige.net.PrestigeSyncPayload;
+import java.util.Comparator;
 import java.util.List;
 import net.minecraft.network.chat.Component;
 import net.neoforged.neoforge.network.PacketDistributor;
 
 /** The gates: pick the island for this run. Locked islands show only the name of their chapter. */
 public class IslandScreen extends ListScreen {
-    public IslandScreen() {
+    private final String focus;
+
+    /** Lists the island with this id first: the one whose gate was used. */
+    public IslandScreen(String focus) {
         super(Component.translatable("gui.alekseysprestige.islands"));
+        this.focus = focus;
     }
 
     @Override
     protected List<PrestigeSyncPayload.Entry> entries() {
-        return PrestigeState.get().islands();
+        return PrestigeState.get().islands().stream()
+                .sorted(Comparator.comparing((PrestigeSyncPayload.Entry e) -> !e.id().equals(focus))).toList();
     }
 
     @Override
@@ -24,7 +30,7 @@ public class IslandScreen extends ListScreen {
 
     @Override
     protected boolean buttonActive(PrestigeSyncPayload.Entry entry) {
-        return PrestigeState.get().leader();
+        return PrestigeState.get().canDecide();
     }
 
     @Override

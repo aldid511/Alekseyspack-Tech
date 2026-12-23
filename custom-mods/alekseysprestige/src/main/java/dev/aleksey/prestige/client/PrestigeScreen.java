@@ -35,7 +35,7 @@ public class PrestigeScreen extends Screen {
 
     private void refresh() {
         PrestigeSyncPayload s = PrestigeState.get();
-        button.active = s.leader() && (s.shopOpen() || s.runPoints() > 0);
+        button.active = s.canDecide() && (s.shopOpen() || s.runPoints() > 0);
         button.setMessage(Component.translatable("gui.alekseysprestige." + (s.shopOpen() ? "open_shop" : sure ? "button_sure" : "button")));
     }
 
@@ -72,7 +72,7 @@ public class PrestigeScreen extends Screen {
         PrestigeUi.drawField(g, font, px + 10, py + 108, PW - 20, 16,
                 Component.translatable("gui.alekseysprestige.count"), String.valueOf(s.runs()));
 
-        String hint = s.shopOpen() ? "hint_shop" : !s.leader() ? "hint_leader" : s.runPoints() < 1 ? "hint_earn" : sure ? "hint_sure" : "hint";
+        String hint = s.shopOpen() ? "hint_shop" : !s.canDecide() ? "hint_leader" : s.runPoints() < 1 ? "hint_earn" : sure ? "hint_sure" : "hint";
         int y = py + 129;
         for (var line : font.split(Component.translatable("gui.alekseysprestige." + hint), PW - 20)) {
             g.drawCenteredString(font, line, px + PW / 2, y, sure ? 0xFFFF8A8A : PrestigeUi.MUTED);
