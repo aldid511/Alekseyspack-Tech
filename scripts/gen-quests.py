@@ -10,6 +10,8 @@ Never rename a quest key after players have started, or their progress on it is 
 """
 import hashlib, json, pathlib, shutil, sys
 
+from PIL import Image, ImageEnhance
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts" / "quests"))
 import book  # noqa: E402
@@ -19,6 +21,8 @@ import pixelart  # noqa: E402
 OUT = ROOT / "config/ftbquests/quests"
 ART = ROOT / "kubejs/assets/alekseyspack/textures/quests"
 ART_NS = "alekseyspack:textures/quests"
+ART_SRC = ROOT / "scripts/quests/art"  # painted chapter scenes, made with tools/theme/gemini_art.py
+BACKDROP_BRIGHTNESS = 0.6
 # Items registered at runtime (no lang key to check against).
 DYNAMIC_PREFIXES = ("minecraft:", "mysticalagriculture:")
 
@@ -96,9 +100,19 @@ def layout(quests):
     return pos
 
 
+def background(filename, source, xs, ys):
+    """The chapter's painted scene, dimmed so icons read, sized to cover every node and the banner."""
+    img = Image.open(source).convert("RGB")
+    img = ImageEnhance.Brightness(img).enhance(BACKDROP_BRIGHTNESS)
+    img.save(ART / f"{filename}_bg.png")
+    ratio = img.width / img.height
+    w = max(max(xs) - min(xs) + 5, (max(ys) - min(ys) + 3) * ratio)
+    return {"image": f"{ART_NS}/{filename}_bg.png", "x": (min(xs) + max(xs)) / 2, "y": round((min(ys) + max(ys)) / 2, 2),
+            "width": round(w, 2), "height": round(w / ratio, 2), "rotation": 0.0, "order": 0}
+
+
 def chapter_art(filename, title, spec, pos):
     """Renders the banner and section labels for a chapter and returns FTB Quests image entries."""
-    color = spec.get("color", "777777")
     name = title.split(". ", 1)[-1]
     images = []
     xs = [p[0] for p in pos.values()]
@@ -106,14 +120,18 @@ def chapter_art(filename, title, spec, pos):
     label_ys = [l[2] for l in spec.get("labels", [])]
     top = min(ys + label_ys)
 
-    img = pixelart.banner(name, color, spec.get("subtitle", ""))
+    backdrop = ART_SRC / f"{filename}.jpg"
+    if backdrop.exists():
+        images.append(background(filename, backdrop, xs, ys + label_ys + [top - 3.5]))
+
+    img = pixelart.banner(name, spec.get("subtitle", ""))
     img.save(ART / f"{filename}_banner.png")
     h = 2.4
     w = h * img.width / img.height
     images.append({"image": f"{ART_NS}/{filename}_banner.png", "x": (min(xs) + max(xs)) / 2, "y": round(top - 2.3, 2),
                    "width": round(w, 2), "height": h, "rotation": 0.0, "order": 1})
     for n, (text, x, y) in enumerate(spec.get("labels", [])):
-        img = pixelart.label(text, color)
+        img = pixelart.label(text)
         img.save(ART / f"{filename}_label{n}.png")
         h = 0.75
         images.append({"image": f"{ART_NS}/{filename}_label{n}.png", "x": float(x), "y": float(y),
@@ -212,6 +230,8 @@ def build(known_ids):
                 quest["size"] = float(q.size)
             if q.optional:
                 quest["optional"] = True
+            if q.hide_lines:
+                quest["hide_dependency_lines"] = True
             if q.max_dependents:
                 quest["max_completable_dependents"] = q.max_dependents
             if q.any_dep:

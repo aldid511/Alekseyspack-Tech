@@ -9,22 +9,22 @@
 	id: "0E77E388D0A9F0D1"
 	images: [
 		{
+			height: 14.5d
+			image: "alekseyspack:textures/quests/storage_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 19.41d
+			x: 0.0d
+			y: 0.25d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/storage_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 10.8d
-			x: 6.0d
-			y: -3.8d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/storage_label0.png"
-			order: 1
-			rotation: 0.0d
-			width: 7.3d
-			x: 8.0d
-			y: -1.0d
+			width: 9.32d
+			x: 0.0d
+			y: -4.3d
 		}
 	]
 	order_index: 7
@@ -61,7 +61,7 @@
 				}
 			]
 			x: 0.0d
-			y: 0.0d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -101,8 +101,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -1.5d
+			x: -2.6d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -143,8 +143,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 1.5d
+			x: 2.6d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -177,8 +177,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 1.5d
+			x: 2.6d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -209,8 +209,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 1.5d
+			x: 2.6d
+			y: 2.0d
 		}
 		{
 			dependencies: [
@@ -257,8 +257,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 1.5d
+			x: 2.6d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -312,8 +312,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 0.5d
+			x: 0.0d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -352,8 +352,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 0.5d
+			x: -2.6d
+			y: 0.0d
 		}
 	]
 }

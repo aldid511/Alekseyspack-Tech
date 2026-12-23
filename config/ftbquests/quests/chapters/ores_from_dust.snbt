@@ -9,22 +9,22 @@
 	id: "7A368C212343BD20"
 	images: [
 		{
+			height: 14.3d
+			image: "alekseyspack:textures/quests/ores_from_dust_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 19.14d
+			x: -1.2999999999999998d
+			y: 2.15d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/ores_from_dust_banner.png"
 			order: 1
 			rotation: 0.0d
 			width: 10.8d
-			x: 4.0d
-			y: -6.9d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/ores_from_dust_label0.png"
-			order: 1
-			rotation: 0.0d
-			width: 1.7d
-			x: 6.0d
-			y: -4.6d
+			x: -1.2999999999999998d
+			y: -2.3d
 		}
 	]
 	order_index: 1
@@ -107,8 +107,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -1.5d
+			x: -2.0d
+			y: 1.6d
 		}
 		{
 			dependencies: [
@@ -149,8 +149,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 0.0d
+			x: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: [
@@ -192,7 +192,7 @@
 				}
 			]
 			x: 2.0d
-			y: 1.5d
+			y: 1.6d
 		}
 		{
 			dependencies: [
@@ -224,8 +224,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -1.5d
+			x: -2.0d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -256,8 +256,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -3.0d
+			x: -4.0d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -289,8 +289,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -3.0d
+			x: -4.6d
+			y: 5.8d
 		}
 		{
 			dependencies: [
@@ -326,8 +326,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -1.5d
+			x: -2.9d
+			y: 6.6d
 		}
 		{
 			dependencies: [
@@ -359,8 +359,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: -1.1d
+			y: 6.6d
 		}
 		{
 			dependencies: [
@@ -392,8 +392,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 1.5d
+			x: 0.6d
+			y: 5.8d
 		}
 		{
 			dependencies: [
@@ -425,8 +425,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -3.0d
+			x: -4.6d
+			y: 7.8d
 		}
 	]
 }
