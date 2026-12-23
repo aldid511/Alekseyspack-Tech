@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/ProjectE/custom_emc.json"
-hash = "d1304f1b8b490697f30cf3b1c47c8ba7387e7ebe7837dcd149753b2e008eebc2"
+hash = "d9386f45a5e42803113ddf65544dcf97c041c2a66cfc019a3a38a1c2ac2a9442"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -754,7 +754,7 @@ hash = "9d10cabc33ee1866061bbc775563c79ec693e34558ac762110b67231bca7ffc1"
 
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/nether.json"
-hash = "f6407ca95ab16123720d2ced32d1d8f1dd153b81f2d81537541f83bef91a8be4"
+hash = "0a160b2a36da5cf4d043b233db3271f26a00f537d575fecd5105b3f6836e207b"
 
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/survival.json"
@@ -762,7 +762,7 @@ hash = "f58001a42c13bf8881dbe50bd1e8bb5b0dc7f8b56f175bf982c3ad6f2a4ea2c1"
 
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/the_end.json"
-hash = "59c163b7dc656b52538264da8f57d037c41a26d20faf83e7a273f7e2b4d31730"
+hash = "f78b42a95bd4d956f45d94fe8db68756aad62f7bcd92b84cdfca6dc60613df89"
 
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/workshop.json"
@@ -822,11 +822,11 @@ hash = "60e0c580185ecd5579622261f3da72bd7d2b68f8d14b440cea953474b2abcdc3"
 
 [[files]]
 file = "kubejs/server_scripts/progression.js"
-hash = "74eda7bdb65046bcf64e57ad67795bc9abce30d71a08e639be3b4a448534ee5d"
+hash = "552a66ab10e09bb01a3fda182ec8b20a96543d072b8730f0be089928dcd7b92d"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "ac0806b9c4e15a7c36d5aa2d6a69dd9acd0a33e385744912c2af1089daf2cfe0"
+hash = "e345331048c569f261241adf7a0a7db932a9a704fd1e76e2ebcddfe3c0b01371"
 
 [[files]]
 file = "kubejs/server_scripts/twerk_growth.js"
