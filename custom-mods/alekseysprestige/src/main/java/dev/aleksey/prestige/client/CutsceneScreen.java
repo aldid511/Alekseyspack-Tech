@@ -2,16 +2,19 @@ package dev.aleksey.prestige.client;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import dev.aleksey.prestige.PrestigeActions;
+import dev.aleksey.prestige.PrestigeSounds;
 import java.util.List;
 import net.minecraft.Util;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.resources.sounds.AbstractTickableSoundInstance;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
+import net.minecraft.client.resources.sounds.SoundInstance;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 import net.minecraft.sounds.SoundEvent;
-import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.Mth;
 
 /**
@@ -42,8 +45,8 @@ public class CutsceneScreen extends Screen {
         line = -1;
         since = Util.getMillis();
         running = !text.isEmpty();
-        play(SoundEvents.PORTAL_TRIGGER, 0.5f, 0.5f);
-        play(SoundEvents.BELL_RESONATE, 0.5f, 1f);
+        play(PrestigeSounds.FALL.get());
+        if (running) Minecraft.getInstance().getSoundManager().play(new Drone());
     }
 
     public static boolean isRunning() {
@@ -54,8 +57,40 @@ public class CutsceneScreen extends Screen {
         running = false;
     }
 
-    private static void play(SoundEvent sound, float pitch, float volume) {
-        Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(sound, pitch, volume));
+    private static void play(SoundEvent sound) {
+        Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(sound, 1f, 1f));
+    }
+
+    /** The low hum of the tribunal: swells in the dark and fades out with it. */
+    private static final class Drone extends AbstractTickableSoundInstance {
+        private static final float LOUD = 0.8f;
+
+        private Drone() {
+            super(PrestigeSounds.DRONE.get(), SoundSource.MASTER, SoundInstance.createUnseededRandom());
+            looping = true;
+            delay = 0;
+            volume = 0.01f;
+            relative = true;
+            attenuation = Attenuation.NONE;
+        }
+
+        @Override
+        public void tick() {
+            boolean on = running && line < lines.size();
+            volume = Mth.clamp(volume + (on ? 0.015f : -0.025f), 0f, LOUD);
+            if (!on && volume <= 0f) stop();
+        }
+    }
+
+    /** The lines come from Judgement: intro, tally, the three voices, outro. */
+    private static SoundEvent soundOf(int index) {
+        return switch (index) {
+            case 2 -> PrestigeSounds.VOICE_1.get();
+            case 3 -> PrestigeSounds.VOICE_2.get();
+            case 4 -> PrestigeSounds.VOICE_3.get();
+            case 5 -> PrestigeSounds.VERDICT.get();
+            default -> null;
+        };
     }
 
     private static long typing(int index) {
@@ -81,9 +116,9 @@ public class CutsceneScreen extends Screen {
         line++;
         since = Util.getMillis();
         if (line == lines.size()) {
-            play(SoundEvents.BEACON_POWER_SELECT, 0.7f, 0.8f);
-        } else {
-            play(SoundEvents.WARDEN_HEARTBEAT, 0.7f + 0.08f * line, 1f);
+            play(PrestigeSounds.GATE_TRAVEL.get());
+        } else if (soundOf(line) != null) {
+            play(soundOf(line));
         }
     }
 

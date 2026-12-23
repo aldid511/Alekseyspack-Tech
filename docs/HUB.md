@@ -24,3 +24,7 @@ What the mod's blocks do goes by block name (`hub/HubEvents.java`): `island_gate
 All three are entities inside the structure. `hub.py` places them with `person`, `painting` and `label`. The people are placeholders: their lines are `npc.alekseysprestige.*` in the mod's language file. Labels are text displays, so walls hide them.
 
 The Orrery of Worlds is scenery for now.
+
+## Sounds
+
+`scripts/sounds/gen_sounds.py` computes every sound of the mod (judgement, gates, shop, forge) from sine waves and noise and writes the `.ogg` files, `sounds.json` and the subtitles. Nothing is sampled, so there is no licence to track. `sculpt.py` decides which block hums. Sound names look like `alekseysprestige:gate.hum`.
