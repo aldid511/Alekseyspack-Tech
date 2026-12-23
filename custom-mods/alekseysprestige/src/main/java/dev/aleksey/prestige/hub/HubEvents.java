@@ -10,6 +10,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.DamageTypeTags;
 import net.minecraft.world.InteractionHand;
@@ -23,8 +24,10 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.common.util.TriState;
+import net.neoforged.neoforge.event.entity.EntityJoinLevelEvent;
 import net.neoforged.neoforge.event.entity.living.FinalizeSpawnEvent;
 import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
+import net.neoforged.neoforge.event.entity.player.AttackEntityEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 import net.neoforged.neoforge.event.level.BlockEvent;
@@ -61,7 +64,7 @@ public final class HubEvents {
             default -> Hub.isReturnRing(pos) && !player.isCreative();
         };
         if (ours) {
-            if (player instanceof ServerPlayer sp && event.getHand() == InteractionHand.MAIN_HAND) use(sp, name);
+            if (player instanceof ServerPlayer sp && event.getHand() == InteractionHand.MAIN_HAND) use(sp, name, pos);
             event.setCancellationResult(InteractionResult.SUCCESS);
             event.setCanceled(true);
         } else if (isProtected(player, pos)) {
@@ -70,12 +73,12 @@ public final class HubEvents {
         }
     }
 
-    private static void use(ServerPlayer player, String name) {
+    private static void use(ServerPlayer player, String name, BlockPos pos) {
         switch (name) {
-            case "sealed_gate" -> PrestigeActions.describeSealed(player);
+            case "sealed_gate" -> PrestigeActions.useSealedGate(player);
             case "tribunal_seal" -> PrestigeActions.useSeal(player);
             case "coin_counter" -> player.server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "hqs shop");
-            default -> PrestigeActions.useGate(player);
+            default -> PrestigeActions.useGate(player, Hub.gateIsland(pos));
         }
     }
 
@@ -102,7 +105,7 @@ public final class HubEvents {
             return;
         }
         LAST_USE.put(player.getUUID(), player.tickCount);
-        PrestigeActions.useGate(player);
+        PrestigeActions.useGate(player, Hub.gateIsland(feet));
     }
 
     @SubscribeEvent
@@ -111,6 +114,24 @@ public final class HubEvents {
     }
 
     // ---- protection ----
+    /** The people and paintings can't be hit. */
+    @SubscribeEvent
+    public static void onAttack(AttackEntityEvent event) {
+        if (!(event.getTarget() instanceof Enemy) && isProtected(event.getEntity(), event.getTarget().blockPosition())) event.setCanceled(true);
+    }
+
+    /** Marks what comes with the hub, and drops what an older hub left behind when its chunks load. */
+    @SubscribeEvent
+    public static void onJoin(EntityJoinLevelEvent event) {
+        Entity entity = event.getEntity();
+        if (!(event.getLevel() instanceof ServerLevel level) || !Hub.contains(level, entity.getX(), entity.getZ())) return;
+        if (!event.loadedFromDisk()) {
+            if (Hub.isPlacing()) Hub.mark(entity);
+        } else if (Hub.isLeftover(level, entity)) {
+            event.setCanceled(true);
+        }
+    }
+
     @SubscribeEvent
     public static void onUseItem(PlayerInteractEvent.RightClickItem event) {
         if (event.getItemStack().getItem() instanceof BucketItem && isProtected(event.getEntity(), event.getEntity().blockPosition())) {

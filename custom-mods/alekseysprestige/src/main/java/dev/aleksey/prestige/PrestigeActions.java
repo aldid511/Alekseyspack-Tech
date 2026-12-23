@@ -65,31 +65,31 @@ public final class PrestigeActions {
 
     // ---- the prestige ----
 
-    /** Starts the fade. The run ends once every screen is black, so a leader who drops out before that loses nothing. */
-    public static void prestige(ServerPlayer leader) {
-        Teams.Mine mine = Teams.of(leader).orElse(null);
-        if (mine == null || !canPrestige(leader, mine)) return;
+    /** Starts the fade. The run ends once every screen is black, so nothing is lost if whoever started it drops out before that. */
+    public static void prestige(ServerPlayer starter) {
+        Teams.Mine mine = Teams.of(starter).orElse(null);
+        if (mine == null || !canPrestige(starter, mine)) return;
         // Placing the hub can fail, and takes a moment. Do it before anything is lost.
         try {
-            Hub.ensurePlaced(leader.server.overworld());
+            Hub.ensurePlaced(starter.server.overworld());
         } catch (IOException e) {
             LOGGER.error("Hub placement failed", e);
-            tell(leader, "hub_failed", e.getMessage());
+            tell(starter, "hub_failed", e.getMessage());
             return;
         }
-        List<Component> lines = Judgement.of(mine.data(), leader.getRandom());
+        List<Component> lines = Judgement.of(mine.data(), starter.getRandom());
         for (ServerPlayer member : mine.online()) PacketDistributor.sendToPlayer(member, new CutscenePayload(lines));
-        MinecraftServer server = leader.server;
+        MinecraftServer server = starter.server;
         PrestigeEvents.later(FADE_TICKS, () -> {
-            ServerPlayer still = server.getPlayerList().getPlayer(leader.getUUID());
+            ServerPlayer still = server.getPlayerList().getPlayer(starter.getUUID());
             if (still == null) return;
             Teams.of(still).filter(now -> canPrestige(still, now)).ifPresent(now -> endRun(still, now));
         });
     }
 
     private static boolean canPrestige(ServerPlayer player, Teams.Mine mine) {
-        if (!mine.isLeader(player)) {
-            tell(player, "leader_only");
+        if (!mine.canDecide(player)) {
+            tell(player, "officers_only");
         } else if (mine.data().shopOpen) {
             tell(player, "shop_first");
         } else if (mine.data().runPoints < 1) {
@@ -100,7 +100,7 @@ public final class PrestigeActions {
         return false;
     }
 
-    private static void endRun(ServerPlayer leader, Teams.Mine mine) {
+    private static void endRun(ServerPlayer starter, Teams.Mine mine) {
         TeamPrestige team = mine.data();
         team.runs++;
         team.runPoints = 0;
@@ -108,11 +108,11 @@ public final class PrestigeActions {
         team.shopOpen = true;
         team.island = "";
         team.home = null;
-        PrestigeData.get(leader.server).setDirty();
+        PrestigeData.get(starter.server).setDirty();
 
         // Belongings first, then the quests, so held items can't complete a quest again.
         for (ServerPlayer member : mine.online()) catchUp(member, mine);
-        run(leader.server, "ftbquests change_progress " + leader.getGameProfile().getName() + " reset-all");
+        run(starter.server, "ftbquests change_progress " + starter.getGameProfile().getName() + " reset-all");
         changed(mine);
     }
 
@@ -156,7 +156,7 @@ public final class PrestigeActions {
         }
     }
 
-    // ---- the shop, open from a prestige until the leader closes it ----
+    // ---- the shop, open from a prestige until the leader or an officer closes it ----
 
     public static void buy(ServerPlayer player, boolean island, String id) {
         Teams.Mine mine = Teams.of(player).orElse(null);
@@ -166,8 +166,8 @@ public final class PrestigeActions {
             tell(player, "shop_closed");
             return;
         }
-        if (!mine.isLeader(player)) {
-            tell(player, "leader_only");
+        if (!mine.canDecide(player)) {
+            tell(player, "officers_only");
             return;
         }
         Catalogue catalogue = Catalogue.load(player.server);
@@ -181,7 +181,7 @@ public final class PrestigeActions {
 
     public static void closeShop(ServerPlayer player) {
         Teams.Mine mine = Teams.of(player).orElse(null);
-        if (mine == null || !mine.data().shopOpen || !mine.isLeader(player)) return;
+        if (mine == null || !mine.data().shopOpen || !mine.canDecide(player)) return;
         mine.data().shopOpen = false;
         changed(mine);
         for (ServerPlayer member : mine.online()) tell(member, "shop_done");
@@ -190,30 +190,36 @@ public final class PrestigeActions {
     /** The tribunal seal: the key shop while it is open, otherwise the prestige window. */
     public static void useSeal(ServerPlayer player) {
         boolean shop = Teams.of(player).map(mine -> mine.data().shopOpen).orElse(false);
-        PacketDistributor.sendToPlayer(player, new OpenScreenPayload(shop ? OpenScreenPayload.SHOP : OpenScreenPayload.PRESTIGE));
+        PacketDistributor.sendToPlayer(player, new OpenScreenPayload(shop ? OpenScreenPayload.SHOP : OpenScreenPayload.PRESTIGE, ""));
     }
 
     // ---- hub, gates and islands ----
 
-    /** A gate leads home. Without a home it lets the leader pick the island for this run. */
-    public static void useGate(ServerPlayer player) {
+    /** A gate leads home. Without a home it lets the leader or an officer pick this run's island, with the gate's own on top. */
+    public static void useGate(ServerPlayer player, String island) {
         Teams.Mine mine = Teams.of(player).orElse(null);
         if (mine == null) return;
         TeamPrestige team = mine.data();
         if (team.home != null) {
             goHome(player, team);
-        } else if (!mine.isLeader(player)) {
+        } else if (!mine.canDecide(player)) {
             tell(player, team.shopOpen ? "wait_shop" : "wait_island");
         } else {
-            PacketDistributor.sendToPlayer(player, new OpenScreenPayload(team.shopOpen ? OpenScreenPayload.SHOP : OpenScreenPayload.ISLANDS));
+            PacketDistributor.sendToPlayer(player, new OpenScreenPayload(team.shopOpen ? OpenScreenPayload.SHOP : OpenScreenPayload.ISLANDS, island));
         }
     }
 
-    /** Names what is behind the sealed gates, and nothing more than the name. */
-    public static void describeSealed(ServerPlayer player) {
+    /** Leads to a bought island if there is one. Otherwise names what is still sealed, and nothing more than the name. */
+    public static void useSealedGate(ServerPlayer player) {
         Teams.Mine mine = Teams.of(player).orElse(null);
         if (mine == null) return;
-        String names = Catalogue.load(player.server).islands().stream()
+        List<Catalogue.Island> islands = Catalogue.load(player.server).islands();
+        Optional<Catalogue.Island> bought = islands.stream().filter(i -> i.price() > 0 && mine.data().islands.contains(i.id())).findFirst();
+        if (mine.data().home == null && bought.isPresent()) {
+            useGate(player, bought.get().id());
+            return;
+        }
+        String names = islands.stream()
                 .filter(i -> i.price() > 0 && !mine.data().islands.contains(i.id()))
                 .map(Catalogue.Island::chapter).collect(Collectors.joining(", "));
         if (names.isEmpty()) {
@@ -227,8 +233,8 @@ public final class PrestigeActions {
         Teams.Mine mine = Teams.of(player).orElse(null);
         if (mine == null || !Hub.contains(player)) return;
         TeamPrestige team = mine.data();
-        if (team.home != null || team.shopOpen || !mine.isLeader(player)) {
-            useGate(player);
+        if (team.home != null || team.shopOpen || !mine.canDecide(player)) {
+            useGate(player, id);
             return;
         }
         Catalogue.Island island = Catalogue.load(player.server).island(id).orElse(null);

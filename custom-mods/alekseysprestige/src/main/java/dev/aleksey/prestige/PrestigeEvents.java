@@ -97,8 +97,8 @@ public final class PrestigeEvents {
             Teams.syncStages(mine);
             PrestigeSync.send(player, mine);
             // Left or crashed with the shop open: it is still theirs.
-            if (mine.data().shopOpen && mine.isLeader(player)) {
-                PacketDistributor.sendToPlayer(player, new OpenScreenPayload(OpenScreenPayload.SHOP));
+            if (mine.data().shopOpen && mine.canDecide(player)) {
+                PacketDistributor.sendToPlayer(player, new OpenScreenPayload(OpenScreenPayload.SHOP, ""));
             }
         });
     }
