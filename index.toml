@@ -705,6 +705,10 @@ file = "kubejs/data/alekseyspack/agricraft/mutations/zombie.json"
 hash = "45b1b97d7a98cac00abbde9cc8daecf1967a26c49e1421a66cba43aef3a3769a"
 
 [[files]]
+file = "kubejs/data/alekseyspack/questshop/shop_categories/alchemy.json"
+hash = "2725649df618a49c018aaea975984ac4c801e381073d7d779d99efec7233a033"
+
+[[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_categories/boss_drops.json"
 hash = "5d3c4eed474f48657f1ee7fc643f654125509743a07702da724750234ec0fe46"
 
@@ -729,20 +733,28 @@ file = "kubejs/data/alekseyspack/questshop/shop_categories/the_end.json"
 hash = "0f1aafdee579a6dc2fb50940cf573595c1c2f2a09979bbd2ce6015efd7519da7"
 
 [[files]]
+file = "kubejs/data/alekseyspack/questshop/shop_categories/workshop.json"
+hash = "f83328db076389b103615853ad178904dbf3a9c01b4981110b5a8580eaf658ef"
+
+[[files]]
+file = "kubejs/data/alekseyspack/questshop/shop_entries/alchemy.json"
+hash = "cecef4779d30eaddf88c575e552d2901d92eb22f191af8742246b060c7652443"
+
+[[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/boss_drops.json"
 hash = "2c47ff4d3ef755ac42006434b5c1351e53d696b768fa6809013e6a15b98d44d8"
 
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/metals.json"
-hash = "da8210b050161ed19b0a3c5bf51fa8f5ae2a89b42bb5998fedb8c7f476aa36f2"
+hash = "56035e9a0dbbbf0ea29fff9286d23cd6b7fab9a35f70f5544c1a2f4d3c7da737"
 
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/mob_drops.json"
-hash = "b1325f7f353fd81b1d20be809c09b8cf840919a4f89a4a90538690e36407df17"
+hash = "9d10cabc33ee1866061bbc775563c79ec693e34558ac762110b67231bca7ffc1"
 
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/nether.json"
-hash = "f50a09971df9b0feb9b1aa5a3f5d8c0ffd49188e47425608a1b081be64aab80c"
+hash = "f6407ca95ab16123720d2ced32d1d8f1dd153b81f2d81537541f83bef91a8be4"
 
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/survival.json"
@@ -751,6 +763,10 @@ hash = "f58001a42c13bf8881dbe50bd1e8bb5b0dc7f8b56f175bf982c3ad6f2a4ea2c1"
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/the_end.json"
 hash = "59c163b7dc656b52538264da8f57d037c41a26d20faf83e7a273f7e2b4d31730"
+
+[[files]]
+file = "kubejs/data/alekseyspack/questshop/shop_entries/workshop.json"
+hash = "ae18b605917bc0ebcb42b343f58b49b38c747a12945d25fdf7ac6ab77cdcfd07"
 
 [[files]]
 file = "kubejs/data/alekseyspack/recipe/sieve/crushed_end_stone_diamond_dimensional_shard.json"
