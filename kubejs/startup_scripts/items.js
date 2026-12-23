@@ -6,3 +6,14 @@ StartupEvents.registry('item', function (event) {
     .maxStackSize(1)
     .texture('alekseyspack:item/athanor_sigil')
 })
+
+StartupEvents.registry('item', function (event) {
+  // Gathered only in worlds you made (kubejs/server_scripts/worldsalt.js). The best recipes need it.
+  event.create('alekseyspack:worldsalt')
+    .displayName('Worldsalt')
+    .texture('alekseyspack:item/worldsalt')
+  event.create('alekseyspack:worldheart')
+    .displayName('Worldheart')
+    .maxStackSize(16)
+    .texture('alekseyspack:item/worldheart')
+})

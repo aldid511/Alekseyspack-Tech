@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/ProjectE/custom_emc.json"
-hash = "c48415a4e17bb67b88da49a961a2c350551a890dc61a903dc38ae56416b88101"
+hash = "d1304f1b8b490697f30cf3b1c47c8ba7387e7ebe7837dcd149753b2e008eebc2"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -42,7 +42,7 @@ hash = "99e2b26d291687ed934b43f0082939d7e11f12400dcb3c6c7a1b3558262633d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magnum_opus.snbt"
-hash = "666f0de9f3c751e3274c716e5f10d6ae087f9c6bc9c592895a6f012ed9188e03"
+hash = "6931cb9f861f6a85b699b76e9b5bd5182c21cbf138c06662171a26da0b1e296d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
@@ -86,7 +86,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "980602084379d527bbdfc25d2529e39ca056587c8b112d61812ef085b5c15a1f"
+hash = "a791fdeedb48db69186759771c866bab4232b631e16886657649e7e2a8a1a772"
 
 [[files]]
 file = "config/questshop-common.toml"
@@ -123,6 +123,14 @@ hash = "d6eb00897cbb72088379651d4cd3e652e65e17f9df25c047c42b5650812baaf8"
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/item/athanor_sigil.png"
 hash = "7b5fa9a0ee9398d23816fb2c6357a58760ee06d2343b80ad9acfd970a11d24eb"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/worldheart.png"
+hash = "639db7bbb0a4bf27a66777caeeb68864cd490275d1714868e11acb79848ee406"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/worldsalt.png"
+hash = "865ffc82145db85f04bf1f2a38872d4dddc13df478d1a055c05307881485943a"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/atelier_banner.png"
@@ -697,6 +705,10 @@ file = "kubejs/data/alekseyspack/agricraft/mutations/zombie.json"
 hash = "45b1b97d7a98cac00abbde9cc8daecf1967a26c49e1421a66cba43aef3a3769a"
 
 [[files]]
+file = "kubejs/data/alekseyspack/questshop/shop_categories/alchemy.json"
+hash = "2725649df618a49c018aaea975984ac4c801e381073d7d779d99efec7233a033"
+
+[[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_categories/boss_drops.json"
 hash = "5d3c4eed474f48657f1ee7fc643f654125509743a07702da724750234ec0fe46"
 
@@ -721,20 +733,28 @@ file = "kubejs/data/alekseyspack/questshop/shop_categories/the_end.json"
 hash = "0f1aafdee579a6dc2fb50940cf573595c1c2f2a09979bbd2ce6015efd7519da7"
 
 [[files]]
+file = "kubejs/data/alekseyspack/questshop/shop_categories/workshop.json"
+hash = "f83328db076389b103615853ad178904dbf3a9c01b4981110b5a8580eaf658ef"
+
+[[files]]
+file = "kubejs/data/alekseyspack/questshop/shop_entries/alchemy.json"
+hash = "cecef4779d30eaddf88c575e552d2901d92eb22f191af8742246b060c7652443"
+
+[[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/boss_drops.json"
 hash = "2c47ff4d3ef755ac42006434b5c1351e53d696b768fa6809013e6a15b98d44d8"
 
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/metals.json"
-hash = "da8210b050161ed19b0a3c5bf51fa8f5ae2a89b42bb5998fedb8c7f476aa36f2"
+hash = "56035e9a0dbbbf0ea29fff9286d23cd6b7fab9a35f70f5544c1a2f4d3c7da737"
 
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/mob_drops.json"
-hash = "b1325f7f353fd81b1d20be809c09b8cf840919a4f89a4a90538690e36407df17"
+hash = "9d10cabc33ee1866061bbc775563c79ec693e34558ac762110b67231bca7ffc1"
 
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/nether.json"
-hash = "f50a09971df9b0feb9b1aa5a3f5d8c0ffd49188e47425608a1b081be64aab80c"
+hash = "f6407ca95ab16123720d2ced32d1d8f1dd153b81f2d81537541f83bef91a8be4"
 
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/survival.json"
@@ -743,6 +763,10 @@ hash = "f58001a42c13bf8881dbe50bd1e8bb5b0dc7f8b56f175bf982c3ad6f2a4ea2c1"
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/the_end.json"
 hash = "59c163b7dc656b52538264da8f57d037c41a26d20faf83e7a273f7e2b4d31730"
+
+[[files]]
+file = "kubejs/data/alekseyspack/questshop/shop_entries/workshop.json"
+hash = "ae18b605917bc0ebcb42b343f58b49b38c747a12945d25fdf7ac6ab77cdcfd07"
 
 [[files]]
 file = "kubejs/data/alekseyspack/recipe/sieve/crushed_end_stone_diamond_dimensional_shard.json"
@@ -790,7 +814,7 @@ hash = "69db9e11f4ba776816da29fcd1e22d4681f60a505c456865bdac38d772e345c9"
 
 [[files]]
 file = "kubejs/server_scripts/emc.js"
-hash = "6f8562833ef7fe821007579566938018dcb1ea49c40425a2bc02a2c911b859f4"
+hash = "e32a455050dcebf637e41298b0083665b3735136e094c990b38fd6b3b413431e"
 
 [[files]]
 file = "kubejs/server_scripts/end_teleport.js"
@@ -802,15 +826,19 @@ hash = "74eda7bdb65046bcf64e57ad67795bc9abce30d71a08e639be3b4a448534ee5d"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "ed3305416dab4a5362fc6f9e97ad89b8abd73b3b160cbf29a942aaa405abd06f"
+hash = "ac0806b9c4e15a7c36d5aa2d6a69dd9acd0a33e385744912c2af1089daf2cfe0"
 
 [[files]]
 file = "kubejs/server_scripts/twerk_growth.js"
 hash = "2a311a0432a3120e0a106160df992279a46bcdc6c968f3e407c4fdcbd50d4823"
 
 [[files]]
+file = "kubejs/server_scripts/worldsalt.js"
+hash = "134ecad1aebb173a59e51c5226518882b8470fab579b7f62debc18155c61609f"
+
+[[files]]
 file = "kubejs/startup_scripts/items.js"
-hash = "2619309e28651703ae47f8e5f8bf08075a0c61970d12dd3cb24e1e68b3650ec3"
+hash = "2488e52060da17de4a158af62d5b62a473fad9fef5973e4fc06d48bc35d64957"
 
 [[files]]
 file = "mods/ae2.pw.toml"
