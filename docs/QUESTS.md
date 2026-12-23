@@ -12,8 +12,6 @@ Renaming a key or a chapter file name gives the quest a new id and players lose 
 
 `--ids <index.json>` checks every item id against a map of known ids and fails on unknown ones.
 
-The chapters, prestige rewards and art described here are what the game has today. They will change: see [VISION.md](VISION.md) and [BUILD-PLAN.md](BUILD-PLAN.md).
-
 ## Chapters
 1. Stranded: Ex Deorum basics, sieve, crucibles, cobble generator
 2. Sifting: meshes, ore chunks, diamonds, prosperity shards
@@ -29,6 +27,7 @@ The chapters, prestige rewards and art described here are what the game has toda
 
 ## Not done yet
 - AStages gating (quests only guide for now; items are not locked).
+- The recipe that makes the final Creative Energy Cell craftable (planned: Extended Crafting Ultimate table).
 - Chicken and bee quests use checkmarks until their item ids are confirmed.
 
 ## Layout and art

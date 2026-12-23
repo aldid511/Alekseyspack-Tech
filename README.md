@@ -2,9 +2,9 @@
 
 A NeoForge 1.21.1 Skyblock progression modpack managed with [packwiz](https://packwiz.infra.link/).
 
-Skyblock start → strict FTB Quests line (`Create` → `Immersive Engineering` → `Mekanism / Powah` → `AE2` → `Draconic Evolution` → `RFTools Dimensions`), custom AgriCraft + Mystical Agriculture breeding tree, QuestShop coins, and **Aleksey's Prestige** reset/perk loop.
+Skyblock start → strict FTB Quests line (`Create` → `Immersive Engineering` → `Mekanism / Powah` → `AE2` → `Draconic Evolution` → `RFTools Dimensions`), custom AgriCraft + Mystical Agriculture breeding tree, QuestShop coins, and the **Aleksey's Prestige** loop.
 
-**Where it's heading:** a story about exiled alchemists who gather EMC from worlds they create, with prestige points earned only through quests. None of that is in the game yet. See the [vision](docs/VISION.md) and the [build plan](docs/BUILD-PLAN.md).
+**Where it's heading:** a story about exiled alchemists who gather EMC from worlds they create, with prestige points earned only through quests. For what is in the game and what is still to come, see the [vision](docs/VISION.md) and the [build plan](docs/BUILD-PLAN.md).
 
 _(Looking for the 7D2D blood-moon defense pack? See **[Alekseyspack (Horde)](https://github.com/aldid511/Alekseyspack)**.)_
 
@@ -19,7 +19,7 @@ config/                config overrides (FTB Quests, Skyblock Builder, QuestShop
 kubejs/                KubeJS scripts, AgriCraft mutations, QuestShop shelves, quest banner art
 saves/TechTest/        ready-made Skyblock test world
 custom-mods/
-  alekseysprestige/    Aleksey's Prestige NeoForge Java 21 mod (HUD bar, prestige reset, perk shop)
+  alekseysprestige/    Aleksey's Prestige NeoForge Java 21 mod (team prestige points, key shop, hub)
 scripts/
   gen-quests.py        generates config/ftbquests/quests/ + banner pixel art from scripts/quests/
   gen-ma-mutations.py  generates AgriCraft mutation JSONs + hide_ma_crops.js + docs/ma-crop-tree.md

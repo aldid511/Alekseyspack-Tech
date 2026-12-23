@@ -13,4 +13,4 @@ Pick one in the world creation screen under Customize, or as an op with `/skyblo
 
 All of them are our own builds of these well-known starts, not copies of another pack's files.
 
-Planned: a hub, islands unlocked with prestige points, and a quest chapter for each island. See [VISION.md](VISION.md).
+Planned: custom islands unlocked with prestige points, each with its own quest chapter. See [VISION.md](VISION.md).

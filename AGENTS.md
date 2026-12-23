@@ -10,7 +10,7 @@ Canonical engineering & orchestration guide for AI coding agents (Antigravity, O
 - **Sibling Repo:** The 7D2D blood-moon defense modpack lives separately in [`aldid511/Alekseyspack`](https://github.com/aldid511/Alekseyspack).
 
 ### Direction
-The pack is moving to a new story, prestige and EMC design. Read [`docs/VISION.md`](docs/VISION.md) before changing quests, prestige, recipes, islands or art, and don't extend what it lists under "What this replaces". The work is split up in [`docs/BUILD-PLAN.md`](docs/BUILD-PLAN.md); don't start a piece until Aleksey has cleared it.
+The pack is moving to a new story, prestige and EMC design. Read [`docs/VISION.md`](docs/VISION.md) before changing quests, prestige, recipes, islands or art, and don't extend what it lists under "What this replaces". The work is split up in [`docs/BUILD-PLAN.md`](docs/BUILD-PLAN.md) by lane; work in one lane shares files, so check nobody else is in it before you start.
 
 ## 2. Generated Files — NEVER Edit by Hand
 The following paths are **overwritten by generators**. Always edit the generator scripts and re-run them:

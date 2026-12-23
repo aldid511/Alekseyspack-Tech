@@ -1,6 +1,6 @@
 # Pack vision
 
-Where the pack is going. The game does not play like this yet: [BUILD-PLAN.md](BUILD-PLAN.md) lists the work that gets it there.
+Where the pack is going. [BUILD-PLAN.md](BUILD-PLAN.md) lists what is built and what is left.
 Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc disagrees with this one, this one wins.
 
 ## Decided by Aleksey
@@ -16,6 +16,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - Every prestige point comes from quest chains. Nothing else pays them.
 - There are two parallel quest lines. In the first few chapters both are open inside the chapter. In later chapters, a line has to be unlocked with a chapter key.
 - The whole team shares one pool of prestige points.
+- New worlds start in the hub, and players pick their island at its gates.
 - Prestige points buy only chapter keys and islands. Keys are sold only at the moment of prestige, and islands are sold in the same shop.
 - A prestige wipes the player's items and all quest progress. Keys and unspent points are kept, and so are unlocked islands.
 - Coins and the coin shop stay, for buying items. The coin shop works both in the hub and on the island.
@@ -42,7 +43,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 
 ## Not decided yet
 
-Don't build on an answer to these until Aleksey gives one. The suggestions are Claude's, mostly from the [design doc](https://claude.ai/artifact/QTMD3edY717Tm3BopAF3fr).
+Build the suggestion until Aleksey says otherwise, and say so in the PR. The suggestions are Claude's, mostly from the [design doc](https://claude.ai/artifact/QTMD3edY717Tm3BopAF3fr).
 
 | Question | Suggestion | Holds up |
 |---|---|---|
@@ -50,8 +51,8 @@ Don't build on an answer to these until Aleksey gives one. The suggestions are C
 | What are the endings, and how many quests does each need? | Two: readmitted by the Concordance, or replacing it. Count quests across all prestiges | Last chapter, prestige mod |
 | How early does EMC arrive? | The Transmutation Table comes with Create | EMC gates |
 | Do harder islands still get extra turn-in quests? | Aleksey asked for these on 2026-12-22, then ruled out a prestige modifier. If they stay, they pay the normal rate, for items that can be mass-produced | Island quests |
-| Who on the team can spend the shared points? | The team leader | Prestige mod |
-| Do coins survive a prestige? | Yes. Today's mod doesn't touch them | Coin rewards and prices |
+| Who on the team can prestige, spend points and pick the island? | The team leader. Built this way in PR 7 | Nothing |
+| Do coins survive a prestige? | Yes. Built this way in PR 7 | Nothing |
 
 ## What this replaces
 
