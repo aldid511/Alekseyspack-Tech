@@ -10,6 +10,7 @@ custom-mods/**
 scripts/**
 tools/**
 docs/**
+server/**
 dist/**
 .cache/**
 **/.gitkeep

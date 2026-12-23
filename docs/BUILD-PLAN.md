@@ -16,7 +16,8 @@ Aleksey has cleared all of it to be built. Each large update gets its own PR, me
 | Custom islands: Cold Athanor and Broken Ring, sold in the key shop ([ISLANDS.md](ISLANDS.md)) | [14](https://github.com/aldid511/Alekseyspack-Tech/pull/14) | Merged |
 | Officers decide too, and named gates | [15](https://github.com/aldid511/Alekseyspack-Tech/pull/15) | Merged |
 | Original sounds for the judgement, gates, key shop and forge | [17](https://github.com/aldid511/Alekseyspack-Tech/pull/17) | Merged |
-| The two endings and endless mode, in the mod ([PRESTIGE.md](PRESTIGE.md#the-endings)) | [27](https://github.com/aldid511/Alekseyspack-Tech/pull/27) | Merged; the last quest still has to call it |
+| The two endings and endless mode ([PRESTIGE.md](PRESTIGE.md#the-endings)) | [27](https://github.com/aldid511/Alekseyspack-Tech/pull/27) | Merged; the quests came in [28](https://github.com/aldid511/Alekseyspack-Tech/pull/28) |
+| Official server: install, update and backup scripts, cosmetics datapack ([SERVER.md](SERVER.md), [SERVER-STORE.md](SERVER-STORE.md)). Never run on a real server | [26](https://github.com/aldid511/Alekseyspack-Tech/pull/26) | Merged |
 
 Only the first hub has been seen running in the game. Everything else compiles or passes its checks, but hasn't been played.
 
@@ -40,7 +41,6 @@ Work in the same lane shares files, so run it one piece at a time, in this order
 | D. Late-game recipes | Recipes | Medium | ProjectE merged |
 | E. Coin shop refresh | Recipes | Small | D |
 | G. Quality-of-life mods | Mods | Medium | Nothing |
-| I. Endings and endless mode: the quests | Quests | Medium | The mod part, B |
 | J. Version notes | Docs | Small | Nothing |
 | K. Balance and playtest | All | Medium | Everything above |
 
@@ -65,9 +65,6 @@ Add shelves for the new mods and the market in the hub. No item may be worth mor
 
 ### G. Quality-of-life mods
 Pick a short list for storage, movement and building, each with a working NeoForge 1.21.1 build. The pack already has backpacks, drawers, AE2, jetpacks, Angel Ring, Building Gadgets, wands and Rechiseled, so only fill gaps. List each mod and its reason in the PR, so any of them can be dropped.
-
-### I. Endings and endless mode: the quests
-The mod plays both endings and opens endless mode. The last quest has to run `/prestige finale`, and a closing chapter follows the stages in [PRESTIGE.md](PRESTIGE.md#the-endings). Then take the Athanor Sigil's crafting recipe out, so endless mode only opens through the ending.
 
 ### J. Version notes
 Write a chapter in `docs/versions/0.1.md` for each merged PR that doesn't have one yet.

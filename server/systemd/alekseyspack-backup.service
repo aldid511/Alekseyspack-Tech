@@ -1,0 +1,7 @@
+[Unit]
+Description=Alekseyspack Tech world backup
+
+[Service]
+Type=oneshot
+User=alekseyspack
+ExecStart=/opt/alekseyspack/repo/server/backup.sh

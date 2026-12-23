@@ -31,7 +31,6 @@ Code in `orrery/`. Everyone sees their own team's worlds and islands there.
 - A dark sphere has no power. RFTools kills everyone in such a world, so the Orrery won't send anyone there.
 - On arrival the mod looks for a safe spot near x 8, z 8, builds a small platform if there is none, and places a way stone. Right click the way stone to return to the hub.
 - Islands the team has prestiged from stand along the wall as trophies. They can't be visited.
-- The two pedestals by the way in are for the endings: a laurel if the Concordance took the team back, a crown if the team replaced it. They stay empty until then, and a click doesn't say which endings exist.
 - RFTools Dimensions has no public way to list worlds, so `Worlds.java` reads its saved data by reflection. After updating that mod, check that the spheres still show.
 
 ## Sounds

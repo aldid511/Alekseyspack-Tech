@@ -26,6 +26,7 @@ scripts/
   islands/             generates Skyblock Builder island templates (.nbt + templates.json5)
   sync-mods.sh         adds everything in mods.txt with packwiz
   build.sh             exports .mrpack + CurseForge .zip into dist/
+server/                official server: setup, start, backup and cosmetics (docs/SERVER.md)
 ```
 
 ## Playing it
