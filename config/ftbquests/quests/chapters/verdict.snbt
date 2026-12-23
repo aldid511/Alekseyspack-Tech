@@ -1,0 +1,375 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "verdict"
+	group: ""
+	icon: {
+		id: "minecraft:writable_book"
+	}
+	id: "5870976EE347C702"
+	images: [
+		{
+			height: 23.1d
+			image: "alekseyspack:textures/quests/verdict_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 30.92d
+			x: 0.0d
+			y: -4.05d
+		}
+		{
+			height: 2.4d
+			image: "alekseyspack:textures/quests/verdict_banner.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.62d
+			x: 0.0d
+			y: -12.9d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/verdict_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.34d
+			x: -4.8d
+			y: -5.6d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/verdict_label1.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.34d
+			x: 4.8d
+			y: -5.6d
+		}
+	]
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4C01183E8773242E"
+			]
+			id: "6E7D0D0BE84036B7"
+			rewards: [
+				{
+					amount: 5
+					id: "3520EDEA316D2C67"
+					type: "questshop:coins"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "326935B289D252F2"
+					type: "checkmark"
+				}
+			]
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"1E310B523930CF1F"
+				"6E7D0D0BE84036B7"
+			]
+			hide_until_deps_complete: true
+			id: "1AFADDB9968699DF"
+			rewards: [
+				{
+					amount: 5
+					id: "2DD0C8F3652ECCBB"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "2730E1A16F668BBA"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"4B3357330892FEBF"
+				"1AFADDB9968699DF"
+			]
+			hide_until_deps_complete: true
+			id: "529D322843A83F02"
+			rewards: [
+				{
+					amount: 5
+					id: "3174028C8607F230"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "1E880536A2F46B3A"
+					type: "checkmark"
+				}
+			]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1395D414C52007AE"
+				"529D322843A83F02"
+			]
+			hide_until_deps_complete: true
+			id: "6F4D9D0DD9091149"
+			rewards: [
+				{
+					amount: 5
+					id: "6064CA2C7436F8C2"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "70219F043B1BE318"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4D1D4E206C50F7C4"
+				"6F4D9D0DD9091149"
+			]
+			hide_until_deps_complete: true
+			id: "12563A5F7F1F052E"
+			rewards: [
+				{
+					amount: 5
+					id: "19FB695BE0A85F9C"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "46FEF3D57109E9DD"
+					type: "checkmark"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"774AB65FFC3B9B1B"
+				"12563A5F7F1F052E"
+			]
+			hide_until_deps_complete: true
+			id: "16E2FD96D98E9CF7"
+			rewards: [
+				{
+					amount: 5
+					id: "7A6DEFC6283BA8B9"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "7BF766851DA20DE8"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"729C578FA9A0A350"
+				"16E2FD96D98E9CF7"
+			]
+			hide_until_deps_complete: true
+			id: "396A4EA79D489A55"
+			rewards: [
+				{
+					amount: 5
+					id: "5E53D269DCE424C9"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "3FDD71FBFE00F29F"
+					type: "checkmark"
+				}
+			]
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"10B2BC598888778A"
+				"396A4EA79D489A55"
+			]
+			hide_until_deps_complete: true
+			id: "0B08E72CC3FB80A4"
+			rewards: [
+				{
+					amount: 5
+					id: "042B67AAC9E92C94"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "384B06E33F98169C"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			id: "72E50EBB2603E6B7"
+			optional: true
+			rewards: [
+				{
+					amount: 40
+					id: "2E50330669831AA1"
+					type: "questshop:coins"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "27B1933BD9279571"
+					stage: "prestige_ending_returned"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: -4.8d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"72E50EBB2603E6B7"
+			]
+			hide_until_deps_complete: true
+			id: "7D5119024D60A4A6"
+			optional: true
+			rewards: [
+				{
+					amount: 25
+					id: "1ECD6802CD7470F2"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "697593FE78F45DAA"
+					type: "checkmark"
+				}
+			]
+			x: -4.8d
+			y: -8.8d
+		}
+		{
+			dependencies: [
+				"7D5119024D60A4A6"
+			]
+			hide_until_deps_complete: true
+			id: "43BDEF5215EE2D70"
+			optional: true
+			rewards: [
+				{
+					amount: 50
+					id: "63A854BB1A0DFD65"
+					type: "questshop:coins"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1C5E30696F217ECD"
+					type: "checkmark"
+				}
+			]
+			x: -4.8d
+			y: -10.6d
+		}
+		{
+			id: "420182F2EE235F64"
+			optional: true
+			rewards: [
+				{
+					amount: 40
+					id: "7C112416C191332C"
+					type: "questshop:coins"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "15C6FA6052A22432"
+					stage: "prestige_ending_replaced"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: 4.8d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"420182F2EE235F64"
+			]
+			hide_until_deps_complete: true
+			id: "1C876D05315E251B"
+			optional: true
+			rewards: [
+				{
+					amount: 25
+					id: "02B9E4745F15B786"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "73F8D9223FD3F752"
+					type: "checkmark"
+				}
+			]
+			x: 4.8d
+			y: -8.8d
+		}
+		{
+			dependencies: [
+				"1C876D05315E251B"
+			]
+			hide_until_deps_complete: true
+			id: "4C34C5A9142F5228"
+			optional: true
+			rewards: [
+				{
+					amount: 50
+					id: "2347FD4B80FB89DA"
+					type: "questshop:coins"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "009E8DD9664D7850"
+					type: "checkmark"
+				}
+			]
+			x: 4.8d
+			y: -10.6d
+		}
+	]
+}

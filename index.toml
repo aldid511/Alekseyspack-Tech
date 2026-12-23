@@ -73,12 +73,16 @@ file = "config/ftbquests/quests/chapters/storage.snbt"
 hash = "c7030e8dc0ebc7b876d3a1713aa6efc0b37e918645b3174ef98f2098661cb5ac"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/verdict.snbt"
+hash = "18ab7fc598895a5fabd1d467aaba80945e103c7b14ed0fa12773986a43ad0f0b"
+
+[[files]]
 file = "config/ftbquests/quests/data.snbt"
 hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7849c23397d0956f3ef3b2d011c6f5a496cbbef34450fee756b9d32d0870ab95"
+hash = "b38c99850409f78bd6736435aecd4ccfaedbd67160d44b55e55278b53c16d369"
 
 [[files]]
 file = "config/questshop-common.toml"
@@ -323,6 +327,22 @@ hash = "710252c9168a5ecd7b000e8d8267495872fd06eb50c95100976cb223f86fda8f"
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/storage_label0.png"
 hash = "407a639f4ae3ec07071d7e7791d7d5c9ad6ce9ec450d047fb1abaa7b295dcaaf"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/verdict_banner.png"
+hash = "86f695c4cea5fa29f06b6117a2fdf923f98d1c19f6f1b8c3f94544cefd613dc5"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/verdict_bg.png"
+hash = "db768f8f7091689ca4fe76d40ef8a7f6f32c955aa29fa74412bdd0f691490ec1"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/verdict_label0.png"
+hash = "605fdb22d56a3934556db095542947e05533cdc063f651ff7047aecf39b01045"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/verdict_label1.png"
+hash = "323ccb02b642ec494f43c50fcfed8d7514e21f8b704060ae489d1fe98a235c20"
 
 [[files]]
 file = "kubejs/client_scripts/hide_ma_crops.js"
