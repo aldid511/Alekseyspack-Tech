@@ -67,3 +67,10 @@ cf ftb-ultimine-forge
 mr framedblocks
 mr mouse-tweaks
 mr appleskin
+# Looks and ambience (client only): shaders, ambient sound, echo, moving lights, small particles
+mr iris
+mr complementary-reimagined
+mr ambientsounds
+mr sound-physics-remastered
+mr lambdynamiclights
+mr subtle-effects
