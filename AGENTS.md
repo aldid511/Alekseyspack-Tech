@@ -18,6 +18,7 @@ The following paths are **overwritten by generators**. Always edit the generator
 | `kubejs/data/alekseyspack/agricraft/mutations/*.json`, `kubejs/client_scripts/hide_ma_crops.js`, `docs/ma-crop-tree.md` | `scripts/gen-ma-mutations.py` | `python3 scripts/gen-ma-mutations.py` |
 | `config/skyblockbuilder/templates/islands/*.nbt` & `templates.json5` | `scripts/islands/gen_islands.py` | `python3 scripts/islands/gen_islands.py` |
 | Hub blocks in `custom-mods/alekseysprestige/src/main/resources/`: `sculptures.json`, `blockstates/`, `models/block/sculpt/`, `textures/block/sculpt/`; also `scripts/islands/sculpt_parts.json` | `scripts/islands/sculpt.py` | `python3 scripts/islands/sculpt.py` |
+| Hub paintings and skins in the mod's resources: `textures/painting/`, `textures/entity/npc/`, `data/alekseysprestige/painting_variant/` | `scripts/islands/hub_art.py` | `python3 scripts/islands/hub_art.py <folder with the pictures>` |
 | `docs/hub/hub-plan.svg` | `scripts/islands/hub_plan.py` | `python3 scripts/islands/hub_plan.py` |
 | `custom-mods/alekseysprestige/src/main/resources/data/alekseysprestige/structure/hub.nbt` | `scripts/islands/hub.py` (reads the two above) | `python3 scripts/islands/hub.py` |
 | `index.toml` & `pack.toml` `[index] hash` | `.packwizignore` + tracked pack files | `packwiz refresh` (plus `preserve.py` if `saves/` changed) |

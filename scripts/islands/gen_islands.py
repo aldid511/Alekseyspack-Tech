@@ -12,7 +12,7 @@ OUT = ROOT / "config/skyblockbuilder"
 DATA_VERSION = 3955  # Minecraft 1.21.1
 
 # ---------------------------------------------------------------- tiny NBT writer
-TAG_END, TAG_BYTE, TAG_INT, TAG_STRING, TAG_LIST, TAG_COMPOUND = 0, 1, 3, 8, 9, 10
+TAG_END, TAG_BYTE, TAG_INT, TAG_FLOAT, TAG_DOUBLE, TAG_STRING, TAG_LIST, TAG_COMPOUND = 0, 1, 3, 5, 6, 8, 9, 10
 
 
 class Int(int):
@@ -20,6 +20,10 @@ class Int(int):
 
 
 class Byte(int):
+    pass
+
+
+class Float(float):
     pass
 
 
@@ -39,6 +43,10 @@ def _tag_type(v):
         return TAG_BYTE
     if isinstance(v, int):
         return TAG_INT
+    if isinstance(v, Float):
+        return TAG_FLOAT
+    if isinstance(v, float):
+        return TAG_DOUBLE
     raise TypeError(v)
 
 
@@ -61,6 +69,10 @@ def _payload(buf, v):
         buf.write(struct.pack(">b", v))
     elif t == TAG_INT:
         buf.write(struct.pack(">i", v))
+    elif t == TAG_FLOAT:
+        buf.write(struct.pack(">f", v))
+    elif t == TAG_DOUBLE:
+        buf.write(struct.pack(">d", v))
 
 
 def write_nbt(path, root):
@@ -76,6 +88,7 @@ class Island:
     def __init__(self):
         self.blocks = {}
         self.nbt = {}
+        self.entities = []  # (x, y, z, block, nbt)
 
     def chest(self, x, y, z, items, facing="north"):
         """A chest with items: list of (item id, count)."""
@@ -125,7 +138,9 @@ class Island:
                 b["nbt"] = self.nbt[(x, y, z)]
             blocks.append(b)
         return mn, {"DataVersion": Int(DATA_VERSION), "size": [Int(s) for s in size], "palette": palette,
-                    "blocks": blocks, "entities": []}
+                    "blocks": blocks, "entities": [
+                        {"pos": [float(p - m) for p, m in zip(at, mn)], "blockPos": [Int(p - m) for p, m in zip(block, mn)],
+                         "nbt": nbt} for *at, block, nbt in self.entities]}
 
 
 ISLANDS = []
