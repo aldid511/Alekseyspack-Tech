@@ -16,6 +16,7 @@ Aleksey has cleared all of it to be built. Each large update gets its own PR, me
 
 Only the first hub has been seen running in the game. Everything else compiles or passes its checks, but hasn't been played.
 | Custom islands: Cold Athanor and Broken Ring, sold in the key shop ([ISLANDS.md](ISLANDS.md)) | [14](https://github.com/aldid511/Alekseyspack-Tech/pull/14) | Merged |
+| Official server: install, update and backup scripts, cosmetics datapack ([SERVER.md](SERVER.md), [SERVER-STORE.md](SERVER-STORE.md)). Never run on a real server | Server PR | Merged |
 
 ## Under way
 

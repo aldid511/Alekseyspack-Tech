@@ -1,0 +1,26 @@
+# Copied to the server folder by setup.sh the first time only.
+level-name=world
+level-type=skyblockbuilder\:skyblock
+motd=Alekseyspack Tech - exiled alchemists
+gamemode=survival
+difficulty=normal
+# Required by Mojang's guidelines: only players who own the game.
+online-mode=true
+enforce-secure-profile=true
+# Keep the whitelist on until you open the server to the public.
+white-list=true
+enforce-whitelist=true
+max-players=20
+# Jetpacks and the Angel Ring would otherwise get players kicked.
+allow-flight=true
+spawn-protection=0
+view-distance=8
+simulation-distance=6
+# Creating an RFTools world can stall a tick for a long time.
+max-tick-time=180000
+enable-command-block=false
+# Used by backup.sh. Never open this port in the firewall.
+enable-rcon=true
+rcon.port=25575
+rcon.password=
+broadcast-rcon-to-ops=false

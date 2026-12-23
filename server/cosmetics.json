@@ -1,0 +1,15 @@
+{
+  "titles": [
+    {"id": "exile", "name": "Exile", "color": "light_purple", "usd": 3},
+    {"id": "magister", "name": "Magister", "color": "dark_purple", "usd": 3},
+    {"id": "aetherwright", "name": "Aetherwright", "color": "aqua", "usd": 3},
+    {"id": "gilded", "name": "Gilded", "color": "gold", "usd": 3}
+  ],
+  "trails": [
+    {"id": "athanor_embers", "name": "Athanor Embers", "particle": "minecraft:small_flame", "usd": 5},
+    {"id": "violet_arcana", "name": "Violet Arcana", "particle": "minecraft:witch", "usd": 5},
+    {"id": "transmutation", "name": "Transmutation Sparks", "particle": "minecraft:electric_spark", "usd": 5},
+    {"id": "void_motes", "name": "Void Motes", "particle": "minecraft:reverse_portal", "usd": 5},
+    {"id": "triumvirate", "name": "Triumvirate Dust", "particle": "minecraft:dust{color:[0.62,0.3,0.9],scale:1.0}", "usd": 5}
+  ]
+}
