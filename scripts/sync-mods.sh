@@ -9,7 +9,7 @@ FAILED=()
 while read -r src slug _; do
   [ -z "${src:-}" ] && continue
   case "$src" in \#*) continue ;; esac
-  if [ -e "$ROOT/mods/$slug.pw.toml" ]; then echo "   have $slug"; continue; fi
+  if [ -e "$ROOT/mods/$slug.pw.toml" ] || [ -e "$ROOT/shaderpacks/$slug.pw.toml" ]; then echo "   have $slug"; continue; fi
   case "$src" in
     mr) cmd=(modrinth add "$slug") ;;
     cf) cmd=(curseforge add "$slug") ;;
