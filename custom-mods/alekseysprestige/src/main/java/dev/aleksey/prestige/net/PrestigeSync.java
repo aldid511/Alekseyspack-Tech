@@ -30,18 +30,18 @@ public final class PrestigeSync {
             return new PrestigeSyncPayload.Entry(i.id(), open ? i.name() : i.chapter(), open ? i.desc() : "", i.price(), open);
         }).toList();
         PacketDistributor.sendToPlayer(player, new PrestigeSyncPayload(team.points, team.runs, team.runPoints,
-                team.runQuests.size(), team.questsTotal, mine.isLeader(player), team.shopOpen, keys, islands));
+                team.runQuests.size(), team.questsTotal, mine.canDecide(player), team.shopOpen, keys, islands));
     }
 
     @SubscribeEvent
     public static void register(RegisterPayloadHandlersEvent event) {
-        var registrar = event.registrar("2");
+        var registrar = event.registrar("3");
         registrar.playToClient(PrestigeSyncPayload.TYPE, PrestigeSyncPayload.CODEC,
                 (payload, context) -> context.enqueueWork(() -> PrestigeState.update(payload)));
         registrar.playToClient(CutscenePayload.TYPE, CutscenePayload.CODEC,
                 (payload, context) -> context.enqueueWork(() -> ClientSetup.startCutscene(payload.lines())));
         registrar.playToClient(OpenScreenPayload.TYPE, OpenScreenPayload.CODEC,
-                (payload, context) -> context.enqueueWork(() -> ClientSetup.open(payload.screen())));
+                (payload, context) -> context.enqueueWork(() -> ClientSetup.open(payload.screen(), payload.focus())));
         registrar.playToServer(ActionPayload.TYPE, ActionPayload.CODEC,
                 (payload, context) -> context.enqueueWork(() -> {
                     if (context.player() instanceof ServerPlayer player) handle(player, payload);

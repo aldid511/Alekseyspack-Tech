@@ -34,11 +34,11 @@ public final class ClientSetup {
         Minecraft.getInstance().setScreen(new CutsceneScreen());
     }
 
-    public static void open(int screen) {
+    public static void open(int screen, String focus) {
         if (CutsceneScreen.isRunning()) return;     // it opens the shop itself when it ends
         Minecraft.getInstance().setScreen(switch (screen) {
             case OpenScreenPayload.SHOP -> new ShopScreen();
-            case OpenScreenPayload.ISLANDS -> new IslandScreen();
+            case OpenScreenPayload.ISLANDS -> new IslandScreen(focus);
             default -> new PrestigeScreen();
         });
     }

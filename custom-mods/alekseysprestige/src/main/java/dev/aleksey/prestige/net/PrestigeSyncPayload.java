@@ -8,7 +8,7 @@ import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 
 /** Server to client: the team's prestige state and what the shop and gates offer, for the HUD and the windows. */
 public record PrestigeSyncPayload(long points, int runs, long runPoints, int runQuests, int questsTotal,
-                                  boolean leader, boolean shopOpen, List<Entry> keys, List<Entry> islands)
+                                  boolean canDecide, boolean shopOpen, List<Entry> keys, List<Entry> islands)
         implements CustomPacketPayload {
     public static final PrestigeSyncPayload EMPTY =
             new PrestigeSyncPayload(0, 0, 0, 0, 0, false, false, List.of(), List.of());
@@ -37,7 +37,7 @@ public record PrestigeSyncPayload(long points, int runs, long runPoints, int run
         buf.writeVarLong(runPoints);
         buf.writeVarInt(runQuests);
         buf.writeVarInt(questsTotal);
-        buf.writeBoolean(leader);
+        buf.writeBoolean(canDecide);
         buf.writeBoolean(shopOpen);
         buf.writeCollection(keys, (b, e) -> e.write(b));
         buf.writeCollection(islands, (b, e) -> e.write(b));
