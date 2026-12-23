@@ -13,11 +13,12 @@ After a change, run them in that order, then build the mod.
 
 The prestige mod places the hub in the overworld at -64 100 -20000 the first time someone needs it, and replaces it when a mod update brings a changed `hub.nbt`. Worlds created with mod 0.1.3 or later start new players there. `hub/Hub.java` holds the arrival and tribunal spots, so update them if those move.
 
+- A new world places the hub while it loads, and new players arrive there. It is always midnight in the hub, only on the client (`client/HubSky.java`), so the islands keep their days.
 - `/hub` takes any player there. The gates and the ring behind the arrival spot lead back to the island.
 - Nobody outside creative can break, place or use blocks there, take damage, or fall off. Hostile mobs don't spawn.
 - Operators can run `/prestige rebuildhub`.
 
-What the mod's blocks do goes by block name (`hub/HubEvents.java`): `island_gate`, `sealed_gate`, `return_portal`, `tribunal_seal`, `coin_counter`. See [PRESTIGE.md](PRESTIGE.md).
+What the mod's blocks do goes by block name (`hub/HubEvents.java`): `island_gate`, `sealed_gate`, `return_portal`, `tribunal_seal`, `coin_counter`. The coin shop opens by talking to the Quartermaster (`hub/HubNpc.java`). See [PRESTIGE.md](PRESTIGE.md).
 
 ## People, paintings and labels
 

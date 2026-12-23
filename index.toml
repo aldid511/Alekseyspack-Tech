@@ -91,6 +91,7 @@ hash = "52b7e521f37768391471e187fa791b199fb87ab37c125040b8b6b380c19e6e75"
 [[files]]
 file = "config/iris.properties"
 hash = "7966686d72372b327f9d0a3b217d293f0c414200112889a5259402cec3a62478"
+preserve = true
 
 [[files]]
 file = "config/questshop-common.toml"
@@ -856,7 +857,7 @@ metafile = true
 
 [[files]]
 file = "mods/aleksey-s-prestige.pw.toml"
-hash = "7473ccda73be00ce183d5d61823483882ebad28f98867f5b46e85b4338666975"
+hash = "7f4559128148747a9f7201ce8b6a1b6374862db4e8bc9e0dab56479ed73c91a1"
 metafile = true
 
 [[files]]
@@ -1367,6 +1368,11 @@ preserve = true
 [[files]]
 file = "saves/TechTest/serverconfig/readme.txt"
 hash = "b1022ab932f8f0ea0cf78d9f312e95b85a4f96f59ca430e63f9a435e512d1186"
+preserve = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt"
+hash = "df1af8025e16e67151420b11a8b593de6231cf95118a7e6684fe07b83114d244"
 preserve = true
 
 [[files]]

@@ -77,7 +77,7 @@ public final class HubEvents {
         switch (name) {
             case "sealed_gate" -> PrestigeActions.useSealedGate(player);
             case "tribunal_seal" -> PrestigeActions.useSeal(player);
-            case "coin_counter" -> player.server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "hqs shop");
+            case "coin_counter" -> player.displayClientMessage(Component.translatable("msg.alekseysprestige.ask_quartermaster"), true);
             default -> PrestigeActions.useGate(player, Hub.gateIsland(pos));
         }
     }
@@ -93,12 +93,9 @@ public final class HubEvents {
             }
             return;
         }
-        // Walking into the swirl of a gate. Its other parts are solid.
+        // The gates have a raised sill, so the feet can be in a solid part while the body stands in the swirl.
         BlockPos feet = player.blockPosition();
-        BlockState state = player.level().getBlockState(feet);
-        String name = nameOf(state);
-        if (!name.equals("island_gate") && !name.equals("return_portal")) return;
-        if (!state.getCollisionShape(player.level(), feet).isEmpty()) return;
+        if (!isSwirl(player.level(), feet) && !isSwirl(player.level(), feet.above())) return;
         Integer last = LAST_USE.get(player.getUUID());
         if (last != null && player.tickCount >= last && player.tickCount - last < COOLDOWN) {
             LAST_USE.put(player.getUUID(), player.tickCount);       // still standing in it
@@ -106,6 +103,13 @@ public final class HubEvents {
         }
         LAST_USE.put(player.getUUID(), player.tickCount);
         PrestigeActions.useGate(player, Hub.gateIsland(feet));
+    }
+
+    /** The part of a gate one can walk into. Its other parts are solid. */
+    private static boolean isSwirl(Level level, BlockPos pos) {
+        BlockState state = level.getBlockState(pos);
+        String name = nameOf(state);
+        return (name.equals("island_gate") || name.equals("return_portal")) && state.getCollisionShape(level, pos).isEmpty();
     }
 
     @SubscribeEvent

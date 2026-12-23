@@ -37,15 +37,16 @@ class Build(Island):
         """A block from one of the pack's mods. Only for looks: the hub is protected."""
         self.set(x, y, z, block, **props)
 
-    def sculpture(self, name, at=(0, 0, 0), facing="west", over=True):
-        """One of the custom sculptures from sculpt.py. They are drawn facing west and turned from there."""
+    def sculpture(self, name, at=(0, 0, 0), facing="west", over=True, floor=None):
+        """One of the custom sculptures from sculpt.py. They are drawn facing west and turned from there.
+        Pieces below `floor` are left out, for something sunk into the ground."""
         turns = SCULPTURES[name]["turns"]
         for spot, part in PARTS[name].items():
             x, y, z = map(int, spot.split(","))
             for _ in range(("west", "north", "east", "south").index(facing)):
                 x, z = -z, x
             p = (at[0] + x, at[1] + y, at[2] + z)
-            if over or p not in self.blocks:
+            if (floor is None or p[1] >= floor) and (over or p not in self.blocks):
                 self.set(*p, "alekseysprestige:" + name, part=part, **({"facing": facing} if turns else {}))
 
     def mover(self, name, x, y, z):
@@ -548,13 +549,11 @@ def terrace(b):
     b.painting("backdrop_right", -16, 1, 57, "north"); b.painting("backdrop_left", 0, 1, 57, "north")
     for x in range(-15, 16, 5):                                  # hidden lamps, so the picture is lit at night
         b.put(x, 0, 56, GLOW, axis="y")
-    b.sculpture("return_portal", (0, 8, 55), "north")
-    for x in range(-3, 4):
+    b.sculpture("return_portal", (0, 5, 55), "north", floor=1)   # sunk, so its rift starts at the floor and can be walked into
+    for x in range(-2, 3):
         for z in (54, 55, 56):
-            if b.name(x, 1, z) == "":
-                b.put(x, 1, z, BRICK)
-        b.stair(x, 1, 53, "polished_blackstone_brick_stairs", "south")
-    b.label(.5, 15.4, 53.4, "Return Portal", "Back to your island", 2)
+            b.put(x, 0, z, "bamboo_mosaic" if z == 55 else COPPER)
+    b.label(.5, 12.7, 53.4, "Return Portal", "Back to your island", 2)
     b.person("herald", 5, 1, 42, "west", "Herald")
     b.sculpture("bench", (-9, 1, 46), "east"); b.sculpture("bench", (9, 1, 46), "west")
     b.person("exile_wine", -6, 1, 47, "east"); b.person("exile", 3, 1, 36, "north")
@@ -785,8 +784,10 @@ def market(b):
             stall(b, x, s, goods[n], n); n += 1
     # the coin shop: a counter under a canopy, and a great coin on the wall behind
     b.sculpture("coin_counter", (-55, 1, 0), "east")
-    b.person("quartermaster", -58, 1, 0, "east", "Quartermaster")
-    b.label(-53.5, 5.4, .5, "Coin Shop", "Spend your coins here", 1.5)
+    for z in (-1, 0, 1):                                         # a step, so they can be seen and clicked over the counter
+        b.put(-57, 1, z, "polished_blackstone_brick_slab", type="bottom", waterlogged=False)
+    b.person("quartermaster", -56.75, 1.5, 0, "east", "Quartermaster")
+    b.label(-53.5, 5.4, .5, "Coin Shop", "Talk to the Quartermaster", 1.5)
     for z in (-3, 3):
         b.sculpture("shelf", (-60, 1, z), "east")
     for z in (-5, 5):
