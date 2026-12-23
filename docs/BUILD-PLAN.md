@@ -8,7 +8,7 @@ Sizes are relative. Owners are the roles in [AGENTS.md](../AGENTS.md).
 
 | # | Piece | Owner | Size | Needs first |
 |---|---|---|---|---|
-| 1 | Prestige points, keys and islands | `@prestige-mod` | Large | Answers on: team sharing, first-run islands |
+| 1 | Prestige points, keys and islands | `@prestige-mod` | Large | Nothing |
 | 2 | Hub | `@crops-islands` | Medium | Nothing |
 | 3 | The prestige moment | `@prestige-mod` | Large | 1, 2 |
 | 4 | EMC mod and its gates | `@progression` | Large | Answer on: how early EMC arrives, and what endless mode is |
@@ -22,7 +22,7 @@ Sizes are relative. Owners are the roles in [AGENTS.md](../AGENTS.md).
 Pieces 1, 2, 4 and 6 can run side by side once their answers are in. These share files, so run them one after another: 1 then 3, 4 then 5, 6 then 8.
 
 ### 1. Prestige points, keys and islands
-- Replace XP, the bar and pending points with a points balance that only quests add to. Remove the perks.
+- Replace XP, the bar and pending points with a points balance, shared by the team, that only quests add to. Today every player has their own. Make sure a quest pays the team once, not once per member. Remove the perks.
 - Store which islands are unlocked and which one the player is on. The mod places the island, so the quest book can follow it instead of trusting a click. That replaces the island claim quests from PR 3 later on.
 - Count completed prestige point quests and keep the count through resets, because it decides the ending.
 - Store owned keys. FTB Quests has supported team stages [since 2101.1.20](https://github.com/FTBTeam/FTB-Quests/blob/main/CHANGELOG.md) and the pack has 2101.1.41, so a key can be a team stage. Test that stages survive `ftbquests change_progress ... reset-all`; if not, the mod grants them again after the reset.
@@ -35,7 +35,7 @@ Pieces 1, 2, 4 and 6 can run side by side once their answers are in. These share
 
 ### 2. Hub
 - Build the hub in the island generator. `templates.json5` has an unused `mainSpawnIsland` setting; check whether it can hold the hub.
-- The world creation screen offers every island in `templates.json5`. Find a way to hide locked ones there that still lets the mod place them.
+- The world creation screen offers every island in `templates.json5`. The five current ones stay there. Find a way to hide custom ones that still lets the mod place them.
 - Mark an arrival spot for the teleport. Keep the hub unbreakable and safe from mobs.
 
 **Done when:** a new world has the hub and players can't damage it.
@@ -78,7 +78,7 @@ Pieces 1, 2, 4 and 6 can run side by side once their answers are in. These share
 - Rewrite chapter titles and all quest text for the exiled alchemists. Keep the style: a quip plus a hint.
 - Split each chapter into two lines, and set point rewards and key prices together, so the first prestige can always buy at least one key.
 - Add chapters for EMC, the sacrifice and the finale, and turn Storage and Getting Around into the quality-of-life chapters.
-- Write one chapter with its own quest line for each island. Add the island rewards, and the extra turn-ins for harder islands if Aleksey keeps them. No island multiplies prestige points.
+- Write one chapter with its own quest line for each custom island. Add the island rewards, and the extra turn-ins for harder islands if Aleksey keeps them. No island multiplies prestige points.
 - Write the endings, chosen by the number of prestige point quests completed.
 
 This is too big for one PR. Do one chapter first as a sample, then the rest in small groups.

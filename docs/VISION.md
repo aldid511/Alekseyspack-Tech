@@ -15,6 +15,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 **Prestige**
 - Every prestige point comes from quest chains. Nothing else pays them.
 - There are two parallel quest lines. In the first few chapters both are open inside the chapter. In later chapters, a line has to be unlocked with a chapter key.
+- The whole team shares one pool of prestige points.
 - Prestige points buy only chapter keys and islands. Keys are sold only at the moment of prestige; islands are read here as sold in the same shop.
 - A prestige wipes the player's items and all quest progress. Keys and unspent points are kept, and so are unlocked islands.
 - Coins and the coin shop stay, for buying items. The coin shop works both in the hub and on the island.
@@ -28,7 +29,8 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 
 **Islands**
 - Picking a starting island locks the other choices.
-- More starting islands are unlocked with prestige points. Each has its own quest chapter and quest line.
+- The five current islands are open on a first run. Custom islands added later are locked behind the prestige point shop.
+- Each locked island has its own quest chapter and quest line.
 - Before unlocking an island, the player is told only the name of its chapter.
 - Some quests give island-specific rewards.
 - Harder islands get no prestige multiplier.
@@ -48,8 +50,7 @@ Don't build on an answer to these until Aleksey gives one. The suggestions are C
 | What are the endings, and how many quests does each need? | Two: readmitted by the Concordance, or replacing it. Count quests across all prestiges | Last chapter, prestige mod |
 | How early does EMC arrive, and what is endless mode? | The Transmutation Table comes with Create. Endless mode is what opens after the finale | EMC gates |
 | Do harder islands still get extra turn-in quests? | Aleksey asked for these on 2026-12-22, then ruled out a prestige modifier. If they stay, they pay the normal rate, for items that can be mass-produced | Island quests |
-| Are prestige points shared by the team? | Yes, and the team leader buys keys | Prestige mod |
-| Which islands are open on a first run? | No suggestion yet | Prestige mod, island chapters |
+| Who on the team can spend the shared points? | The team leader | Prestige mod |
 | Do coins survive a prestige? | Yes. Today's mod doesn't touch them | Coin rewards and prices |
 
 ## What this replaces
