@@ -25,6 +25,8 @@ public final class TeamPrestige {
     /** Bought chapter keys and islands. Kept through a prestige. */
     public final Set<String> keys = new LinkedHashSet<>();
     public final Set<String> islands = new LinkedHashSet<>();
+    /** Islands the team has prestiged from. Kept through a prestige; the Orrery shows them. */
+    public final Set<String> finishedIslands = new LinkedHashSet<>();
     /** The key shop is open: from a prestige until the leader closes it. */
     public boolean shopOpen;
     /** The island of this run. Home is null while the team still has to pick one. */
@@ -42,6 +44,7 @@ public final class TeamPrestige {
         t.putInt("questsTotal", questsTotal);
         t.put("keys", strings(keys));
         t.put("islands", strings(islands));
+        t.put("finishedIslands", strings(finishedIslands));
         t.putBoolean("shopOpen", shopOpen);
         t.putString("island", island);
         if (home != null) {
@@ -61,6 +64,7 @@ public final class TeamPrestige {
         p.questsTotal = t.getInt("questsTotal");
         read(t, "keys", p.keys);
         read(t, "islands", p.islands);
+        read(t, "finishedIslands", p.finishedIslands);
         p.shopOpen = t.getBoolean("shopOpen");
         p.island = t.getString("island");
         if (t.contains("home")) {

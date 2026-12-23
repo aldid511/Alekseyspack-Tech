@@ -22,6 +22,7 @@ import java.io.InputStreamReader;
 import java.io.UncheckedIOException;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
@@ -37,6 +38,7 @@ public final class Sculptures {
     private static final DeferredRegister<EntityType<?>> ENTITIES =
             DeferredRegister.create(Registries.ENTITY_TYPE, AlekseysPrestige.MODID);
     private static final List<DeferredBlock<MoverBlock>> MOVERS = new ArrayList<>();
+    private static final Map<String, DeferredBlock<SculptureBlock>> SCULPTURES = new HashMap<>();
 
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<MoverBlockEntity>> MOVER =
             BLOCK_ENTITIES.register("hub_mover", () -> BlockEntityType.Builder.of(MoverBlockEntity::new,
@@ -61,6 +63,7 @@ public final class Sculptures {
             DeferredBlock<SculptureBlock> block = BLOCKS.registerBlock(name,
                     p -> SculptureBlock.create(p, boxes, turns, effect),
                     scenery().lightLevel(state -> light));
+            SCULPTURES.put(name, block);
             if (sculpture.has("mover")) {
                 Mover mover = Mover.read(block, sculpture.getAsJsonObject("mover"));
                 MOVERS.add(BLOCKS.registerBlock(name + "_mover", p -> new MoverBlock(p, mover), scenery().noCollission()));
@@ -71,6 +74,11 @@ public final class Sculptures {
         ENTITIES.register(modBus);
         modBus.addListener(EntityAttributeCreationEvent.class,
                 event -> event.put(NPC.get(), HubNpc.createAttributes().build()));
+    }
+
+    /** A sculpture by its name in sculpt.py. */
+    public static SculptureBlock get(String name) {
+        return SCULPTURES.get(name).get();
     }
 
     private static BlockBehaviour.Properties scenery() {
