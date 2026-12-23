@@ -1038,12 +1038,20 @@ def observatory(b):
             b.put(cx + u, -y, cz - 11, "blackstone"); b.put(cx + 11, -y, cz - u, "blackstone")
     b.painting("worlds", cx - 4, 1, cz - 10, "south"); b.painting("heavens", cx + 10, 2, cz - 3, "west")
     b.painting("sigil_small", cx + 6, 3, cz - 10, "south"); b.painting("sigil_small", cx + 10, 3, cz - 8, "west")
-    for a in (75, 135, 300, 345):
+    # a pedestal for each world and each finished island; the mod draws what the viewer's team has on it
+    stands = [polar(cx, cz, 6, 22.5 + 45 * i) for i in range(5, 13)]
+    stands += [(cx + x, cz + z) for x, z in ((9, -1), (9, -3), (9, -5), (9, -7), (8, -9), (6, -9), (4, -9), (2, -9))]
+    for i, (x, z) in enumerate(stands):
+        b.sculpture("world_pedestal", (x, 1, z))
+        b.set(x, 2, z, "alekseysprestige:world_stand", index=i)
+        b.nbt[(x, 2, z)] = {"id": "alekseysprestige:world_stand"}
+    b.label(cx + 8.4, 5.4, cz - 7.4, "Finished Islands", "One for each island you prestige from", 1.1)
+    for a in (105, 330):
         x, z = polar(cx, cz, 8, a)
         b.sculpture("brazier", (x, 1, z))
     b.sculpture("bench", (cx - 5, 1, cz + 6), "north")
-    b.label(cx - 3.5, 4.2, cz + 5.5, "Orrery of Worlds", "Every world your team has made", 1.4)
-    b.person("stargazer", cx - 6, 1, cz + 3, "west", "Stargazer", "minecraft:spyglass")
+    b.label(cx - 3.5, 4.2, cz + 5.5, "Orrery of Worlds", "Right click a world to visit it", 1.4)
+    b.person("stargazer", cx - 7, 1, cz + 4, "west", "Stargazer", "minecraft:spyglass")
     b.person("exile_wine", cx + 5, 1, cz + 5, "north")
 
 
