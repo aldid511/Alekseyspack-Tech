@@ -189,6 +189,8 @@
   "block.alekseysprestige.world_pedestal": "Orrery Pedestal",
   "block.alekseysprestige.way_stone": "Way Stone",
   "block.alekseysprestige.trophy_island": "Finished Island",
+  "block.alekseysprestige.ending_returned": "Laurel of the Concordance",
+  "block.alekseysprestige.ending_replaced": "Crown of the Fourth Throne",
   "block.alekseysprestige.planet_green": "World",
   "block.alekseysprestige.planet_ember": "World",
   "block.alekseysprestige.planet_violet": "World",
@@ -205,5 +207,8 @@
   "msg.alekseysprestige.orrery_arrived_low": "%s is almost out of power (%s%%). When it runs out, it kills everyone inside. The way stone leads back to the hub.",
   "msg.alekseysprestige.orrery_no_world": "This pedestal waits for a world your team makes.",
   "msg.alekseysprestige.orrery_no_island": "This pedestal waits for an island you finish with a prestige.",
-  "msg.alekseysprestige.orrery_island": "%s: you finished this island. The way back is closed."
+  "msg.alekseysprestige.orrery_island": "%s: you finished this island. The way back is closed.",
+  "msg.alekseysprestige.orrery_no_ending": "This pedestal waits for an ending your team hasn't reached.",
+  "msg.alekseysprestige.orrery_ending_returned": "The Concordance's laurel. It forgave you, and wrote down that it did. /prestige epilogue shows the scene again.",
+  "msg.alekseysprestige.orrery_ending_replaced": "A crown with four points, one for each throne. The fourth is yours. /prestige epilogue shows the scene again."
 }

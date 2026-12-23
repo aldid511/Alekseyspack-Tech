@@ -256,7 +256,7 @@ AREAS = [  # number, name, badge position, label position (blocks), what it is, 
      "AE2 controller, fluix and vibrant glass, Create item vault"),
     (7, "Workshop", (-30, 36), (-37, 51.5), "Great cogwheels and a boiler, seen from the walkway.",
      "Create cogwheels, shafts, casings, fluid tank, girders"),
-    (8, "Orrery of Worlds", (37, -29.5), (37, -50.5), "A sphere for every world the team has made: click one to visit it. Finished islands stand along the wall.", None),
+    (8, "Orrery of Worlds", (37, -29.5), (37, -50.5), "A sphere for every world the team has made: click one to visit it. Finished islands stand along the wall, and the endings by the way in.", None),
     (9, "Crystal garden", (37, 44.5), (37, 51.5), "A quiet broken rock overgrown with amethyst. Scenery.", None),
 ]
 
