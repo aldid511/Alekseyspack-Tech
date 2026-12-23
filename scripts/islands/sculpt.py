@@ -541,10 +541,10 @@ MOVERS = {
 }
 # particles and sound near a sculpture: particle, chance a tick, sound, chance a tick, volume
 EFFECTS = {
-    "island_gate": ["minecraft:portal", .1, "minecraft:block.portal.ambient", .0004, .15],
-    "return_portal": ["minecraft:portal", .06, "minecraft:block.portal.ambient", .0004, .2],
+    "island_gate": ["minecraft:portal", .1, "alekseysprestige:gate.hum", .0004, .3],
+    "return_portal": ["minecraft:portal", .06, "alekseysprestige:gate.hum", .0004, .35],
     "sealed_gate": ["minecraft:witch", .004, "", 0, 0],
-    "forge_hearth": ["minecraft:witch", .03, "minecraft:block.blastfurnace.fire_crackle", .01, .6],
+    "forge_hearth": ["minecraft:witch", .03, "alekseysprestige:forge.rumble", .002, .6],
     "brazier": ["minecraft:witch", .15, "minecraft:block.campfire.crackle", .03, .4],
     "tribunal_seal": ["minecraft:enchant", .06, "minecraft:block.beacon.ambient", .0008, .3],
     "orrery": ["minecraft:end_rod", .01, "minecraft:block.amethyst_block.chime", .001, .5],

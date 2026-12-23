@@ -1,0 +1,109 @@
+{
+  "judgement.fall": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:judgement/fall"
+      }
+    ],
+    "subtitle": "subtitles.alekseysprestige.judgement.fall"
+  },
+  "judgement.drone": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:judgement/drone"
+      }
+    ]
+  },
+  "judgement.voice1": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:judgement/voice1"
+      }
+    ],
+    "subtitle": "subtitles.alekseysprestige.judgement.voice1"
+  },
+  "judgement.voice2": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:judgement/voice2"
+      }
+    ],
+    "subtitle": "subtitles.alekseysprestige.judgement.voice2"
+  },
+  "judgement.voice3": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:judgement/voice3"
+      }
+    ],
+    "subtitle": "subtitles.alekseysprestige.judgement.voice3"
+  },
+  "judgement.verdict": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:judgement/verdict"
+      }
+    ],
+    "subtitle": "subtitles.alekseysprestige.judgement.verdict"
+  },
+  "gate.travel": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:gate/travel",
+        "attenuation_distance": 16
+      }
+    ],
+    "subtitle": "subtitles.alekseysprestige.gate.travel"
+  },
+  "gate.hum": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:gate/hum",
+        "attenuation_distance": 12
+      }
+    ],
+    "subtitle": "subtitles.alekseysprestige.gate.hum"
+  },
+  "forge.strike": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:forge/strike",
+        "attenuation_distance": 64
+      }
+    ],
+    "subtitle": "subtitles.alekseysprestige.forge.strike"
+  },
+  "forge.rumble": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:forge/rumble",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "subtitles.alekseysprestige.forge.rumble"
+  },
+  "shop.key": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:shop/key"
+      }
+    ],
+    "subtitle": "subtitles.alekseysprestige.shop.key"
+  },
+  "shop.closed": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:shop/closed"
+      }
+    ],
+    "subtitle": "subtitles.alekseysprestige.shop.closed"
+  },
+  "points.earned": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:points/earned"
+      }
+    ],
+    "subtitle": "subtitles.alekseysprestige.points.earned"
+  }
+}

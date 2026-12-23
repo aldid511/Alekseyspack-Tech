@@ -17,6 +17,7 @@ public class AlekseysPrestige {
 
     public AlekseysPrestige(IEventBus modBus) {
         Sculptures.register(modBus);
+        PrestigeSounds.register(modBus);
         // Everything else registers itself through @EventBusSubscriber classes.
     }
 
