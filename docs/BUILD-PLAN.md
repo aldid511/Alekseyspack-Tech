@@ -16,7 +16,7 @@ Aleksey has cleared all of it to be built. Each large update gets its own PR, me
 | Custom islands: Cold Athanor and Broken Ring, sold in the key shop ([ISLANDS.md](ISLANDS.md)) | [14](https://github.com/aldid511/Alekseyspack-Tech/pull/14) | Merged |
 | Officers decide too, and named gates | [15](https://github.com/aldid511/Alekseyspack-Tech/pull/15) | Merged |
 | Original sounds for the judgement, gates, key shop and forge | [17](https://github.com/aldid511/Alekseyspack-Tech/pull/17) | Merged |
-| The two endings and endless mode, in the mod ([PRESTIGE.md](PRESTIGE.md#the-endings)) | PRNUM | Merged; the last quest still has to call it |
+| The two endings and endless mode, in the mod ([PRESTIGE.md](PRESTIGE.md#the-endings)) | [27](https://github.com/aldid511/Alekseyspack-Tech/pull/27) | Merged; the last quest still has to call it |
 
 Only the first hub has been seen running in the game. Everything else compiles or passes its checks, but hasn't been played.
 
