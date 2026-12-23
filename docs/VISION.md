@@ -9,7 +9,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The player belongs to a faction of rogue alchemists, exiled as a group. The hub is the faction's base.
 - Names: the **Concordance** is the organization that exiled you, the **Ninth Athanor** is your faction, and the **Triumvirate** is its three leaders, who judge you.
 - The faction amasses EMC by creating and finding dimensions, in service of a larger goal.
-- The ending depends entirely on how many prestige point quests the player completed.
+- There are two endings: the Concordance takes you back, or you replace it. Which one you get depends entirely on how many prestige point quests the team completed, counted across all prestiges. Aleksey wants the endings fleshed out as much as possible.
 - The mood is like FFXIV's Garleans and Ascians.
 
 **Prestige**
@@ -23,7 +23,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The prestige moment, in order: the screen fades out, with sound and story text; the Triumvirate judges the run, harshly and dismissively, based on how well it went; the team is returned to the hub; the key shop opens. Once the shop is closed, it stays closed until the next prestige.
 
 **EMC and the late game**
-- The pack adds an EMC mod, and EMC is available early on.
+- The pack adds an EMC mod, and EMC is available early on: the Transmutation Table arrives with Create.
 - Anything that gives free EMC is locked until endless mode, which opens after the finale. Condensers and other items that don't generate free EMC are not locked.
 - The best items are gated behind a lot of time spent in created worlds.
 - A whole "sacrifice" chapter pays prestige points.
@@ -34,7 +34,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - Each locked island has its own quest chapter and quest line.
 - Before unlocking an island, the player is told only the name of its chapter.
 - Some quests give island-specific rewards.
-- Harder islands get no prestige multiplier.
+- Harder islands get extra turn-in quests for mass-produced items, at the normal point rate. No island has a prestige multiplier.
 
 **Quest book and art**
 - Every chapter has its own layout and a full pixel-art scene behind it.
@@ -48,10 +48,8 @@ Build the suggestion until Aleksey says otherwise, and say so in the PR. The sug
 | Question | Suggestion | Holds up |
 |---|---|---|
 | What is the faction's goal? | Finish the Magnum Opus, which the Concordance declared impossible | Last chapter |
-| What are the endings, and how many quests does each need? | Two: readmitted by the Concordance, or replacing it. Count quests across all prestiges | Last chapter, prestige mod |
-| How early does EMC arrive? | The Transmutation Table comes with Create | EMC gates |
-| Do harder islands still get extra turn-in quests? | Aleksey asked for these on 2026-12-22, then ruled out a prestige modifier. If they stay, they pay the normal rate, for items that can be mass-produced | Island quests |
-| Who on the team can prestige, spend points and pick the island? | The team leader. Built this way in PR 7 | Nothing |
+| How many quests does the better ending need? | Set it once the quests that pay points are in | Endings |
+| Who on the team can prestige, spend points and pick the island? | The team leader for now (PR 7). Officers are planned for a later mod version | Nothing |
 | Do coins survive a prestige? | Yes. Built this way in PR 7 | Nothing |
 
 ## What this replaces

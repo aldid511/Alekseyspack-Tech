@@ -53,7 +53,7 @@ The key shop already sells keys for chapters 6 to 13, but a key is worth buying 
 A chapter of repeatable turn-ins that pay prestige points. Each tier asks for something a factory can mass-produce, such as cobblestone, then steel, circuits and draconium. Repeatable turn-ins leave out the quest id, so they don't count toward the ending. Watch that one cheap automated item can't buy every key.
 
 ### C. Island chapters and rewards
-One chapter with its own quest line for each custom island, hidden except for its name until the island is bought. Add an island-specific reward for each of the five current islands. The quests can read the real island from the `prestige_island_<id>` stage, which replaces the claim boxes from PR 3.
+One chapter with its own quest line for each custom island, hidden except for its name until the island is bought. Add an island-specific reward for each of the five current islands, and extra mass-produced turn-ins for the harder ones, at the normal point rate. The quests can read the real island from the `prestige_island_<id>` stage, which replaces the claim boxes from PR 3.
 
 ### D. Late-game recipes
 Add a material found only in created worlds and use it in the best items. Change the Creative Energy Cell recipe to need it, because the recipe uses nothing from RFTools now. Keep EMC off the new material and everything made from it. The Magnum Opus quests list the cell's ingredients, so tell the quest thread what changed.
@@ -71,7 +71,7 @@ Pick a short list for storage, movement and building, each with a working NeoFor
 The prestige scene uses vanilla sounds. Add original or freely licensed sound for the judgement, the World Forge, the gates and the hub. Record where each file came from and its licence.
 
 ### I. Endings and endless mode
-The ending depends on how many prestige point quests the team has completed; the mod already keeps that count. After the finale, open endless mode and unlock the items that give free EMC. Mod code first, then the quests that use it.
+The ending depends on how many prestige point quests the team has completed; the mod already keeps that count. There are two: the Concordance takes you back, or you replace it. Aleksey wants them fleshed out as much as possible, so give each its own scene, text and judgement. After the finale, open endless mode and unlock the items that give free EMC. Mod code first, then the quests that use it.
 
 ### J. Version notes
 Write a chapter in `docs/versions/0.1.md` for each merged PR that doesn't have one yet.
