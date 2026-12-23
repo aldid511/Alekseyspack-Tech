@@ -15,6 +15,7 @@ Aleksey has cleared all of it to be built. Each large update gets its own PR, me
 | Hub, second round: moving forge, Orrery of Worlds, paintings, people | [8](https://github.com/aldid511/Alekseyspack-Tech/pull/8) | Open |
 
 Only the first hub has been seen running in the game. Everything else compiles or passes its checks, but hasn't been played.
+| Custom islands: Cold Athanor and Broken Ring, sold in the key shop ([ISLANDS.md](ISLANDS.md)) | [12](https://github.com/aldid511/Alekseyspack-Tech/pull/12) | Merged |
 
 ## Under way
 
@@ -32,17 +33,16 @@ Work in the same lane shares files, so run it one piece at a time, in this order
 |---|---|---|---|
 | A. Second quest lines | Quests | Large | Points and keys on quests |
 | B. The Sacrifice | Quests | Medium | A |
-| C. Island chapters and rewards | Quests | Large | B, F |
+| C. Island chapters and rewards | Quests | Large | B |
 | D. Late-game recipes | Recipes | Medium | ProjectE merged |
 | E. Coin shop refresh | Recipes | Small | D |
-| F. Custom islands | Islands | Large | Nothing |
 | G. Quality-of-life mods | Mods | Medium | Nothing |
 | H. Sound | Mod code | Medium | The hub thread's current PR |
 | I. Endings and endless mode | Mod code, then quests | Large | B, D, H |
 | J. Version notes | Docs | Small | Nothing |
 | K. Balance and playtest | All | Medium | Everything above |
 
-**Can start now:** F, G and J.
+**Can start now:** G and J.
 
 ### A. Second quest lines
 The key shop already sells keys for chapters 6 to 13, but a key is worth buying only if the second line behind it is good. Give each of those chapters a full second line that starts with the key's `gamestage` task (see [PRESTIGE.md](PRESTIGE.md)). In chapters 1 to 5 both lines are open. Check first how much of this the "points and keys" work has already done.
@@ -60,9 +60,6 @@ Add a material found only in created worlds and use it in the best items. Change
 
 ### E. Coin shop refresh
 Add shelves for the new mods and the market in the hub. No item may be worth more EMC than it costs, or coins become free EMC.
-
-### F. Custom islands
-Design and build new islands sold in the key shop, following the [theme](theme/THEME.md). Ship them as structures, not Skyblock Builder templates, so they stay off the world creation screen. Start with two. Each needs a different way to play, not only a different look, and must be possible to finish from what it gives you. Pass the list to the quest thread for piece C.
 
 ### G. Quality-of-life mods
 Pick a short list for storage, movement and building, each with a working NeoForge 1.21.1 build. The pack already has backpacks, drawers, AE2, jetpacks, Angel Ring, Building Gadgets, wands and Rechiseled, so only fill gaps. List each mod and its reason in the PR, so any of them can be dropped.

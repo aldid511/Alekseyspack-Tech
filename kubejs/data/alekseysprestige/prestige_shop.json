@@ -14,6 +14,10 @@
     {"id": "lone_tree", "name": "Lone Tree", "desc": "One dirt block and a tree. Don't fall.", "price": 0, "template": "Lone Tree"},
     {"id": "sapling", "name": "Sapling", "desc": "Hard mode. Two blocks of dirt and a sapling.", "price": 0, "template": "Sapling"},
     {"id": "pond", "name": "Pond", "desc": "Easy mode. A bigger island with a pond.", "price": 0, "template": "Pond"},
-    {"id": "old_school", "name": "Old School", "desc": "The L-shaped classic, with a chest.", "price": 0, "template": "Old School"}
+    {"id": "old_school", "name": "Old School", "desc": "The L-shaped classic, with a chest.", "price": 0, "template": "Old School"},
+    {"id": "cold_athanor", "name": "Cold Athanor", "desc": "Hard. No soil, no water, one dying fire.", "chapter": "What the Fire Left", "price": 3,
+     "structure": "alekseyspack:islands/cold_athanor", "spawn": [9, 15, 14], "yaw": 180},
+    {"id": "broken_ring", "name": "Broken Ring", "desc": "Nine shards. Bridge them in any order.", "chapter": "Nine Small Flames", "price": 5,
+     "structure": "alekseyspack:islands/broken_ring", "spawn": [20, 8, 35], "yaw": 180}
   ]
 }
