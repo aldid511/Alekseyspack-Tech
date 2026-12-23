@@ -26,7 +26,7 @@ hash = "24f3ad4479c6873ff2f6252a8f35e0a05b35897ae6649df31aebae3e006a2688"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_life.snbt"
-hash = "3af03f549476913aa59394be656feb472f856efe3d5a9e241ec4a6e3e86daa42"
+hash = "65d42cbb189c8467d631bc1f32c93eea670397941e107bdadfa0dde0bb047bb7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magnum_opus.snbt"
@@ -62,7 +62,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "428b03f879cab33dc1c2efc8979c394591deeff8ceafa51b2c9397da87320969"
+hash = "43bb1f291f68be8e7c5b2e59e6d2fc080a08e8b718dbb0a83eaf4719e364e8c0"
 
 [[files]]
 file = "config/questshop-common.toml"

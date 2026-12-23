@@ -14,7 +14,7 @@
 			order: 0
 			rotation: 0.0d
 			width: 23.96d
-			x: 4.0d
+			x: 4.9d
 			y: 2.35d
 		}
 		{
@@ -23,7 +23,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 12.46d
-			x: 4.0d
+			x: 4.9d
 			y: -3.9d
 		}
 		{
@@ -412,8 +412,8 @@
 					type: "item"
 				}
 			]
-			x: -1.8d
-			y: 3.0d
+			x: 7.4d
+			y: 2.2d
 		}
 		{
 			dependencies: [
