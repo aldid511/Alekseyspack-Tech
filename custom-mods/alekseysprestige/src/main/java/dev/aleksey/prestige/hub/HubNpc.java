@@ -9,6 +9,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.network.syncher.EntityDataAccessor;
 import net.minecraft.network.syncher.EntityDataSerializers;
 import net.minecraft.network.syncher.SynchedEntityData;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.DamageTypeTags;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
@@ -29,7 +30,7 @@ import javax.annotation.Nullable;
 
 /**
  * Someone in the hub: a placeholder who stands at their post, or strolls near it, and says a line when spoken to.
- * The role picks the skin (textures/entity/npc) and the lines (npc.alekseysprestige.* in the language file).
+ * The quartermaster also opens the coin shop. The role picks the skin (textures/entity/npc) and the lines (npc.alekseysprestige.* in the language file).
  */
 public class HubNpc extends PathfinderMob {
     private static final EntityDataAccessor<String> ROLE = SynchedEntityData.defineId(HubNpc.class, EntityDataSerializers.STRING);
@@ -104,6 +105,9 @@ public class HubNpc extends PathfinderMob {
                     .append(Component.literal(": ").withStyle(ChatFormatting.GRAY))
                     .append(Component.translatable(key + "." + spoken % LINES).withStyle(ChatFormatting.WHITE)), false);
             spoken++;
+            if (role().equals("quartermaster") && player instanceof ServerPlayer customer) {
+                customer.server.getCommands().performPrefixedCommand(customer.createCommandSourceStack(), "hqs shop");
+            }
         }
         return InteractionResult.sidedSuccess(level().isClientSide);
     }
