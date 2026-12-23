@@ -25,6 +25,7 @@ The following paths are **overwritten by generators**. Always edit the generator
 | Hub paintings and skins in the mod's resources: `textures/painting/`, `textures/entity/npc/`, `data/alekseysprestige/painting_variant/` | `scripts/islands/hub_art.py` | `python3 scripts/islands/hub_art.py <folder with the pictures>` |
 | `docs/hub/hub-plan.svg` | `scripts/islands/hub_plan.py` | `python3 scripts/islands/hub_plan.py` |
 | `custom-mods/alekseysprestige/src/main/resources/data/alekseysprestige/structure/hub.nbt` | `scripts/islands/hub.py` (reads the two above) | `python3 scripts/islands/hub.py` |
+| `server/datapack/**`, `server/STORE-COMMANDS.md` | `server/cosmetics.json` & `server/gen_cosmetics.py` | `python3 server/gen_cosmetics.py` |
 | `index.toml` & `pack.toml` `[index] hash` | `.packwizignore` + tracked pack files | `packwiz refresh` (plus `preserve.py` if `saves/` changed) |
 
 ### Critical FTB Quests Invariants
@@ -53,7 +54,7 @@ When splitting tasks across parallel workers (`/swarm`, `/teamwork`, or backgrou
    packwiz refresh
    ```
    so `preserve = true` stays set on `saves/TechTest/**` (preventing Prism Launcher from wiping player test worlds).
-4. **Keep `.packwizignore` strict:** Repo-level dev files (`AGENTS.md`, `CLAUDE.md`, `.agents/**`, `custom-mods/**`, `scripts/**`, `docs/**`) must stay in `.packwizignore` so they never leak into players' `.minecraft/` folders via `index.toml`.
+4. **Keep `.packwizignore` strict:** Repo-level dev files (`AGENTS.md`, `CLAUDE.md`, `.agents/**`, `custom-mods/**`, `scripts/**`, `server/**`, `docs/**`) must stay in `.packwizignore` so they never leak into players' `.minecraft/` folders via `index.toml`.
 
 ### Version Notes
 - Each minor version has one file, `docs/versions/<major>.<minor>.md` (`0.1.md`, `0.2.md`, ...). Create it when work on that version starts.

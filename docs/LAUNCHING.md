@@ -25,6 +25,8 @@ To test a branch instead of `main`, swap `main` in the URL for the branch name.
 
 ## Multiplayer server
 
+The official server's scripts, backups and service files are described in [SERVER.md](SERVER.md). For a quick server by hand:
+
 On a server with Java 21:
 
 1. Install the NeoForge server (installer from neoforged.net, `--installServer`), same NeoForge version as `pack.toml`.

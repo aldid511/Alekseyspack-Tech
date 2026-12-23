@@ -17,6 +17,7 @@ Aleksey has cleared all of it to be built. Each large update gets its own PR, me
 | Officers decide too, and named gates | [15](https://github.com/aldid511/Alekseyspack-Tech/pull/15) | Merged |
 | Original sounds for the judgement, gates, key shop and forge | [17](https://github.com/aldid511/Alekseyspack-Tech/pull/17) | Merged |
 | The two endings and endless mode, in the mod ([PRESTIGE.md](PRESTIGE.md#the-endings)) | [27](https://github.com/aldid511/Alekseyspack-Tech/pull/27) | Merged; the last quest still has to call it |
+| Official server: install, update and backup scripts, cosmetics datapack ([SERVER.md](SERVER.md), [SERVER-STORE.md](SERVER-STORE.md)). Never run on a real server | [26](https://github.com/aldid511/Alekseyspack-Tech/pull/26) | Merged |
 
 Only the first hub has been seen running in the game. Everything else compiles or passes its checks, but hasn't been played.
 
