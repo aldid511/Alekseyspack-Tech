@@ -719,9 +719,11 @@ def main():
                 solid = np.argwhere((lambda c: (c > 0) & (c != VEIL))(grid[tuple(slice(a * res, a * res + res) for a in at)]))
                 shapes.append([int(v * 16 // res) for v in (*solid.min(0), *(solid.max(0) + 1))] if len(solid) else [])
             where[",".join(str(corner[i] + at[i]) for i in range(3))] = seen[text]
+        if len(seen) == 1:              # the game refuses a property with one value, so these get a spare second part
+            shapes.append([])
         variants = {f"facing={side},part={n}" if turns else f"part={n}":
-                    {"model": f"{MOD}:block/sculpt/{name}_{n}", **({"y": turn} if turn else {})}
-                    for side, turn in TURNS.items() if turns or not turn for n in range(len(seen))}
+                    {"model": f"{MOD}:block/sculpt/{name}_{min(n, len(seen) - 1)}", **({"y": turn} if turn else {})}
+                    for side, turn in TURNS.items() if turns or not turn for n in range(len(shapes))}
         (ASSETS / f"blockstates/{name}.json").write_text(json.dumps({"variants": variants}, separators=(",", ":")) + "\n")
         blocks[name] = {"light": light, "turns": turns, "shapes": shapes}
         if name in EFFECTS:
