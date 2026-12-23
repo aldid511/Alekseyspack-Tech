@@ -133,6 +133,11 @@ public final class PrestigeActions {
         if (player.server.getCommands().getDispatcher().getRoot().getChild("curios") != null) {
             run(player.server, "curios clear " + player.getGameProfile().getName());
         }
+        // ProjectE keeps stored EMC and learned items on the player, not in an item.
+        if (player.server.getCommands().getDispatcher().getRoot().getChild("projecte") != null) {
+            run(player.server, "projecte knowledge clear " + player.getGameProfile().getName());
+            run(player.server, "projecte emc set " + player.getGameProfile().getName() + " 0");
+        }
         player.setExperienceLevels(0);
         player.setExperiencePoints(0);
         player.removeAllEffects();

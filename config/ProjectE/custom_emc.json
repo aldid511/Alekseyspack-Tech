@@ -1,0 +1,32 @@
+{
+  "comment": "Items with no EMC value (emc 0): they cannot be learned, transmuted or condensed. See docs/EMC.md.",
+  "entries": [
+    {"id": "projecte:collector_mk1", "emc": 0},
+    {"id": "projecte:collector_mk2", "emc": 0},
+    {"id": "projecte:collector_mk3", "emc": 0},
+    {"id": "projecte:tome", "emc": 0},
+    {"id": "alekseyspack:athanor_sigil", "emc": 0},
+    {"id": "powah:energy_cell_creative", "emc": 0},
+    {"id": "powah:energy_cell_nitro", "emc": 0},
+    {"id": "draconicevolution:wyvern_core", "emc": 0},
+    {"id": "draconicevolution:awakened_core", "emc": 0},
+    {"id": "draconicevolution:chaotic_core", "emc": 0},
+    {"id": "draconicevolution:chaos_shard", "emc": 0},
+    {"id": "draconicevolution:awakened_draconium_ingot", "emc": 0},
+    {"id": "draconicevolution:awakened_draconium_nugget", "emc": 0},
+    {"id": "draconicevolution:awakened_draconium_block", "emc": 0},
+    {"id": "extendedcrafting:the_ultimate_catalyst", "emc": 0},
+    {"id": "extendedcrafting:the_ultimate_ingot", "emc": 0},
+    {"id": "extendedcrafting:the_ultimate_nugget", "emc": 0},
+    {"id": "extendedcrafting:the_ultimate_block", "emc": 0},
+    {"id": "extendedcrafting:ender_star", "emc": 0},
+    {"id": "extendedcrafting:enhanced_ender_star", "emc": 0},
+    {"id": "extendedcrafting:crystaltine_ingot", "emc": 0},
+    {"id": "extendedcrafting:crystaltine_nugget", "emc": 0},
+    {"id": "extendedcrafting:crystaltine_block", "emc": 0},
+    {"id": "mekanism:pellet_antimatter", "emc": 0},
+    {"id": "mekanism:ultimate_energy_cube", "emc": 0},
+    {"id": "mysticalagradditions:insanium_block", "emc": 0},
+    {"id": "mysticalagriculture:supremium_block", "emc": 0}
+  ]
+}

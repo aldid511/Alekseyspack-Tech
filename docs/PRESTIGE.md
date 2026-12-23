@@ -6,7 +6,7 @@ Quests pay prestige points into one pool per FTB team. A prestige ends the run a
 
 1. The team leader presses Prestige (P, `/prestige`, or the tribunal seal). The team must have earned at least one point in this run.
 2. Every member online sees the fade and the Triumvirate's verdict, which depends on the points earned in this run (`Judgement.java`; the lines are in `en_us.json`).
-3. Items, ender chest, Curios, XP and all quest progress are wiped. Members who are offline are wiped when they next log in. Points, keys, unlocked islands and coins stay.
+3. Items, ender chest, Curios, XP, stored EMC, learned EMC items and all quest progress are wiped. Members who are offline are wiped when they next log in. Points, keys, unlocked islands and coins stay.
 4. The team stands in the tribunal and the leader's key shop opens. It survives a crash or a disconnect. Once the leader closes it, it stays closed until the next prestige.
 5. The leader picks an island at a gate. After that every gate leads the whole team there.
 
