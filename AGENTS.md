@@ -9,6 +9,9 @@ Canonical engineering & orchestration guide for AI coding agents (Antigravity, O
 - **Pack Manager:** `packwiz` (`pack.toml` and `index.toml` live at the **repository root**).
 - **Sibling Repo:** The 7D2D blood-moon defense modpack lives separately in [`aldid511/Alekseyspack`](https://github.com/aldid511/Alekseyspack).
 
+### Direction
+The pack is moving to a new story, prestige and EMC design. Read [`docs/VISION.md`](docs/VISION.md) before changing quests, prestige, recipes, islands or art, and don't extend what it lists under "What this replaces". The work is split up in [`docs/BUILD-PLAN.md`](docs/BUILD-PLAN.md) by lane; work in one lane shares files, so check nobody else is in it before you start.
+
 ## 2. Generated Files — NEVER Edit by Hand
 The following paths are **overwritten by generators**. Always edit the generator scripts and re-run them:
 
@@ -18,6 +21,7 @@ The following paths are **overwritten by generators**. Always edit the generator
 | `kubejs/data/alekseyspack/agricraft/mutations/*.json`, `kubejs/client_scripts/hide_ma_crops.js`, `docs/ma-crop-tree.md` | `scripts/gen-ma-mutations.py` | `python3 scripts/gen-ma-mutations.py` |
 | `config/skyblockbuilder/templates/islands/*.nbt` & `templates.json5` | `scripts/islands/gen_islands.py` | `python3 scripts/islands/gen_islands.py` |
 | Hub blocks in `custom-mods/alekseysprestige/src/main/resources/`: `sculptures.json`, `blockstates/`, `models/block/sculpt/`, `textures/block/sculpt/`; also `scripts/islands/sculpt_parts.json` | `scripts/islands/sculpt.py` | `python3 scripts/islands/sculpt.py` |
+| Hub paintings and skins in the mod's resources: `textures/painting/`, `textures/entity/npc/`, `data/alekseysprestige/painting_variant/` | `scripts/islands/hub_art.py` | `python3 scripts/islands/hub_art.py <folder with the pictures>` |
 | `docs/hub/hub-plan.svg` | `scripts/islands/hub_plan.py` | `python3 scripts/islands/hub_plan.py` |
 | `custom-mods/alekseysprestige/src/main/resources/data/alekseysprestige/structure/hub.nbt` | `scripts/islands/hub.py` (reads the two above) | `python3 scripts/islands/hub.py` |
 | `index.toml` & `pack.toml` `[index] hash` | `.packwizignore` + tracked pack files | `packwiz refresh` (plus `preserve.py` if `saves/` changed) |

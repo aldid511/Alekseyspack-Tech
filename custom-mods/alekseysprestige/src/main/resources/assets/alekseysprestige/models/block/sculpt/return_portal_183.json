@@ -1,0 +1,1 @@
+{"textures":{"particle":"alekseysprestige:block/sculpt/steel","rift_9_8":"alekseysprestige:block/sculpt/rift_9_8"},"elements":[{"from":[6.0,0.0,0.0],"to":[10.0,16.0,16.0],"faces":{"west":{"texture":"#rift_9_8"},"east":{"texture":"#rift_9_8"}},"shade":false,"neoforge_data":{"block_light":15,"sky_light":15}}]}

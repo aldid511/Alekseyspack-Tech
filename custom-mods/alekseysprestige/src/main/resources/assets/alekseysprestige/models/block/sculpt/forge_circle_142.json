@@ -1,0 +1,1 @@
+{"textures":{"particle":"alekseysprestige:block/sculpt/steel","gold":"alekseysprestige:block/sculpt/gold"},"elements":[{"from":[0.0,0.0,4.0],"to":[16.0,2.0,8.0],"faces":{"west":{"texture":"#gold"},"east":{"texture":"#gold"},"down":{"texture":"#gold"},"up":{"texture":"#gold"},"north":{"texture":"#gold"},"south":{"texture":"#gold"}}}]}
