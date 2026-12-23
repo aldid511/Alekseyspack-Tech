@@ -90,71 +90,71 @@ hash = "d6eb00897cbb72088379651d4cd3e652e65e17f9df25c047c42b5650812baaf8"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/beyond_the_wither_banner.png"
-hash = "4c55b9ff651d6338680d20917019e2a5e09df6b1c0d263331d45537c45b01c44"
+hash = "a652717349b8e3528337c5c15ac1f200d2e248e0515a05ca01cd8c91ece533e7"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/create_banner.png"
-hash = "1a2e1ee4d4f83a745eb2379bcba5092e3605c60c892f716ff839585399f4a9a8"
+hash = "96625e4849388fdb7cd6e040a83d62d5dd11d72b2b833f88b5c0133441b959fc"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/gear_banner.png"
-hash = "72bc71adaaf436c47baff32e86eccc515fa57a9360e39ced605409b942394f1b"
+hash = "bf896052476a889e2216677bf92dcedafe976bf49d046604bf35fdc1b37e61cc"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/gear_label0.png"
-hash = "cb5870697ed174d0269c1adad7f0dbd4621259e3bcf10c5420ab23a724ab8279"
+hash = "e64d09c7fcc6d1448e401cd4015bfab0e94b9ed62014a0a282e8fb0f957ddbbd"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/gear_label1.png"
-hash = "a4023df500401e2c445c41fb9e79360ec96513e330bb9d80366f1f101a091ddd"
+hash = "8b58aa4de7ff595f1369168083c7508fe1367f1d5c78e5d19272d1ecd1a93a32"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/immersive_engineering_banner.png"
-hash = "8bd923c5c723d1d35d0a768fbc494fef244fbbdb5abaefb94e437256b61f219e"
+hash = "87947721983b3b2a2f1afa8fa10fd31e5d61721f657b3f68507f308d94827462"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/island_life_banner.png"
-hash = "6fa037e31f742d4a29557fe9b78481f84f7904bfb90e5856ea251ff58b498cdd"
+hash = "b3f57e1fd9a5f42e0d1eccafa521bad4086f35755e5310bdf3ecb2105a00a90d"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/island_life_label0.png"
-hash = "463dfed48efefc04ea0ad6e71297b8e1af5853a4ac0f289c140fb7b34531bdcb"
+hash = "036afc0713c1caebdc5ea0c7c0519baf2119a9f6e3f2819896a043f7fb15c5aa"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/mekanism_banner.png"
-hash = "59620ec8932c05b3e72261842790c15823584a35af029c63ac1fc2f53063b428"
+hash = "eda6325e627a97f74788c50a032e3ccc75f09f8b3d0deb9be8a8ad8a3a77b9f0"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/mekanism_label0.png"
-hash = "4886e2f07ac0f72653cd5da3a21722623319a1069eada4d5f1e82c134b7e505a"
+hash = "99ad352bd64e55d295fb96a4277661c3ee157136c01a6cf645352d251c28f064"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/mystical_breeding_banner.png"
-hash = "280db928db35529e53097b38db94057b2ae1e654a5eb62d7f90016f65460e31c"
+hash = "027c768854a32e763a24e1916abf02bed2381db7245741fc0c3a69e212dadcef"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/new_worlds_banner.png"
-hash = "b9bb279780d8c1ee768dc452ba6be4d39636963485bf544fc9fd34b4c55c7052"
+hash = "ed65b539856a62540b10f824ee53ad5e908f0ce6a52e97f7e30b5a8032d67784"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/ores_from_dust_banner.png"
-hash = "085ad740d02a3df93deef2eeef80a69bc526ede80e1f62eeecf707c7a223adad"
+hash = "ab0075b882f5086e0f13420fd89f99b64a320e1fbfa6e47632f28ec75b0bc24e"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/resource_animals_banner.png"
-hash = "d2b6162fcaec0d3c9542b3362b090676c564f2f01c36d19f4a9134318d0c08e9"
+hash = "1a5da681c2ac8f0f945b96477e0a2d990cb106bcb3164fc1328d5bd6ff9037b4"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/resource_animals_label0.png"
-hash = "b69dd53e4c0a90fbdb5f3ca07cbfd2083d4d99369d705e5ca504306ff37b6ad4"
+hash = "c0b74cfb19b94d5d55ffa2c66e1f7e95aac19ed99fb9b2e3d7d71f580524c722"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/resource_animals_label1.png"
-hash = "fe17125db4a512bc9458ece2bbf7ac09bd685ce70a65093232841a6a8b8cc71a"
+hash = "77be4046675df00309bbec339bf267d7c685ccc66f783cf10c1a6a26cdcffcd9"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/storage_banner.png"
-hash = "bc41018a5a1cfb190558fc49c1d4cfeac9475a5104a86e360466a546d6b45db0"
+hash = "64717a43ab5254f6084261a03e0901cfa9eeab3dc88c3ee1860bdce696fa367b"
 
 [[files]]
 file = "kubejs/client_scripts/hide_ma_crops.js"

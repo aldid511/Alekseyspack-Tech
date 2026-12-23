@@ -2,14 +2,12 @@
 
 POS: quest key -> (x, y) in quest-book units (one quest icon is about 1 unit; y grows downwards).
 LABELS: (text, x, y) section labels drawn as pixel-art images.
-COLOR: banner and label colour for the chapter.
 Quests missing from POS fall back to the automatic column layout.
 """
 
 CHAPTERS = {
     "island_life": {
         # a broken Roman arch over the island choices
-        "color": "5a8f3c",
         "subtitle": "don't drop the sapling",
         "pos": {
             "welcome": (0, 6), "crook": (0, 4), "silkworm": (0, 2), "string": (0.6, 0.2),
@@ -22,7 +20,6 @@ CHAPTERS = {
     },
     "ores_from_dust": {
         # dust falling through a funnel
-        "color": "8c8c94",
         "subtitle": "there's ore in that",
         "pos": {
             "flint_mesh": (0, 0), "iron": (-2, 1.6), "copper": (0, 2), "gold": (2, 1.6),
@@ -33,7 +30,6 @@ CHAPTERS = {
     },
     "mystical_breeding": {
         # a tree, grown from the root up
-        "color": "7b3fa0",
         "subtitle": "no free seeds",
         "pos": {
             "inferium_essence": (0, 8), "inferium_seeds": (-1.4, 6.4), "crop_sticks": (1.4, 6.4), "analyzer": (2.4, 4.8),
@@ -45,7 +41,6 @@ CHAPTERS = {
     },
     "create": {
         # two meshed gears
-        "color": "c69c5d",
         "subtitle": "make it spin",
         "pos": {
             "water_wheel": (0, 0), "andesite_alloy": (0, 3.6), "goggles": (-3.1, 1.9), "millstone": (-3.6, -0.4),
@@ -56,7 +51,6 @@ CHAPTERS = {
     },
     "resource_animals": {
         # two nests
-        "color": "d9b443",
         "subtitle": "optional but fun",
         "pos": {
             "chickens": (-2.6, 1), "chicken_breeder": (-1.2, -1), "bees": (2.6, 1), "bee_breeding": (1.2, -1),
@@ -65,7 +59,6 @@ CHAPTERS = {
     },
     "immersive_engineering": {
         # the arches of an aqueduct
-        "color": "c0571b",
         "subtitle": "steel and copper wire",
         "pos": {
             "manual": (0, 3.4), "hammer_ie": (0.8, 1.2), "coke_oven": (2.6, 0), "coke": (4.4, 1.2),
@@ -77,7 +70,6 @@ CHAPTERS = {
     },
     "mekanism": {
         # an alchemist's flask
-        "color": "3f86c7",
         "subtitle": "more ore per ore",
         "pos": {
             "osmium": (0, -5.2), "casing": (0, -3.2), "enrichment": (-1.8, -1.4), "purification": (-3.2, 0.4),
@@ -88,7 +80,6 @@ CHAPTERS = {
     },
     "storage": {
         # the columns of a temple
-        "color": "6a4fc9",
         "subtitle": "clean up that mess",
         "pos": {
             "backpack": (0, 6), "drawers": (-2.6, 6), "pipez": (2.6, 6), "certus": (2.6, 4),
@@ -98,7 +89,6 @@ CHAPTERS = {
     },
     "gear": {
         # a pair of wings
-        "color": "3fb0c9",
         "subtitle": "fly and build big",
         "pos": {
             "jetpack": (-1, 0), "angel_ring": (-3, -1.2), "meka": (-5, -2.8), "building_gadget": (1, 0),
@@ -108,7 +98,6 @@ CHAPTERS = {
     },
     "beyond_the_wither": {
         # a dragon, tail to wings
-        "color": "8a2b3a",
         "subtitle": "the fun part",
         "pos": {
             "nether": (0, 6), "blaze": (1.6, 4.8), "wither_skulls": (1.6, 7.2), "wither": (3.2, 6),
@@ -121,7 +110,6 @@ CHAPTERS = {
     },
     "new_worlds": {
         # a ring gate
-        "color": "2f9e8f",
         "subtitle": "the last page",
         "pos": {
             "shards": (0, 4.6), "machine_frame": (-2.8, 3.6), "researcher": (-4.4, 1.4), "dimlets": (-4.4, -1.4),
