@@ -9,6 +9,15 @@
 	id: "714FF253FC6E3556"
 	images: [
 		{
+			height: 15.7d
+			image: "alekseyspack:textures/quests/new_worlds_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 21.02d
+			x: 0.0d
+			y: -1.75d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/new_worlds_banner.png"
 			order: 1

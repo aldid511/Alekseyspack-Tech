@@ -9,6 +9,15 @@
 	id: "50BF388EADAD05A2"
 	images: [
 		{
+			height: 16.9d
+			image: "alekseyspack:textures/quests/beyond_the_wither_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 22.62d
+			x: 8.2d
+			y: 0.85d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/beyond_the_wither_banner.png"
 			order: 1

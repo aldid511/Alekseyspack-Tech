@@ -9,6 +9,15 @@
 	id: "22342087C3E31DF2"
 	images: [
 		{
+			height: 14.1d
+			image: "alekseyspack:textures/quests/create_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 18.87d
+			x: 1.7d
+			y: -1.55d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/create_banner.png"
 			order: 1

@@ -9,6 +9,15 @@
 	id: "140D6D56B9922BE6"
 	images: [
 		{
+			height: 10.0d
+			image: "alekseyspack:textures/quests/resource_animals_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 13.39d
+			x: 0.0d
+			y: -1.0d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/resource_animals_banner.png"
 			order: 1

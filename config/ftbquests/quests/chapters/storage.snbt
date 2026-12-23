@@ -9,6 +9,15 @@
 	id: "0E77E388D0A9F0D1"
 	images: [
 		{
+			height: 14.5d
+			image: "alekseyspack:textures/quests/storage_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 19.41d
+			x: 0.0d
+			y: 0.25d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/storage_banner.png"
 			order: 1

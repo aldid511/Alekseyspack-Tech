@@ -9,6 +9,15 @@
 	id: "092D47EA7BBF4EA1"
 	images: [
 		{
+			height: 21.9d
+			image: "alekseyspack:textures/quests/mystical_breeding_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 29.31d
+			x: 0.0d
+			y: -1.45d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/mystical_breeding_banner.png"
 			order: 1

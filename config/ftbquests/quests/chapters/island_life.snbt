@@ -9,6 +9,15 @@
 	id: "1E8B8B9F5C68C68A"
 	images: [
 		{
+			height: 17.9d
+			image: "alekseyspack:textures/quests/island_life_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 23.96d
+			x: 4.0d
+			y: 2.35d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/island_life_banner.png"
 			order: 1
