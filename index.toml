@@ -25,6 +25,14 @@ file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"
 hash = "b5036dd8946532811cdba34b237eb93416ea3942b6468b2d3c0896548a4ce762"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/island_broken_ring.snbt"
+hash = "73910976dcb0fa68d6313e645826a45d1ba7a0fde6417a6ea757035112d50acf"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/island_cold_athanor.snbt"
+hash = "0ad34338e84e4d72d642e5410b4728722045b8e9daf680f7f3b03231f904785e"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/island_life.snbt"
 hash = "99e2b26d291687ed934b43f0082939d7e11f12400dcb3c6c7a1b3558262633d0"
 
@@ -53,6 +61,10 @@ file = "config/ftbquests/quests/chapters/resource_animals.snbt"
 hash = "4edad11f57406381ce02721571aa01e48ceaa53600df91fc3013a4ac89257676"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/sacrifice.snbt"
+hash = "66fe1fdaa388afc6ac111c810cd21710fde238c0b902298d29d6ddc11ba6d355"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
 hash = "c7030e8dc0ebc7b876d3a1713aa6efc0b37e918645b3174ef98f2098661cb5ac"
 
@@ -62,7 +74,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "b84af4a8c4a546c92ed1891e63a3943bfc7438f86fc1d9e8d586bca1b894bac2"
+hash = "7849c23397d0956f3ef3b2d011c6f5a496cbbef34450fee756b9d32d0870ab95"
 
 [[files]]
 file = "config/questshop-common.toml"
@@ -165,6 +177,22 @@ file = "kubejs/assets/alekseyspack/textures/quests/immersive_engineering_label0.
 hash = "407a639f4ae3ec07071d7e7791d7d5c9ad6ce9ec450d047fb1abaa7b295dcaaf"
 
 [[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/island_broken_ring_banner.png"
+hash = "ab1bd7a9fed04da041093ae30a04e9545c396b4682695b92e23dff56e35b3637"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/island_broken_ring_bg.png"
+hash = "514b13728cfbf256bda56a2bf83b3c148f7910d3a93dd0148f9e3592aceed6b2"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/island_cold_athanor_banner.png"
+hash = "4ea4836481df27b3974d5a98c1e6832d6e27b78e932590d5959c31f280928970"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/island_cold_athanor_bg.png"
+hash = "f9a892bd1a54ff0649c0ebdcc9360465ab35d69b764dde35f2f6df1fa46d66ff"
+
+[[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/island_life_banner.png"
 hash = "b5806c5351b3b79289f19cebbd26d77cc161ee99bad0b25df196463722d7c8fe"
 
@@ -263,6 +291,18 @@ hash = "77be4046675df00309bbec339bf267d7c685ccc66f783cf10c1a6a26cdcffcd9"
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/resource_animals_label2.png"
 hash = "fd99c2e89e95dac1b642e431b52218cd1fa5a15a8e644c1de836312fa86c4fbf"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/sacrifice_banner.png"
+hash = "4c84e7d095b59041a982badc6eedd4a969daa11507f638e095b8a76f1abaf4f3"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/sacrifice_bg.png"
+hash = "bcfa206f86076ee2c2fb87369ffd1a3cb942420678b417fa0db44df6a3ca8880"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/sacrifice_label0.png"
+hash = "036afc0713c1caebdc5ea0c7c0519baf2119a9f6e3f2819896a043f7fb15c5aa"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/storage_banner.png"

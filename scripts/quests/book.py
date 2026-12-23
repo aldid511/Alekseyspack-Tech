@@ -25,6 +25,8 @@ class Q:
     optional: bool = False
     any_dep: bool = False  # True: any one dependency unlocks it (default: all of them)
     hide_lines: bool = False  # don't draw the lines into this quest (for quests with many requirements)
+    repeat: bool = False          # can be handed in again and again
+    secret: bool = False          # not shown until its dependencies are done
     line: int = 1                 # 2 = the chapter's second line
     max_dependents: int = 0  # >0: only this many of the quests behind this one can be completed; the rest lock
 
@@ -97,7 +99,7 @@ SHAPE_BONUS = {"diamond": 3, "gear": 4}
 
 
 def coin_reward(chapter_index, q):
-    if q.key.startswith("start_") or q.key == "welcome":
+    if q.key.startswith("start_") or q.key == "welcome" or q.repeat:
         return 0
     if any(r["type"] == "coins" for r in q.rewards):
         return None  # set by hand
@@ -483,6 +485,70 @@ second_line("magnum_opus", "opus_begin", True, 4, [
     ("echo_antimatter", "A Second Sun", [item(f"{MEK}:pellet_antimatter", 16)]),
     ("echo_cubes", "Eight Cubes", [item(f"{MEK}:ultimate_energy_cube", 8)]),
 ])
+
+# ---------------------------------------------------------------- 14
+# Turn-ins that take the goods away and pay prestige points. Each pays once per run except the last.
+c = chapter("sacrifice", "14. The Sacrifice", "minecraft:soul_lantern")
+c += [
+    Q("altar", "The Altar", [check()], ["cobblegen"], shape="hexagon", size=1.5),
+    Q("offer_stone", "Stone", [consume("minecraft:cobblestone", 2048)], ["altar"]),
+    Q("offer_steel", "Steel", [consume(f"{IE}:ingot_steel", 256)], ["offer_stone"]),
+    Q("offer_circuits", "Thought", [consume(f"{MEK}:basic_control_circuit", 256)], ["offer_steel"]),
+    Q("offer_draconium", "Dragon Metal", [consume(f"{DE}:draconium_ingot", 256)], ["offer_circuits"], shape="diamond"),
+    Q("offer_shards", "Other Worlds", [consume("rftoolsbase:dimensionalshard", 512)], ["offer_draconium"], shape="diamond", size=1.5),
+    Q("offer_endless", "There Is Always More", [consume("rftoolsbase:dimensionalshard", 1024)], ["offer_shards"], shape="gear",
+      repeat=True, optional=True),
+]
+# one gift for whichever of the first five islands this run is on; the harder ones have turn-ins too
+for _isle, _name, _gift in (
+        ("classic", "Classic", [give("minecraft:bone_meal", 32), give("minecraft:apple", 16)]),
+        ("pond", "Pond", [give("minecraft:fishing_rod"), give("minecraft:clay_ball", 32)]),
+        ("old_school", "Old School", [give("minecraft:lava_bucket"), give("minecraft:ice", 2)]),
+        ("lone_tree", "Lone Tree", [give("minecraft:dirt", 8), give("minecraft:birch_sapling", 2)]),
+        ("sapling", "Sapling", [give("minecraft:dirt", 8), give("minecraft:bone_meal", 16)])):
+    c.append(Q(f"isle_{_isle}", _name, [stage(f"prestige_island_{_isle}")], [], shape="hexagon", rewards=_gift, optional=True))
+c += [
+    Q("lone_timber", "Timber from One Tree", [consume("minecraft:oak_log", 512)], ["isle_lone_tree"], optional=True),
+    Q("lone_apples", "Fruit of One Tree", [consume("minecraft:apple", 64)], ["lone_timber"], shape="diamond", optional=True),
+    Q("sapling_earth", "Earth from Nothing", [consume("minecraft:dirt", 512)], ["isle_sapling"], optional=True),
+    Q("sapling_green", "A Forest", [consume("minecraft:oak_sapling", 128)], ["sapling_earth"], shape="diamond", optional=True),
+]
+
+# ---------------------------------------------------------------- island chapters
+# Only the chapter's name is visible until the island is bought and picked.
+c = chapter("island_cold_athanor", "What the Fire Left", "minecraft:soul_campfire")
+c += [
+    Q("cold_seal", "Under Seal", [stage("prestige_island_cold_athanor")], [], shape="hexagon", size=1.5),
+    Q("cold_stems", "Wood That Does Not Burn", [item("minecraft:crimson_stem", 16)], ["cold_seal"], secret=True),
+    Q("cold_tools", "Blackstone", [item("minecraft:stone_pickaxe"), item("minecraft:furnace")], ["cold_stems"], secret=True),
+    Q("cold_barrel", "A Red Barrel", [item("exdeorum:crimson_barrel")], ["cold_stems"], secret=True),
+    Q("cold_soil", "The First Soil", [item("minecraft:dirt", 4)], ["cold_barrel"], secret=True),
+    Q("cold_green", "Green Again", [item("minecraft:oak_log", 16)], ["cold_soil"], secret=True),
+    Q("cold_sieve", "Sifting the Ashes", [item("exdeorum:crimson_sieve")], ["cold_green"], secret=True),
+    Q("cold_stores", "Stores for the Winter", [consume("minecraft:netherrack", 512), consume("minecraft:nether_wart", 128)],
+      ["cold_sieve", "cold_tools"], shape="gear", size=2.0, secret=True),
+]
+
+c = chapter("island_broken_ring", "Nine Small Flames", "minecraft:candle")
+c += [
+    Q("ring_seal", "Under Seal", [stage("prestige_island_broken_ring")], [], shape="hexagon", size=1.5),
+    Q("ring_one", "Water and Reeds", [item("minecraft:clay_ball", 16), item("minecraft:sugar_cane", 16)], ["ring_seal"], secret=True),
+    Q("ring_two", "The Bee Shard", [item("minecraft:honeycomb", 3)], ["ring_one"], secret=True),
+    Q("ring_three", "The Field", [item("minecraft:wheat", 32)], ["ring_two"], secret=True),
+    Q("ring_eight", "Stone and Coal", [item("minecraft:coal", 16)], ["ring_seal"], secret=True),
+    Q("ring_seven", "Sand", [item("minecraft:cactus", 16)], ["ring_eight"], secret=True),
+    Q("ring_six", "Fire", [item("minecraft:lava_bucket")], ["ring_seven"], secret=True),
+    Q("ring_five", "The Red Shard", [item("minecraft:nether_wart", 16)], ["ring_six"], secret=True),
+    Q("ring_four", "Where Both Ways Meet", [item("minecraft:iron_ingot", 6)], ["ring_three", "ring_five"], any_dep=True, secret=True),
+    Q("ring_whole", "Nine Flames Lit", [consume("minecraft:candle", 9)], ["ring_three", "ring_five", "ring_four"],
+      shape="gear", size=2.0, secret=True),
+]
+
+POINTS.update({
+    "offer_stone": 1, "offer_steel": 1, "offer_circuits": 2, "offer_draconium": 3, "offer_shards": 3,
+    "lone_apples": 2, "sapling_green": 2, "cold_stores": 3, "ring_whole": 3,
+})
+REPEAT_POINTS = {"offer_endless": 1}
 
 # ---------------------------------------------------------------- descriptions
 from text import DESC, STORY  # noqa: E402
