@@ -2,7 +2,7 @@
 """Draws the top-down plan of the hub, one square per block, to docs/hub/hub-plan.svg.
 
 Run: python3 scripts/islands/hub_plan.py
-Coordinates: x east, z south, in blocks from the centre of the athanor. North is up.
+Coordinates: x east, z south, in blocks from the centre of the World Forge. North is up.
 """
 import math, pathlib, random
 from html import escape
@@ -90,7 +90,7 @@ def build():
         for sz in (-1, 1):
             bridge(15 * sx, 15 * sz, 31 * sx, 31 * sz, 3)
 
-    # 1 rotunda: open ring of arches around the athanor
+    # 1 rotunda: open ring of arches around the forge
     disc(0, 0, 24, "floor", "floor2")
     ring(0, 0, 24, "wall", 1.2)
     for k in range(32):                                    # columns, with the eight ways out left open
@@ -248,7 +248,7 @@ def paths():
 
 
 AREAS = [  # number, name, badge position, label position (blocks), what it is, blocks
-    (1, "The Athanor", (0, -17.5), None, "The furnace tower, 45 blocks tall, ringed by nine flames, in an open round hall 49 blocks wide.",
+    (1, "World Forge", (0, -17.5), None, "A half-made world on the anvil, under a hanging hammer. 59 blocks tall, in a round hall 49 blocks wide.",
      "Extended Crafting core and pedestals, Draconic energy core, Powah energizing orb"),
     (2, "Arrival terrace", (0, 54.5), (0, 58.5), "Where you land from your island. The furnace's hearth faces you.", None),
     (3, "Tribunal", (-13, -61), (0, -66.5), "Three thrones. A prestige brings the team to the ring in front of them, and the key shop opens.", None),

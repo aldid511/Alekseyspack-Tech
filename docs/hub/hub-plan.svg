@@ -243,49 +243,50 @@
 <circle cx="1075" cy="1260" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1075" y="1267" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">9</text>
 <path d="M40 1382v8h200v-8" fill="none" stroke="#e0dce6" stroke-width="3"/><text x="140" y="1378" font-size="20" fill="#e0dce6" text-anchor="middle" >20 blocks</text>
 <rect x="1410" y="0" width="600" height="1430" fill="#261540"/><path d="M1410 0V1430" stroke="#d4af37" stroke-width="2"/>
-<circle cx="1458" cy="52" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="59" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">1</text><text x="1490" y="60" font-size="27" fill="#d4af37" text-anchor="start" >The Athanor</text>
-<text x="1490" y="90" font-size="20" fill="#e0dce6" text-anchor="start" >The furnace tower, 45 blocks tall, ringed by nine</text>
-<text x="1490" y="115" font-size="20" fill="#e0dce6" text-anchor="start" >flames, in an open round hall 49 blocks wide.</text>
-<text x="1490" y="140" font-size="19" fill="#e9a567" text-anchor="start" >Modded: Extended Crafting core and pedestals,</text>
-<text x="1490" y="164" font-size="19" fill="#e9a567" text-anchor="start" >Draconic energy core, Powah energizing orb</text>
-<circle cx="1458" cy="207" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="214" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">2</text><text x="1490" y="215" font-size="27" fill="#d4af37" text-anchor="start" >Arrival terrace</text>
-<text x="1490" y="245" font-size="20" fill="#e0dce6" text-anchor="start" >Where you land from your island. The furnace&#x27;s</text>
-<text x="1490" y="270" font-size="20" fill="#e0dce6" text-anchor="start" >hearth faces you.</text>
-<circle cx="1458" cy="314" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="321" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">3</text><text x="1490" y="322" font-size="27" fill="#d4af37" text-anchor="start" >Tribunal</text>
-<text x="1490" y="352" font-size="20" fill="#e0dce6" text-anchor="start" >Three thrones. A prestige brings the team to the</text>
-<text x="1490" y="377" font-size="20" fill="#e0dce6" text-anchor="start" >ring in front of them, and the key shop opens.</text>
-<circle cx="1458" cy="421" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="428" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">4</text><text x="1490" y="429" font-size="27" fill="#d4af37" text-anchor="start" >Gate hall</text>
-<text x="1490" y="459" font-size="20" fill="#e0dce6" text-anchor="start" >Nine arches to islands: five lit for the starting</text>
-<text x="1490" y="484" font-size="20" fill="#e0dce6" text-anchor="start" >ones, four sealed until more are unlocked.</text>
-<text x="1490" y="509" font-size="19" fill="#e9a567" text-anchor="start" >Modded: Mekanism teleporter frame and glass, AE2</text>
-<text x="1490" y="533" font-size="19" fill="#e9a567" text-anchor="start" >spatial pylons, RFTools dimension builder</text>
-<circle cx="1458" cy="576" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="583" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">5</text><text x="1490" y="584" font-size="27" fill="#d4af37" text-anchor="start" >Market</text>
-<text x="1490" y="614" font-size="20" fill="#e0dce6" text-anchor="start" >The coin shop counter and six stalls, one per kind</text>
-<text x="1490" y="639" font-size="20" fill="#e0dce6" text-anchor="start" >of goods.</text>
-<circle cx="1458" cy="683" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="690" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">6</text><text x="1490" y="691" font-size="27" fill="#d4af37" text-anchor="start" >Archive</text>
-<text x="1490" y="721" font-size="20" fill="#e0dce6" text-anchor="start" >Bookcases and storage around a glowing core.</text>
-<text x="1490" y="746" font-size="19" fill="#e9a567" text-anchor="start" >Modded: AE2 controller, fluix and vibrant glass,</text>
-<text x="1490" y="770" font-size="19" fill="#e9a567" text-anchor="start" >Create item vault</text>
-<circle cx="1458" cy="813" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="820" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">7</text><text x="1490" y="821" font-size="27" fill="#d4af37" text-anchor="start" >Workshop</text>
-<text x="1490" y="851" font-size="20" fill="#e0dce6" text-anchor="start" >Great cogwheels and a boiler, seen from the</text>
-<text x="1490" y="876" font-size="20" fill="#e0dce6" text-anchor="start" >walkway.</text>
-<text x="1490" y="901" font-size="19" fill="#e9a567" text-anchor="start" >Modded: Create cogwheels, shafts, casings, fluid</text>
-<text x="1490" y="925" font-size="19" fill="#e9a567" text-anchor="start" >tank, girders</text>
-<circle cx="1458" cy="968" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="975" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">8</text><text x="1490" y="976" font-size="27" fill="#d4af37" text-anchor="start" >Observatory</text>
-<text x="1490" y="1006" font-size="20" fill="#e0dce6" text-anchor="start" >A brass star dial on its own rock, looking at the</text>
-<text x="1490" y="1031" font-size="20" fill="#e0dce6" text-anchor="start" >rift. Scenery.</text>
-<circle cx="1458" cy="1075" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="1082" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">9</text><text x="1490" y="1083" font-size="27" fill="#d4af37" text-anchor="start" >Crystal garden</text>
-<text x="1490" y="1113" font-size="20" fill="#e0dce6" text-anchor="start" >A quiet broken rock overgrown with amethyst.</text>
-<text x="1490" y="1138" font-size="20" fill="#e0dce6" text-anchor="start" >Scenery.</text>
-<path d="M1440 1168H1980" stroke="#9a7b20"/>
-<rect x="1440" y="1188" width="20" height="20" fill="#46305a" stroke="#b8b0c8"/><text x="1470" y="1204" font-size="19" fill="#e0dce6" text-anchor="start" >Deepslate tile floor</text>
-<rect x="1715" y="1188" width="20" height="20" fill="#8576a0" stroke="#b8b0c8"/><text x="1745" y="1204" font-size="19" fill="#e0dce6" text-anchor="start" >Blackstone walls</text>
-<rect x="1440" y="1220" width="20" height="20" fill="#d3b0cf" stroke="#b8b0c8"/><text x="1470" y="1236" font-size="19" fill="#e0dce6" text-anchor="start" >Columns and low walls</text>
-<rect x="1715" y="1220" width="20" height="20" fill="#b56cff" stroke="#b8b0c8"/><text x="1745" y="1236" font-size="19" fill="#e0dce6" text-anchor="start" >Violet glow</text>
-<rect x="1440" y="1252" width="20" height="20" fill="#d4af37" stroke="#b8b0c8"/><text x="1470" y="1268" font-size="19" fill="#e0dce6" text-anchor="start" >Gold trim</text>
-<rect x="1715" y="1252" width="20" height="20" fill="#8a6a3a" stroke="#b8b0c8"/><text x="1745" y="1268" font-size="19" fill="#e0dce6" text-anchor="start" >Copper and brass</text>
-<rect x="1440" y="1284" width="20" height="20" fill="#e08a3c" stroke="#b8b0c8"/><text x="1470" y="1300" font-size="19" fill="#e0dce6" text-anchor="start" >Modded blocks</text>
-<rect x="1715" y="1284" width="20" height="20" fill="#6b4a3a" stroke="#b8b0c8"/><text x="1745" y="1300" font-size="19" fill="#e0dce6" text-anchor="start" >Shelves and stalls</text>
-<rect x="1440" y="1316" width="20" height="20" fill="#6d2fa8" stroke="#b8b0c8"/><text x="1470" y="1332" font-size="19" fill="#e0dce6" text-anchor="start" >Purple carpet</text>
-<rect x="1715" y="1316" width="20" height="20" fill="#2b1d3d" stroke="#b8b0c8"/><text x="1745" y="1332" font-size="19" fill="#e0dce6" text-anchor="start" >Broken rock below</text>
+<circle cx="1458" cy="52" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="59" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">1</text><text x="1490" y="60" font-size="27" fill="#d4af37" text-anchor="start" >World Forge</text>
+<text x="1490" y="90" font-size="20" fill="#e0dce6" text-anchor="start" >A half-made world on the anvil, under a hanging</text>
+<text x="1490" y="115" font-size="20" fill="#e0dce6" text-anchor="start" >hammer. 59 blocks tall, in a round hall 49 blocks</text>
+<text x="1490" y="140" font-size="20" fill="#e0dce6" text-anchor="start" >wide.</text>
+<text x="1490" y="165" font-size="19" fill="#e9a567" text-anchor="start" >Modded: Extended Crafting core and pedestals,</text>
+<text x="1490" y="189" font-size="19" fill="#e9a567" text-anchor="start" >Draconic energy core, Powah energizing orb</text>
+<circle cx="1458" cy="232" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="239" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">2</text><text x="1490" y="240" font-size="27" fill="#d4af37" text-anchor="start" >Arrival terrace</text>
+<text x="1490" y="270" font-size="20" fill="#e0dce6" text-anchor="start" >Where you land from your island. The furnace&#x27;s</text>
+<text x="1490" y="295" font-size="20" fill="#e0dce6" text-anchor="start" >hearth faces you.</text>
+<circle cx="1458" cy="339" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="346" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">3</text><text x="1490" y="347" font-size="27" fill="#d4af37" text-anchor="start" >Tribunal</text>
+<text x="1490" y="377" font-size="20" fill="#e0dce6" text-anchor="start" >Three thrones. A prestige brings the team to the</text>
+<text x="1490" y="402" font-size="20" fill="#e0dce6" text-anchor="start" >ring in front of them, and the key shop opens.</text>
+<circle cx="1458" cy="446" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="453" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">4</text><text x="1490" y="454" font-size="27" fill="#d4af37" text-anchor="start" >Gate hall</text>
+<text x="1490" y="484" font-size="20" fill="#e0dce6" text-anchor="start" >Nine arches to islands: five lit for the starting</text>
+<text x="1490" y="509" font-size="20" fill="#e0dce6" text-anchor="start" >ones, four sealed until more are unlocked.</text>
+<text x="1490" y="534" font-size="19" fill="#e9a567" text-anchor="start" >Modded: Mekanism teleporter frame and glass, AE2</text>
+<text x="1490" y="558" font-size="19" fill="#e9a567" text-anchor="start" >spatial pylons, RFTools dimension builder</text>
+<circle cx="1458" cy="601" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="608" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">5</text><text x="1490" y="609" font-size="27" fill="#d4af37" text-anchor="start" >Market</text>
+<text x="1490" y="639" font-size="20" fill="#e0dce6" text-anchor="start" >The coin shop counter and six stalls, one per kind</text>
+<text x="1490" y="664" font-size="20" fill="#e0dce6" text-anchor="start" >of goods.</text>
+<circle cx="1458" cy="708" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="715" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">6</text><text x="1490" y="716" font-size="27" fill="#d4af37" text-anchor="start" >Archive</text>
+<text x="1490" y="746" font-size="20" fill="#e0dce6" text-anchor="start" >Bookcases and storage around a glowing core.</text>
+<text x="1490" y="771" font-size="19" fill="#e9a567" text-anchor="start" >Modded: AE2 controller, fluix and vibrant glass,</text>
+<text x="1490" y="795" font-size="19" fill="#e9a567" text-anchor="start" >Create item vault</text>
+<circle cx="1458" cy="838" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="845" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">7</text><text x="1490" y="846" font-size="27" fill="#d4af37" text-anchor="start" >Workshop</text>
+<text x="1490" y="876" font-size="20" fill="#e0dce6" text-anchor="start" >Great cogwheels and a boiler, seen from the</text>
+<text x="1490" y="901" font-size="20" fill="#e0dce6" text-anchor="start" >walkway.</text>
+<text x="1490" y="926" font-size="19" fill="#e9a567" text-anchor="start" >Modded: Create cogwheels, shafts, casings, fluid</text>
+<text x="1490" y="950" font-size="19" fill="#e9a567" text-anchor="start" >tank, girders</text>
+<circle cx="1458" cy="993" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="1000" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">8</text><text x="1490" y="1001" font-size="27" fill="#d4af37" text-anchor="start" >Observatory</text>
+<text x="1490" y="1031" font-size="20" fill="#e0dce6" text-anchor="start" >A brass star dial on its own rock, looking at the</text>
+<text x="1490" y="1056" font-size="20" fill="#e0dce6" text-anchor="start" >rift. Scenery.</text>
+<circle cx="1458" cy="1100" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="1107" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">9</text><text x="1490" y="1108" font-size="27" fill="#d4af37" text-anchor="start" >Crystal garden</text>
+<text x="1490" y="1138" font-size="20" fill="#e0dce6" text-anchor="start" >A quiet broken rock overgrown with amethyst.</text>
+<text x="1490" y="1163" font-size="20" fill="#e0dce6" text-anchor="start" >Scenery.</text>
+<path d="M1440 1193H1980" stroke="#9a7b20"/>
+<rect x="1440" y="1213" width="20" height="20" fill="#46305a" stroke="#b8b0c8"/><text x="1470" y="1229" font-size="19" fill="#e0dce6" text-anchor="start" >Deepslate tile floor</text>
+<rect x="1715" y="1213" width="20" height="20" fill="#8576a0" stroke="#b8b0c8"/><text x="1745" y="1229" font-size="19" fill="#e0dce6" text-anchor="start" >Blackstone walls</text>
+<rect x="1440" y="1245" width="20" height="20" fill="#d3b0cf" stroke="#b8b0c8"/><text x="1470" y="1261" font-size="19" fill="#e0dce6" text-anchor="start" >Columns and low walls</text>
+<rect x="1715" y="1245" width="20" height="20" fill="#b56cff" stroke="#b8b0c8"/><text x="1745" y="1261" font-size="19" fill="#e0dce6" text-anchor="start" >Violet glow</text>
+<rect x="1440" y="1277" width="20" height="20" fill="#d4af37" stroke="#b8b0c8"/><text x="1470" y="1293" font-size="19" fill="#e0dce6" text-anchor="start" >Gold trim</text>
+<rect x="1715" y="1277" width="20" height="20" fill="#8a6a3a" stroke="#b8b0c8"/><text x="1745" y="1293" font-size="19" fill="#e0dce6" text-anchor="start" >Copper and brass</text>
+<rect x="1440" y="1309" width="20" height="20" fill="#e08a3c" stroke="#b8b0c8"/><text x="1470" y="1325" font-size="19" fill="#e0dce6" text-anchor="start" >Modded blocks</text>
+<rect x="1715" y="1309" width="20" height="20" fill="#6b4a3a" stroke="#b8b0c8"/><text x="1745" y="1325" font-size="19" fill="#e0dce6" text-anchor="start" >Shelves and stalls</text>
+<rect x="1440" y="1341" width="20" height="20" fill="#6d2fa8" stroke="#b8b0c8"/><text x="1470" y="1357" font-size="19" fill="#e0dce6" text-anchor="start" >Purple carpet</text>
+<rect x="1715" y="1341" width="20" height="20" fill="#2b1d3d" stroke="#b8b0c8"/><text x="1745" y="1357" font-size="19" fill="#e0dce6" text-anchor="start" >Broken rock below</text>
 </svg>
