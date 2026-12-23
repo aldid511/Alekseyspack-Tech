@@ -1,0 +1,1 @@
+{"textures":{"particle":"alekseysprestige:block/sculpt/steel","steel":"alekseysprestige:block/sculpt/steel"},"elements":[{"from":[0.0,0.0,0.0],"to":[2.0,8.0,14.0],"faces":{"east":{"texture":"#steel"},"down":{"texture":"#steel"},"up":{"texture":"#steel"},"south":{"texture":"#steel"}}}]}

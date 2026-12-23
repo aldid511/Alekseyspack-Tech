@@ -1,0 +1,151 @@
+package dev.aleksey.prestige.hub;
+
+import dev.aleksey.prestige.AlekseysPrestige;
+import dev.aleksey.prestige.PrestigeActions;
+import java.io.IOException;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.UUID;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.tags.DamageTypeTags;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.monster.Enemy;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.BucketItem;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.state.BlockState;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.common.util.TriState;
+import net.neoforged.neoforge.event.entity.living.FinalizeSpawnEvent;
+import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
+import net.neoforged.neoforge.event.entity.player.PlayerEvent;
+import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
+import net.neoforged.neoforge.event.level.BlockEvent;
+import net.neoforged.neoforge.event.level.ExplosionEvent;
+import net.neoforged.neoforge.event.tick.PlayerTickEvent;
+
+/** What the hub's blocks do, found by block name, and the protection around them. Creative players can still build. */
+@EventBusSubscriber(modid = AlekseysPrestige.MODID)
+public final class HubEvents {
+    /** Ticks before the same player can set off another gate. */
+    private static final int COOLDOWN = 60;
+    private static final Map<UUID, Integer> LAST_USE = new HashMap<>();
+
+    private HubEvents() {}
+
+    private static boolean isProtected(Entity entity, BlockPos pos) {
+        return Hub.contains(entity.level(), pos.getX(), pos.getZ()) && !(entity instanceof Player p && p.isCreative());
+    }
+
+    private static String nameOf(BlockState state) {
+        ResourceLocation id = BuiltInRegistries.BLOCK.getKey(state.getBlock());
+        return id.getNamespace().equals(AlekseysPrestige.MODID) ? id.getPath() : "";
+    }
+
+    // ---- using the blocks ----
+    @SubscribeEvent
+    public static void onUseBlock(PlayerInteractEvent.RightClickBlock event) {
+        Player player = event.getEntity();
+        BlockPos pos = event.getPos();
+        if (!Hub.contains(event.getLevel(), pos.getX(), pos.getZ())) return;
+        String name = nameOf(event.getLevel().getBlockState(pos));
+        boolean ours = switch (name) {
+            case "island_gate", "sealed_gate", "return_portal", "tribunal_seal", "coin_counter" -> true;
+            default -> Hub.isReturnRing(pos) && !player.isCreative();
+        };
+        if (ours) {
+            if (player instanceof ServerPlayer sp && event.getHand() == InteractionHand.MAIN_HAND) use(sp, name);
+            event.setCancellationResult(InteractionResult.SUCCESS);
+            event.setCanceled(true);
+        } else if (isProtected(player, pos)) {
+            event.setUseBlock(TriState.FALSE);
+            event.setUseItem(TriState.FALSE);
+        }
+    }
+
+    private static void use(ServerPlayer player, String name) {
+        switch (name) {
+            case "sealed_gate" -> PrestigeActions.describeSealed(player);
+            case "tribunal_seal" -> PrestigeActions.useSeal(player);
+            case "coin_counter" -> player.server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "hqs shop");
+            default -> PrestigeActions.useGate(player);
+        }
+    }
+
+    @SubscribeEvent
+    public static void onTick(PlayerTickEvent.Post event) {
+        if (!(event.getEntity() instanceof ServerPlayer player) || !Hub.contains(player) || player.isSpectator()) return;
+        if (player.getY() < Hub.ORIGIN.getY() - 6) {
+            try {
+                Hub.toArrival(player);
+            } catch (IOException e) {
+                player.displayClientMessage(Component.literal(e.getMessage()), false);
+            }
+            return;
+        }
+        // Walking into the swirl of a gate. Its other parts are solid.
+        BlockPos feet = player.blockPosition();
+        BlockState state = player.level().getBlockState(feet);
+        String name = nameOf(state);
+        if (!name.equals("island_gate") && !name.equals("return_portal")) return;
+        if (!state.getCollisionShape(player.level(), feet).isEmpty()) return;
+        Integer last = LAST_USE.get(player.getUUID());
+        if (last != null && player.tickCount >= last && player.tickCount - last < COOLDOWN) {
+            LAST_USE.put(player.getUUID(), player.tickCount);       // still standing in it
+            return;
+        }
+        LAST_USE.put(player.getUUID(), player.tickCount);
+        PrestigeActions.useGate(player);
+    }
+
+    @SubscribeEvent
+    public static void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
+        LAST_USE.remove(event.getEntity().getUUID());
+    }
+
+    // ---- protection ----
+    @SubscribeEvent
+    public static void onUseItem(PlayerInteractEvent.RightClickItem event) {
+        if (event.getItemStack().getItem() instanceof BucketItem && isProtected(event.getEntity(), event.getEntity().blockPosition())) {
+            event.setCanceled(true);
+        }
+    }
+
+    @SubscribeEvent
+    public static void onBreak(BlockEvent.BreakEvent event) {
+        if (isProtected(event.getPlayer(), event.getPos())) event.setCanceled(true);
+    }
+
+    @SubscribeEvent
+    public static void onPlace(BlockEvent.EntityPlaceEvent event) {
+        if (event.getEntity() != null && isProtected(event.getEntity(), event.getPos())) event.setCanceled(true);
+    }
+
+    @SubscribeEvent
+    public static void onExplosion(ExplosionEvent.Detonate event) {
+        Level level = event.getLevel();
+        event.getAffectedBlocks().removeIf(pos -> Hub.contains(level, pos.getX(), pos.getZ()));
+    }
+
+    @SubscribeEvent
+    public static void onSpawn(FinalizeSpawnEvent event) {
+        if (event.getEntity() instanceof Enemy && Hub.contains(event.getLevel().getLevel(), event.getX(), event.getZ())) {
+            event.setSpawnCancelled(true);
+        }
+    }
+
+    @SubscribeEvent
+    public static void onDamage(LivingIncomingDamageEvent event) {
+        if (event.getEntity() instanceof Player player && Hub.contains(player)
+                && !event.getSource().is(DamageTypeTags.BYPASSES_INVULNERABILITY)) {
+            event.setCanceled(true);
+        }
+    }
+}
