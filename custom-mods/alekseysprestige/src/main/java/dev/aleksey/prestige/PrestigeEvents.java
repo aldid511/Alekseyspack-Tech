@@ -1,8 +1,10 @@
 package dev.aleksey.prestige;
 
 import dev.aleksey.prestige.data.PrestigeData;
+import dev.aleksey.prestige.hub.Hub;
 import dev.aleksey.prestige.net.OpenScreenPayload;
 import dev.aleksey.prestige.net.PrestigeSync;
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
@@ -18,10 +20,13 @@ import net.neoforged.neoforge.event.server.ServerStartedEvent;
 import net.neoforged.neoforge.event.server.ServerStoppedEvent;
 import net.neoforged.neoforge.event.tick.ServerTickEvent;
 import net.neoforged.neoforge.network.PacketDistributor;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /** Logins, respawns and timing around a prestige. */
 @EventBusSubscriber(modid = AlekseysPrestige.MODID)
 public final class PrestigeEvents {
+    private static final Logger LOGGER = LoggerFactory.getLogger(AlekseysPrestige.MODID);
     /** A world younger than this when the server first sees it is a new one. */
     private static final int NEW_WORLD_TICKS = 100;
     /** Skyblock Builder's ways to an island, which would lead around the wipe and the gates. */
@@ -44,6 +49,14 @@ public final class PrestigeEvents {
         if (data.members.isEmpty() && event.getServer().overworld().getGameTime() < NEW_WORLD_TICKS) {
             data.startInHub = true;
             data.setDirty();
+        }
+        // While the world is still loading, so nobody waits for it or watches it appear.
+        if (data.startInHub || data.hubChecksum != 0) {
+            try {
+                Hub.ensurePlaced(event.getServer().overworld());
+            } catch (IOException | RuntimeException e) {
+                LOGGER.error("Could not place the hub. It is tried again when someone goes there", e);
+            }
         }
     }
 
@@ -79,8 +92,16 @@ public final class PrestigeEvents {
     @SubscribeEvent
     public static void onLogin(PlayerEvent.PlayerLoggedInEvent event) {
         if (!(event.getEntity() instanceof ServerPlayer player)) return;
+        // At the end of this tick, after Skyblock Builder has moved them to its spawn and before they see it.
+        later(0, () -> startInHub(player));
         // Two ticks later, FTB Teams knows the player and Skyblock Builder has moved them to its spawn.
         later(2, () -> welcome(player));
+    }
+
+    private static void startInHub(ServerPlayer player) {
+        PrestigeData data = PrestigeData.get(player.server);
+        if (!data.startInHub || data.members.containsKey(player.getUUID()) || player.hasDisconnected()) return;
+        PrestigeActions.toHub(player, false);
     }
 
     private static void welcome(ServerPlayer player) {
@@ -94,7 +115,7 @@ public final class PrestigeEvents {
             PrestigeData data = PrestigeData.get(server);
             boolean firstTime = !data.members.containsKey(player.getUUID());
             PrestigeActions.catchUp(player, mine);
-            if (firstTime && data.startInHub) PrestigeActions.toHub(player, false);
+            if (firstTime && data.startInHub && !Hub.contains(player)) PrestigeActions.toHub(player, false);
             Teams.syncStages(mine);
             PrestigeSync.send(player, mine);
             // Left or crashed with the shop open: it is still theirs.
