@@ -14,7 +14,7 @@ ProjectE 1.1.0 adds EMC: burn items into it, buy learned items back with it.
 | Tome of Knowledge (`projecte:tome`), teaches every item | Locked | Endless mode: the Athanor Sigil |
 | Alchemical Bags | Removed | They would carry items through a prestige |
 
-**Endless mode** is the Athanor Sigil (`alekseyspack:athanor_sigil`): the finale's Creative Energy Cell and a nether star, and the cell is kept. Collector and Tome recipes keep the sigil. If the finale changes, change the sigil recipe in `kubejs/server_scripts/emc.js`.
+**Endless mode** is the Athanor Sigil (`alekseyspack:athanor_sigil`). It has no recipe: the prestige mod gives one to each team member after the finale, once per run (see "The endings" in `PRESTIGE.md`). Collector and Tome recipes keep the sigil.
 
 ## No EMC value
 

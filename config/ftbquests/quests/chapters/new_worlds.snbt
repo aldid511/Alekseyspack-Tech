@@ -374,8 +374,17 @@
 					xp_levels: 100
 				}
 				{
-					amount: 200
+					auto: "enabled"
+					command: "/prestige finale"
 					id: "45443C6EF6F7F101"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					amount: 200
+					id: "3F94FC908DD4E8C9"
 					type: "questshop:coins"
 				}
 			]

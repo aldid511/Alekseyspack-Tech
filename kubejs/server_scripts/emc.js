@@ -32,9 +32,7 @@ ServerEvents.recipes(function (event) {
   event.remove({ output: /^projecte:[a-z_]+_alchemical_bag$/ })
 
   // ---- Endless mode: opens after the finale ----
-  event.shapeless('alekseyspack:athanor_sigil', ['powah:energy_cell_creative', 'minecraft:nether_star'])
-    .keepIngredient('powah:energy_cell_creative')
-    .id('alekseyspack:emc/athanor_sigil')
+  // The Athanor Sigil has no recipe. The prestige mod hands it out with the ending.
 
   // Energy Collectors are the only source of free EMC. MK2 and MK3 are built from MK1.
   event.remove({ output: 'projecte:collector_mk1' })
