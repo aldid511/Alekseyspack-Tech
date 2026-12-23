@@ -13,4 +13,4 @@ Pick one in the world creation screen under Customize, or as an op with `/skyblo
 
 All of them are our own builds of these well-known starts, not copies of another pack's files.
 
-Planned: a hub, island-specific rewards, and bonus prestige quests for harder islands. See [VISION.md](VISION.md).
+Planned: a hub and island-specific rewards. See [VISION.md](VISION.md).

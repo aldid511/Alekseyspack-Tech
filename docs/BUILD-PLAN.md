@@ -9,20 +9,21 @@ Sizes are relative. Owners are the roles in [AGENTS.md](../AGENTS.md).
 | # | Piece | Owner | Size | Needs first |
 |---|---|---|---|---|
 | 1 | Prestige points and keys | `@prestige-mod` | Large | Answers on: sharing, resets, next island, perk shop |
-| 2 | Hub | `@crops-islands` | Medium | Nothing (names only for signs) |
+| 2 | Hub | `@crops-islands` | Medium | Nothing |
 | 3 | The prestige moment | `@prestige-mod` | Large | 1, 2 |
-| 4 | EMC mod and its gates | `@progression` | Large | Answer on: when EMC unlocks |
+| 4 | EMC mod and its gates | `@progression` | Large | Answer on: how early EMC arrives, and what endless mode is |
 | 5 | Late-game recipes | `@progression` | Medium | 4 |
 | 6 | Quest generator features | `@quests` | Medium | PR 3 merged; the names agreed in piece 1 |
 | 7 | Quality-of-life mods | `@progression` | Small | Aleksey's pick of mods |
-| 8 | Chapters and story text | `@quests` | Large | 1, 4, 5, 6, 7; answers on: names, ending |
-| 9 | Art and sound | On Aleksey's computer | Large | Names; one approved sample scene; 6 to show scenes in game |
+| 8 | Chapters and story text | `@quests` | Large | 1, 4, 5, 6, 7; answers on: the goal, the endings, extra island quests |
+| 9 | Art and sound | On Aleksey's computer | Large | One approved sample scene; 6 to show scenes in game |
 | 10 | Integration and playtest | `@verifier` | Medium | Everything in the release |
 
 Pieces 1, 2, 4 and 6 can run side by side once their answers are in. These share files, so run them one after another: 1 then 3, 4 then 5, 6 then 8.
 
 ### 1. Prestige points and keys
 - Replace XP, the bar and pending points with a points balance that only quests add to.
+- Count completed prestige point quests and keep the count through resets, because it decides the ending.
 - Store owned keys. FTB Quests has supported team stages [since 2101.1.20](https://github.com/FTBTeam/FTB-Quests/blob/main/CHANGELOG.md) and the pack has 2101.1.41, so a key can be a team stage. Test that stages survive `ftbquests change_progress ... reset-all`; if not, the mod grants them again after the reset.
 - Check on the server that a purchase happens during a prestige. Today `buyPerk` accepts one at any time.
 - Fix team play: a prestige now resets quests for the whole team but wipes only the player who pressed the button.
@@ -47,12 +48,12 @@ Pieces 1, 2, 4 and 6 can run side by side once their answers are in. These share
 
 ### 4. EMC mod and its gates
 - Add ProjectE. It has a [NeoForge 1.21.1 release](https://www.curseforge.com/minecraft/mc-mods/projecte) (PE1.1.0). Find out first how that version sets and removes EMC values.
-- Gate the Transmutation Table in `progression.js`.
+- Make the Transmutation Table available early, at the point Aleksey picks, through its recipe in `progression.js`.
+- Lock every EMC generator (collectors and anything else that makes EMC without giving up items) until endless mode.
 - Remove EMC from the best items: cores, the Ultimate Catalyst, the Creative Energy Cell and its main parts.
-- Remove or gate passive EMC generators.
-- Look for loops where crafting, crops, chickens, bees or 5x ore processing make EMC from nothing.
+- Early EMC can make sieving, crops and ore processing pointless, so review the values of cheap, farmable items first. Look for loops where crafting, crops, chickens, bees or 5x ore processing make EMC from nothing.
 
-**Done when:** no gated item can be transmuted, and every tier's entry machine still needs the tier before it.
+**Done when:** no gated item can be transmuted, nothing generates EMC before endless mode, and every tier's entry machine still needs the tier before it.
 
 ### 5. Late-game recipes
 - Add a material found only in created dimensions, and use it in the best items.
@@ -74,7 +75,8 @@ Pieces 1, 2, 4 and 6 can run side by side once their answers are in. These share
 - Rewrite chapter titles and all quest text for the exiled alchemists. Keep the style: a quip plus a hint.
 - Split each chapter into two lines, and set point rewards and key prices together, so the first prestige can always buy at least one key.
 - Add chapters for EMC, the sacrifice and the finale, and turn Storage and Getting Around into the quality-of-life chapters.
-- Add the island rewards and the bonus turn-ins for harder islands.
+- Add the island rewards, and the extra turn-ins for harder islands if Aleksey keeps them. No island multiplies prestige points.
+- Write the endings, chosen by the number of prestige point quests completed.
 
 This is too big for one PR. Do one chapter first as a sample, then the rest in small groups.
 
