@@ -70,12 +70,20 @@ jobs:
           JAR_URL="${JAR_URL:-https://github.com/${{ github.repository }}/releases/download/${{ steps.v.outputs.tag }}/$(gh release view "${{ steps.v.outputs.tag }}" --json assets --jq '.assets[0].name')}"
           go install github.com/packwiz/packwiz@latest
           export PATH="$PATH:$(go env GOPATH)/bin"
-          packwiz -y url add "Aleksey's Prestige" "$JAR_URL" --force --meta-folder mods
-          packwiz refresh
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add mods index.toml pack.toml
-          git diff --cached --quiet && { echo "Pack already has this version."; exit 0; }
-          git commit -m "Add Aleksey's Prestige ${{ steps.v.outputs.tag }} to the pack"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          # Other merges land while this runs, so start over from the newest main if the push is refused.
+          for try in 1 2 3 4 5; do
+            git fetch origin main
+            git checkout -f -B main FETCH_HEAD
+            if [ "alekseysprestige-v$(grep '^mod_version=' custom-mods/alekseysprestige/gradle.properties | cut -d= -f2)" != "${{ steps.v.outputs.tag }}" ]; then
+              echo "Main has moved on to another version, whose own run adds it."; exit 0
+            fi
+            packwiz -y url add "Aleksey's Prestige" "$JAR_URL" --force --meta-folder mods
+            packwiz refresh
+            git add mods index.toml pack.toml
+            git diff --cached --quiet && { echo "Pack already has this version."; exit 0; }
+            git commit -m "Add Aleksey's Prestige ${{ steps.v.outputs.tag }} to the pack"
+            git push origin HEAD:main && exit 0
+          done
+          exit 1
