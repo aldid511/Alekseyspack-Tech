@@ -13,23 +13,21 @@ import net.minecraft.util.Mth;
 public final class PrestigeUi {
     private PrestigeUi() {}
 
-    // ---- layout of the HUD bar: top centre, about a fifth of the screen wide ----
-    public static final int HUD_BAR_HEIGHT = 9;
-    public static final int HUD_BAR_TOP = 6;
+    // ---- layout of the HUD bar: bottom left, beside the hotbar and under the chat ----
+    public static final int HUD_BAR_HEIGHT = 5;
+    private static final int HUD_MARGIN = 6;
 
+    /** As wide as fits between the edge and the off-hand slot. */
     public static int hudBarWidth(int screenWidth) {
-        return Mth.clamp(Math.round(screenWidth * 0.2f), 120, 240);
+        return Mth.clamp(screenWidth / 2 - 91 - 29 - 2 * HUD_MARGIN, 40, 90);
     }
 
-    public static int hudBarX(int screenWidth) {
-        return (screenWidth - hudBarWidth(screenWidth)) / 2;
+    public static int hudBarX() {
+        return HUD_MARGIN;
     }
 
-    /** The red button under the bar, to the right of the rank text: {x, y, w, h}. */
-    public static int[] hudButtonRect(Font font, int screenWidth, String rankText) {
-        int x = hudBarX(screenWidth) + Math.round(font.width(rankText) * 0.8f) + 6;
-        int y = HUD_BAR_TOP + HUD_BAR_HEIGHT + 4;
-        return new int[] {x, y, 46, 11};
+    public static int hudBarY(int screenHeight) {
+        return screenHeight - HUD_MARGIN - HUD_BAR_HEIGHT;
     }
 
     // ---- the pulsing blue bar with sparks ----

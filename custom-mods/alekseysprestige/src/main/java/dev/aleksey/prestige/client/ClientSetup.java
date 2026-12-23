@@ -7,6 +7,7 @@ import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.components.Tooltip;
 import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 import net.minecraft.network.chat.Component;
 import net.neoforged.api.distmarker.Dist;
@@ -19,9 +20,8 @@ import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
 import net.neoforged.neoforge.client.event.ScreenEvent;
 
 /**
- * Client wiring: the HUD bar, a key to open the window (P), and a clickable red button on the
- * inventory screen. In-game there is no mouse, so the HUD button is only a picture; the inventory
- * screen shows the real one in the same spot, and hovering the bar there shows the XP.
+ * Client wiring: the HUD bar, a key to open the window (P), and a red button above the inventory
+ * panel that opens it too and shows the XP when hovered.
  */
 public final class ClientSetup {
     private ClientSetup() {}
@@ -30,6 +30,7 @@ public final class ClientSetup {
             InputConstants.KEY_P, "key.categories.alekseysprestige");
 
     private static final PrestigeUi.Bar HUD_BAR = new PrestigeUi.Bar();
+    private static PrestigeUi.RedButton inventoryButton;
 
     @EventBusSubscriber(modid = AlekseysPrestige.MODID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
     public static final class ModEvents {
@@ -63,28 +64,20 @@ public final class ClientSetup {
         public static void onInventoryInit(ScreenEvent.Init.Post event) {
             if (!(event.getScreen() instanceof InventoryScreen)) return;
             Minecraft mc = Minecraft.getInstance();
-            String rank = rankText();
-            int[] r = PrestigeUi.hudButtonRect(mc.font, event.getScreen().width, rank);
-            event.addListener(new PrestigeUi.RedButton(r[0], r[1], r[2], r[3],
+            PrestigeSyncPayload state = PrestigeState.get();
+            inventoryButton = new PrestigeUi.RedButton(0, 0, 46, 11,
                     Component.translatable("gui.alekseysprestige.button"), mc.font, 0.8f,
-                    b -> mc.setScreen(new PrestigeScreen())));
+                    b -> mc.setScreen(new PrestigeScreen()));
+            inventoryButton.setTooltip(Tooltip.create(
+                    Component.translatable("gui.alekseysprestige.hover_xp", state.xp(), state.xpNeeded())));
+            event.addListener(inventoryButton);
         }
 
         @SubscribeEvent
-        public static void onScreenRender(ScreenEvent.Render.Post event) {
-            if (!(event.getScreen() instanceof InventoryScreen)) return;
-            Minecraft mc = Minecraft.getInstance();
-            int sw = event.getScreen().width;
-            int x = PrestigeUi.hudBarX(sw);
-            int w = PrestigeUi.hudBarWidth(sw);
-            int y = PrestigeUi.HUD_BAR_TOP;
-            int h = PrestigeUi.HUD_BAR_HEIGHT;
-            int mx = event.getMouseX();
-            int my = event.getMouseY();
-            if (mx >= x && mx < x + w && my >= y && my < y + h) {
-                PrestigeSyncPayload s = PrestigeState.get();
-                event.getGuiGraphics().renderTooltip(mc.font,
-                        Component.translatable("gui.alekseysprestige.hover_xp", s.xp(), s.xpNeeded()), mx, my);
+        public static void onScreenRender(ScreenEvent.Render.Pre event) {
+            // the recipe book moves the panel, so follow it
+            if (event.getScreen() instanceof InventoryScreen screen && inventoryButton != null) {
+                inventoryButton.setPosition(screen.getGuiLeft() + screen.getXSize() - 46, screen.getGuiTop() - 13);
             }
         }
     }
@@ -95,22 +88,14 @@ public final class ClientSetup {
 
     private static void renderHud(GuiGraphics g, DeltaTracker delta) {
         Minecraft mc = Minecraft.getInstance();
-        if (mc.options.hideGui || mc.getDebugOverlay().showDebugScreen() || mc.player == null) return;
-        int sw = g.guiWidth();
-        int x = PrestigeUi.hudBarX(sw);
-        int w = PrestigeUi.hudBarWidth(sw);
-        HUD_BAR.draw(g, x, PrestigeUi.HUD_BAR_TOP, w, PrestigeUi.HUD_BAR_HEIGHT, PrestigeState.fraction());
-
-        String rank = rankText();
-        int textY = PrestigeUi.HUD_BAR_TOP + PrestigeUi.HUD_BAR_HEIGHT + 6;
+        if (mc.options.hideGui || mc.screen != null || mc.getDebugOverlay().showDebugScreen() || mc.player == null) return;
+        int x = PrestigeUi.hudBarX();
+        int y = PrestigeUi.hudBarY(g.guiHeight());
+        HUD_BAR.draw(g, x, y, PrestigeUi.hudBarWidth(g.guiWidth()), PrestigeUi.HUD_BAR_HEIGHT, PrestigeState.fraction());
         g.pose().pushPose();
-        g.pose().translate(x, textY, 0);
+        g.pose().translate(x - 1, y - 11, 0);
         g.pose().scale(0.8f, 0.8f, 1f);
-        g.drawString(mc.font, rank, 0, 0, 0xFFFFFFFF, true);
+        g.drawString(mc.font, rankText(), 0, 0, 0xFFFFFFFF, true);
         g.pose().popPose();
-
-        int[] r = PrestigeUi.hudButtonRect(mc.font, sw, rank);
-        PrestigeUi.drawRedButton(g, r[0], r[1], r[2], r[3], false, true,
-                Component.translatable("gui.alekseysprestige.button"), mc.font, 0.8f);
     }
 }
