@@ -50,12 +50,15 @@ CHAPTERS = {
         "labels": [],
     },
     "resource_animals": {
-        # two nests
+        # two nests, each filling from the bottom up
         "subtitle": "chickens and bees",
         "pos": {
-            "chickens": (-2.6, 1), "chicken_breeder": (-1.2, -1), "bees": (2.6, 1), "bee_breeding": (1.2, -1),
+            "chickens": (-3.6, 3), "catcher": (-5, 1.4), "chicken_breeder": (-4.6, -0.6), "iron_chicken": (-3, -1.8),
+            "gold_chicken": (-1.6, -0.4), "diamond_chicken": (-1.4, 1.4),
+            "bees": (3.6, 3), "bee_cage": (5, 1.4), "centrifuge": (2.4, 1.2), "bee_breeding": (3.8, -0.6),
+            "redstone_bee": (2.4, -1.8), "diamond_bee": (1.2, -0.4),
         },
-        "labels": [("Chickens", -2.6, 2.5), ("Bees", 2.6, 2.5)],
+        "labels": [("Chickens", -3.4, 4.6), ("Bees", 3.4, 4.6)],
     },
     "immersive_engineering": {
         # the arches of an aqueduct
