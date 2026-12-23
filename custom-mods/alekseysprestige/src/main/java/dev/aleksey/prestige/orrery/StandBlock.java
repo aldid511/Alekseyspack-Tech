@@ -1,6 +1,8 @@
 package dev.aleksey.prestige.orrery;
 
 import com.mojang.serialization.MapCodec;
+import dev.aleksey.prestige.Finale;
+import java.util.List;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.BaseEntityBlock;
@@ -15,11 +17,14 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 
 /**
  * The space above a pedestal. It is unseen; the client draws what the viewer's own team has there. Numbers below
- * WORLDS are for worlds, the rest for finished islands.
+ * ISLANDS are for worlds, those from there to ENDINGS for finished islands, and the last ones for the endings.
  */
 public class StandBlock extends BaseEntityBlock {
-    public static final int WORLDS = 8;
-    public static final IntegerProperty INDEX = IntegerProperty.create("index", 0, 15);
+    public static final int ISLANDS = 8;
+    public static final int ENDINGS = 16;
+    /** The endings in the order of their pedestals. */
+    public static final List<String> ENDING_ORDER = List.of(Finale.RETURNED, Finale.REPLACED);
+    public static final IntegerProperty INDEX = IntegerProperty.create("index", 0, 17);
     private static final MapCodec<StandBlock> CODEC = simpleCodec(StandBlock::new);
     private static final VoxelShape SHAPE = Block.box(3, 1, 3, 13, 13, 13);
 
