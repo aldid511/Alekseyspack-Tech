@@ -11,7 +11,7 @@ CHAPTERS = {
         "subtitle": "don't drop the sapling",
         "pos": {
             "welcome": (0, 6), "crook": (0, 4), "silkworm": (0, 2), "string": (0.6, 0.2),
-            "barrel": (1.8, 4.8), "dirt": (1.8, 2.8), "water_crucible": (-1.8, 3), "sieve": (4.8, -1.6),
+            "barrel": (1.8, 4.8), "dirt": (1.8, 2.8), "water_crucible": (7.4, 2.2), "sieve": (4.8, -1.6),
             "cobble": (7.2, -1.2), "hammer": (9, 0), "gravel": (9.8, 1.6), "porcelain": (9.8, 3.4),
             "lava_crucible": (9.8, 5.2), "cobblegen": (9.8, 7), "start_pick": (4.8, 4.4), "start_classic": (2.4, 6.2),
             "start_lone_tree": (3.4, 7.6), "start_sapling": (4.8, 8.2), "start_pond": (6.2, 7.6), "start_old_school": (7.2, 6.2),
