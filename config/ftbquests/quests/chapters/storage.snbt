@@ -9,13 +9,13 @@
 	id: "0E77E388D0A9F0D1"
 	images: [
 		{
-			height: 14.5d
+			height: 17.3d
 			image: "alekseyspack:textures/quests/storage_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 19.41d
+			width: 23.16d
 			x: 0.0d
-			y: 0.25d
+			y: 1.65d
 		}
 		{
 			height: 2.4d
@@ -25,6 +25,15 @@
 			width: 9.32d
 			x: 0.0d
 			y: -4.3d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/storage_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.3d
+			x: 0.0d
+			y: 7.4d
 		}
 	]
 	order_index: 7
@@ -40,13 +49,6 @@
 					amount: 20
 					id: "010B77AE74407303"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 20"
-					id: "590E44F4A03559CF"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -73,13 +75,6 @@
 					amount: 20
 					id: "70BB4D6CAA6DE941"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 20"
-					id: "318AD8273D9CBE57"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -114,13 +109,6 @@
 					amount: 20
 					id: "4856C7B126C0DDD2"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 20"
-					id: "7E4DBBC88803D4ED"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -158,13 +146,6 @@
 					id: "4343B27DE9178B16"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 20"
-					id: "2B0DD6D6CD30B566"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -191,13 +172,6 @@
 					id: "0EE3A53F13DDB89C"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 20"
-					id: "60C0846B314B6533"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -222,13 +196,6 @@
 					amount: 20
 					id: "1E1C93C8393B9117"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 20"
-					id: "7DBCD2F6726AAB4F"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -276,13 +243,6 @@
 					id: "0C9A4B9B912AEEC4"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 60"
-					id: "4E6010AC1C38BFCD"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "diamond"
 			size: 1.5d
@@ -327,10 +287,12 @@
 					type: "questshop:coins"
 				}
 				{
-					command: "/prestige addxp 20"
+					auto: "enabled"
+					command: "/prestige award 2 storage.autocraft"
 					id: "403980DEDEFA3BCA"
 					permission_level: 2
 					silent: true
+					team_reward: true
 					type: "command"
 				}
 			]
@@ -354,6 +316,140 @@
 			]
 			x: -2.6d
 			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1919BE58AF5DC635"
+			]
+			id: "6DD73FAFD1C2CF00"
+			optional: true
+			rewards: [
+				{
+					amount: 20
+					id: "6D6AAD3CF28D034E"
+					type: "questshop:coins"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "02BC58488E99E3C0"
+					stage: "prestige_key_storage"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: -3.0d
+			y: 8.8d
+		}
+		{
+			dependencies: [
+				"6DD73FAFD1C2CF00"
+			]
+			id: "751FCFF7E1E61B67"
+			optional: true
+			rewards: [
+				{
+					amount: 20
+					id: "07B5D8B35D00FAEA"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 256L
+					id: "0F3AD9F6B169CD79"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 8.8d
+		}
+		{
+			dependencies: [
+				"751FCFF7E1E61B67"
+			]
+			id: "6C675D16C6F50B68"
+			optional: true
+			rewards: [
+				{
+					amount: 20
+					id: "7C93D44B0145692F"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 128L
+					id: "28413E18188411FC"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 8.8d
+		}
+		{
+			dependencies: [
+				"6C675D16C6F50B68"
+			]
+			id: "0D0D09DAC51D939B"
+			optional: true
+			rewards: [
+				{
+					amount: 60
+					id: "3DE9AA9552108F96"
+					type: "questshop:coins"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 1 storage.archive_logic"
+					id: "2660C3A42C5630E1"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 64L
+					id: "7E6FA824914106C7"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "09EA5629E0519291"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor"
+					}
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "00E77101DB4EF6E8"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 8.8d
 		}
 	]
 }

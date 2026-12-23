@@ -9,13 +9,13 @@
 	id: "459194B83D1E22FC"
 	images: [
 		{
-			height: 11.21d
+			height: 13.9d
 			image: "alekseyspack:textures/quests/gear_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 15.0d
+			width: 18.61d
 			x: 0.0d
-			y: -2.25d
+			y: -0.85d
 		}
 		{
 			height: 2.4d
@@ -44,6 +44,15 @@
 			x: 4.4d
 			y: 1.0d
 		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/gear_label2.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.3d
+			x: 0.0d
+			y: 3.2d
+		}
 	]
 	order_index: 8
 	quest_links: [ ]
@@ -58,13 +67,6 @@
 					amount: 25
 					id: "3279FC5435AE261F"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 25"
-					id: "782E8D336E1C4627"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -106,10 +108,12 @@
 					type: "questshop:coins"
 				}
 				{
-					command: "/prestige addxp 75"
+					auto: "enabled"
+					command: "/prestige award 1 gear.angel_ring"
 					id: "34DCAC40805DA573"
 					permission_level: 2
 					silent: true
+					team_reward: true
 					type: "command"
 				}
 			]
@@ -139,13 +143,6 @@
 					id: "381C610566624222"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 25"
-					id: "2D107840B2AC37F0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			tasks: [
@@ -172,13 +169,6 @@
 					id: "0ADB4C92D8DCB46E"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 25"
-					id: "1F5065CA1EBC9C65"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -203,13 +193,6 @@
 					amount: 25
 					id: "10269FCF6F51AFBE"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 25"
-					id: "68765423143F863B"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -237,13 +220,6 @@
 					id: "43DC5B0AAD7C30D7"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 25"
-					id: "57711A3E9DE91591"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -266,13 +242,6 @@
 					id: "036A0F82B93AD32B"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 100"
-					id: "4E017568DB5046DE"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "gear"
 			tasks: [
@@ -287,6 +256,137 @@
 			]
 			x: -5.0d
 			y: -2.8d
+		}
+		{
+			dependencies: [
+				"3BED08094D020C6F"
+			]
+			id: "6FA298F885A90BD5"
+			optional: true
+			rewards: [
+				{
+					amount: 25
+					id: "6F7FB23E230560CC"
+					type: "questshop:coins"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "65FC1A7D2DD1F423"
+					stage: "prestige_key_gear"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: -3.0d
+			y: 4.6d
+		}
+		{
+			dependencies: [
+				"6FA298F885A90BD5"
+			]
+			id: "1112BAA784608BBE"
+			optional: true
+			rewards: [
+				{
+					amount: 25
+					id: "11E76231E5EB40A9"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "596D4F79C10E2FB4"
+					item: {
+						count: 1
+						id: "ironjetpacks:basic_coil"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "51325457D55B6BC6"
+					item: {
+						count: 1
+						id: "ironjetpacks:strap"
+					}
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 4.6d
+		}
+		{
+			dependencies: [
+				"1112BAA784608BBE"
+			]
+			id: "37D87F62C16AFA0E"
+			optional: true
+			rewards: [
+				{
+					amount: 25
+					id: "0179D0DAD75B722F"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "7E843A3D40D200A0"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_helmet"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 4.6d
+		}
+		{
+			dependencies: [
+				"37D87F62C16AFA0E"
+			]
+			id: "2B785F08124567C3"
+			optional: true
+			rewards: [
+				{
+					amount: 75
+					id: "1D1A09CC3040ECE3"
+					type: "questshop:coins"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 1 gear.outfit_legs"
+					id: "7C32A873BC668A02"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "153201E62903109A"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_pants"
+					}
+					type: "item"
+				}
+				{
+					id: "65B3BE3ED07A46E5"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.6d
 		}
 	]
 }

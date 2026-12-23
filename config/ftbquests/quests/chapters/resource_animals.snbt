@@ -9,13 +9,13 @@
 	id: "140D6D56B9922BE6"
 	images: [
 		{
-			height: 10.0d
+			height: 15.7d
 			image: "alekseyspack:textures/quests/resource_animals_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 13.39d
+			width: 21.02d
 			x: 0.0d
-			y: -1.0d
+			y: 1.05d
 		}
 		{
 			height: 2.4d
@@ -24,7 +24,7 @@
 			rotation: 0.0d
 			width: 10.25d
 			x: 0.0d
-			y: -3.3d
+			y: -4.1d
 		}
 		{
 			height: 0.75d
@@ -32,8 +32,8 @@
 			order: 1
 			rotation: 0.0d
 			width: 3.2d
-			x: -2.6d
-			y: 2.5d
+			x: -3.4d
+			y: 4.6d
 		}
 		{
 			height: 0.75d
@@ -41,8 +41,17 @@
 			order: 1
 			rotation: 0.0d
 			width: 1.7d
-			x: 2.6d
-			y: 2.5d
+			x: 3.4d
+			y: 4.6d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/resource_animals_label2.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.3d
+			x: 0.0d
+			y: 6.0d
 		}
 	]
 	order_index: 4
@@ -68,27 +77,49 @@
 					id: "54BB9C00A08665C0"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 12"
-					id: "20061C93286DF085"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			tasks: [
 				{
 					id: "57F57A2EE5DD6C19"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "chickens:roost"
+					}
+					type: "item"
 				}
 			]
-			x: -2.6d
-			y: 1.0d
+			x: -3.6d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"281963B7CBFEDD3A"
+			]
+			id: "4C1665C837378868"
+			rewards: [
+				{
+					amount: 12
+					id: "28AA7548A5108380"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "2D7EF3B25A2A6380"
+					item: {
+						count: 1
+						id: "chickens:catcher"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 1.4d
+		}
+		{
+			dependencies: [
+				"4C1665C837378868"
 			]
 			id: "1D519FA55521EA45"
 			rewards: [
@@ -97,22 +128,110 @@
 					id: "5DC6BC8E86FA30E7"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 12"
-					id: "7D8FC8F519D4F20A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
 					id: "15A18CBEF3E57167"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "chickens:breeder"
+					}
+					type: "item"
 				}
 			]
-			x: -1.2d
-			y: -1.0d
+			x: -4.6d
+			y: -0.6d
+		}
+		{
+			dependencies: [
+				"1D519FA55521EA45"
+			]
+			id: "4C32DCC68D14AD7B"
+			rewards: [
+				{
+					amount: 36
+					id: "6DBE5140BDDC069F"
+					type: "questshop:coins"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "02F2829B067D902E"
+					item: {
+						components: {
+							"minecraft:custom_model_data": 203
+						}
+						count: 1
+						id: "chickens:chicken"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -1.8d
+		}
+		{
+			dependencies: [
+				"4C32DCC68D14AD7B"
+			]
+			id: "42E2E61DC96F0E46"
+			optional: true
+			rewards: [
+				{
+					amount: 12
+					id: "079D6A1DF0845226"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "2E31FE793D9CE17E"
+					item: {
+						components: {
+							"minecraft:custom_model_data": 300
+						}
+						count: 1
+						id: "chickens:chicken"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: -1.6d
+			y: -0.4d
+		}
+		{
+			dependencies: [
+				"42E2E61DC96F0E46"
+			]
+			id: "6FCF5DB88C05D377"
+			optional: true
+			rewards: [
+				{
+					amount: 12
+					id: "14D1160B730AB6EA"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "12F29100BA484D41"
+					item: {
+						components: {
+							"minecraft:custom_model_data": 301
+						}
+						count: 1
+						id: "chickens:chicken"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: -1.4d
+			y: 1.4d
 		}
 		{
 			dependencies: [
@@ -134,52 +253,275 @@
 					id: "5D79C3DF4160530E"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 12"
-					id: "4889079A295A80FD"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			tasks: [
 				{
 					id: "52F308D29F2EB89B"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "productivebees:advanced_oak_beehive"
+					}
+					type: "item"
 				}
 			]
-			x: 2.6d
-			y: 1.0d
+			x: 3.6d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"519B0BE445D0FC9E"
 			]
-			id: "032C7DF9A960F086"
-			optional: true
+			id: "07E7411EA7166035"
 			rewards: [
 				{
 					amount: 12
-					id: "276DC40454833FB1"
+					id: "131E3E6A09BC9B5C"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 12"
-					id: "23575C1C8058D382"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
 				{
+					count: 4L
+					id: "7B2E33A362E49A05"
+					item: {
+						count: 1
+						id: "productivebees:bee_cage"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.4d
+		}
+		{
+			dependencies: [
+				"519B0BE445D0FC9E"
+			]
+			id: "5A90FBFCE37A4D2D"
+			rewards: [
+				{
+					amount: 12
+					id: "4E76FD055C2911FC"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "196BD34350E120CA"
+					item: {
+						count: 1
+						id: "productivebees:centrifuge"
+					}
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"07E7411EA7166035"
+				"5A90FBFCE37A4D2D"
+			]
+			id: "032C7DF9A960F086"
+			rewards: [
+				{
+					amount: 36
+					id: "276DC40454833FB1"
+					type: "questshop:coins"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					count: 8L
 					id: "2424635438897397"
-					type: "checkmark"
+					item: {
+						components: {
+							"productivebees:bee_type": "productivebees:iron"
+						}
+						count: 1
+						id: "productivebees:configurable_honeycomb"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 3.8d
+			y: -0.6d
+		}
+		{
+			dependencies: [
+				"032C7DF9A960F086"
+			]
+			id: "38A9D2818280BD29"
+			optional: true
+			rewards: [
+				{
+					amount: 12
+					id: "63B55D296AFF411A"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7CC5225768CE0300"
+					item: {
+						components: {
+							"productivebees:bee_type": "productivebees:redstone"
+						}
+						count: 1
+						id: "productivebees:configurable_honeycomb"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: -1.8d
+		}
+		{
+			dependencies: [
+				"38A9D2818280BD29"
+			]
+			id: "5A01CBEF127E0E1F"
+			optional: true
+			rewards: [
+				{
+					amount: 12
+					id: "2EC07630F8FB14BC"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "2323394BA4087958"
+					item: {
+						components: {
+							"productivebees:bee_type": "productivebees:diamond"
+						}
+						count: 1
+						id: "productivebees:configurable_honeycomb"
+					}
+					match_components: "fuzzy"
+					type: "item"
 				}
 			]
 			x: 1.2d
-			y: -1.0d
+			y: -0.4d
+		}
+		{
+			dependencies: [
+				"281963B7CBFEDD3A"
+			]
+			id: "1D3CC2D7B030FD59"
+			optional: true
+			rewards: [
+				{
+					amount: 12
+					id: "4FAE0154C58A4295"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "24F4305A5E318927"
+					item: {
+						count: 1
+						id: "minecraft:egg"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 7.3999999999999995d
+		}
+		{
+			dependencies: [
+				"1D3CC2D7B030FD59"
+			]
+			id: "1373FE3B63E32A8C"
+			optional: true
+			rewards: [
+				{
+					amount: 12
+					id: "658008CBAF8AB0E1"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "048F2360216C5568"
+					item: {
+						count: 1
+						id: "minecraft:feather"
+					}
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 7.3999999999999995d
+		}
+		{
+			dependencies: [
+				"1373FE3B63E32A8C"
+			]
+			id: "0109AD3480AF2D71"
+			optional: true
+			rewards: [
+				{
+					amount: 12
+					id: "3BFFC6BD2DB99FA3"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "29850226F94D7AE2"
+					item: {
+						count: 1
+						id: "minecraft:honey_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 7.3999999999999995d
+		}
+		{
+			dependencies: [
+				"0109AD3480AF2D71"
+			]
+			id: "4C677428FCBDC141"
+			optional: true
+			rewards: [
+				{
+					amount: 36
+					id: "749B785B2817D39E"
+					type: "questshop:coins"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 16L
+					id: "2F4A8A2DA471ACFE"
+					item: {
+						count: 1
+						id: "productivebees:honey_treat"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 7.3999999999999995d
 		}
 	]
 }

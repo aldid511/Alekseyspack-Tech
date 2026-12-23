@@ -9,13 +9,13 @@
 	id: "416E1D1677E9D70F"
 	images: [
 		{
-			height: 14.3d
+			height: 17.1d
 			image: "alekseyspack:textures/quests/atelier_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 19.14d
+			width: 22.89d
 			x: 0.0d
-			y: 0.35d
+			y: 1.75d
 		}
 		{
 			height: 2.4d
@@ -25,6 +25,15 @@
 			width: 15.78d
 			x: 0.0d
 			y: -4.1d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/atelier_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.3d
+			x: 0.0d
+			y: 7.4d
 		}
 	]
 	order_index: 9
@@ -40,13 +49,6 @@
 					amount: 25
 					id: "10E65C9E0E276FBB"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 25"
-					id: "2867908FB844885B"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -74,13 +76,6 @@
 					id: "32C3F4A258224054"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 25"
-					id: "770151F629E3F5E5"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -105,13 +100,6 @@
 					amount: 25
 					id: "5E0CD5F6B008CE25"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 25"
-					id: "170F7C42DA0A6B56"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -138,13 +126,6 @@
 					amount: 25
 					id: "73E52B3C71FCF083"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 25"
-					id: "3D2BCEF5CE111F6C"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -173,13 +154,6 @@
 					id: "327289FA05B0C03C"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 25"
-					id: "57AF0E220374DE4E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -207,10 +181,12 @@
 					type: "questshop:coins"
 				}
 				{
-					command: "/prestige addxp 75"
+					auto: "enabled"
+					command: "/prestige award 1 atelier.quarry_builder"
 					id: "2E21D1C595900785"
 					permission_level: 2
 					silent: true
+					team_reward: true
 					type: "command"
 				}
 			]
@@ -240,13 +216,6 @@
 					id: "5A5A17823E6577EF"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 25"
-					id: "224FD7D780F5F1F9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -260,6 +229,149 @@
 			]
 			x: 3.6d
 			y: -1.8d
+		}
+		{
+			dependencies: [
+				"0510F43F94016182"
+			]
+			id: "2F94B6609401A9F1"
+			optional: true
+			rewards: [
+				{
+					amount: 25
+					id: "4A3EBF2252FE823A"
+					type: "questshop:coins"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "79F0DF999C8C337A"
+					stage: "prestige_key_atelier"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: -4.0d
+			y: 8.8d
+		}
+		{
+			dependencies: [
+				"2F94B6609401A9F1"
+			]
+			id: "06A306E4AD0D4159"
+			optional: true
+			rewards: [
+				{
+					amount: 25
+					id: "34B943504A05932B"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 512L
+					id: "47D2C00B29D1F949"
+					item: {
+						count: 1
+						id: "minecraft:smooth_stone"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 8.8d
+		}
+		{
+			dependencies: [
+				"06A306E4AD0D4159"
+			]
+			id: "3340D7DB0FB3F9F8"
+			optional: true
+			rewards: [
+				{
+					amount: 25
+					id: "7FD5990AF42271B7"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 256L
+					id: "27323A6C597BA138"
+					item: {
+						count: 1
+						id: "minecraft:bricks"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.8d
+		}
+		{
+			dependencies: [
+				"3340D7DB0FB3F9F8"
+			]
+			id: "40A13064C9817928"
+			optional: true
+			rewards: [
+				{
+					amount: 25
+					id: "156D2797283A8E2A"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 256L
+					id: "03D547F246F9ECA8"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 8.8d
+		}
+		{
+			dependencies: [
+				"40A13064C9817928"
+			]
+			id: "038AF2DD37301DD9"
+			optional: true
+			rewards: [
+				{
+					amount: 75
+					id: "315CAE35066E45E2"
+					type: "questshop:coins"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 1 atelier.hall_light"
+					id: "331938C620DDAE57"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 64L
+					id: "08F43C0F34A96B72"
+					item: {
+						count: 1
+						id: "minecraft:sea_lantern"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 8.8d
 		}
 	]
 }

@@ -28,8 +28,7 @@ Renaming a key or a chapter file name gives the quest a new id and players lose 
 13. Magnum Opus: everything the Creative Energy Cell is made of
 
 The story is the exiled Ninth Athanor (docs/VISION.md). Story lines live in `STORY` in `text.py` and are shown above
-a quest's hint. Prestige keys, the two quest lines, the Sacrifice chapter and EMC quests are not in the book yet,
-because the prestige rework and the EMC mod do not exist.
+a quest's hint. The Sacrifice chapter and EMC quests are not in the book yet.
 
 ## Not done yet
 - AStages gating (quests only guide for now; items are not locked).
@@ -66,3 +65,12 @@ Shop shelves live in `kubejs/data/alekseyspack/questshop/` (`shop_categories/*.j
 | boss_drops | The Dragon |
 
 Players open the shop with the sidebar button or `/hqs shop`. Mob coin drops are off (`config/questshop-common.toml`).
+
+## Prestige points and second lines
+
+- The last quest of each chapter's main line pays points once per run (`POINTS` in `scripts/quests/book.py`), with
+  `/prestige award <points> <chapter>.<quest>`. Each paid quest also counts toward the ending.
+- Every chapter has a second line (`second_line` in `book.py`). Chapters 1 to 5 have theirs open.
+  Chapters 6 to 13 are sealed until the team buys that chapter's key in the prestige shop.
+- A full first run pays 27 points from the main lines and 16 from second lines. The numbers are estimates and haven't been played.
+

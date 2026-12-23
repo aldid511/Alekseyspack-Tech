@@ -15,7 +15,7 @@
 			rotation: 0.0d
 			width: 18.4d
 			x: 6.7d
-			y: -0.05d
+			y: 1.35d
 		}
 		{
 			height: 2.4d
@@ -25,6 +25,15 @@
 			width: 12.09d
 			x: 6.7d
 			y: -2.3d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/immersive_engineering_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.3d
+			x: 6.7d
+			y: 4.8d
 		}
 	]
 	order_index: 5
@@ -40,13 +49,6 @@
 					amount: 15
 					id: "6235572E5F9541FC"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 15"
-					id: "742CE51BB8D2BCEB"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -74,13 +76,6 @@
 					id: "737CC645C30EB588"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 15"
-					id: "36638C25F50EC25C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -105,13 +100,6 @@
 					amount: 15
 					id: "0C6DC273EC5CC142"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 15"
-					id: "57C0AE7E16032AC7"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -139,13 +127,6 @@
 					id: "769DA2B13DC83EAD"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 15"
-					id: "523F8D06CDCA1C49"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -171,13 +152,6 @@
 					amount: 15
 					id: "6E67CB78ED25B25C"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 15"
-					id: "18931E118F5B0FEB"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -215,13 +189,6 @@
 					id: "2F6B26A6BFDB1F50"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 45"
-					id: "2AD19CF21068F1CA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "diamond"
 			size: 1.5d
@@ -250,13 +217,6 @@
 					id: "21D7823492CFDD23"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 15"
-					id: "5E1213B553410056"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -281,13 +241,6 @@
 					amount: 15
 					id: "1267014FDAA75151"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 15"
-					id: "5B20FFA6F61B54F1"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -322,13 +275,6 @@
 					amount: 15
 					id: "076DB4AF95244788"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 15"
-					id: "117BB9802AF14DBA"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -366,13 +312,6 @@
 					id: "0E2D0638CD88FAFE"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 15"
-					id: "0FDE5CAE3FE709B6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -394,13 +333,6 @@
 					amount: 15
 					id: "2F76093F738EFEDB"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 15"
-					id: "4010A5A15B0EF7D5"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -430,10 +362,12 @@
 					type: "questshop:coins"
 				}
 				{
-					command: "/prestige addxp 60"
+					auto: "enabled"
+					command: "/prestige award 2 immersive_engineering.arc_furnace"
 					id: "4A3E10549AFB9295"
 					permission_level: 2
 					silent: true
+					team_reward: true
 					type: "command"
 				}
 			]
@@ -460,13 +394,6 @@
 					id: "6C91448738457611"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 15"
-					id: "0BA203DD35AEF45C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -480,6 +407,131 @@
 			]
 			x: 10.4d
 			y: 3.4d
+		}
+		{
+			dependencies: [
+				"3A1BFFDF85EB4FB7"
+			]
+			id: "79C0AF9309FBAA2C"
+			optional: true
+			rewards: [
+				{
+					amount: 15
+					id: "5E07349DF105A353"
+					type: "questshop:coins"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6465A84624E589DC"
+					stage: "prestige_key_immersive_engineering"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: 3.7d
+			y: 6.199999999999999d
+		}
+		{
+			dependencies: [
+				"79C0AF9309FBAA2C"
+			]
+			id: "18CB655A64483FE1"
+			optional: true
+			rewards: [
+				{
+					amount: 15
+					id: "66E1AFF74A691A6A"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 256L
+					id: "1D2191142D9AB662"
+					item: {
+						count: 1
+						id: "immersiveengineering:coal_coke"
+					}
+					type: "item"
+				}
+			]
+			x: 5.7d
+			y: 6.199999999999999d
+		}
+		{
+			dependencies: [
+				"18CB655A64483FE1"
+			]
+			id: "4F6A7A8037696A2D"
+			optional: true
+			rewards: [
+				{
+					amount: 15
+					id: "58D84A3680D42811"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 128L
+					id: "05E222B58E30B670"
+					item: {
+						count: 1
+						id: "immersiveengineering:ingot_steel"
+					}
+					type: "item"
+				}
+			]
+			x: 7.7d
+			y: 6.199999999999999d
+		}
+		{
+			dependencies: [
+				"4F6A7A8037696A2D"
+			]
+			id: "07521CA5E055F7FB"
+			optional: true
+			rewards: [
+				{
+					amount: 45
+					id: "193FD1C34F37D6C9"
+					type: "questshop:coins"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 1 immersive_engineering.levy_blocks"
+					id: "3CB94862F2C8F597"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 32L
+					id: "4E1D8A02DDC0EAE2"
+					item: {
+						count: 1
+						id: "immersiveengineering:light_engineering"
+					}
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "4B0E3D1CB2F7CEEB"
+					item: {
+						count: 1
+						id: "immersiveengineering:heavy_engineering"
+					}
+					type: "item"
+				}
+			]
+			x: 9.7d
+			y: 6.199999999999999d
 		}
 	]
 }
