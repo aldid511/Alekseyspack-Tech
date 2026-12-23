@@ -104,11 +104,10 @@ def build():
                 x, z = polar(0, 0, r, a + math.degrees(o / r)); put(x, z, "floor")
     ring(0, 0, 17, "inlay"); ring(0, 0, 14, "gold", .9)
     disc(0, 0, 12, "hall", "hall2"); ring(0, 0, 12, "inlay")
-    ring(0, 0, 8, "carpet", 1.6)
-    disc(0, 0, 6, "sealed"); ring(0, 0, 6, "brass", .9); disc(0, 0, 3, "glow"); disc(0, 0, 1, "hot")
+    disc(0, 0, 8, "sealed"); ring(0, 0, 8, "brass", .9); disc(0, 0, 4, "glow"); disc(0, 0, 1, "hot")
     for a in range(0, 360, 45):                             # modded pieces set into the furnace foot
-        put(*polar(0, 0, 5, a + 22.5), "mod")
-    rect(-1, 4, 1, 7, "hot")                                # the hearth faces arrivals
+        put(*polar(0, 0, 6, a + 22.5), "mod")
+    rect(-2, 3, 2, 7, "hot")                                # the hearth faces arrivals
     for k in range(9):
         x, z = polar(0, 0, 11, k * 40); dot(x, z, "brass", 1); put(x, z, "hot")
 
@@ -249,7 +248,7 @@ def paths():
 
 
 AREAS = [  # number, name, badge position, label position (blocks), what it is, blocks
-    (1, "The Athanor", (0, -17.5), None, "The furnace tower, about 34 blocks tall, ringed by nine flames, in an open round hall 49 blocks wide.",
+    (1, "The Athanor", (0, -17.5), None, "The furnace tower, 45 blocks tall, ringed by nine flames, in an open round hall 49 blocks wide.",
      "Extended Crafting core and pedestals, Draconic energy core, Powah energizing orb"),
     (2, "Arrival terrace", (0, 54.5), (0, 58.5), "Where you land from your island. The furnace's hearth faces you.", None),
     (3, "Tribunal", (-13, -61), (0, -66.5), "Three thrones. A prestige brings the team to the ring in front of them, and the key shop opens.", None),
