@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/ProjectE/custom_emc.json"
+hash = "c48415a4e17bb67b88da49a961a2c350551a890dc61a903dc38ae56416b88101"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
@@ -107,6 +111,10 @@ hash = "47848a477d360ef335943ed9ab0f076cecd539a08c528ca2459adc909c19d105"
 [[files]]
 file = "config/skyblockbuilder/templates/islands/sapling.nbt"
 hash = "d6eb00897cbb72088379651d4cd3e652e65e17f9df25c047c42b5650812baaf8"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/athanor_sigil.png"
+hash = "7b5fa9a0ee9398d23816fb2c6357a58760ee06d2343b80ad9acfd970a11d24eb"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/atelier_banner.png"
@@ -745,6 +753,10 @@ file = "kubejs/data/alekseysprestige/prestige_shop.json"
 hash = "69db9e11f4ba776816da29fcd1e22d4681f60a505c456865bdac38d772e345c9"
 
 [[files]]
+file = "kubejs/server_scripts/emc.js"
+hash = "6f8562833ef7fe821007579566938018dcb1ea49c40425a2bc02a2c911b859f4"
+
+[[files]]
 file = "kubejs/server_scripts/end_teleport.js"
 hash = "60e0c580185ecd5579622261f3da72bd7d2b68f8d14b440cea953474b2abcdc3"
 
@@ -759,6 +771,10 @@ hash = "ed3305416dab4a5362fc6f9e97ad89b8abd73b3b160cbf29a942aaa405abd06f"
 [[files]]
 file = "kubejs/server_scripts/twerk_growth.js"
 hash = "2a311a0432a3120e0a106160df992279a46bcdc6c968f3e407c4fdcbd50d4823"
+
+[[files]]
+file = "kubejs/startup_scripts/items.js"
+hash = "2619309e28651703ae47f8e5f8bf08075a0c61970d12dd3cb24e1e68b3650ec3"
 
 [[files]]
 file = "mods/ae2.pw.toml"
@@ -1008,6 +1024,11 @@ metafile = true
 [[files]]
 file = "mods/productivebees.pw.toml"
 hash = "7aa8bf129e51bda25386e18ebcd0db7eae278e95227406e8101a320cacf2f9b6"
+metafile = true
+
+[[files]]
+file = "mods/projecte.pw.toml"
+hash = "bdca798ffe4124bf43ea13f1fa5f0593a7539762240edb56c47b1976b413ebc4"
 metafile = true
 
 [[files]]
