@@ -74,7 +74,7 @@ The prestige scene uses vanilla sounds. Add original or freely licensed sound fo
 The ending depends on how many prestige point quests the team has completed; the mod already keeps that count. After the finale, open endless mode and unlock the items that give free EMC. Mod code first, then the quests that use it.
 
 ### J. Version notes
-Merge [PR 2](https://github.com/aldid511/Alekseyspack-Tech/pull/2), then write a chapter in `docs/versions/0.1.md` for each merged PR.
+Write a chapter in `docs/versions/0.1.md` for each merged PR that doesn't have one yet.
 
 ### K. Balance and playtest
 The numbers are guesses: point rewards, key prices, judgement grades, EMC values. The [timing write-up](https://claude.ai/artifact/TvsrhqeFtibWZ5mQCzH6v4) suggests a first prestige at about 27 hours. Aleksey plays; give them a short list of what to try.
