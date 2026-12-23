@@ -39,6 +39,8 @@ say "/time set midnight"; sleep 40; shot 03-midnight
 say "/hub"; sleep 120; shot 04-hub
 xdotool key F1; sleep 30; shot 05-hub-nohud
 say "/time set noon"; sleep 40; shot 06-noon
+xdotool key k; sleep 40; shot 07-noon-noshader
+say "/time set midnight"; sleep 30; shot 08-midnight-noshader
 kill $PID; sleep 5
 cp /tmp/client.log $OUT/client.log
 grep -nE "ERROR|FATAL|Exception|Crash|Missing or unsupported|requires|joined the game|shader|Iris" $OUT/client.log | head -300 > $OUT/errors.txt
