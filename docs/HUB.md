@@ -23,7 +23,15 @@ What the mod's blocks do goes by block name (`hub/HubEvents.java`): `island_gate
 
 All three are entities inside the structure. `hub.py` places them with `person`, `painting` and `label`. The people are placeholders: their lines are `npc.alekseysprestige.*` in the mod's language file. Labels are text displays, so walls hide them.
 
-The Orrery of Worlds is scenery for now.
+## The Orrery of Worlds
+
+Code in `orrery/`. Everyone sees their own team's worlds and islands there.
+
+- Each world a team member made with RFTools Dimensions gets a sphere on one of eight pedestals. Right click it to go there. The orrery itself opens a list with all of them.
+- A dark sphere has no power. RFTools kills everyone in such a world, so the Orrery won't send anyone there.
+- On arrival the mod looks for a safe spot near x 8, z 8, builds a small platform if there is none, and places a way stone. Right click the way stone to return to the hub.
+- Islands the team has prestiged from stand along the wall as trophies. They can't be visited.
+- RFTools Dimensions has no public way to list worlds, so `Worlds.java` reads its saved data by reflection. After updating that mod, check that the spheres still show.
 
 ## Sounds
 

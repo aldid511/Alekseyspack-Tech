@@ -110,6 +110,7 @@ public final class PrestigeActions {
         team.runPoints = 0;
         team.runQuests.clear();
         team.shopOpen = true;
+        if (!team.island.isEmpty()) team.finishedIslands.add(team.island);
         team.island = "";
         team.home = null;
         PrestigeData.get(starter.server).setDirty();

@@ -1,6 +1,7 @@
 package dev.aleksey.prestige;
 
 import dev.aleksey.prestige.hub.Sculptures;
+import dev.aleksey.prestige.orrery.Orrery;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
@@ -18,6 +19,7 @@ public class AlekseysPrestige {
     public AlekseysPrestige(IEventBus modBus) {
         Sculptures.register(modBus);
         PrestigeSounds.register(modBus);
+        Orrery.register(modBus);
         // Everything else registers itself through @EventBusSubscriber classes.
     }
 
