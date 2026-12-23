@@ -89,6 +89,10 @@ file = "config/ftbquests/quests/lang/en_us.snbt"
 hash = "52b7e521f37768391471e187fa791b199fb87ab37c125040b8b6b380c19e6e75"
 
 [[files]]
+file = "config/iris.properties"
+hash = "7966686d72372b327f9d0a3b217d293f0c414200112889a5259402cec3a62478"
+
+[[files]]
 file = "config/questshop-common.toml"
 hash = "e3242e6488644ee3eca1b4d205a6596a527a166b858e3aff925de6caaa686765"
 
@@ -1038,6 +1042,11 @@ metafile = true
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
 
 [[files]]
