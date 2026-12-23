@@ -1,0 +1,323 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "island_broken_ring"
+	group: ""
+	icon: {
+		id: "minecraft:candle"
+	}
+	id: "2185B56913185F49"
+	images: [
+		{
+			height: 15.2d
+			image: "alekseyspack:textures/quests/island_broken_ring_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 20.35d
+			x: 0.0d
+			y: -1.6d
+		}
+		{
+			height: 2.4d
+			image: "alekseyspack:textures/quests/island_broken_ring_banner.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.57d
+			x: 0.0d
+			y: -6.5d
+		}
+	]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2B264995D8DA71A1"
+			rewards: [
+				{
+					amount: 40
+					id: "3DB185ECC3B48DC2"
+					type: "questshop:coins"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "136A02957CB3FF43"
+					stage: "prestige_island_broken_ring"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"2B264995D8DA71A1"
+			]
+			hide_until_deps_complete: true
+			id: "1F8DA16BDDAF4F86"
+			rewards: [
+				{
+					amount: 40
+					id: "656A9A7474BBAE78"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "59519DC5A895A01B"
+					item: {
+						count: 1
+						id: "minecraft:clay_ball"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "2605C405C56DE7C0"
+					item: {
+						count: 1
+						id: "minecraft:sugar_cane"
+					}
+					type: "item"
+				}
+			]
+			x: -2.9d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"1F8DA16BDDAF4F86"
+			]
+			hide_until_deps_complete: true
+			id: "42B04E1073B0CD74"
+			rewards: [
+				{
+					amount: 40
+					id: "0EB6C369D8D179D0"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 3L
+					id: "013228411AC4F841"
+					item: {
+						count: 1
+						id: "minecraft:honeycomb"
+					}
+					type: "item"
+				}
+			]
+			x: -4.4d
+			y: 0.8d
+		}
+		{
+			dependencies: [
+				"42B04E1073B0CD74"
+			]
+			hide_until_deps_complete: true
+			id: "322C27C0B5218967"
+			rewards: [
+				{
+					amount: 40
+					id: "009E82751E1185D9"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "4368CB7193E2689E"
+					item: {
+						count: 1
+						id: "minecraft:wheat"
+					}
+					type: "item"
+				}
+			]
+			x: -3.9d
+			y: -2.2d
+		}
+		{
+			dependencies: [
+				"2B264995D8DA71A1"
+			]
+			hide_until_deps_complete: true
+			id: "1F417BBF2253AA15"
+			rewards: [
+				{
+					amount: 40
+					id: "5FFA4693AF50EBAE"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "4C3A6BB96B314951"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"1F417BBF2253AA15"
+			]
+			hide_until_deps_complete: true
+			id: "73C57459C195711E"
+			rewards: [
+				{
+					amount: 40
+					id: "7EEE84839C4CA395"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "21C1A34265E51899"
+					item: {
+						count: 1
+						id: "minecraft:cactus"
+					}
+					type: "item"
+				}
+			]
+			x: 4.4d
+			y: 0.8d
+		}
+		{
+			dependencies: [
+				"73C57459C195711E"
+			]
+			hide_until_deps_complete: true
+			id: "1FD1B284D6BE92C5"
+			rewards: [
+				{
+					amount: 40
+					id: "4445F395A2933A08"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "3B5CA67342E4C8EE"
+					item: {
+						count: 1
+						id: "minecraft:lava_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 3.9d
+			y: -2.3d
+		}
+		{
+			dependencies: [
+				"1FD1B284D6BE92C5"
+			]
+			hide_until_deps_complete: true
+			id: "046649C40020B348"
+			rewards: [
+				{
+					amount: 40
+					id: "31B977A554E98B9F"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "14E645F36230D650"
+					item: {
+						count: 1
+						id: "minecraft:nether_wart"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -4.2d
+		}
+		{
+			dependencies: [
+				"322C27C0B5218967"
+				"046649C40020B348"
+			]
+			dependency_requirement: "one_completed"
+			hide_until_deps_complete: true
+			id: "579F65F54F2215B3"
+			rewards: [
+				{
+					amount: 40
+					id: "2C1F02463159CBC2"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "5AD537A60329E282"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -4.2d
+		}
+		{
+			dependencies: [
+				"322C27C0B5218967"
+				"046649C40020B348"
+				"579F65F54F2215B3"
+			]
+			hide_until_deps_complete: true
+			id: "071C3756E6A25B23"
+			rewards: [
+				{
+					amount: 200
+					id: "7552F9ACECEDD103"
+					type: "questshop:coins"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 3 island_broken_ring.ring_whole"
+					id: "76BAD90247E93322"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					consume_items: true
+					count: 9L
+					id: "27BCF2B9B6206BB6"
+					item: {
+						count: 1
+						id: "minecraft:candle"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

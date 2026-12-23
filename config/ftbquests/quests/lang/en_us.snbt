@@ -3,11 +3,14 @@
 	chapter.0E77E388D0A9F0D1.title: "8. The Lattice"
 	chapter.10138904D2605D92.title: "7. The Refinery"
 	chapter.140D6D56B9922BE6.title: "5. Living Stock"
+	chapter.1D0E41FC5C3BECC1.title: "14. The Sacrifice"
 	chapter.1E8B8B9F5C68C68A.title: "1. Exile"
+	chapter.2185B56913185F49.title: "Nine Small Flames"
 	chapter.22342087C3E31DF2.title: "4. The Athanor"
 	chapter.416E1D1677E9D70F.title: "10. The Atelier"
 	chapter.459194B83D1E22FC.title: "9. Movement"
 	chapter.46241502AD047BC9.title: "6. The Foundry"
+	chapter.4B8567D19524A457.title: "What the Fire Left"
 	chapter.50BF388EADAD05A2.title: "11. The Descent"
 	chapter.714FF253FC6E3556.title: "12. Rifts"
 	chapter.725BF27F58EB4992.title: "13. Magnum Opus"
@@ -41,6 +44,16 @@
 		"A stack of sea lanterns. Prismarine has to come from somewhere."
 	]
 	quest.038AF2DD37301DD9.title: "Light for a Hall"
+	quest.0396FEBDC50B20B3.quest_desc: [
+		"A measure of thought, poured into the fire."
+		""
+		"256 basic control circuits, taken."
+	]
+	quest.0396FEBDC50B20B3.title: "Thought"
+	quest.03C2EA239C18DFB0.quest_desc: [
+		"Silkworms from leaves, string, then a crimson sieve."
+	]
+	quest.03C2EA239C18DFB0.title: "Sifting the Ashes"
 	quest.03FE9795096BB208.quest_desc: [
 		"An alchemist stirs. An exiled alchemist builds something to stir for them."
 		""
@@ -51,6 +64,10 @@
 		"Here's a little friend for later. Keep it somewhere safe and warm. Well, it's already warm."
 	]
 	quest.03FE9795096BB208.title: "Mixer"
+	quest.046649C40020B348.quest_desc: [
+		"Soul sand, nether wart and crimson."
+	]
+	quest.046649C40020B348.title: "The Red Shard"
 	quest.04AF2DEDCF10AD5B.quest_desc: [
 		"Items go in separately and come out as something that never existed. This is real alchemy."
 		""
@@ -91,10 +108,22 @@
 		"Eight stacks of smooth stone."
 	]
 	quest.06A306E4AD0D4159.title: "Floors for a Hall"
+	quest.071C3756E6A25B23.quest_desc: [
+		"The ring is whole. The ninth flame belongs to the Ninth Athanor."
+		""
+		"Nine candles, taken. Both ways round must be finished."
+	]
+	quest.071C3756E6A25B23.title: "Nine Flames Lit"
 	quest.07521CA5E055F7FB.quest_desc: [
 		"Engineering blocks by the crate, for machines you haven't planned yet."
 	]
 	quest.07521CA5E055F7FB.title: "Frames of the Foundry"
+	quest.07789DA1C2D24A6F.quest_desc: [
+		"Hard start. Better story."
+		""
+		"A small gift, and two turn-ins that only this island can finish."
+	]
+	quest.07789DA1C2D24A6F.title: "Sapling"
 	quest.078495D9254D900B.quest_desc: [
 		"An athanor is a furnace that never goes out. Before you can keep one, you need things that turn."
 		""
@@ -131,6 +160,10 @@
 		"There's stuff in the dirt. Seeds, rocks, and a lot more once you get a better mesh. Lots of clicking ahead."
 	]
 	quest.0A146985289B8F56.title: "The Sieve"
+	quest.0A73D771B6043432.quest_desc: [
+		"A small gift for the pond."
+	]
+	quest.0A73D771B6043432.title: "Pond"
 	quest.0A749D52605A3662.quest_desc: [
 		"Flight was a privilege of rank. You've been stripped of rank. Take it anyway."
 		""
@@ -139,6 +172,10 @@
 		"It runs on XP while you fly. A mob farm suddenly sounds like a good idea."
 	]
 	quest.0A749D52605A3662.title: "Angel Ring"
+	quest.0AC4C975FD36195C.quest_desc: [
+		"64 apples, taken."
+	]
+	quest.0AC4C975FD36195C.title: "Fruit of One Tree"
 	quest.0AC688C788338AB5.quest_desc: [
 		"Iron that grew on a stick. Breed the iron crop first."
 	]
@@ -209,18 +246,32 @@
 		"Spares for sixteen jetpacks, in case the whole faction wants one."
 	]
 	quest.1112BAA784608BBE.title: "Coils for the Company"
+	quest.1156971D2B229C43.quest_desc: [
+		"Buy the island in the prestige shop and start a run on it to open this."
+	]
+	quest.1156971D2B229C43.title: "Under Seal"
 	quest.1166D4D863A54401.quest_desc: [
 		"The comfy start. A whole lawn. Practically a mansion."
 		""
 		"Grass spreads. A second tree is cheap insurance against one bad swing."
 	]
 	quest.1166D4D863A54401.title: "Classic: Lawn Care"
+	quest.1238B1C3E53BFD57.quest_desc: [
+		"A small gift for the old shape."
+	]
+	quest.1238B1C3E53BFD57.title: "Old School"
 	quest.1373FE3B63E32A8C.quest_desc: [
 		"Someone is writing the faction's side of the story."
 		""
 		"A stack of feathers. Somebody still writes with a quill."
 	]
 	quest.1373FE3B63E32A8C.title: "Feathers for the Archive"
+	quest.13914A683B89F16E.quest_desc: [
+		"Begin with what costs nothing. They will notice anyway."
+		""
+		"2048 cobblestone, taken. A cobble generator and patience."
+	]
+	quest.13914A683B89F16E.title: "Stone"
 	quest.1395D414C52007AE.quest_desc: [
 		"Five measures from one. The Concordance calls it impossible without fraud. Show them the fraud is excellent."
 		""
@@ -317,12 +368,26 @@
 		"Leaves are mostly water if you squint. Give them a pot and some time. Pond people can skip this one."
 	]
 	quest.1E4113010C791CC5.title: "Leaf Soup"
+	quest.1F417BBF2253AA15.quest_desc: [
+		"Bridge the other way for stone, gravel and coal."
+	]
+	quest.1F417BBF2253AA15.title: "Stone and Coal"
+	quest.1F8DA16BDDAF4F86.quest_desc: [
+		"Nine shards, nine candles. Someone meant them to be joined."
+		""
+		"Bridge one way round for water, clay and sugar cane."
+	]
+	quest.1F8DA16BDDAF4F86.title: "Water and Reeds"
 	quest.1F9A5D3CBBC46229.quest_desc: [
 		"Turn spinning into electricity. Thanks, Create."
 		""
 		"Hook it up to something that spins."
 	]
 	quest.1F9A5D3CBBC46229.title: "Spin to Power"
+	quest.1FD1B284D6BE92C5.quest_desc: [
+		"Lava."
+	]
+	quest.1FD1B284D6BE92C5.title: "Fire"
 	quest.207368A731770CFB.quest_desc: [
 		"A pot that turns rocks into lava. Totally safe."
 		""
@@ -383,6 +448,10 @@
 		"A locked line. The key to Rifts is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own."
 	]
 	quest.23A30F4B063FA545.title: "Under Seal"
+	quest.244CEEAFB275D0EC.quest_desc: [
+		"A small gift for the usual start."
+	]
+	quest.244CEEAFB275D0EC.title: "Classic"
 	quest.25E97BA07D473622.quest_desc: [
 		"A tiny garden in a jar."
 		""
@@ -413,6 +482,16 @@
 		"Drawers hold a lot of one thing. A controller lets you dump into all of them at once."
 	]
 	quest.27E5A184C4AEE1DF.title: "Drawers"
+	quest.27EADAFEECB3896F.quest_desc: [
+		"512 oak logs, taken."
+	]
+	quest.27EADAFEECB3896F.title: "Timber from One Tree"
+	quest.27EC6D1EE000E803.quest_desc: [
+		"One tree. They want to see what you make of it."
+		""
+		"A small gift, and two turn-ins that only this island can finish."
+	]
+	quest.27EC6D1EE000E803.title: "Lone Tree"
 	quest.281963B7CBFEDD3A.quest_desc: [
 		"When the sentence fell, the Ninth Athanor was given one night to leave. The apprentices saved two things from the courtyard: the hens and the hives."
 		""
@@ -469,6 +548,10 @@
 		"Ore goes in, something better comes out. Put the result in a furnace."
 	]
 	quest.2AED3FB9C4DAE8A5.title: "Enrichment Chamber"
+	quest.2B264995D8DA71A1.quest_desc: [
+		"Buy the island in the prestige shop and start a run on it to open this."
+	]
+	quest.2B264995D8DA71A1.title: "Under Seal"
 	quest.2B7019304DBDF1FA.quest_desc: [
 		"Two dirt blocks and a stick with leaves on it. Bold choice."
 		""
@@ -479,6 +562,12 @@
 		"The rest of the suit: pants and boots."
 	]
 	quest.2B785F08124567C3.title: "Armoured Stride"
+	quest.2B7868D18A5DF9D0.quest_desc: [
+		"Proof that the faction can reach worlds the Concordance cannot."
+		""
+		"512 dimensional shards, taken."
+	]
+	quest.2B7868D18A5DF9D0.title: "Other Worlds"
 	quest.2C678BDE14BDA99A.quest_desc: [
 		"Metal that grows. This alone would have had you expelled, if you weren't already."
 		""
@@ -507,6 +596,10 @@
 		"The Technology Guide covers everything in this chapter."
 	]
 	quest.2DD790E495D5A273.title: "Machine Frame"
+	quest.2EC75D5DAD34F180.quest_desc: [
+		"Plant a sapling from the hearth chest, then keep it alive. Rain or leaves give water."
+	]
+	quest.2EC75D5DAD34F180.title: "Green Again"
 	quest.2F6D276D36B4BF4E.quest_desc: [
 		"Tiny core, big future."
 		""
@@ -545,6 +638,10 @@
 		"The Powah manual has the shape. Keep it cool."
 	]
 	quest.30638276005CB286.title: "Powah Reactor"
+	quest.322C27C0B5218967.quest_desc: [
+		"Crops."
+	]
+	quest.322C27C0B5218967.title: "The Field"
 	quest.3340D7DB0FB3F9F8.quest_desc: [
 		"Four stacks of brick blocks."
 	]
@@ -615,6 +712,12 @@
 		"Make the ingots while you're away doing something else."
 	]
 	quest.3972B483211082B8.title: "Sixteen Crystals"
+	quest.3A0369B879203EBB.quest_desc: [
+		"There is always more to give. That is the trap."
+		""
+		"1024 dimensional shards for one point, as often as you like. It does not count toward the ending."
+	]
+	quest.3A0369B879203EBB.title: "There Is Always More"
 	quest.3A1BFFDF85EB4FB7.quest_desc: [
 		"Steel built the Concordance's walls. Time the Athanor had some of its own."
 		""
@@ -659,6 +762,18 @@
 		"A stack of crystaltine ingots."
 	]
 	quest.3DCFE55AA1A2A325.title: "Crystaltine Stores"
+	quest.3E1A3BBB9BF8BABD.quest_desc: [
+		"Somebody tended this furnace once, and left in a hurry."
+		""
+		"Crimson stems are your only wood."
+	]
+	quest.3E1A3BBB9BF8BABD.title: "Wood That Does Not Burn"
+	quest.3E83634E66DDECC4.quest_desc: [
+		"The End paid for it. So will you."
+		""
+		"256 draconium ingots, taken."
+	]
+	quest.3E83634E66DDECC4.title: "Dragon Metal"
 	quest.3FA6A182C2B40E3B.quest_desc: [
 		"Simpler than gadgets. Still magic."
 		""
@@ -683,6 +798,10 @@
 		"If something's spinning too slowly or overloaded, these will tell you."
 	]
 	quest.41DDF6384AE8A872.title: "Goggles"
+	quest.42B04E1073B0CD74.quest_desc: [
+		"A bee nest, moss and flowers."
+	]
+	quest.42B04E1073B0CD74.title: "The Bee Shard"
 	quest.42E2E61DC96F0E46.quest_desc: [
 		"The quartermaster insists this is research."
 		""
@@ -911,6 +1030,16 @@
 		"Gravel's not the only thing worth sifting."
 	]
 	quest.523788D4C64FAF8A.title: "Gold"
+	quest.5451FFE32D279797.quest_desc: [
+		"The Triumvirate does not accept thanks. It accepts matter."
+		""
+		"Everything taken from here on is kept. The Sacrifice pays prestige points for goods handed over. Automate first."
+	]
+	quest.5451FFE32D279797.title: "The Altar"
+	quest.54952CC2E7CB33B6.quest_desc: [
+		"A crimson barrel. Nether wart and weeping vines rot in it."
+	]
+	quest.54952CC2E7CB33B6.title: "A Red Barrel"
 	quest.54DE44FFAE0A9DDE.quest_desc: [
 		"Exiles travel light. Then they collect everything."
 		""
@@ -947,6 +1076,10 @@
 		"Keep smashing. You'll be sifting all of it."
 	]
 	quest.5640B781181552D1.title: "A Pile of Rubble"
+	quest.579F65F54F2215B3.quest_desc: [
+		"Either way round reaches the last shard and its chest."
+	]
+	quest.579F65F54F2215B3.title: "Where Both Ways Meet"
 	quest.57D3D121543C3EB3.quest_desc: [
 		"Stone, dirt and wood. You already have those. Now you have them as a crop. Progress!"
 		""
@@ -1023,6 +1156,10 @@
 		"Fusion crafting again."
 	]
 	quest.5DDFADC84C2BCE64.title: "Wyvern Chestpiece"
+	quest.5E243EDE8CBC9E8C.quest_desc: [
+		"Blackstone makes stone tools and a furnace at once."
+	]
+	quest.5E243EDE8CBC9E8C.title: "Blackstone"
 	quest.5EBD18A2C5A0C832.quest_desc: [
 		"The coke oven's angrier cousin."
 		""
@@ -1049,6 +1186,10 @@
 		"Your new crystal and a pile of old goo. Then fancier dirt for the fancier crops."
 	]
 	quest.600BCFCF026C422D.title: "Prudentium"
+	quest.604474DCF4B73E39.quest_desc: [
+		"128 oak saplings, taken."
+	]
+	quest.604474DCF4B73E39.title: "A Forest"
 	quest.611DBEFFFE7B7245.quest_desc: [
 		"A crafting table, but huge and slightly unhinged."
 		""
@@ -1217,6 +1358,12 @@
 		"This one's built step by step on a belt. Look up Sequenced Assembly in Ponder."
 	]
 	quest.702159AF05644A9F.title: "Precision Mechanism"
+	quest.7282F25FB1CD05E3.quest_desc: [
+		"Steel is the first thing they respect."
+		""
+		"256 steel ingots, taken."
+	]
+	quest.7282F25FB1CD05E3.title: "Steel"
 	quest.729C578FA9A0A350.quest_desc: [
 		"A world the Concordance never charted and cannot tax. It is yours. The Triumvirate will say it is theirs."
 		""
@@ -1231,10 +1378,18 @@
 		"What it blows through changes what it does to items. Try water. Try lava. Try fire."
 	]
 	quest.73ABDD82B3B8728E.title: "Fans"
+	quest.73C57459C195711E.quest_desc: [
+		"Sand and cactus."
+	]
+	quest.73C57459C195711E.title: "Sand"
 	quest.751FCFF7E1E61B67.quest_desc: [
 		"Four stacks of certus crystals. Grow them, don't mine them."
 	]
 	quest.751FCFF7E1E61B67.title: "Crystal Archive"
+	quest.765D515D111AD658.quest_desc: [
+		"512 dirt, taken. Compost helps."
+	]
+	quest.765D515D111AD658.title: "Earth from Nothing"
 	quest.774AB65FFC3B9B1B.quest_desc: [
 		"They will tell you no exile has managed this. They are wrong, but not by much."
 		""
@@ -1287,6 +1442,12 @@
 		"Quests pay in coins. Spend them in the shop (the coin button on the sidebar, or /hqs shop). Big milestones open new shelves."
 	]
 	quest.7A992470E2A7ECC0.title: "Well, Here We Are"
+	quest.7ACD4B0A9F3B9AB4.quest_desc: [
+		"The first handful of soil in a long while."
+		""
+		"Ten wart or vines make one dirt."
+	]
+	quest.7ACD4B0A9F3B9AB4.title: "The First Soil"
 	quest.7B4173595DAD5D13.quest_desc: [
 		"Four cubes that hold a silly amount of power."
 		""
@@ -1299,6 +1460,12 @@
 		"More fusion. More power. Totally worth it."
 	]
 	quest.7C78618FDB6181BF.title: "Draconic Chestpiece"
+	quest.7C98B9DB3F1B8622.quest_desc: [
+		"The fire is lit. Put something by for whoever comes next."
+		""
+		"512 netherrack and 128 nether wart, taken."
+	]
+	quest.7C98B9DB3F1B8622.title: "Stores for the Winter"
 	quest.7CF37A44000B9D83.quest_desc: [
 		"Every one of these used to be a leaf. Think about that while you stand on it."
 		""
