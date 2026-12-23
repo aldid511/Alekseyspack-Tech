@@ -356,6 +356,55 @@ def brazier(x, y, z):
     return m
 
 
+def world_pedestal(x, y, z):
+    X, Z = x - .5, z - .5
+    r, a, m = np.hypot(X, Z), np.arctan2(X, Z), np.zeros(X.shape, np.uint8)
+    paint(m, (y < .14) & (r < .46), STONE)
+    paint(m, (y >= .14) & (y < .82) & (r < .2 + .04 * (np.sin(a * 8) > 0)), STEEL)
+    paint(m, (abs(y - .48) < .05) & (r < .29), GOLD)
+    paint(m, (y >= .82) & (y < .94) & (r < .44), STEEL)
+    paint(m, (y >= .88) & (y < 1) & (r < .47) & (r > .34), GOLD)
+    paint(m, (y >= .9) & (y < .97) & (r <= .34), GLOW)
+    return m
+
+
+def way_stone(x, y, z):
+    """A standing stone with a glowing seam. The mod puts one in every world reached from the orrery."""
+    X, Z = x - .5, z - .5
+    w, m = .34 - .1 * y / 1.8, np.zeros(X.shape, np.uint8)
+    square = np.maximum(abs(X), abs(Z))
+    paint(m, (y < .2) & (square < .45), STONE)
+    paint(m, (y >= .2) & (y < .3) & (square < .4), GOLD)
+    paint(m, (y >= .3) & (y < 1.6) & (square < w), STEEL)
+    seam = np.minimum(abs(X), abs(Z)) < .07
+    paint(m, (y >= .45) & (y < 1.4) & (square < w) & (square > w - .08) & seam, GLOW)
+    paint(m, (abs(y - 1.05) < .05) & (square < w + .04), GOLD)
+    paint(m, (y >= 1.6) & (square < .22 * (2 - y) / .4), GLOW)
+    return m
+
+
+def planet(one, two):
+    def shape(x, y, z):
+        X, Y, Z = x - .5, y - .45, z - .5
+        d, m = np.sqrt(X ** 2 + Y ** 2 + Z ** 2), np.zeros(X.shape, np.uint8)
+        paint(m, d < .36, two)
+        paint(m, (d < .36) & (np.sin(X * 11 + 1) * np.cos(Z * 9) + .8 * np.sin(Y * 12) > .15), one)
+        return m
+    return shape
+
+
+def trophy_island(x, y, z):
+    X, Z = x - .5, z - .5
+    r, m = np.hypot(X, Z), np.zeros(X.shape, np.uint8)
+    paint(m, (y >= .04) & (y < .3) & (r < .06 + (y - .04) * 1.3), STONE)
+    paint(m, (y >= .3) & (y < .38) & (r < .42), MOSS)
+    T = np.hypot(X - .08, Z + .05)
+    paint(m, (y >= .38) & (y < .62) & (T < .05), COPPER)
+    paint(m, np.sqrt((X - .08) ** 2 + (Z + .05) ** 2 + (y - .72) ** 2) < .2, MOSS)
+    paint(m, (y >= .3) & (y < .4) & (np.hypot(X + .2, Z - .14) < .11), SEA)
+    return m
+
+
 def bench(x, y, z):
     U, W, m = z - .5, x, np.zeros(x.shape, np.uint8)
     paint(m, (abs(abs(U) - 1.1) < .16) & (y < .4) & (W > .2) & (W < .85), STEEL)
@@ -528,6 +577,14 @@ SCULPTURES = {
     "coin_counter": (coin_counter, 16, (0, 0, -4), (2, 3, 9), 6, True),
     "great_coin": (great_coin, 8, (0, -3, -3), (1, 7, 7), 0, False),
     "orrery": (orrery, 8, (-4, 0, -4), (9, 11, 9), 14, False),
+    "world_pedestal": (world_pedestal, 16, (0, 0, 0), (1, 1, 1), 7, False),
+    "way_stone": (way_stone, 16, (0, 0, 0), (1, 2, 1), 12, False),
+    "planet_green": (planet(MOSS, SEA), 16, (0, 0, 0), (1, 1, 1), 0, False),
+    "planet_ember": (planet(GOLD, COPPER), 16, (0, 0, 0), (1, 1, 1), 0, False),
+    "planet_violet": (planet(GLOW, ROBE), 16, (0, 0, 0), (1, 1, 1), 0, False),
+    "planet_pale": (planet(PALE, SEA), 16, (0, 0, 0), (1, 1, 1), 0, False),
+    "planet_dark": (planet(STEEL, STONE), 16, (0, 0, 0), (1, 1, 1), 0, False),
+    "trophy_island": (trophy_island, 16, (0, 0, 0), (1, 1, 1), 0, False),
     "orbit_inner": (orbit(3.4, .3, 20, ((0, .55, GLOW, COPPER), (190, .45, PALE, STEEL))), 8, (-5, -3, -5), (11, 7, 11), 0, False),
     "orbit_middle": (orbit(5.2, -.22, 75, ((40, .85, MOSS, SEA), (210, .6, GOLD, COPPER))), 8, (-7, -3, -7), (15, 7, 15), 0, False),
     "orbit_outer": (orbit(7.1, .16, 140, ((100, 1.05, SEA, MOSS), (230, .7, SEAL, GLOW), (340, .8, PALE, SEA))), 8, (-9, -3, -9), (19, 7, 19), 0, False),
@@ -543,6 +600,7 @@ MOVERS = {
 EFFECTS = {
     "island_gate": ["minecraft:portal", .1, "alekseysprestige:gate.hum", .0004, .3],
     "return_portal": ["minecraft:portal", .06, "alekseysprestige:gate.hum", .0004, .35],
+    "way_stone": ["minecraft:portal", .2, "", 0, 0],
     "sealed_gate": ["minecraft:witch", .004, "", 0, 0],
     "forge_hearth": ["minecraft:witch", .03, "alekseysprestige:forge.rumble", .002, .6],
     "brazier": ["minecraft:witch", .15, "minecraft:block.campfire.crackle", .03, .4],

@@ -274,20 +274,21 @@
 <text x="1490" y="951" font-size="19" fill="#e9a567" text-anchor="start" >Modded: Create cogwheels, shafts, casings, fluid</text>
 <text x="1490" y="975" font-size="19" fill="#e9a567" text-anchor="start" >tank, girders</text>
 <circle cx="1458" cy="1018" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="1025" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">8</text><text x="1490" y="1026" font-size="27" fill="#d4af37" text-anchor="start" >Orrery of Worlds</text>
-<text x="1490" y="1056" font-size="20" fill="#e0dce6" text-anchor="start" >A turning model of every world the team has made.</text>
-<text x="1490" y="1081" font-size="20" fill="#e0dce6" text-anchor="start" >A world will light up for each one.</text>
-<circle cx="1458" cy="1125" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="1132" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">9</text><text x="1490" y="1133" font-size="27" fill="#d4af37" text-anchor="start" >Crystal garden</text>
-<text x="1490" y="1163" font-size="20" fill="#e0dce6" text-anchor="start" >A quiet broken rock overgrown with amethyst.</text>
-<text x="1490" y="1188" font-size="20" fill="#e0dce6" text-anchor="start" >Scenery.</text>
-<path d="M1440 1218H1980" stroke="#9a7b20"/>
-<rect x="1440" y="1238" width="20" height="20" fill="#46305a" stroke="#b8b0c8"/><text x="1470" y="1254" font-size="19" fill="#e0dce6" text-anchor="start" >Deepslate tile floor</text>
-<rect x="1715" y="1238" width="20" height="20" fill="#8576a0" stroke="#b8b0c8"/><text x="1745" y="1254" font-size="19" fill="#e0dce6" text-anchor="start" >Blackstone walls</text>
-<rect x="1440" y="1270" width="20" height="20" fill="#d3b0cf" stroke="#b8b0c8"/><text x="1470" y="1286" font-size="19" fill="#e0dce6" text-anchor="start" >Columns and low walls</text>
-<rect x="1715" y="1270" width="20" height="20" fill="#b56cff" stroke="#b8b0c8"/><text x="1745" y="1286" font-size="19" fill="#e0dce6" text-anchor="start" >Violet glow</text>
-<rect x="1440" y="1302" width="20" height="20" fill="#d4af37" stroke="#b8b0c8"/><text x="1470" y="1318" font-size="19" fill="#e0dce6" text-anchor="start" >Gold trim</text>
-<rect x="1715" y="1302" width="20" height="20" fill="#8a6a3a" stroke="#b8b0c8"/><text x="1745" y="1318" font-size="19" fill="#e0dce6" text-anchor="start" >Copper and brass</text>
-<rect x="1440" y="1334" width="20" height="20" fill="#e08a3c" stroke="#b8b0c8"/><text x="1470" y="1350" font-size="19" fill="#e0dce6" text-anchor="start" >Modded blocks</text>
-<rect x="1715" y="1334" width="20" height="20" fill="#6b4a3a" stroke="#b8b0c8"/><text x="1745" y="1350" font-size="19" fill="#e0dce6" text-anchor="start" >Shelves and stalls</text>
-<rect x="1440" y="1366" width="20" height="20" fill="#6d2fa8" stroke="#b8b0c8"/><text x="1470" y="1382" font-size="19" fill="#e0dce6" text-anchor="start" >Purple carpet</text>
-<rect x="1715" y="1366" width="20" height="20" fill="#2b1d3d" stroke="#b8b0c8"/><text x="1745" y="1382" font-size="19" fill="#e0dce6" text-anchor="start" >Broken rock below</text>
+<text x="1490" y="1056" font-size="20" fill="#e0dce6" text-anchor="start" >A sphere for every world the team has made: click</text>
+<text x="1490" y="1081" font-size="20" fill="#e0dce6" text-anchor="start" >one to visit it. Finished islands stand along the</text>
+<text x="1490" y="1106" font-size="20" fill="#e0dce6" text-anchor="start" >wall.</text>
+<circle cx="1458" cy="1150" r="17" fill="#11081a" stroke="#d4af37" stroke-width="3"/><text x="1458" y="1157" font-size="20" fill="#d4af37" text-anchor="middle" font-weight="bold">9</text><text x="1490" y="1158" font-size="27" fill="#d4af37" text-anchor="start" >Crystal garden</text>
+<text x="1490" y="1188" font-size="20" fill="#e0dce6" text-anchor="start" >A quiet broken rock overgrown with amethyst.</text>
+<text x="1490" y="1213" font-size="20" fill="#e0dce6" text-anchor="start" >Scenery.</text>
+<path d="M1440 1243H1980" stroke="#9a7b20"/>
+<rect x="1440" y="1263" width="20" height="20" fill="#46305a" stroke="#b8b0c8"/><text x="1470" y="1279" font-size="19" fill="#e0dce6" text-anchor="start" >Deepslate tile floor</text>
+<rect x="1715" y="1263" width="20" height="20" fill="#8576a0" stroke="#b8b0c8"/><text x="1745" y="1279" font-size="19" fill="#e0dce6" text-anchor="start" >Blackstone walls</text>
+<rect x="1440" y="1295" width="20" height="20" fill="#d3b0cf" stroke="#b8b0c8"/><text x="1470" y="1311" font-size="19" fill="#e0dce6" text-anchor="start" >Columns and low walls</text>
+<rect x="1715" y="1295" width="20" height="20" fill="#b56cff" stroke="#b8b0c8"/><text x="1745" y="1311" font-size="19" fill="#e0dce6" text-anchor="start" >Violet glow</text>
+<rect x="1440" y="1327" width="20" height="20" fill="#d4af37" stroke="#b8b0c8"/><text x="1470" y="1343" font-size="19" fill="#e0dce6" text-anchor="start" >Gold trim</text>
+<rect x="1715" y="1327" width="20" height="20" fill="#8a6a3a" stroke="#b8b0c8"/><text x="1745" y="1343" font-size="19" fill="#e0dce6" text-anchor="start" >Copper and brass</text>
+<rect x="1440" y="1359" width="20" height="20" fill="#e08a3c" stroke="#b8b0c8"/><text x="1470" y="1375" font-size="19" fill="#e0dce6" text-anchor="start" >Modded blocks</text>
+<rect x="1715" y="1359" width="20" height="20" fill="#6b4a3a" stroke="#b8b0c8"/><text x="1745" y="1375" font-size="19" fill="#e0dce6" text-anchor="start" >Shelves and stalls</text>
+<rect x="1440" y="1391" width="20" height="20" fill="#6d2fa8" stroke="#b8b0c8"/><text x="1470" y="1407" font-size="19" fill="#e0dce6" text-anchor="start" >Purple carpet</text>
+<rect x="1715" y="1391" width="20" height="20" fill="#2b1d3d" stroke="#b8b0c8"/><text x="1745" y="1407" font-size="19" fill="#e0dce6" text-anchor="start" >Broken rock below</text>
 </svg>
