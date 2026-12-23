@@ -1,4 +1,5 @@
 {
+  "ending_quests": 45,
   "keys": [
     {"id": "immersive_engineering", "name": "6. The Foundry", "desc": "Opens the second quest line of this chapter.", "price": 2},
     {"id": "mekanism", "name": "7. The Refinery", "desc": "Opens the second quest line of this chapter.", "price": 3},

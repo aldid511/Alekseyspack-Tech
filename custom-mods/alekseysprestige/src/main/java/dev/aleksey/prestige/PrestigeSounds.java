@@ -16,6 +16,9 @@ public final class PrestigeSounds {
     public static final DeferredHolder<SoundEvent, SoundEvent> VOICE_2 = sound("judgement.voice2");
     public static final DeferredHolder<SoundEvent, SoundEvent> VOICE_3 = sound("judgement.voice3");
     public static final DeferredHolder<SoundEvent, SoundEvent> VERDICT = sound("judgement.verdict");
+    public static final DeferredHolder<SoundEvent, SoundEvent> ENVOY = sound("ending.envoy");
+    public static final DeferredHolder<SoundEvent, SoundEvent> RETURNED = sound("ending.returned");
+    public static final DeferredHolder<SoundEvent, SoundEvent> REPLACED = sound("ending.replaced");
     public static final DeferredHolder<SoundEvent, SoundEvent> GATE_TRAVEL = sound("gate.travel");
     /** Hub blocks name these two in scripts/islands/sculpt.py. */
     public static final DeferredHolder<SoundEvent, SoundEvent> GATE_HUM = sound("gate.hum");

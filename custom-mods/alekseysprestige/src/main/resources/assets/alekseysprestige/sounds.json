@@ -46,6 +46,30 @@
     ],
     "subtitle": "subtitles.alekseysprestige.judgement.verdict"
   },
+  "ending.envoy": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:ending/envoy"
+      }
+    ],
+    "subtitle": "subtitles.alekseysprestige.ending.envoy"
+  },
+  "ending.returned": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:ending/returned"
+      }
+    ],
+    "subtitle": "subtitles.alekseysprestige.ending.returned"
+  },
+  "ending.replaced": {
+    "sounds": [
+      {
+        "name": "alekseysprestige:ending/replaced"
+      }
+    ],
+    "subtitle": "subtitles.alekseysprestige.ending.replaced"
+  },
   "gate.travel": {
     "sounds": [
       {

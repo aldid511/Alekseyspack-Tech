@@ -35,7 +35,7 @@ public final class PrestigeSync {
 
     @SubscribeEvent
     public static void register(RegisterPayloadHandlersEvent event) {
-        var registrar = event.registrar("3");
+        var registrar = event.registrar("4");
         registrar.playToClient(PrestigeSyncPayload.TYPE, PrestigeSyncPayload.CODEC,
                 (payload, context) -> context.enqueueWork(() -> PrestigeState.update(payload)));
         registrar.playToClient(CutscenePayload.TYPE, CutscenePayload.CODEC,

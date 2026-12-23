@@ -15,11 +15,13 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 /**
- * What prestige points buy: chapter keys and islands. Read from data/alekseysprestige/prestige_shop.json, which the
+ * What prestige points buy: chapter keys and islands. Also how many prestige quests the better ending takes. Read from data/alekseysprestige/prestige_shop.json, which the
  * pack ships in kubejs/data/. An island with price 0 is open from the start.
  */
-public record Catalogue(List<Key> keys, List<Island> islands) {
+public record Catalogue(List<Key> keys, List<Island> islands, int endingQuests) {
     private static final Logger LOGGER = LoggerFactory.getLogger(AlekseysPrestige.MODID);
+
+    private static final int ENDING_QUESTS = 45;
 
     public record Key(String id, String name, String desc, int price) {}
 
@@ -29,10 +31,12 @@ public record Catalogue(List<Key> keys, List<Island> islands) {
     public static Catalogue load(MinecraftServer server) {
         List<Key> keys = new ArrayList<>();
         List<Island> islands = new ArrayList<>();
+        int endingQuests = ENDING_QUESTS;
         Optional<Resource> file = server.getResourceManager().getResource(AlekseysPrestige.id("prestige_shop.json"));
         if (file.isPresent()) {
             try (Reader in = file.get().openAsReader()) {
                 JsonObject root = JsonParser.parseReader(in).getAsJsonObject();
+                if (root.has("ending_quests")) endingQuests = root.get("ending_quests").getAsInt();
                 for (JsonElement e : root.getAsJsonArray("keys")) {
                     JsonObject o = e.getAsJsonObject();
                     keys.add(new Key(o.get("id").getAsString(), o.get("name").getAsString(), text(o, "desc"), o.get("price").getAsInt()));
@@ -54,7 +58,7 @@ public record Catalogue(List<Key> keys, List<Island> islands) {
                 islands.add(new Island(name.toLowerCase(Locale.ROOT).replace(' ', '_'), name, "", "", 0, source));
             }
         }
-        return new Catalogue(keys, islands);
+        return new Catalogue(keys, islands, endingQuests);
     }
 
     private static String text(JsonObject o, String key) {

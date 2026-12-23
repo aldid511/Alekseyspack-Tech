@@ -1,8 +1,10 @@
 package dev.aleksey.prestige.client;
 
 import com.mojang.blaze3d.platform.InputConstants;
+import dev.aleksey.prestige.AlekseysPrestige;
 import dev.aleksey.prestige.PrestigeActions;
 import dev.aleksey.prestige.PrestigeSounds;
+import dev.aleksey.prestige.net.CutscenePayload;
 import java.util.List;
 import net.minecraft.Util;
 import net.minecraft.client.Minecraft;
@@ -11,14 +13,17 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.resources.sounds.AbstractTickableSoundInstance;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.client.resources.sounds.SoundInstance;
+import net.minecraft.client.sounds.SoundManager;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.FormattedText;
 import net.minecraft.network.chat.Style;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.Mth;
 
 /**
- * The prestige moment: fade to black, the Triumvirate's lines typed out one by one, fade back in. The server moves
+ * The prestige moment and the endings: fade to black, lines typed out one by one, fade back in. The server moves
  * the player to the hub while the screen is black. Time runs on the clock, not on this screen, because changing
  * dimension replaces the screen; ClientSetup puts it back. Space or Enter skips to the next line.
  */
@@ -30,23 +35,25 @@ public class CutsceneScreen extends Screen {
     private static final long HOLD = 2200;
     private static final long FADE_IN = 1800;
 
-    private static List<Component> lines = List.of();
+    private static List<CutscenePayload.Line> lines = List.of();
     private static int line;
     /** When the current line, or the fade out before the first one, began. */
     private static long since;
     private static boolean running;
+    private static Drone drone;
+    private int ticks;
 
     public CutsceneScreen() {
         super(Component.empty());
     }
 
-    public static void start(List<Component> text) {
+    public static void start(List<CutscenePayload.Line> text) {
         lines = text;
         line = -1;
         since = Util.getMillis();
         running = !text.isEmpty();
         play(PrestigeSounds.FALL.get());
-        if (running) Minecraft.getInstance().getSoundManager().play(new Drone());
+        keepDrone();
     }
 
     public static boolean isRunning() {
@@ -59,6 +66,14 @@ public class CutsceneScreen extends Screen {
 
     private static void play(SoundEvent sound) {
         Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(sound, 1f, 1f));
+    }
+
+    /** Changing dimension stops every sound, so this is called again while the scene runs. */
+    private static void keepDrone() {
+        SoundManager sounds = Minecraft.getInstance().getSoundManager();
+        if (!running || line >= lines.size() || drone != null && sounds.isActive(drone)) return;
+        drone = new Drone();
+        sounds.play(drone);
     }
 
     /** The low hum of the tribunal: swells in the dark and fades out with it. */
@@ -82,24 +97,14 @@ public class CutsceneScreen extends Screen {
         }
     }
 
-    /** The lines come from Judgement: intro, tally, the three voices, outro. */
-    private static SoundEvent soundOf(int index) {
-        return switch (index) {
-            case 2 -> PrestigeSounds.VOICE_1.get();
-            case 3 -> PrestigeSounds.VOICE_2.get();
-            case 4 -> PrestigeSounds.VOICE_3.get();
-            case 5 -> PrestigeSounds.VERDICT.get();
-            default -> null;
-        };
-    }
-
     private static long typing(int index) {
-        return lines.get(index).getString().length() * PER_LETTER;
+        return lines.get(index).text().getString().length() * PER_LETTER;
     }
 
     @Override
     public void tick() {
         if (!running) return;
+        if (++ticks % 20 == 0) keepDrone();
         long age = Util.getMillis() - since;
         if (line < 0) {
             if (age >= FADE_OUT + PAUSE) next();
@@ -117,8 +122,9 @@ public class CutsceneScreen extends Screen {
         since = Util.getMillis();
         if (line == lines.size()) {
             play(PrestigeSounds.GATE_TRAVEL.get());
-        } else if (soundOf(line) != null) {
-            play(soundOf(line));
+        } else if (!lines.get(line).sound().isEmpty()) {
+            SoundEvent sound = BuiltInRegistries.SOUND_EVENT.get(AlekseysPrestige.id(lines.get(line).sound()));
+            if (sound != null) play(sound);
         }
     }
 
@@ -164,12 +170,16 @@ public class CutsceneScreen extends Screen {
         g.fillGradient(0, middle, width, middle + 60, (beat << 24) | 0x2E1149, 0x002E1149);
 
         // A line may start with its speaker: "The First Voice|text".
-        String full = lines.get(line).getString();
+        String full = lines.get(line).text().getString();
         int split = full.indexOf('|');
         String speaker = split < 0 ? "" : full.substring(0, split);
         String text = full.substring(split + 1);
         int letters = (int) Math.min(text.length(), age / PER_LETTER);
 
+        if (lines.get(line).title()) {
+            drawTitle(g, text, middle, Mth.clamp(age / 1500f, 0f, 1f));
+            return;
+        }
         if (!speaker.isEmpty()) g.drawCenteredString(font, speaker, width / 2, middle - 30, PrestigeUi.GOLD);
         // Wrapped as a whole, so words don't jump to the next line while they are typed.
         int y = middle - 10;
@@ -184,5 +194,23 @@ public class CutsceneScreen extends Screen {
         if (age > typing(line)) {
             g.drawCenteredString(font, Component.translatable("gui.alekseysprestige.skip"), width / 2, height - 20, 0xFF5A4F6B);
         }
+    }
+
+    /** The name of an ending: twice the size, gold, fading in between two gold lines. */
+    private void drawTitle(GuiGraphics g, String text, int middle, float shown) {
+        int alpha = Math.max(8, (int) (255 * shown)) << 24;
+        List<String> rows = font.getSplitter().splitLines(text, Math.min(320, width - 40) / 2, Style.EMPTY).stream()
+                .map(FormattedText::getString).toList();
+        int half = rows.size() * 11;
+        int wide = (int) (Math.min(360, width - 20) / 2 * shown);
+        g.fill(width / 2 - wide, middle - half - 8, width / 2 + wide, middle - half - 7, PrestigeUi.GOLD);
+        g.fill(width / 2 - wide, middle + half + 4, width / 2 + wide, middle + half + 5, PrestigeUi.GOLD);
+        g.pose().pushPose();
+        g.pose().translate(width / 2f, middle - half, 0);
+        g.pose().scale(2f, 2f, 1f);
+        for (int i = 0; i < rows.size(); i++) {
+            g.drawCenteredString(font, rows.get(i), 0, i * 11, alpha | (PrestigeUi.GOLD & 0xFFFFFF));
+        }
+        g.pose().popPose();
     }
 }

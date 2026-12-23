@@ -2,6 +2,7 @@ package dev.aleksey.prestige.client;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import dev.aleksey.prestige.AlekseysPrestige;
+import dev.aleksey.prestige.net.CutscenePayload;
 import dev.aleksey.prestige.net.OpenScreenPayload;
 import java.util.List;
 import net.minecraft.client.DeltaTracker;
@@ -29,7 +30,7 @@ public final class ClientSetup {
     public static final KeyMapping OPEN_KEY = new KeyMapping("key.alekseysprestige.open",
             InputConstants.KEY_P, "key.categories.alekseysprestige");
 
-    public static void startCutscene(List<Component> lines) {
+    public static void startCutscene(List<CutscenePayload.Line> lines) {
         CutsceneScreen.start(lines);
         Minecraft.getInstance().setScreen(new CutsceneScreen());
     }

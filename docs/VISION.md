@@ -9,6 +9,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The player belongs to a faction of rogue alchemists, exiled as a group. The hub is the faction's base.
 - Names: the **Concordance** is the organization that exiled you, the **Ninth Athanor** is your faction, and the **Triumvirate** is its three leaders, who judge you.
 - The faction amasses EMC by creating and finding dimensions, in service of a larger goal.
+- The team's leader and officers decide when to prestige, what to buy and which island comes next. A team can make everyone an officer.
 - There are two endings: the Concordance takes you back, or you replace it. Which one you get depends entirely on how many prestige point quests the team completed, counted across all prestiges. Aleksey wants the endings fleshed out as much as possible.
 - The mood is like FFXIV's Garleans and Ascians.
 
@@ -48,8 +49,7 @@ Build the suggestion until Aleksey says otherwise, and say so in the PR. The sug
 | Question | Suggestion | Holds up |
 |---|---|---|
 | What is the faction's goal? | Finish the Magnum Opus, which the Concordance declared impossible | Last chapter |
-| How many quests does the better ending need? | Set it once the quests that pay points are in | Endings |
-| Who on the team can prestige, spend points and pick the island? | The team leader for now (PR 7). Officers are planned for a later mod version | Nothing |
+| How many quests does the better ending need? | 45 over all runs; one full run has about 26. Built, and set in `prestige_shop.json` | Endings |
 | Do coins survive a prestige? | Yes. Built this way in PR 7 | Nothing |
 
 ## What this replaces
