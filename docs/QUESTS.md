@@ -28,7 +28,10 @@ Renaming a key or a chapter file name gives the quest a new id and players lose 
 13. Magnum Opus: everything the Creative Energy Cell is made of
 
 The story is the exiled Ninth Athanor (docs/VISION.md). Story lines live in `STORY` in `text.py` and are shown above
-a quest's hint. EMC quests are not in the book yet.
+a quest's hint.
+
+`verdict` (The Two Letters) holds the story toward both endings. Its two epilogues open on the mod's
+`prestige_ending_returned` and `prestige_ending_replaced` stages.
 
 ## Not done yet
 - AStages gating (quests only guide for now; items are not locked).

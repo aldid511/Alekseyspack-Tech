@@ -550,6 +550,47 @@ POINTS.update({
 })
 REPEAT_POINTS = {"offer_endless": 1}
 
+# ---------------------------------------------------------------- 15
+# Letters between the faction and the Concordance, one per milestone, then the two endings.
+# The stages come from the mod when the finale runs; how many prestige quests were finished decides which.
+c = chapter("verdict", "15. The Two Letters", "minecraft:writable_book")
+c += [
+    Q('letter_first', 'The First Letter', [check()], ['iron'], rewards=[coins(5)], secret=False, shape="hexagon"),
+    Q('letter_reply', 'An Answer Not Sent', [check()], ['steam', 'letter_first'], rewards=[coins(5)], secret=True),
+    Q('letter_second', 'A Kinder Letter', [check()], ['arc_furnace', 'letter_reply'], rewards=[coins(5)], secret=True),
+    Q('letter_charges', 'The Twelve Charges', [check()], ['five_x', 'letter_second'], rewards=[coins(5)], secret=True),
+    Q('letter_archive', 'Your Name in Their Archive', [check()], ['me_network', 'letter_charges'], rewards=[coins(5)], secret=True),
+    Q('letter_founder', "The Founder's Page", [check()], ['wither', 'letter_archive'], rewards=[coins(5)], secret=True),
+    Q('letter_third', 'The Last Offer', [check()], ['first_dim', 'letter_founder'], rewards=[coins(5)], secret=True),
+    Q('letter_envoy', 'An Envoy Is Coming', [check()], ['opus_ready', 'letter_third'], rewards=[coins(5)], secret=True),
+
+    Q("end_returned", "A White Door", [stage("prestige_ending_returned")], [], shape="hexagon", size=1.5, optional=True),
+    Q("returned_terms", "The Terms", [check()], ["end_returned"], secret=True, optional=True, rewards=[coins(25)]),
+    Q("returned_flame", "One Flame", [check()], ["returned_terms"], shape="diamond", secret=True, optional=True, rewards=[coins(50)]),
+    Q("end_replaced", "A Violet Door", [stage("prestige_ending_replaced")], [], shape="hexagon", size=1.5, optional=True),
+    Q("replaced_seats", "Three Seats Declined", [check()], ["end_replaced"], secret=True, optional=True, rewards=[coins(25)]),
+    Q("replaced_thrones", "Four Thrones", [check()], ["replaced_seats"], shape="diamond", secret=True, optional=True, rewards=[coins(50)]),
+]
+
+# ---------------------------------------------------------------- 16
+# ProjectE. Gates and EMC values: docs/EMC.md.
+PE = "projecte"
+c = chapter("transmutation", "16. Transmutation", f"{PE}:philosophers_stone")
+c += [
+    Q("phil_stone", "The Stone", [item(f"{PE}:philosophers_stone")], ["andesite_alloy"], shape="hexagon", size=1.5),
+    Q("trans_table", "The Table", [item(f"{PE}:transmutation_table")], ["phil_stone"]),
+    Q("condenser", "Condense", [item(f"{PE}:condenser_mk1")], ["trans_table"], shape="diamond"),
+    Q("relay", "Relay", [item(f"{PE}:relay_mk1")], ["condenser"], optional=True),
+    Q("klein", "A Star to Hold It", [item(f"{PE}:klein_star_ein")], ["condenser"]),
+    Q("dark_matter", "Dark Matter", [item(f"{PE}:dark_matter")], ["klein", "processors", "draconium_core"], shape="gear", size=2.0),
+    Q("endless_open", "Behind the Sigil", [stage("prestige_endless")], [], shape="hexagon", size=1.5, optional=True),
+    Q("collector", "Something from Nothing", [item(f"{PE}:collector_mk1")], ["endless_open"], secret=True, optional=True),
+    Q("collector_two", "More from Nothing", [item(f"{PE}:collector_mk2")], ["collector"], secret=True, optional=True),
+    Q("collector_three", "Without End", [item(f"{PE}:collector_mk3")], ["collector_two"], shape="diamond", secret=True, optional=True),
+    Q("tome", "Every Name", [item(f"{PE}:tome")], ["endless_open"], shape="diamond", secret=True, optional=True),
+]
+POINTS.update({"condenser": 1, "dark_matter": 2})
+
 # ---------------------------------------------------------------- descriptions
 from text import DESC, STORY  # noqa: E402
 

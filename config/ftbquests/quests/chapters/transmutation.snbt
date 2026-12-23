@@ -1,0 +1,352 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "transmutation"
+	group: ""
+	icon: {
+		id: "projecte:philosophers_stone"
+	}
+	id: "2116E36648747DD2"
+	images: [
+		{
+			height: 19.7d
+			image: "alekseyspack:textures/quests/transmutation_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 26.37d
+			x: -1.2000000000000002d
+			y: -3.35d
+		}
+		{
+			height: 2.4d
+			image: "alekseyspack:textures/quests/transmutation_banner.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.95d
+			x: -1.2000000000000002d
+			y: -10.5d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/transmutation_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.93d
+			x: 3.6d
+			y: -3.2d
+		}
+	]
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"078495D9254D900B"
+			]
+			id: "5F75C4B9069ACCCB"
+			rewards: [
+				{
+					amount: 40
+					id: "1AB08D1E435B19A6"
+					type: "questshop:coins"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2D128C33F97E67B6"
+					item: {
+						count: 1
+						id: "projecte:philosophers_stone"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"5F75C4B9069ACCCB"
+			]
+			id: "0A947D18457573C7"
+			rewards: [
+				{
+					amount: 40
+					id: "0D9628354BEC6C19"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "5711B5CBA26433BC"
+					item: {
+						count: 1
+						id: "projecte:transmutation_table"
+					}
+					type: "item"
+				}
+			]
+			x: -2.6d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"0A947D18457573C7"
+			]
+			id: "2950EAD9D092F3D8"
+			rewards: [
+				{
+					amount: 120
+					id: "4F050377DFD09C87"
+					type: "questshop:coins"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 1 transmutation.condenser"
+					id: "6EA7CB5819C83641"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "603CD950217C2190"
+					item: {
+						count: 1
+						id: "projecte:condenser_mk1"
+					}
+					type: "item"
+				}
+			]
+			x: -3.2d
+			y: 0.8d
+		}
+		{
+			dependencies: [
+				"2950EAD9D092F3D8"
+			]
+			id: "4592DF87F4B7BF14"
+			optional: true
+			rewards: [
+				{
+					amount: 40
+					id: "2C11A18D60071E5E"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "351D45746FF2B456"
+					item: {
+						count: 1
+						id: "projecte:relay_mk1"
+					}
+					type: "item"
+				}
+			]
+			x: -5.2d
+			y: -0.4d
+		}
+		{
+			dependencies: [
+				"2950EAD9D092F3D8"
+			]
+			id: "020E76FA391A2F64"
+			rewards: [
+				{
+					amount: 40
+					id: "7164A74855F7D0CC"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "00675F0E2A3FFF2B"
+					item: {
+						count: 1
+						id: "projecte:klein_star_ein"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"020E76FA391A2F64"
+				"6C6175AC0DB7A24C"
+				"2F6D276D36B4BF4E"
+			]
+			id: "107C09B4666E3D0B"
+			rewards: [
+				{
+					amount: 200
+					id: "10851CED33D18625"
+					type: "questshop:coins"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 2 transmutation.dark_matter"
+					id: "6044F4EE346715A3"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "4017326FFB68FE69"
+					item: {
+						count: 1
+						id: "projecte:dark_matter"
+					}
+					type: "item"
+				}
+			]
+			x: 2.8d
+			y: 2.6d
+		}
+		{
+			id: "6E95393715EF8330"
+			optional: true
+			rewards: [
+				{
+					amount: 40
+					id: "4901040FD35C841D"
+					type: "questshop:coins"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3B18576FDF5A474A"
+					stage: "prestige_endless"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: 0.0d
+			y: -3.2d
+		}
+		{
+			dependencies: [
+				"6E95393715EF8330"
+			]
+			hide_until_deps_complete: true
+			id: "39F13F89AD018DB9"
+			optional: true
+			rewards: [
+				{
+					amount: 40
+					id: "3E4D7B35A9DE8C63"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "44F0B88F966ABE5D"
+					item: {
+						count: 1
+						id: "projecte:collector_mk1"
+					}
+					type: "item"
+				}
+			]
+			x: -2.2d
+			y: -4.6d
+		}
+		{
+			dependencies: [
+				"39F13F89AD018DB9"
+			]
+			hide_until_deps_complete: true
+			id: "6F95C3C7DA3BE043"
+			optional: true
+			rewards: [
+				{
+					amount: 40
+					id: "076D4FFDAFE1CC6D"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "624245331FA5C563"
+					item: {
+						count: 1
+						id: "projecte:collector_mk2"
+					}
+					type: "item"
+				}
+			]
+			x: -2.2d
+			y: -6.4d
+		}
+		{
+			dependencies: [
+				"6F95C3C7DA3BE043"
+			]
+			hide_until_deps_complete: true
+			id: "1CDAC7B2E4DE570C"
+			optional: true
+			rewards: [
+				{
+					amount: 120
+					id: "06B805410B5F088C"
+					type: "questshop:coins"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "337D8C102BC68E5C"
+					item: {
+						count: 1
+						id: "projecte:collector_mk3"
+					}
+					type: "item"
+				}
+			]
+			x: -2.2d
+			y: -8.2d
+		}
+		{
+			dependencies: [
+				"6E95393715EF8330"
+			]
+			hide_until_deps_complete: true
+			id: "27297EDA2FF41F4A"
+			optional: true
+			rewards: [
+				{
+					amount: 120
+					id: "7EDF43FB60CB00FB"
+					type: "questshop:coins"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7B7C76A147CF989D"
+					item: {
+						count: 1
+						id: "projecte:tome"
+					}
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: -4.8d
+		}
+	]
+}

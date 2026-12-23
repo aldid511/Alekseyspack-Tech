@@ -5,6 +5,7 @@
 	chapter.140D6D56B9922BE6.title: "5. Living Stock"
 	chapter.1D0E41FC5C3BECC1.title: "14. The Sacrifice"
 	chapter.1E8B8B9F5C68C68A.title: "1. Exile"
+	chapter.2116E36648747DD2.title: "16. Transmutation"
 	chapter.2185B56913185F49.title: "Nine Small Flames"
 	chapter.22342087C3E31DF2.title: "4. The Athanor"
 	chapter.416E1D1677E9D70F.title: "10. The Atelier"
@@ -12,6 +13,7 @@
 	chapter.46241502AD047BC9.title: "6. The Foundry"
 	chapter.4B8567D19524A457.title: "What the Fire Left"
 	chapter.50BF388EADAD05A2.title: "11. The Descent"
+	chapter.5870976EE347C702.title: "15. The Two Letters"
 	chapter.714FF253FC6E3556.title: "12. Rifts"
 	chapter.725BF27F58EB4992.title: "13. Magnum Opus"
 	chapter.7A368C212343BD20.title: "2. Sifting"
@@ -34,6 +36,12 @@
 		"It needs a mold to know what to make. The manual has the build. Click the checkmark when it runs."
 	]
 	quest.014E2854DB5DD399.title: "Metal Press"
+	quest.020E76FA391A2F64.quest_desc: [
+		"The keeper wore one on a cord and never said why."
+		""
+		"A Klein Star carries EMC in your pocket."
+	]
+	quest.020E76FA391A2F64.title: "A Star to Hold It"
 	quest.032C7DF9A960F086.quest_desc: [
 		"Iron from a living thing, with no furnace and no fire. The Concordance called it theft from nature. Nature has not filed a complaint."
 		""
@@ -172,6 +180,12 @@
 		"It runs on XP while you fly. A mob farm suddenly sounds like a good idea."
 	]
 	quest.0A749D52605A3662.title: "Angel Ring"
+	quest.0A947D18457573C7.quest_desc: [
+		"Everything has a measure. The table remembers yours until the fire is reset."
+		""
+		"Burn items into the table to earn EMC, then buy back anything you have burned before. A prestige empties both."
+	]
+	quest.0A947D18457573C7.title: "The Table"
 	quest.0AC4C975FD36195C.quest_desc: [
 		"64 apples, taken."
 	]
@@ -180,6 +194,12 @@
 		"Iron that grew on a stick. Breed the iron crop first."
 	]
 	quest.0AC688C788338AB5.title: "Harvested Iron"
+	quest.0B08E72CC3FB80A4.quest_desc: [
+		"The table is full. The envoy is on the way with a ledger. What you have given and built, all of it, in every run, is about to be counted."
+		""
+		"The envoy judges the Work by the prestige quests you have finished, across every run."
+	]
+	quest.0B08E72CC3FB80A4.title: "An Envoy Is Coming"
 	quest.0BB0928736512CBE.quest_desc: [
 		"A battery the size of a house."
 		""
@@ -234,6 +254,12 @@
 		"Mystical Agradditions knows the way."
 	]
 	quest.0FC2BA32BBF3622B.title: "Past Supremium"
+	quest.107C09B4666E3D0B.quest_desc: [
+		"Matter with the light taken out. The Triumvirate asks that you not leave it on the table."
+		""
+		"Needs AE2 engineering processors and a draconium core. It opens the matter tools and armour."
+	]
+	quest.107C09B4666E3D0B.title: "Dark Matter"
 	quest.10B2BC598888778A.quest_desc: [
 		"The Triumvirate is watching. None of them is pretending not to."
 		""
@@ -260,6 +286,12 @@
 		"A small gift for the old shape."
 	]
 	quest.1238B1C3E53BFD57.title: "Old School"
+	quest.12563A5F7F1F052E.quest_desc: [
+		"A friend inside the Concordance writes on thin paper: your names are still in their archive. Not struck out. Filed. 'They want the Lattice,' the friend says. 'They cannot build one. Think what that means before you answer anything.'"
+		""
+		"Read it, then tick it."
+	]
+	quest.12563A5F7F1F052E.title: "Your Name in Their Archive"
 	quest.1373FE3B63E32A8C.quest_desc: [
 		"Someone is writing the faction's side of the story."
 		""
@@ -324,6 +356,12 @@
 		"Eight nether stars. Farm the crop or farm the Wither."
 	]
 	quest.1674638470FBD7E3.title: "Eight Stars"
+	quest.16E2FD96D98E9CF7.quest_desc: [
+		"Not from the Concordance. A page in the Founder's hand, kept by the Triumvirate until you could kill a Wither. 'If they call you back, they are afraid of you. If they do not call, make them. Either way you will have to choose what the fire is for.'"
+		""
+		"Read it, then tick it."
+	]
+	quest.16E2FD96D98E9CF7.title: "The Founder's Page"
 	quest.18CB655A64483FE1.quest_desc: [
 		"Four stacks of coal coke. Build a second coke oven."
 	]
@@ -344,6 +382,22 @@
 		"It's a crop, of course. One parent comes from the Nether side of things, the other from the sand."
 	]
 	quest.1919BE58AF5DC635.title: "Certus Quartz"
+	quest.1AFADDB9968699DF.quest_desc: [
+		"The quartermaster's draft, never posted: 'We took hens, hives and what was in our own heads. Which of these would you like back?' The Triumvirate has crossed out the question and written: do not give them ideas."
+		""
+		"Read it, then tick it."
+	]
+	quest.1AFADDB9968699DF.title: "An Answer Not Sent"
+	quest.1C876D05315E251B.quest_desc: [
+		"The envoy counts, stops, and counts again. Then offers three seats in the Concordance. The Triumvirate declines all three without looking at each other."
+		""
+		"The offer, and the answer. Tick it when you're ready."
+	]
+	quest.1C876D05315E251B.title: "Three Seats Declined"
+	quest.1CDAC7B2E4DE570C.quest_desc: [
+		"The third collector."
+	]
+	quest.1CDAC7B2E4DE570C.title: "Without End"
 	quest.1D3CC2D7B030FD59.quest_desc: [
 		"Every exile eats. Keep the count."
 		""
@@ -474,6 +528,12 @@
 		"Patterns tell it how, crafting units give it room to think. The Guide has a whole section on this."
 	]
 	quest.26BC43AC28354B3D.title: "Autocrafting"
+	quest.27297EDA2FF41F4A.quest_desc: [
+		"Every name the Concordance ever filed, and yours."
+		""
+		"The Tome of Knowledge teaches the table every item at once."
+	]
+	quest.27297EDA2FF41F4A.title: "Every Name"
 	quest.27E5A184C4AEE1DF.quest_desc: [
 		"The faction archive lost its catalogue in the move. Start a new one."
 		""
@@ -506,6 +566,12 @@
 		"A better mesh means better loot. Keep an eye out for anything glittery."
 	]
 	quest.29100D3A78AACD69.title: "Iron Mesh"
+	quest.2950EAD9D092F3D8.quest_desc: [
+		"Gather the measure and pour it into one shape."
+		""
+		"Feed it EMC or items and it copies the item in its top slot."
+	]
+	quest.2950EAD9D092F3D8.title: "Condense"
 	quest.2956E672E25DCF24.quest_desc: [
 		"A stack of cogwheels. Some of them will even be used."
 	]
@@ -706,12 +772,22 @@
 		"Click a wall and it grows."
 	]
 	quest.39633212D667D894.title: "First Wand"
+	quest.396A4EA79D489A55.quest_desc: [
+		"The last white letter is short. 'You have made worlds. We cannot pretend you have not. An envoy will come when your Work is finished, and will count it. Be worth a pardon.' Underneath, in violet ink, a Triumvir has added: or worth more."
+		""
+		"Read it, then tick it."
+	]
+	quest.396A4EA79D489A55.title: "The Last Offer"
 	quest.3972B483211082B8.quest_desc: [
 		"Sixteen blocks of very expensive glitter."
 		""
 		"Make the ingots while you're away doing something else."
 	]
 	quest.3972B483211082B8.title: "Sixteen Crystals"
+	quest.39F13F89AD018DB9.quest_desc: [
+		"Energy Collectors make EMC from light. Use the sigil in the recipe, you keep it."
+	]
+	quest.39F13F89AD018DB9.title: "Something from Nothing"
 	quest.3A0369B879203EBB.quest_desc: [
 		"There is always more to give. That is the trap."
 		""
@@ -798,6 +874,10 @@
 		"If something's spinning too slowly or overloaded, these will tell you."
 	]
 	quest.41DDF6384AE8A872.title: "Goggles"
+	quest.420182F2EE235F64.quest_desc: [
+		"Opens if the Work is more than a pardon can hold."
+	]
+	quest.420182F2EE235F64.title: "A Violet Door"
 	quest.42B04E1073B0CD74.quest_desc: [
 		"A bee nest, moss and flowers."
 	]
@@ -820,6 +900,12 @@
 		"You have iron now. Your hammer should too."
 	]
 	quest.43774C7332FA09A6.title: "A Hammer That Lasts"
+	quest.43BDEF5215EE2D70.quest_desc: [
+		"The Athanor goes dark, except for one flame in a jar on the quartermaster's shelf. It is against the rules. Nobody reports it."
+		""
+		"The end of the returned road. There is another, if you come back with more."
+	]
+	quest.43BDEF5215EE2D70.title: "One Flame"
 	quest.43CDFE0D36955627.quest_desc: [
 		"Squish."
 		""
@@ -838,6 +924,10 @@
 		"Ender stuff and sparkly stuff. The big tables need both."
 	]
 	quest.458B4CED9E8A57DB.title: "Ender and Crystaltine"
+	quest.4592DF87F4B7BF14.quest_desc: [
+		"Moves EMC from stored fuel into your stars and condensers."
+	]
+	quest.4592DF87F4B7BF14.title: "Relay"
 	quest.4609088EAD1F8EA6.quest_desc: [
 		"The Athanor dropped its people wherever there was rock to hold them. This is the record of where you landed."
 		""
@@ -942,6 +1032,12 @@
 		"Flint and White make Iron. Flint chickens spawn in the wild, and so do White ones. Hand one over to see it, you keep it."
 	]
 	quest.4C32DCC68D14AD7B.title: "A Hen That Lays Iron"
+	quest.4C34C5A9142F5228.quest_desc: [
+		"The white lights over the great hall turn violet one by one. There are four thrones now. The fourth is yours, and it is warm."
+		""
+		"The end of the replaced road."
+	]
+	quest.4C34C5A9142F5228.title: "Four Thrones"
 	quest.4C63A7C2F89BCCB7.quest_desc: [
 		"Swap a whole wall of cobble for something pretty."
 		""
@@ -1030,6 +1126,12 @@
 		"Gravel's not the only thing worth sifting."
 	]
 	quest.523788D4C64FAF8A.title: "Gold"
+	quest.529D322843A83F02.quest_desc: [
+		"'We hear your furnaces are lit. There is room for a foundry inside our walls, and a title for whoever keeps it.' The Triumvirate passes the letter around twice. One of the three does not give it back for a long time."
+		""
+		"Read it, then tick it."
+	]
+	quest.529D322843A83F02.title: "A Kinder Letter"
 	quest.5451FFE32D279797.quest_desc: [
 		"The Triumvirate does not accept thanks. It accepts matter."
 		""
@@ -1166,6 +1268,12 @@
 		"Hotter bricks, same idea. Check the manual."
 	]
 	quest.5EBD18A2C5A0C832.title: "Blast Furnace"
+	quest.5F75C4B9069ACCCB.quest_desc: [
+		"The art the Concordance teaches in year one, and forbade us on the way out."
+		""
+		"Andesite alloy around the usual stone. It turns blocks into other blocks in the world, and it is the heart of the table."
+	]
+	quest.5F75C4B9069ACCCB.title: "The Stone"
 	quest.5FCAC87B81E8A18F.quest_desc: [
 		"Yes, you can farm nether stars. No, it isn't fair."
 		""
@@ -1316,6 +1424,18 @@
 		"A locked line. The key to The Lattice is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own."
 	]
 	quest.6DD73FAFD1C2CF00.title: "Under Seal"
+	quest.6E7D0D0BE84036B7.quest_desc: [
+		"A white envelope, found on the island the first morning. 'To the apprentices of the Ninth Athanor. Your Founder misled you. Return what you took and the matter is closed. The Concordance is patient.' Nobody remembers taking anything."
+		""
+		"The book keeps the faction's correspondence. A new letter appears as you progress. Click the checkmark once you've read it."
+	]
+	quest.6E7D0D0BE84036B7.title: "The First Letter"
+	quest.6E95393715EF8330.quest_desc: [
+		"There was one rule nobody broke. Until now."
+		""
+		"Opens after the finale, when the envoy has given a verdict. The Athanor Sigil unlocks what makes something from nothing."
+	]
+	quest.6E95393715EF8330.title: "Behind the Sigil"
 	quest.6EA49059B20398E8.quest_desc: [
 		"Earth, water, air, fire. The colleges teach that they can't be grown. The colleges are wrong."
 		""
@@ -1336,10 +1456,20 @@
 		"The Powah manual has the chain of crystals behind them."
 	]
 	quest.6F222BF5FBB523F5.title: "Nitro"
+	quest.6F4D9D0DD9091149.quest_desc: [
+		"A copy of the sentence, sent as a reminder. Twelve charges. The breeding of matter into living things. Five measures from one. The building of doors. 'Each may be forgiven,' says a note in the margin, 'if it is never done again.'"
+		""
+		"Read it, then tick it."
+	]
+	quest.6F4D9D0DD9091149.title: "The Twelve Charges"
 	quest.6F8079680B9A7080.quest_desc: [
 		"Thirty two steel casings."
 	]
 	quest.6F8079680B9A7080.title: "Casings in Rows"
+	quest.6F95C3C7DA3BE043.quest_desc: [
+		"The second collector."
+	]
+	quest.6F95C3C7DA3BE043.title: "More from Nothing"
 	quest.6FA298F885A90BD5.quest_desc: [
 		"A locked line. The key to Movement is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own."
 	]
@@ -1372,6 +1502,10 @@
 		"Put the pieces together and build it. Step inside if you dare."
 	]
 	quest.729C578FA9A0A350.title: "A World of Your Own"
+	quest.72E50EBB2603E6B7.quest_desc: [
+		"Opens if the envoy finds the Work worthy of pardon."
+	]
+	quest.72E50EBB2603E6B7.title: "A White Door"
 	quest.73ABDD82B3B8728E.quest_desc: [
 		"A fan in a box. Somehow the most useful thing in this chapter."
 		""
@@ -1480,6 +1614,12 @@
 		"It starts with a dark metal. EMI has the rest."
 	]
 	quest.7D042E0B7C9757A1.title: "Extended Crafting"
+	quest.7D5119024D60A4A6.quest_desc: [
+		"A pardon, a laboratory with tall windows, and a list of questions never to ask. The Triumvirate signs. The oldest of them reads the list twice and puts it in a pocket instead of a drawer."
+		""
+		"The pardon, read out. Tick it when you're ready."
+	]
+	quest.7D5119024D60A4A6.title: "The Terms"
 	quest.7E30537FAEAF8492.quest_desc: [
 		"Orange iron. Still useful, mostly."
 		""

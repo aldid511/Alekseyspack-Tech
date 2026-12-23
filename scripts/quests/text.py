@@ -545,3 +545,59 @@ STORY.update({
     'ring_one': 'Nine shards, nine candles. Someone meant them to be joined.',
     'ring_whole': 'The ring is whole. The ninth flame belongs to the Ninth Athanor.',
 })
+
+# The Two Letters
+DESC.update({
+    'letter_first': "The book keeps the faction's correspondence. A new letter appears as you progress. Click the checkmark once you've read it.",
+    'letter_reply': 'Read it, then tick it.',
+    'letter_second': 'Read it, then tick it.',
+    'letter_charges': 'Read it, then tick it.',
+    'letter_archive': 'Read it, then tick it.',
+    'letter_founder': 'Read it, then tick it.',
+    'letter_third': 'Read it, then tick it.',
+    'letter_envoy': 'The envoy judges the Work by the prestige quests you have finished, across every run.',
+    'end_returned': 'Opens if the envoy finds the Work worthy of pardon.',
+    'returned_terms': "The pardon, read out. Tick it when you're ready.",
+    'returned_flame': 'The end of the returned road. There is another, if you come back with more.',
+    'end_replaced': 'Opens if the Work is more than a pardon can hold.',
+    'replaced_seats': "The offer, and the answer. Tick it when you're ready.",
+    'replaced_thrones': 'The end of the replaced road.',
+})
+STORY.update({
+    'letter_first': "A white envelope, found on the island the first morning. 'To the apprentices of the Ninth Athanor. Your Founder misled you. Return what you took and the matter is closed. The Concordance is patient.' Nobody remembers taking anything.",
+    'letter_reply': "The quartermaster's draft, never posted: 'We took hens, hives and what was in our own heads. Which of these would you like back?' The Triumvirate has crossed out the question and written: do not give them ideas.",
+    'letter_second': "'We hear your furnaces are lit. There is room for a foundry inside our walls, and a title for whoever keeps it.' The Triumvirate passes the letter around twice. One of the three does not give it back for a long time.",
+    'letter_charges': "A copy of the sentence, sent as a reminder. Twelve charges. The breeding of matter into living things. Five measures from one. The building of doors. 'Each may be forgiven,' says a note in the margin, 'if it is never done again.'",
+    'letter_archive': "A friend inside the Concordance writes on thin paper: your names are still in their archive. Not struck out. Filed. 'They want the Lattice,' the friend says. 'They cannot build one. Think what that means before you answer anything.'",
+    'letter_founder': "Not from the Concordance. A page in the Founder's hand, kept by the Triumvirate until you could kill a Wither. 'If they call you back, they are afraid of you. If they do not call, make them. Either way you will have to choose what the fire is for.'",
+    'letter_third': "The last white letter is short. 'You have made worlds. We cannot pretend you have not. An envoy will come when your Work is finished, and will count it. Be worth a pardon.' Underneath, in violet ink, a Triumvir has added: or worth more.",
+    'letter_envoy': 'The table is full. The envoy is on the way with a ledger. What you have given and built, all of it, in every run, is about to be counted.',
+    'returned_terms': 'A pardon, a laboratory with tall windows, and a list of questions never to ask. The Triumvirate signs. The oldest of them reads the list twice and puts it in a pocket instead of a drawer.',
+    'returned_flame': "The Athanor goes dark, except for one flame in a jar on the quartermaster's shelf. It is against the rules. Nobody reports it.",
+    'replaced_seats': 'The envoy counts, stops, and counts again. Then offers three seats in the Concordance. The Triumvirate declines all three without looking at each other.',
+    'replaced_thrones': 'The white lights over the great hall turn violet one by one. There are four thrones now. The fourth is yours, and it is warm.',
+})
+
+# Transmutation
+DESC.update({
+    'phil_stone': 'Andesite alloy around the usual stone. It turns blocks into other blocks in the world, and it is the heart of the table.',
+    'trans_table': 'Burn items into the table to earn EMC, then buy back anything you have burned before. A prestige empties both.',
+    'condenser': 'Feed it EMC or items and it copies the item in its top slot.',
+    'relay': 'Moves EMC from stored fuel into your stars and condensers.',
+    'klein': 'A Klein Star carries EMC in your pocket.',
+    'dark_matter': 'Needs AE2 engineering processors and a draconium core. It opens the matter tools and armour.',
+    'endless_open': 'Opens after the finale, when the envoy has given a verdict. The Athanor Sigil unlocks what makes something from nothing.',
+    'collector': 'Energy Collectors make EMC from light. Use the sigil in the recipe, you keep it.',
+    'collector_two': 'The second collector.',
+    'collector_three': 'The third collector.',
+    'tome': 'The Tome of Knowledge teaches the table every item at once.',
+})
+STORY.update({
+    'phil_stone': 'The art the Concordance teaches in year one, and forbade us on the way out.',
+    'trans_table': 'Everything has a measure. The table remembers yours until the fire is reset.',
+    'condenser': 'Gather the measure and pour it into one shape.',
+    'klein': 'The keeper wore one on a cord and never said why.',
+    'dark_matter': 'Matter with the light taken out. The Triumvirate asks that you not leave it on the table.',
+    'endless_open': 'There was one rule nobody broke. Until now.',
+    'tome': 'Every name the Concordance ever filed, and yours.',
+})

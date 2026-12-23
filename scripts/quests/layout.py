@@ -157,6 +157,23 @@ CHAPTERS = {
         "pos": {"ring_seal": (0.0, 4.5), "ring_one": (-2.9, 3.4), "ring_two": (-4.4, 0.8), "ring_three": (-3.9, -2.2), "ring_four": (-1.5, -4.2), "ring_five": (1.5, -4.2), "ring_six": (3.9, -2.3), "ring_seven": (4.4, 0.8), "ring_eight": (2.9, 3.4), "ring_whole": (0, 0)},
         "labels": [],
     },
+    "verdict": {
+        # a correspondence climbing to two doors
+        "subtitle": "read them in order",
+        "pos": {"letter_first": (-2.0, 6.0), "letter_reply": (2.0, 4.5), "letter_second": (-2.0, 3.0), "letter_charges": (2.0, 1.5), "letter_archive": (-2.0, 0.0), "letter_founder": (2.0, -1.5), "letter_third": (-2.0, -3.0), "letter_envoy": (2.0, -4.5), "end_returned": (-4.8, -7), "returned_terms": (-4.8, -8.8), "returned_flame": (-4.8, -10.6), "end_replaced": (4.8, -7), "replaced_seats": (4.8, -8.8), "replaced_thrones": (4.8, -10.6)},
+        "labels": [("Returned", -4.8, -5.6), ("Replaced", 4.8, -5.6)],
+    },
+    "transmutation": {
+        # a transmutation circle with a locked door above it
+        "subtitle": "nothing is lost",
+        "pos": {
+            "phil_stone": (0, 5), "trans_table": (-2.6, 3.4), "condenser": (-3.2, 0.8), "relay": (-5.2, -0.4),
+            "klein": (0, 0), "dark_matter": (2.8, 2.6),
+            "endless_open": (0, -3.2), "collector": (-2.2, -4.6), "collector_two": (-2.2, -6.4),
+            "collector_three": (-2.2, -8.2), "tome": (2.4, -4.8),
+        },
+        "labels": [("Endless", 3.6, -3.2)],
+    },
     "magnum_opus": {
         # the red stone at the centre of an alchemical circle
         "subtitle": "the last recipe",
