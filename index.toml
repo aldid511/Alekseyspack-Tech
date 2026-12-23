@@ -810,7 +810,7 @@ hash = "228113d7d7d0b5ef9573fe30c74f6139172e2dfcaff2b4f9e5d0dd97db584af6"
 
 [[files]]
 file = "kubejs/data/alekseysprestige/prestige_shop.json"
-hash = "69db9e11f4ba776816da29fcd1e22d4681f60a505c456865bdac38d772e345c9"
+hash = "9383303f7861225a6a173f0cf4e42cacc61caa04076321d52508cba5cab0065b"
 
 [[files]]
 file = "kubejs/server_scripts/emc.js"

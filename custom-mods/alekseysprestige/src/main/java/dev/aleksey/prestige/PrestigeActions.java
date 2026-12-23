@@ -81,7 +81,7 @@ public final class PrestigeActions {
             tell(starter, "hub_failed", e.getMessage());
             return;
         }
-        List<Component> lines = Judgement.of(mine.data(), starter.getRandom());
+        List<CutscenePayload.Line> lines = Judgement.of(mine.data(), starter.getRandom());
         for (ServerPlayer member : mine.online()) PacketDistributor.sendToPlayer(member, new CutscenePayload(lines));
         MinecraftServer server = starter.server;
         PrestigeEvents.later(FADE_TICKS, () -> {
@@ -109,6 +109,7 @@ public final class PrestigeActions {
         team.runs++;
         team.runPoints = 0;
         team.runQuests.clear();
+        team.sigils.clear();
         team.shopOpen = true;
         if (!team.island.isEmpty()) team.finishedIslands.add(team.island);
         team.island = "";

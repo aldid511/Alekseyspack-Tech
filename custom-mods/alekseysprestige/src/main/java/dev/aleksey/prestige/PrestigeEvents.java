@@ -70,6 +70,7 @@ public final class PrestigeEvents {
             PrestigeData.Member seen = PrestigeData.get(player.server).members.get(player.getUUID());
             if (seen == null) return;       // welcome comes first, it decides where a new player starts
             PrestigeActions.catchUp(player, mine);
+            Finale.giveSigil(player, mine.data());
             boolean moved = !seen.team().equals(mine.team().getId());
             if (Teams.syncStages(mine) || moved) PrestigeSync.send(player, mine);
         });
