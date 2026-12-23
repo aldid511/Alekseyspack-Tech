@@ -47,6 +47,10 @@ When splitting tasks across parallel workers (`/swarm`, `/teamwork`, or backgrou
    so `preserve = true` stays set on `saves/TechTest/**` (preventing Prism Launcher from wiping player test worlds).
 4. **Keep `.packwizignore` strict:** Repo-level dev files (`AGENTS.md`, `CLAUDE.md`, `.agents/**`, `custom-mods/**`, `scripts/**`, `docs/**`) must stay in `.packwizignore` so they never leak into players' `.minecraft/` folders via `index.toml`.
 
+### Version Notes
+- Each minor version has one file, `docs/versions/<major>.<minor>.md` (`0.1.md`, `0.2.md`, ...). Create it when work on that version starts.
+- Inside it, each small tweak gets a numbered chapter (`## 0.1.1: <title>`, `## 0.1.2: <title>`, ...). Add the chapter in the same PR as the change.
+
 ## 4. Verification Checklist Before Opening/Merging a PR
 ```bash
 # 1. Compile custom mod (if custom-mods/ changed)
