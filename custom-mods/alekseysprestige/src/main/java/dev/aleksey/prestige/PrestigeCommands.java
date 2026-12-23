@@ -1,10 +1,14 @@
 package dev.aleksey.prestige;
 
-import com.mojang.brigadier.arguments.IntegerArgumentType;
 import com.mojang.brigadier.arguments.LongArgumentType;
-import dev.aleksey.prestige.data.PlayerPrestige;
+import com.mojang.brigadier.arguments.StringArgumentType;
+import com.mojang.brigadier.context.CommandContext;
+import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import dev.aleksey.prestige.data.PrestigeData;
-import dev.aleksey.prestige.net.PrestigeSync;
+import dev.aleksey.prestige.data.TeamPrestige;
+import dev.aleksey.prestige.hub.Hub;
+import dev.aleksey.prestige.net.OpenScreenPayload;
+import java.io.IOException;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
@@ -12,50 +16,82 @@ import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
+import net.neoforged.neoforge.network.PacketDistributor;
 
-/** Test commands for phase 1 (operators only): add XP, set the current tier, reset. */
+/**
+ * For players: /hub, and /prestige, which opens the prestige window. For quests and operators:
+ * /prestige award &lt;points&gt; [quest id], closeshop, reset and rebuildhub.
+ */
 @EventBusSubscriber(modid = AlekseysPrestige.MODID)
 public final class PrestigeCommands {
     private PrestigeCommands() {}
 
     @SubscribeEvent
     public static void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(Commands.literal("hub").executes(ctx -> {
+            PrestigeActions.visitHub(ctx.getSource().getPlayerOrException());
+            return 1;
+        }));
         event.getDispatcher().register(Commands.literal("prestige")
-                .requires(s -> s.hasPermission(2))
-                .then(Commands.literal("addxp")
-                        .then(Commands.argument("amount", LongArgumentType.longArg(1))
-                                .executes(ctx -> {
-                                    long amount = LongArgumentType.getLong(ctx, "amount");
-                                    return edit(ctx.getSource(), p -> p.addXp(amount), "Added " + amount + " prestige XP.");
-                                })))
-                .then(Commands.literal("settier")
-                        .then(Commands.argument("tier", IntegerArgumentType.integer(1, 20))
-                                .executes(ctx -> {
-                                    int tier = IntegerArgumentType.getInteger(ctx, "tier");
-                                    return edit(ctx.getSource(), p -> {
-                                        p.currentTier = tier;
-                                        p.highestTier = Math.max(p.highestTier, tier);
-                                    }, "Quest tier set to " + tier + ".");
-                                })))
-                .then(Commands.literal("reset")
-                        .executes(ctx -> edit(ctx.getSource(), p -> {
-                            p.xp = 0;
-                            p.pendingPoints = 0;
-                            p.rank = 0;
-                            p.points = 0;
-                            p.highestTier = 0;
-                            p.currentTier = 1;
-                        }, "Prestige data reset."))));
+                .executes(ctx -> {
+                    PacketDistributor.sendToPlayer(ctx.getSource().getPlayerOrException(), new OpenScreenPayload(OpenScreenPayload.PRESTIGE));
+                    return 1;
+                })
+                .then(Commands.literal("award").requires(s -> s.hasPermission(2))
+                        .then(Commands.argument("points", LongArgumentType.longArg(1))
+                                .executes(ctx -> award(ctx, null))
+                                .then(Commands.argument("quest", StringArgumentType.word())
+                                        .executes(ctx -> award(ctx, StringArgumentType.getString(ctx, "quest"))))))
+                // Prestige XP is gone. Quests from before that still call this, so it stays and does nothing.
+                .then(Commands.literal("addxp").requires(s -> s.hasPermission(2))
+                        .then(Commands.argument("amount", LongArgumentType.longArg(1)).executes(ctx -> 1)))
+                .then(Commands.literal("closeshop").requires(s -> s.hasPermission(2))
+                        .executes(ctx -> {
+                            Teams.of(ctx.getSource().getPlayerOrException()).ifPresent(mine -> {
+                                mine.data().shopOpen = false;
+                                PrestigeActions.changed(mine);
+                            });
+                            return done(ctx, "Key shop closed for your team.");
+                        }))
+                .then(Commands.literal("reset").requires(s -> s.hasPermission(2))
+                        .executes(ctx -> {
+                            ServerPlayer player = ctx.getSource().getPlayerOrException();
+                            Teams.of(player).ifPresent(mine -> {
+                                PrestigeData data = PrestigeData.get(player.server);
+                                TeamPrestige fresh = new TeamPrestige();
+                                fresh.island = mine.data().island;
+                                fresh.home = mine.data().home;
+                                fresh.homeYaw = mine.data().homeYaw;
+                                data.teams.put(mine.team().getId(), fresh);
+                                Teams.of(player).ifPresent(PrestigeActions::changed);
+                            });
+                            return done(ctx, "Points, keys, islands and prestige count reset for your team.");
+                        }))
+                .then(Commands.literal("rebuildhub").requires(s -> s.hasPermission(2))
+                        .executes(ctx -> {
+                            PrestigeData data = PrestigeData.get(ctx.getSource().getServer());
+                            if (data.hubChecksum != 0) data.hubChecksum = -1;
+                            try {
+                                Hub.ensurePlaced(ctx.getSource().getServer().overworld());
+                            } catch (IOException e) {
+                                ctx.getSource().sendFailure(Component.literal(e.getMessage()));
+                                return 0;
+                            }
+                            return done(ctx, "Hub rebuilt.");
+                        })));
     }
 
-    private static int edit(CommandSourceStack source, java.util.function.Consumer<PlayerPrestige> change, String message)
-            throws com.mojang.brigadier.exceptions.CommandSyntaxException {
-        ServerPlayer player = source.getPlayerOrException();
-        PrestigeData data = PrestigeData.get(source.getServer());
-        change.accept(data.of(player.getUUID()));
-        data.setDirty();
-        PrestigeSync.send(player);
-        source.sendSuccess(() -> Component.literal(message), false);
+    private static int award(CommandContext<CommandSourceStack> ctx, String quest) throws CommandSyntaxException {
+        long points = LongArgumentType.getLong(ctx, "points");
+        if (!PrestigeActions.award(ctx.getSource().getPlayerOrException(), points, quest)) {
+            ctx.getSource().sendFailure(Component.literal("Already paid in this run: " + quest));
+            return 0;
+        }
+        return done(ctx, "Paid " + points + " prestige points to the team.");
+    }
+
+    private static int done(CommandContext<CommandSourceStack> ctx, String message) {
+        ctx.getSource().sendSuccess(() -> Component.literal(message), false);
         return 1;
     }
 }

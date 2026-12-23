@@ -1,0 +1,19 @@
+{
+  "keys": [
+    {"id": "immersive_engineering", "name": "6. The Foundry", "desc": "Opens the second quest line of this chapter.", "price": 2},
+    {"id": "mekanism", "name": "7. The Refinery", "desc": "Opens the second quest line of this chapter.", "price": 3},
+    {"id": "storage", "name": "8. The Lattice", "desc": "Opens the second quest line of this chapter.", "price": 3},
+    {"id": "gear", "name": "9. Movement", "desc": "Opens the second quest line of this chapter.", "price": 3},
+    {"id": "atelier", "name": "10. The Atelier", "desc": "Opens the second quest line of this chapter.", "price": 3},
+    {"id": "beyond_the_wither", "name": "11. The Descent", "desc": "Opens the second quest line of this chapter.", "price": 5},
+    {"id": "new_worlds", "name": "12. Rifts", "desc": "Opens the second quest line of this chapter.", "price": 6},
+    {"id": "magnum_opus", "name": "13. Magnum Opus", "desc": "Opens the second quest line of this chapter.", "price": 8}
+  ],
+  "islands": [
+    {"id": "classic", "name": "Classic", "desc": "A tree on a patch of grass. The usual start.", "price": 0, "template": "Classic"},
+    {"id": "lone_tree", "name": "Lone Tree", "desc": "One dirt block and a tree. Don't fall.", "price": 0, "template": "Lone Tree"},
+    {"id": "sapling", "name": "Sapling", "desc": "Hard mode. Two blocks of dirt and a sapling.", "price": 0, "template": "Sapling"},
+    {"id": "pond", "name": "Pond", "desc": "Easy mode. A bigger island with a pond.", "price": 0, "template": "Pond"},
+    {"id": "old_school", "name": "Old School", "desc": "The L-shaped classic, with a chest.", "price": 0, "template": "Old School"}
+  ]
+}

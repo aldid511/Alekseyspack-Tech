@@ -6,10 +6,10 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 
 /**
- * Aleksey's Prestige: the prestige loop of the tech pack.
- * Phase 1: per-player prestige XP, rank and points (saved on the server, synced to the client),
- * the HUD bar, and the prestige window. Everything is stored on the server by player UUID, and the
- * client only displays it, so singleplayer and dedicated servers run the same code.
+ * Aleksey's Prestige: the prestige loop of the tech pack. Quests pay prestige points into a pool the FTB team shares.
+ * A prestige ends the run, brings the team before the Triumvirate in the hub and opens the key shop once; then the
+ * team picks its next island at the gates. Everything is decided and saved on the server, and the client only
+ * displays it, so singleplayer and dedicated servers run the same code.
  */
 @Mod(AlekseysPrestige.MODID)
 public class AlekseysPrestige {

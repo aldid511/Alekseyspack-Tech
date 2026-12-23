@@ -9,6 +9,19 @@ base { archivesName = mod_id }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
+repositories {
+    maven {
+        url = 'https://maven.ftb.dev/releases'
+        content { includeGroupAndSubgroups 'dev.ftb.mods' }
+    }
+}
+
+// Only the API is used, and the pack ships these mods. Same versions as mods/*.pw.toml.
+dependencies {
+    compileOnly('dev.ftb.mods:ftb-teams-neoforge:2101.1.12') { transitive = false }
+    compileOnly('dev.ftb.mods:ftb-library-neoforge:2101.1.41') { transitive = false }
+}
+
 neoForge {
     version = project.neo_version
     mods {

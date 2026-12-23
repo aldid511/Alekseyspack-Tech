@@ -7,7 +7,7 @@ modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
 authors="Aleksey"
-description='''Prestige loop for the Alekseyspack tech pack: per-player prestige XP, rank and points, with a HUD bar and a prestige window.'''
+description='''Prestige loop for the Alekseyspack tech pack: prestige points from quests, shared by the team, spent on chapter keys and islands in the hub.'''
 
 [[dependencies.${mod_id}]]
 modId="neoforge"
@@ -20,5 +20,12 @@ side="BOTH"
 modId="minecraft"
 type="required"
 versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="ftbteams"
+type="required"
+versionRange="[2101.1.9,)"
 ordering="NONE"
 side="BOTH"
