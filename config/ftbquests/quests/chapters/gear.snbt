@@ -9,13 +9,22 @@
 	id: "459194B83D1E22FC"
 	images: [
 		{
+			height: 11.21d
+			image: "alekseyspack:textures/quests/gear_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 15.0d
+			x: 0.0d
+			y: -2.25d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/gear_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 9.88d
-			x: 2.0d
-			y: -5.3d
+			width: 11.35d
+			x: 0.0d
+			y: -5.1d
 		}
 		{
 			height: 0.75d
@@ -23,8 +32,8 @@
 			order: 1
 			rotation: 0.0d
 			width: 2.39d
-			x: 2.0d
-			y: -3.0d
+			x: -3.6d
+			y: 1.0d
 		}
 		{
 			height: 0.75d
@@ -32,8 +41,8 @@
 			order: 1
 			rotation: 0.0d
 			width: 3.07d
-			x: 2.0d
-			y: 4.4d
+			x: 4.4d
+			y: 1.0d
 		}
 	]
 	order_index: 8
@@ -77,8 +86,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -1.5d
+			x: -1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -116,8 +125,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -1.5d
+			x: -3.0d
+			y: -1.2d
 		}
 		{
 			dependencies: [
@@ -149,8 +158,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 1.5d
+			x: 1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -181,8 +190,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 1.5d
+			x: 3.0d
+			y: -1.2d
 		}
 		{
 			dependencies: [
@@ -213,8 +222,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 1.5d
+			x: 5.0d
+			y: -2.8d
 		}
 		{
 			dependencies: [
@@ -242,8 +251,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.0d
-			y: 3.0d
+			x: 2.4d
+			y: 1.8d
 		}
 		{
 			dependencies: [
@@ -276,8 +285,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -1.5d
+			x: -5.0d
+			y: -2.8d
 		}
 	]
 }

@@ -9,24 +9,18 @@ The base of the Ninth Athanor: the World Forge in the middle, eight areas around
 
 After a change, run them in that order, then build the mod.
 
-## Look at it in game
+## How it gets into a world
 
-In a creative world with cheats on, fly to about y 150 in open air and run:
+The prestige mod places the hub in the overworld at -64 100 -20000 the first time someone needs it, and replaces it when a mod update brings a changed `hub.nbt`. Worlds created with mod 0.1.3 or later start new players there. `hub/Hub.java` holds the arrival and tribunal spots, so update them if those move.
 
-```
-/place template alekseysprestige:hub ~-64 ~-31 ~-110
-```
+- `/hub` takes any player there. The gates and the ring behind the arrival spot lead back to the island.
+- Nobody outside creative can break, place or use blocks there, take damage, or fall off. Hostile mobs don't spawn.
+- Operators can run `/prestige rebuildhub`.
 
-You end up on the arrival terrace, facing the forge if you look north. It needs a render distance of 10 or more.
-
-Placing it again leaves the old people, paintings and labels behind, so pick a fresh spot each time.
+What the mod's blocks do goes by block name (`hub/HubEvents.java`): `island_gate`, `sealed_gate`, `return_portal`, `tribunal_seal`, `coin_counter`. See [PRESTIGE.md](PRESTIGE.md).
 
 ## People, paintings and labels
 
 All three are entities inside the structure. `hub.py` places them with `person`, `painting` and `label`. The people are placeholders: their lines are `npc.alekseysprestige.*` in the mod's language file. Labels are text displays, so walls hide them.
 
-## Not done yet
-
-- New worlds don't start here. That waits until picking an island at the gates works; otherwise new players would be stuck.
-- The gates, the return portal, the tribunal seal, the coin counter and the orrery are scenery. The prestige rework makes them work.
-- Modded blocks are decoration. When the hub ships as the spawn, protect it so nobody can break or use them (`config/skyblockbuilder/spawn.json5`).
+The Orrery of Worlds is scenery for now.

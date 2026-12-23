@@ -9,13 +9,22 @@
 	id: "140D6D56B9922BE6"
 	images: [
 		{
+			height: 10.0d
+			image: "alekseyspack:textures/quests/resource_animals_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 13.39d
+			x: 0.0d
+			y: -1.0d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/resource_animals_banner.png"
 			order: 1
 			rotation: 0.0d
 			width: 10.25d
-			x: 1.0d
-			y: -5.3d
+			x: 0.0d
+			y: -3.3d
 		}
 		{
 			height: 0.75d
@@ -23,8 +32,8 @@
 			order: 1
 			rotation: 0.0d
 			width: 3.2d
-			x: 1.0d
-			y: -3.0d
+			x: -2.6d
+			y: 2.5d
 		}
 		{
 			height: 0.75d
@@ -32,8 +41,8 @@
 			order: 1
 			rotation: 0.0d
 			width: 1.7d
-			x: 1.0d
-			y: 3.0d
+			x: 2.6d
+			y: 2.5d
 		}
 	]
 	order_index: 4
@@ -74,8 +83,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: -1.5d
+			x: -2.6d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -102,8 +111,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.0d
-			y: -1.5d
+			x: -1.2d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -140,8 +149,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: 1.5d
+			x: 2.6d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -169,8 +178,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.0d
-			y: 1.5d
+			x: 1.2d
+			y: -1.0d
 		}
 	]
 }

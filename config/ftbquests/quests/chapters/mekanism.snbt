@@ -9,31 +9,31 @@
 	id: "10138904D2605D92"
 	images: [
 		{
+			height: 15.5d
+			image: "alekseyspack:textures/quests/mekanism_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 20.75d
+			x: 1.1d
+			y: -2.45d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/mekanism_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 9.69d
-			x: 6.0d
-			y: -5.5d
+			width: 12.28d
+			x: 1.1d
+			y: -7.5d
 		}
 		{
 			height: 0.75d
 			image: "alekseyspack:textures/quests/mekanism_label0.png"
 			order: 1
 			rotation: 0.0d
-			width: 5.52d
-			x: 7.0d
-			y: -3.2d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/mekanism_label1.png"
-			order: 1
-			rotation: 0.0d
 			width: 2.11d
-			x: 6.0d
-			y: 4.4d
+			x: 5.6d
+			y: -4.4d
 		}
 	]
 	order_index: 6
@@ -71,7 +71,7 @@
 				}
 			]
 			x: 0.0d
-			y: 0.0d
+			y: -5.2d
 		}
 		{
 			dependencies: [
@@ -102,8 +102,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 0.0d
+			x: 0.0d
+			y: -3.2d
 		}
 		{
 			dependencies: [
@@ -134,8 +134,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -1.5d
+			x: -1.8d
+			y: -1.4d
 		}
 		{
 			dependencies: [
@@ -166,8 +166,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -1.5d
+			x: -3.2d
+			y: 0.4d
 		}
 		{
 			dependencies: [
@@ -198,8 +198,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -1.5d
+			x: -2.8d
+			y: 2.6d
 		}
 		{
 			dependencies: [
@@ -253,8 +253,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -1.5d
+			x: -1.0d
+			y: 3.8d
 		}
 		{
 			dependencies: [
@@ -285,8 +285,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.5d
+			x: 1.8d
+			y: -1.4d
 		}
 		{
 			dependencies: [
@@ -318,8 +318,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.5d
+			x: 3.2d
+			y: 0.4d
 		}
 		{
 			dependencies: [
@@ -358,8 +358,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 3.0d
+			x: 2.0d
+			y: -3.6d
 		}
 		{
 			dependencies: [
@@ -398,8 +398,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 3.0d
+			x: 3.9d
+			y: -3.4d
 		}
 		{
 			dependencies: [
@@ -432,8 +432,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 3.0d
+			x: 5.4d
+			y: -2.2d
 		}
 		{
 			dependencies: [
@@ -466,8 +466,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: -1.5d
+			x: 1.2d
+			y: 3.8d
 		}
 	]
 }

@@ -2,12 +2,12 @@ package dev.aleksey.prestige.client;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import dev.aleksey.prestige.AlekseysPrestige;
-import dev.aleksey.prestige.net.PrestigeSyncPayload;
+import dev.aleksey.prestige.net.OpenScreenPayload;
+import java.util.List;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
-import net.minecraft.client.gui.components.Tooltip;
 import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 import net.minecraft.network.chat.Component;
 import net.neoforged.api.distmarker.Dist;
@@ -20,8 +20,8 @@ import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
 import net.neoforged.neoforge.client.event.ScreenEvent;
 
 /**
- * Client wiring: the HUD bar, a key to open the window (P), and a red button above the inventory
- * panel that opens it too and shows the XP when hovered.
+ * Client wiring: the point counter in the bottom left corner, a key to open the prestige window (P), and a button
+ * for it above the inventory.
  */
 public final class ClientSetup {
     private ClientSetup() {}
@@ -29,8 +29,19 @@ public final class ClientSetup {
     public static final KeyMapping OPEN_KEY = new KeyMapping("key.alekseysprestige.open",
             InputConstants.KEY_P, "key.categories.alekseysprestige");
 
-    private static final PrestigeUi.Bar HUD_BAR = new PrestigeUi.Bar();
-    private static PrestigeUi.RedButton inventoryButton;
+    public static void startCutscene(List<Component> lines) {
+        CutsceneScreen.start(lines);
+        Minecraft.getInstance().setScreen(new CutsceneScreen());
+    }
+
+    public static void open(int screen) {
+        if (CutsceneScreen.isRunning()) return;     // it opens the shop itself when it ends
+        Minecraft.getInstance().setScreen(switch (screen) {
+            case OpenScreenPayload.SHOP -> new ShopScreen();
+            case OpenScreenPayload.ISLANDS -> new IslandScreen();
+            default -> new PrestigeScreen();
+        });
+    }
 
     @EventBusSubscriber(modid = AlekseysPrestige.MODID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
     public static final class ModEvents {
@@ -41,7 +52,7 @@ public final class ClientSetup {
 
         @SubscribeEvent
         public static void registerLayers(RegisterGuiLayersEvent event) {
-            event.registerAboveAll(AlekseysPrestige.id("prestige_bar"), ClientSetup::renderHud);
+            event.registerAboveAll(AlekseysPrestige.id("prestige_points"), ClientSetup::renderHud);
         }
     }
 
@@ -50,52 +61,39 @@ public final class ClientSetup {
         @SubscribeEvent
         public static void onTick(ClientTickEvent.Post event) {
             Minecraft mc = Minecraft.getInstance();
+            if (mc.player == null) return;
+            // Changing dimension or a menu the server closes can take the cutscene off the screen.
+            if (CutsceneScreen.isRunning() && mc.screen == null) mc.setScreen(new CutsceneScreen());
             while (OPEN_KEY.consumeClick()) {
-                if (mc.player != null && mc.screen == null) mc.setScreen(new PrestigeScreen());
+                if (mc.screen == null) mc.setScreen(new PrestigeScreen());
             }
         }
 
         @SubscribeEvent
         public static void onLogout(ClientPlayerNetworkEvent.LoggingOut event) {
             PrestigeState.clear();
+            CutsceneScreen.stop();
         }
 
         @SubscribeEvent
         public static void onInventoryInit(ScreenEvent.Init.Post event) {
-            if (!(event.getScreen() instanceof InventoryScreen)) return;
+            if (!(event.getScreen() instanceof InventoryScreen inventory)) return;
             Minecraft mc = Minecraft.getInstance();
-            PrestigeSyncPayload state = PrestigeState.get();
-            inventoryButton = new PrestigeUi.RedButton(0, 0, 46, 11,
-                    Component.translatable("gui.alekseysprestige.button"), mc.font, 0.8f,
-                    b -> mc.setScreen(new PrestigeScreen()));
-            inventoryButton.setTooltip(Tooltip.create(
-                    Component.translatable("gui.alekseysprestige.hover_xp", state.xp(), state.xpNeeded())));
-            event.addListener(inventoryButton);
+            event.addListener(new PrestigeUi.GoldButton(mc.font, inventory.getGuiLeft() + inventory.getXSize() - 60,
+                    inventory.getGuiTop() - 17, 60, 14, Component.translatable("gui.alekseysprestige.title"),
+                    b -> mc.setScreen(new PrestigeScreen())));
         }
-
-        @SubscribeEvent
-        public static void onScreenRender(ScreenEvent.Render.Pre event) {
-            // the recipe book moves the panel, so follow it
-            if (event.getScreen() instanceof InventoryScreen screen && inventoryButton != null) {
-                inventoryButton.setPosition(screen.getGuiLeft() + screen.getXSize() - 46, screen.getGuiTop() - 13);
-            }
-        }
-    }
-
-    private static String rankText() {
-        return Component.translatable("gui.alekseysprestige.rank", PrestigeState.get().rank()).getString();
     }
 
     private static void renderHud(GuiGraphics g, DeltaTracker delta) {
         Minecraft mc = Minecraft.getInstance();
-        if (mc.options.hideGui || mc.screen != null || mc.getDebugOverlay().showDebugScreen() || mc.player == null) return;
-        int x = PrestigeUi.hudBarX();
-        int y = PrestigeUi.hudBarY(g.guiHeight());
-        HUD_BAR.draw(g, x, y, PrestigeUi.hudBarWidth(g.guiWidth()), PrestigeUi.HUD_BAR_HEIGHT, PrestigeState.fraction());
-        g.pose().pushPose();
-        g.pose().translate(x - 1, y - 11, 0);
-        g.pose().scale(0.8f, 0.8f, 1f);
-        g.drawString(mc.font, rankText(), 0, 0, 0xFFFFFFFF, true);
-        g.pose().popPose();
+        if (CutsceneScreen.isRunning() && mc.screen == null) {
+            g.fill(0, 0, g.guiWidth(), g.guiHeight(), 0xFF000000);     // until onTick puts the cutscene back
+            return;
+        }
+        if (mc.options.hideGui || mc.player == null || mc.screen != null || mc.getDebugOverlay().showDebugScreen()) return;
+        int y = g.guiHeight() - 14;
+        PrestigeUi.drawPoint(g, 6, y);
+        g.drawString(mc.font, String.valueOf(PrestigeState.get().points()), 17, y, PrestigeUi.GLOW_HOT, true);
     }
 }

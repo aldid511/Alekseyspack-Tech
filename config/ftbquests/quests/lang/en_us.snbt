@@ -1,16 +1,24 @@
 {
 	chapter.092D47EA7BBF4EA1.title: "3. Crop Sticks"
-	chapter.0E77E388D0A9F0D1.title: "8. Storage"
-	chapter.10138904D2605D92.title: "7. Mekanism"
-	chapter.140D6D56B9922BE6.title: "5. Chickens and Bees"
-	chapter.1E8B8B9F5C68C68A.title: "1. Stranded"
-	chapter.22342087C3E31DF2.title: "4. Create"
-	chapter.459194B83D1E22FC.title: "9. Getting Around"
-	chapter.46241502AD047BC9.title: "6. Immersive Engineering"
-	chapter.50BF388EADAD05A2.title: "10. After the Wither"
-	chapter.714FF253FC6E3556.title: "11. Making Worlds"
+	chapter.0E77E388D0A9F0D1.title: "8. The Lattice"
+	chapter.10138904D2605D92.title: "7. The Refinery"
+	chapter.140D6D56B9922BE6.title: "5. Living Stock"
+	chapter.1E8B8B9F5C68C68A.title: "1. Exile"
+	chapter.22342087C3E31DF2.title: "4. The Athanor"
+	chapter.416E1D1677E9D70F.title: "10. The Atelier"
+	chapter.459194B83D1E22FC.title: "9. Movement"
+	chapter.46241502AD047BC9.title: "6. The Foundry"
+	chapter.50BF388EADAD05A2.title: "11. The Descent"
+	chapter.714FF253FC6E3556.title: "12. Rifts"
+	chapter.725BF27F58EB4992.title: "13. Magnum Opus"
 	chapter.7A368C212343BD20.title: "2. Sifting"
 	file.0000000000000001.title: "Alekseyspack: Skyblock"
+	quest.00375F87DBA63184.quest_desc: [
+		"It does not run out. Your blocks will."
+		""
+		"A nether star goes a long way."
+	]
+	quest.00375F87DBA63184.title: "No End to It"
 	quest.014E2854DB5DD399.quest_desc: [
 		"Plates, rods, gears. Everything wants plates."
 		""
@@ -24,6 +32,8 @@
 	]
 	quest.032C7DF9A960F086.title: "Bee Genetics"
 	quest.03FE9795096BB208.quest_desc: [
+		"An alchemist stirs. An exiled alchemist builds something to stir for them."
+		""
 		"A whisk the size of a car."
 		""
 		"It needs a bowl underneath. Ponder knows the rest."
@@ -32,30 +42,52 @@
 	]
 	quest.03FE9795096BB208.title: "Mixer"
 	quest.04AF2DEDCF10AD5B.quest_desc: [
+		"Items go in separately and come out as something that never existed. This is real alchemy."
+		""
 		"A crafting ring. Very sci-fi."
 		""
 		"A core in the middle, injectors around it. Draconic's Information Tablet explains the layout."
 	]
 	quest.04AF2DEDCF10AD5B.title: "Fusion Crafting"
 	quest.04CABDCDF8372ACF.quest_desc: [
+		"The faction's greenhouses fed it for a century. The knowledge came with you. The greenhouses didn't."
+		""
 		"Plants on sticks. Basically a dating app for crops."
 		""
 		"Two grown plants next to the right setup sometimes have a baby. Sometimes the baby is something brand new. The Agricultural Journal explains how it all works."
 	]
 	quest.04CABDCDF8372ACF.title: "Crop Sticks"
+	quest.0510F43F94016182.quest_desc: [
+		"A faction without a hall is just a crowd. Build something the Concordance would envy."
+		""
+		"Same block, forty looks. Decisions, decisions."
+		""
+		"Hold a block next to the chisel and see what else it could have been."
+	]
+	quest.0510F43F94016182.title: "Chisel"
 	quest.061EF93321298488.quest_desc: [
 		"Chaos, in a box."
 		""
 		"Bring back pieces of the Chaos Guardian. Fusion crafting takes it from there."
 	]
 	quest.061EF93321298488.title: "Chaotic Core"
+	quest.0693C6DC58589EB6.quest_desc: [
+		"Twelve blocks of the best your farm can grow."
+		""
+		"A bigger field and better stats pay off now."
+	]
+	quest.0693C6DC58589EB6.title: "Twelve Harvests"
 	quest.078495D9254D900B.quest_desc: [
+		"An athanor is a furnace that never goes out. Before you can keep one, you need things that turn."
+		""
 		"The duct tape of Create. You'll need stacks."
 		""
 		"Andesite hides in the sieve too. Mix it with a bit of iron. Hold W over almost any Create item to see a Ponder scene that shows how it works."
 	]
 	quest.078495D9254D900B.title: "Andesite Alloy"
 	quest.088215DD3C16256C.quest_desc: [
+		"The Descent. The Athanor's records of what waits below are short, and the last page is scorched."
+		""
 		"Bring a bucket of water. Oh wait."
 		""
 		"You know how portals work. Obsidian isn't as hard to get as it used to be."
@@ -64,12 +96,16 @@
 	]
 	quest.088215DD3C16256C.title: "The Nether"
 	quest.0A146985289B8F56.quest_desc: [
+		"Everything is matter, the Athanor teaches, and matter has worth. Begin by sorting it."
+		""
 		"Say hi to your new best friend."
 		""
 		"There's stuff in the dirt. Seeds, rocks, and a lot more once you get a better mesh. Lots of clicking ahead."
 	]
 	quest.0A146985289B8F56.title: "The Sieve"
 	quest.0A749D52605A3662.quest_desc: [
+		"Flight was a privilege of rank. You've been stripped of rank. Take it anyway."
+		""
 		"You can fly now. Do not abuse this."
 		""
 		"It runs on XP while you fly. A mob farm suddenly sounds like a good idea."
@@ -82,6 +118,8 @@
 	]
 	quest.0BB0928736512CBE.title: "Energy Core"
 	quest.0CB32B2444BD6B27.quest_desc: [
+		"Shards of places that do not exist yet. This is what the Athanor was exiled for."
+		""
 		"Shiny rocks from other worlds."
 		""
 		"There's no ore for these out here. Crushed rocks from other dimensions on your best mesh might have some."
@@ -93,6 +131,12 @@
 		"Your orb does the work. EMI shows what goes on it."
 	]
 	quest.0D6C8704C4AA6E2D.title: "Crystals"
+	quest.0E59236DD1AE5B7F.quest_desc: [
+		"Diamonds, for decorating. The Concordance would be appalled."
+		""
+		"Bigger again."
+	]
+	quest.0E59236DD1AE5B7F.title: "Longer Still"
 	quest.0F2449BC511D0DEC.quest_desc: [
 		"A pond, some sand. Basically a resort."
 		""
@@ -100,11 +144,27 @@
 	]
 	quest.0F2449BC511D0DEC.title: "Pond: Free Water"
 	quest.0F33ADE6B8C5ED5A.quest_desc: [
+		"The Dragon's price: its death powers everything that comes after."
+		""
 		"Big lizard. Very rude."
 		""
 		"Deal with the crystals first. Don't forget your souvenirs."
 	]
 	quest.0F33ADE6B8C5ED5A.title: "The Dragon"
+	quest.0FC2BA32BBF3622B.quest_desc: [
+		"There is a tier past the last tier. Of course there is."
+		""
+		"Mystical Agradditions knows the way."
+	]
+	quest.0FC2BA32BBF3622B.title: "Past Supremium"
+	quest.10B2BC598888778A.quest_desc: [
+		"The Triumvirate is watching. None of them is pretending not to."
+		""
+		"Everything on the list, in one place. Somebody check it twice."
+		""
+		"Now go to the table. The cell is waiting in Rifts."
+	]
+	quest.10B2BC598888778A.title: "All Things Gathered"
 	quest.1166D4D863A54401.quest_desc: [
 		"The comfy start. A whole lawn. Practically a mansion."
 		""
@@ -112,18 +172,24 @@
 	]
 	quest.1166D4D863A54401.title: "Classic: Lawn Care"
 	quest.1395D414C52007AE.quest_desc: [
+		"Five measures from one. The Concordance calls it impossible without fraud. Show them the fraud is excellent."
+		""
 		"Five ingots per ore. You have become the factory."
 		""
 		"Dissolve, wash, crystallize. It's a lot of machines and a lot of pipes. EMI follows the chain backwards nicely."
 	]
 	quest.1395D414C52007AE.title: "Five"
 	quest.148D26D6A6418165.quest_desc: [
+		"The Triumvirate noticed your machines. They did not say anything nice. That counts."
+		""
 		"You've officially stopped doing manual labor."
 		""
 		"Rocks in one end, ore out the other, you nowhere near it. Click the checkmark when it works on its own."
 	]
 	quest.148D26D6A6418165.title: "Hands Off"
 	quest.156136EC279BD56C.quest_desc: [
+		"What you took from the Guardian was never meant to be held. The Triumvirate wants it anyway."
+		""
 		"It lives on its own island in the End, and it hits very hard."
 		""
 		"Chaos islands are very far out in the End. Fly far. Then a bit further."
@@ -137,13 +203,25 @@
 		"It builds from blocks in your inventory and runs on power."
 	]
 	quest.156CDB4BC3C6BA80.title: "Building Gadget"
+	quest.190F65F7F67CD23E.quest_desc: [
+		"A hall that raises itself. The faction has waited a long time for walls."
+		""
+		"A machine that does your building while you complain about other things."
+		""
+		"The RFTools Technology Guide explains it."
+	]
+	quest.190F65F7F67CD23E.title: "Let It Build Itself"
 	quest.1919BE58AF5DC635.quest_desc: [
+		"Crystal that remembers what you put in it. The Lattice is grown, not built."
+		""
 		"Rocks that glow. Science says they're useful."
 		""
 		"It's a crop, of course. One parent comes from the Nether side of things, the other from the sand."
 	]
 	quest.1919BE58AF5DC635.title: "Certus Quartz"
 	quest.1D519FA55521EA45.quest_desc: [
+		"The quartermaster insists this is research."
+		""
 		"Chicken matchmaking. Romance is in the air. So are feathers."
 		""
 		"Two parents, one new kind of chicken. They have stats too, just like your crops. Click the checkmark when you get a new one."
@@ -174,12 +252,16 @@
 	]
 	quest.207368A731770CFB.title: "Hot Pot"
 	quest.20A9985FCD542801.quest_desc: [
+		"Matter that hums. Every theory the faction has about the Great Work starts with it."
+		""
 		"Purple metal from the End."
 		""
 		"Mining it means going back to the End. Breeding it means not doing that."
 	]
 	quest.20A9985FCD542801.title: "Draconium"
 	quest.2130818BF3BCBF14.quest_desc: [
+		"Twelve eyes to open a door. The Athanor prefers not to say where the eyes look."
+		""
 		"Twelve eyes, all staring at you. Creepy."
 		""
 		"There are no strongholds out here, so there's no portal to find. Give the eyes to the book and it'll open the way for you. Pearls come from endermen, and endermen love dark places."
@@ -198,6 +280,8 @@
 	]
 	quest.21925FF6DE9FB768.title: "Coal Coke"
 	quest.223452A0AD8DA2F3.quest_desc: [
+		"Matter from nothing but patience and two liquids. The Athanor calls this a good first day."
+		""
 		"Infinite rocks. You're technically rich now."
 		""
 		"You've got water and you've got lava. You know what to do. Click the checkmark when the rocks keep coming."
@@ -216,24 +300,32 @@
 	]
 	quest.25E97BA07D473622.title: "Garden Cloche"
 	quest.26BC43AC28354B3D.quest_desc: [
+		"The Lattice makes what you ask for. Be careful how you ask."
+		""
 		"Teach it once, never craft it by hand again."
 		""
 		"Patterns tell it how, crafting units give it room to think. The Guide has a whole section on this."
 	]
 	quest.26BC43AC28354B3D.title: "Autocrafting"
 	quest.27E5A184C4AEE1DF.quest_desc: [
+		"The faction archive lost its catalogue in the move. Start a new one."
+		""
 		"For when you have 47 stacks of cobblestone and nowhere to put them."
 		""
 		"Drawers hold a lot of one thing. A controller lets you dump into all of them at once."
 	]
 	quest.27E5A184C4AEE1DF.title: "Drawers"
 	quest.281963B7CBFEDD3A.quest_desc: [
+		"Even exiles need eggs."
+		""
 		"Some of these chickens lay iron. Don't ask how."
 		""
 		"Everyone has to start with a normal chicken. Here are two. Check EMI for how plain chickens become fancy ones. Click the checkmark once something useful is laying."
 	]
 	quest.281963B7CBFEDD3A.title: "Chickens"
 	quest.29100D3A78AACD69.quest_desc: [
+		"The Athanor's sieves were famous once. This is how they were strung."
+		""
 		"Now the gravel starts coughing up the good stuff."
 		""
 		"A better mesh means better loot. Keep an eye out for anything glittery."
@@ -251,7 +343,15 @@
 		"Rock, gravel, sand, dust. Every hit makes it a little smaller."
 	]
 	quest.2A2983E5EA06A014.title: "Smash"
+	quest.2A89661132E28CA4.quest_desc: [
+		"One Chaotic Core was an achievement. The recipe wants four."
+		""
+		"The Guardian is not the only one of its kind."
+	]
+	quest.2A89661132E28CA4.title: "Four Hearts of Chaos"
 	quest.2AED3FB9C4DAE8A5.quest_desc: [
+		"The Refinery's first chamber. More from less is the whole argument with the Concordance."
+		""
 		"Two ingots per ore. The first rung on the ladder."
 		""
 		"Ore goes in, something better comes out. Put the result in a furnace."
@@ -264,6 +364,8 @@
 	]
 	quest.2B7019304DBDF1FA.title: "Sapling: Grow Up"
 	quest.2C678BDE14BDA99A.quest_desc: [
+		"Metal that grows. This alone would have had you expelled, if you weren't already."
+		""
 		"Iron grows on sticks now. Physics has left the chat."
 		""
 		"Rocks plus something you burn. It wants even fancier dirt than Prudentium."
@@ -282,6 +384,8 @@
 	]
 	quest.2D7F67DFEBEDFFE4.title: "Gold"
 	quest.2DD790E495D5A273.quest_desc: [
+		"A frame for machines that make places. The Athanor kept the drawings hidden in a cookbook."
+		""
 		"The base of every RFTools machine."
 		""
 		"The Technology Guide covers everything in this chapter."
@@ -294,12 +398,16 @@
 	]
 	quest.2F6D276D36B4BF4E.title: "Draconium Core"
 	quest.2FFB22C0A92AC872.quest_desc: [
+		"In the Refinery nothing is wasted: one measure of ore goes in and five come out. The Triumvirate calls that the minimum."
+		""
 		"A metal nobody had heard of before Mekanism."
 		""
 		"Rocks change the deeper you go. A cobble generator below the bottom of the world makes something darker, and that's worth sifting. Breeding it means you never have to again."
 	]
 	quest.2FFB22C0A92AC872.title: "Osmium"
 	quest.3025E0161DCE44A1.quest_desc: [
+		"The metal is awake. Try not to think about what that means."
+		""
 		"Draconium, but woke."
 		""
 		"Takes a lot of power and more dragon bits than you'd like."
@@ -318,12 +426,16 @@
 	]
 	quest.30638276005CB286.title: "Powah Reactor"
 	quest.348E1A34C8F66CED.quest_desc: [
+		"Real steel. Somewhere, a very old alchemist almost approves."
+		""
 		"Iron, coke, and a bit of patience."
 		""
 		"It's slow. Bring a book. Not that one, you've read that one."
 	]
 	quest.348E1A34C8F66CED.title: "Steel"
 	quest.34D21B3F4CD59637.quest_desc: [
+		"The foundries of the Athanor went cold on the day of the sentence. Relight one."
+		""
 		"A big brick cube. It does not make cookies."
 		""
 		"The manual has the layout. You'll need a lot of bricks."
@@ -347,7 +459,31 @@
 		"Most of the big multiblocks need both kinds. Make a pile. Your Create workshop is about to pay off."
 	]
 	quest.38539B6734AE64E9.title: "Engineering Blocks"
+	quest.38ADD6B37A3594A7.quest_desc: [
+		"The last table the Athanor will ever need. Or so it has said about every table."
+		""
+		"Nine by nine. Your desk was never going to cut it."
+		""
+		"Only the biggest Extended Crafting table will do."
+	]
+	quest.38ADD6B37A3594A7.title: "A Table Big Enough"
+	quest.39633212D667D894.quest_desc: [
+		"The Athanor's masons worked with wands. Mostly to point at apprentices."
+		""
+		"Placing blocks one at a time is for people with nothing to do."
+		""
+		"Click a wall and it grows."
+	]
+	quest.39633212D667D894.title: "First Wand"
+	quest.3972B483211082B8.quest_desc: [
+		"Sixteen blocks of very expensive glitter."
+		""
+		"Make the ingots while you're away doing something else."
+	]
+	quest.3972B483211082B8.title: "Sixteen Crystals"
 	quest.3A1BFFDF85EB4FB7.quest_desc: [
+		"Steel built the Concordance's walls. Time the Athanor had some of its own."
+		""
 		"RTFM. Seriously."
 		""
 		"Every machine in this chapter is in the Engineer's Manual, with pictures. It's a good book."
@@ -372,6 +508,8 @@
 	]
 	quest.3B7E9F0CBBFDC497.title: "Inscriber"
 	quest.3BED08094D020C6F.quest_desc: [
+		"An island is only a prison if you have to walk."
+		""
 		"Falling into the void gets old."
 		""
 		"It's made of parts. EMI has them. Charge it before you jump."
@@ -390,6 +528,8 @@
 	]
 	quest.3FA6A182C2B40E3B.title: "Building Wands"
 	quest.40E2EF55C70C7B7E.quest_desc: [
+		"The work is done. Power without end, made by people they threw away."
+		""
 		"That's the book. Infinite power, from one tree and some dirt."
 		""
 		"One last recipe on the biggest table. It wants a little of everything. You did it. Nice work."
@@ -432,6 +572,8 @@
 	]
 	quest.458B4CED9E8A57DB.title: "Ender and Crystaltine"
 	quest.4609088EAD1F8EA6.quest_desc: [
+		"The Athanor dropped its people wherever there was rock to hold them. This is the record of where you landed."
+		""
 		"Five rocks in the void, and you only get to be stuck on one."
 		""
 		"Tick the square for the island you actually started on. Choose carefully: the other four lock for good."
@@ -444,6 +586,8 @@
 	]
 	quest.46C7849D3C241F65.title: "Prosperity Shards"
 	quest.485846BE44FD5A44.quest_desc: [
+		"Your first tool as an exile. The Concordance kept the good ones."
+		""
 		"Your fist is not a gardening tool."
 		""
 		"Leaves are hiding more saplings than they let on, and maybe something that wriggles."
@@ -462,6 +606,8 @@
 	]
 	quest.4A1D7E04A792CF08.title: "Chemical Injection"
 	quest.4A558E349A316F4E.quest_desc: [
+		"The old aqueducts turned a thousand of these. Start with one."
+		""
 		"Spinny thing go round."
 		""
 		"Water makes it spin, shafts and cogs carry the spin. Ponder (hold W) shows you how."
@@ -479,7 +625,15 @@
 		"Connectors go on the machines, wire goes between them. The manual covers which wire is which."
 	]
 	quest.4A6C1B9CB0C4A205.title: "Wiring It Up"
+	quest.4A900E1AE879AECA.quest_desc: [
+		"Twenty-four blocks. The dragon sends its regards."
+		""
+		"Fusion crafting, over and over. Automate what feeds it."
+	]
+	quest.4A900E1AE879AECA.title: "The Dragon's Share"
 	quest.4B3357330892FEBF.quest_desc: [
+		"A furnace that runs on lightning. The Founder would have liked it. The Triumvirate will not say so."
+		""
 		"The big one. Your power bill will notice."
 		""
 		"Biggest build in the manual so far, and it eats electrodes. Click the checkmark when it makes something."
@@ -516,12 +670,16 @@
 	]
 	quest.4CDD192F34DCE968.title: "Three Skulls"
 	quest.4D1AF2931BD6E782.quest_desc: [
+		"Light you can pour into matter. Handle it like you mean it."
+		""
 		"A shiny orb that makes crystals. Very wizard."
 		""
 		"Rods around it carry power in. The Powah manual explains the setup."
 	]
 	quest.4D1AF2931BD6E782.title: "Energizing Orb"
 	quest.4D1D4E206C50F7C4.quest_desc: [
+		"The Lattice: every item you own, held as light in crystal. The Concordance has one. Yours is newer."
+		""
 		"One terminal, everything you own. Feels good."
 		""
 		"A brain, a drive, a screen, and cables between them. The AE2 Guide walks through the first setup."
@@ -546,11 +704,19 @@
 	]
 	quest.504F80DB7D216741.title: "Brass"
 	quest.519B0BE445D0FC9E.quest_desc: [
+		"The faction's banners carry a bee. Nobody remembers why. Keep some anyway."
+		""
 		"Bees that make ore. Nature is weird out here."
 		""
 		"Here are a couple of ordinary bees to get you started. They need a proper home before they'll make anything interesting. Click the checkmark when you've got a comb."
 	]
 	quest.519B0BE445D0FC9E.title: "Bees"
+	quest.51CF3A9745432676.quest_desc: [
+		"Please store it carefully."
+		""
+		"Mekanism's far end: waste in, the opposite of matter out."
+	]
+	quest.51CF3A9745432676.title: "Antimatter"
 	quest.523788D4C64FAF8A.quest_desc: [
 		"Shiny, soft, and mostly used for things that aren't swords."
 		""
@@ -558,18 +724,30 @@
 	]
 	quest.523788D4C64FAF8A.title: "Gold"
 	quest.54DE44FFAE0A9DDE.quest_desc: [
+		"Exiles travel light. Then they collect everything."
+		""
 		"Your inventory is already full, isn't it."
 		""
 		"Leather, string, and a place to put things."
 	]
 	quest.54DE44FFAE0A9DDE.title: "Backpack"
+	quest.5531A589C980629E.quest_desc: [
+		"Tell it what you want in a language it understands."
+		""
+		"The card describes the shape. The builder does the rest."
+	]
+	quest.5531A589C980629E.title: "Draw the Shape"
 	quest.554F44C18BDBF896.quest_desc: [
+		"Every discipline of the Athanor folded into one object. Don't drop it."
+		""
 		"The last big ingredient."
 		""
 		"It wants a little of everything you've done. The biggest table makes it."
 	]
 	quest.554F44C18BDBF896.title: "The Ultimate Catalyst"
 	quest.5589E42289DA6398.quest_desc: [
+		"Transmutation, the slow way: rubbish in, earth out. Every alchemist starts here."
+		""
 		"A barrel full of garbage. The humble start of every empire."
 		""
 		"Anything that used to be alive goes in. Wait. Dirt comes out. Nature is gross and wonderful."
@@ -605,6 +783,12 @@
 		"Read the Information Tablet twice. Build it far away. Then read it again."
 	]
 	quest.5AA6D7750D177A7D.title: "Draconic Reactor"
+	quest.5C70104A1C601A31.quest_desc: [
+		"Four stars, not the sky kind."
+		""
+		"Extended Crafting again."
+	]
+	quest.5C70104A1C601A31.title: "Ender Stars"
 	quest.5C83CFB66FBDC49E.quest_desc: [
 		"Ctrl C, Ctrl V. For houses."
 		""
@@ -618,6 +802,8 @@
 	]
 	quest.5CFE979B8D29AEC3.title: "Battery"
 	quest.5D98E4F8A6EEA310.quest_desc: [
+		"The Concordance weighs its members in these. You are now worth slightly more than nothing."
+		""
 		"Your first diamond came out of a pile of gravel. Don't think about it too hard."
 		""
 		"Keep sifting. It'll show up."
@@ -642,6 +828,8 @@
 	]
 	quest.5FCAC87B81E8A18F.title: "Nether Star Crop"
 	quest.5FE477F1F1098F1D.quest_desc: [
+		"The forbidden instrument. It is the reason all of you are out here."
+		""
 		"The machine that makes planets."
 		""
 		"Feed it dimlets and a lot of patience."
@@ -677,19 +865,43 @@
 		"The handle's made of something you've been making a lot of lately. Build machines the way the manual shows, then give them a whack."
 	]
 	quest.62B5B7CC58F091F7.title: "Engineer's Hammer"
+	quest.631CE268E45E65BC.quest_desc: [
+		"A block that is mostly other blocks."
+		""
+		"EMI will show you the shopping list. Sit down first."
+	]
+	quest.631CE268E45E65BC.title: "The Ultimate Block"
 	quest.6366965A242C88A5.quest_desc: [
 		"A world costs power every second, forever."
 		""
 		"Run out of power and the world goes with it. Plan ahead."
 	]
 	quest.6366965A242C88A5.title: "Feeding It"
+	quest.63C29F10AC65513F.quest_desc: [
+		"The same trick, further."
+		""
+		"Better material, more blocks per click."
+	]
+	quest.63C29F10AC65513F.title: "Longer Reach"
+	quest.644E3F6318887088.quest_desc: [
+		"The Magnum Opus. The Concordance declared it impossible, which is usually how they describe things they didn't think of."
+		""
+		"A dimension of your own and a dragon's chaos in your pocket. Good. Now the hard part."
+		""
+		"Tick this when you're ready to start collecting."
+	]
+	quest.644E3F6318887088.title: "The Great Work"
 	quest.646ECEEB0B7B8EBC.quest_desc: [
+		"Essence: matter that hasn't decided what it is yet. The old colleges forbade farming it. You are no longer in the old colleges."
+		""
 		"Green goo that falls out of monsters. Lovely."
 		""
 		"Monsters drop it now and then. Monsters like the dark. Make some dark."
 	]
 	quest.646ECEEB0B7B8EBC.title: "Inferium"
 	quest.65F67254FB37FF12.quest_desc: [
+		"The first thing you've made that the Concordance couldn't copy."
+		""
 		"Getting serious now."
 		""
 		"This one needs a souvenir from the dragon."
@@ -702,6 +914,8 @@
 	]
 	quest.661E313AF13F27D0.title: "Proper Farmland"
 	quest.68EA18DAD19C4C69.quest_desc: [
+		"The Concordance kept the mines. The Athanor keeps sieves."
+		""
 		"String was cute. Time to upgrade."
 		""
 		"A sharper mesh finds shinier things in gravel. Little pieces add up to something you can smelt."
@@ -726,6 +940,8 @@
 	]
 	quest.6CBD453C3486F3D1.title: "Coal and Nature"
 	quest.6EA49059B20398E8.quest_desc: [
+		"Earth, water, air, fire. The colleges teach that they can't be grown. The colleges are wrong."
+		""
 		"The four elements. Very mystical. Very farm."
 		""
 		"Inferium has to cross with some ordinary crops you've probably already got. EMI knows every pair of parents. Look up the seed you want."
@@ -737,13 +953,23 @@
 		"Remember those prosperity shards? This is what they're for. A diamond helps too."
 	]
 	quest.6EFC1F8B234A8281.title: "Infusion Crystal"
+	quest.6F222BF5FBB523F5.quest_desc: [
+		"Four of the biggest batteries Powah sells."
+		""
+		"The Powah manual has the chain of crystals behind them."
+	]
+	quest.6F222BF5FBB523F5.title: "Nitro"
 	quest.702159AF05644A9F.quest_desc: [
+		"Brass, gears and patience. The Concordance signs its instruments. Don't bother."
+		""
 		"Very precise. Very fiddly. Very worth it."
 		""
 		"This one's built step by step on a belt. Look up Sequenced Assembly in Ponder."
 	]
 	quest.702159AF05644A9F.title: "Precision Mechanism"
 	quest.729C578FA9A0A350.quest_desc: [
+		"A world the Concordance never charted and cannot tax. It is yours. The Triumvirate will say it is theirs."
+		""
 		"You started on one tree. Now you're making planets."
 		""
 		"Put the pieces together and build it. Step inside if you dare."
@@ -756,12 +982,16 @@
 	]
 	quest.73ABDD82B3B8728E.title: "Fans"
 	quest.774AB65FFC3B9B1B.quest_desc: [
+		"They will tell you no exile has managed this. They are wrong, but not by much."
+		""
 		"Don't fight it next to your base. Seriously."
 		""
 		"You know the shape. Bring armor, food, potions, and a backup plan."
 	]
 	quest.774AB65FFC3B9B1B.title: "The Wither"
 	quest.78CFB78349AEA7B2.quest_desc: [
+		"The Triumvirate has asked about this twice. That has never happened before."
+		""
 		"The biggest little core yet."
 		""
 		"You know the drill. Fusion crafting."
@@ -774,6 +1004,8 @@
 	]
 	quest.78F893527D93FE5D.title: "Pipes"
 	quest.796511A11EE85F17.quest_desc: [
+		"An edge of the world the Concordance fenced off. Nobody sent you a key, so you made one."
+		""
 		"Into the void. Fitting, really."
 		""
 		"Twelve eyes opened the way. From now on, type /end in the Overworld. Every trip costs 4 ender pearls."
@@ -782,6 +1014,8 @@
 	]
 	quest.796511A11EE85F17.title: "The End"
 	quest.7A992470E2A7ECC0.quest_desc: [
+		"The Concordance has spoken: the Ninth Athanor is exiled, all of it, and you with it. The Triumvirate expects you to be useful anyway. Start with not dying."
+		""
 		"One tree. A bit of dirt. Population: you. Good luck."
 		""
 		"Whatever you do, don't lose that tree without saplings to replace it."
@@ -791,6 +1025,12 @@
 		"Quests pay in coins. Spend them in the shop (the coin button on the sidebar, or /hqs shop). Big milestones open new shelves."
 	]
 	quest.7A992470E2A7ECC0.title: "Well, Here We Are"
+	quest.7B4173595DAD5D13.quest_desc: [
+		"Four cubes that hold a silly amount of power."
+		""
+		"Upgrade your way up from the basic one."
+	]
+	quest.7B4173595DAD5D13.title: "The Ultimate Cube"
 	quest.7C78618FDB6181BF.quest_desc: [
 		"The best chestpiece around. You look great."
 		""
@@ -804,6 +1044,8 @@
 	]
 	quest.7CF37A44000B9D83.title: "Room to Breathe"
 	quest.7D042E0B7C9757A1.quest_desc: [
+		"The faction's oldest tables had three rows. The new ones have more. Much more."
+		""
 		"Bigger tables for bigger recipes."
 		""
 		"It starts with a dark metal. EMI has the rest."
@@ -816,6 +1058,8 @@
 	]
 	quest.7E30537FAEAF8492.title: "Copper"
 	quest.7F0309598260C9A1.quest_desc: [
+		"Armour fit for a member of the Triumvirate. Don't let them see you in it."
+		""
 		"Fly on power instead of XP. Classy."
 		""
 		"The suit is just the start. Some of its upgrades let you leave the ground."

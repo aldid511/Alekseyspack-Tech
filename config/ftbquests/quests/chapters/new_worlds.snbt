@@ -9,34 +9,25 @@
 	id: "714FF253FC6E3556"
 	images: [
 		{
+			height: 15.7d
+			image: "alekseyspack:textures/quests/new_worlds_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 21.02d
+			x: 0.0d
+			y: -1.75d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/new_worlds_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 8.22d
-			x: 8.5d
-			y: -6.1d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/new_worlds_label0.png"
-			order: 1
-			rotation: 0.0d
-			width: 7.02d
-			x: 6.0d
-			y: -3.8d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/new_worlds_label1.png"
-			order: 1
-			rotation: 0.0d
-			width: 6.75d
-			x: 1.5d
-			y: 4.2d
+			width: 10.8d
+			x: 0.0d
+			y: -6.9d
 		}
 	]
-	order_index: 10
+	order_index: 11
 	quest_links: [ ]
 	quests: [
 		{
@@ -72,7 +63,7 @@
 				}
 			]
 			x: 0.0d
-			y: -2.0d
+			y: 4.6d
 		}
 		{
 			dependencies: [
@@ -103,8 +94,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -2.0d
+			x: -2.8d
+			y: 3.6d
 		}
 		{
 			dependencies: [
@@ -143,8 +134,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -2.0d
+			x: -4.4d
+			y: 1.4d
 		}
 		{
 			dependencies: [
@@ -176,8 +167,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -2.0d
+			x: -4.4d
+			y: -1.4d
 		}
 		{
 			dependencies: [
@@ -209,8 +200,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -2.0d
+			x: -2.8d
+			y: -3.6d
 		}
 		{
 			dependencies: [
@@ -241,8 +232,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -2.0d
+			x: 0.0d
+			y: -4.6d
 		}
 		{
 			dependencies: [
@@ -280,8 +271,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: -2.0d
+			x: 2.8d
+			y: -3.6d
 		}
 		{
 			dependencies: [
@@ -314,8 +305,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 2.0d
+			x: 2.8d
+			y: 3.6d
 		}
 		{
 			dependencies: [
@@ -356,8 +347,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 1.25d
+			x: 4.4d
+			y: 1.4d
 		}
 		{
 			dependencies: [
@@ -393,12 +384,13 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 0.0d
+			y: 1.2d
 		}
 		{
 			dependencies: [
 				"7D042E0B7C9757A1"
+				"156136EC279BD56C"
 			]
 			id: "061EF93321298488"
 			rewards: [
@@ -425,12 +417,13 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 2.75d
+			x: 4.4d
+			y: -1.4d
 		}
 		{
 			dependencies: [
 				"554F44C18BDBF896"
+				"10B2BC598888778A"
 			]
 			id: "40E2EF55C70C7B7E"
 			rewards: [
@@ -464,8 +457,8 @@
 					type: "item"
 				}
 			]
-			x: 17.0d
-			y: 0.0d
+			x: 0.0d
+			y: -1.2d
 		}
 	]
 }

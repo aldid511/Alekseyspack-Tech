@@ -79,13 +79,16 @@ def draw_text(img, x, y, text, color, shadow=None):
         x += len(glyph[0]) + 1
 
 
-def banner(title, color, subtitle="", scale=6):
-    """Chapter title plate: bevelled frame in the chapter colour, light text with a drop shadow."""
+# Theme colours, from docs/theme/THEME.md
+PANEL, VOID = hexrgb("261540"), hexrgb("11081a")
+GOLD, GOLD_DIM = hexrgb("d4af37"), hexrgb("9a7b20")
+MUTED = hexrgb("b8b0c8")
+
+
+def banner(title, subtitle="", scale=6):
+    """Chapter title plate: gold-framed violet panel, gold title with a drop shadow."""
     title = title.upper()
     subtitle = subtitle.upper()
-    base = hexrgb(color)
-    dark = mix(base, (0, 0, 0, 255), 0.55)
-    light = mix(base, (255, 255, 255, 255), 0.45)
     text_w = max(text_width(title), text_width(subtitle) if subtitle else 0)
     w = text_w + 16
     h = 7 + 10 + (9 if subtitle else 0)
@@ -93,31 +96,26 @@ def banner(title, color, subtitle="", scale=6):
     px = img.load()
     for y in range(h):
         for x in range(w):
-            edge = x in (0, w - 1) or y in (0, h - 1)
-            corner = (x in (0, w - 1)) and (y in (0, h - 1))
-            if corner:
+            if x in (0, w - 1) and y in (0, h - 1):
                 continue
-            if edge:
-                px[x, y] = dark
-            elif x == 1 or y == 1:
-                px[x, y] = light
-            elif x == w - 2 or y == h - 2:
-                px[x, y] = mix(base, (0, 0, 0, 255), 0.3)
+            if x in (0, w - 1) or y in (0, h - 1):
+                px[x, y] = GOLD_DIM
+            elif x in (1, w - 2) or y in (1, h - 2):
+                px[x, y] = VOID
             else:
-                # vertical gradient, darker at the bottom
-                px[x, y] = mix(base, dark, (y / h) * 0.6)
+                px[x, y] = mix(PANEL, VOID, (y / h) * 0.6)
     tx = (w - text_width(title)) // 2
-    draw_text(img, tx, 5, title, (255, 250, 235, 255), shadow=dark)
+    draw_text(img, tx, 5, title, GOLD, shadow=VOID)
     if subtitle:
         sx = (w - text_width(subtitle)) // 2
-        draw_text(img, sx, 15, subtitle, light, shadow=dark)
+        draw_text(img, sx, 15, subtitle, MUTED, shadow=VOID)
     return img.resize((w * scale, h * scale), Image.NEAREST)
 
 
-def label(text, color, scale=6):
-    """Small section label: text on a thin underline, transparent background."""
+def label(text, scale=6):
+    """Small section label: gold text on a thin underline, transparent background."""
     text = text.upper()
-    base = hexrgb(color)
+    base = GOLD
     w = text_width(text) + 2
     h = 11
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))

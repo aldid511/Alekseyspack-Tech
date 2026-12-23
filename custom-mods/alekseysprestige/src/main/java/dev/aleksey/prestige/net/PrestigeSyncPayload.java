@@ -1,44 +1,51 @@
 package dev.aleksey.prestige.net;
 
 import dev.aleksey.prestige.AlekseysPrestige;
-import io.netty.buffer.ByteBuf;
+import java.util.List;
+import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 
-/** Server to client: the player's own prestige numbers, for the HUD bar and the prestige window. */
-public record PrestigeSyncPayload(long xp, long xpNeeded, int rank, long points, int pending,
-                                  int highestTier, int currentTier, long earnedPreview, int[] perks)
+/** Server to client: the team's prestige state and what the shop and gates offer, for the HUD and the windows. */
+public record PrestigeSyncPayload(long points, int runs, long runPoints, int runQuests, int questsTotal,
+                                  boolean leader, boolean shopOpen, List<Entry> keys, List<Entry> islands)
         implements CustomPacketPayload {
+    public static final PrestigeSyncPayload EMPTY =
+            new PrestigeSyncPayload(0, 0, 0, 0, 0, false, false, List.of(), List.of());
     public static final Type<PrestigeSyncPayload> TYPE = new Type<>(AlekseysPrestige.id("sync"));
+    public static final StreamCodec<FriendlyByteBuf, PrestigeSyncPayload> CODEC =
+            StreamCodec.of((buf, p) -> p.write(buf), PrestigeSyncPayload::read);
 
-    public static final StreamCodec<ByteBuf, PrestigeSyncPayload> CODEC =
-            StreamCodec.of(PrestigeSyncPayload::write, PrestigeSyncPayload::read);
+    /** A key or island. For a locked island the name is its chapter's and the description is empty. */
+    public record Entry(String id, String name, String desc, int price, boolean owned) {
+        private void write(FriendlyByteBuf buf) {
+            buf.writeUtf(id);
+            buf.writeUtf(name);
+            buf.writeUtf(desc);
+            buf.writeVarInt(price);
+            buf.writeBoolean(owned);
+        }
 
-    private static void write(ByteBuf buf, PrestigeSyncPayload p) {
-        buf.writeLong(p.xp);
-        buf.writeLong(p.xpNeeded);
-        buf.writeInt(p.rank);
-        buf.writeLong(p.points);
-        buf.writeInt(p.pending);
-        buf.writeInt(p.highestTier);
-        buf.writeInt(p.currentTier);
-        buf.writeLong(p.earnedPreview);
-        buf.writeInt(p.perks.length);
-        for (int level : p.perks) buf.writeInt(level);
+        private static Entry read(FriendlyByteBuf buf) {
+            return new Entry(buf.readUtf(), buf.readUtf(), buf.readUtf(), buf.readVarInt(), buf.readBoolean());
+        }
     }
 
-    private static PrestigeSyncPayload read(ByteBuf buf) {
-        long xp = buf.readLong();
-        long needed = buf.readLong();
-        int rank = buf.readInt();
-        long points = buf.readLong();
-        int pending = buf.readInt();
-        int highest = buf.readInt();
-        int current = buf.readInt();
-        long earned = buf.readLong();
-        int[] perks = new int[buf.readInt()];
-        for (int i = 0; i < perks.length; i++) perks[i] = buf.readInt();
-        return new PrestigeSyncPayload(xp, needed, rank, points, pending, highest, current, earned, perks);
+    private void write(FriendlyByteBuf buf) {
+        buf.writeVarLong(points);
+        buf.writeVarInt(runs);
+        buf.writeVarLong(runPoints);
+        buf.writeVarInt(runQuests);
+        buf.writeVarInt(questsTotal);
+        buf.writeBoolean(leader);
+        buf.writeBoolean(shopOpen);
+        buf.writeCollection(keys, (b, e) -> e.write(b));
+        buf.writeCollection(islands, (b, e) -> e.write(b));
+    }
+
+    private static PrestigeSyncPayload read(FriendlyByteBuf buf) {
+        return new PrestigeSyncPayload(buf.readVarLong(), buf.readVarInt(), buf.readVarLong(), buf.readVarInt(),
+                buf.readVarInt(), buf.readBoolean(), buf.readBoolean(), buf.readList(Entry::read), buf.readList(Entry::read));
     }
 
     @Override
