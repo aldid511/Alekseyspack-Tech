@@ -7,10 +7,11 @@ import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.neoforged.neoforge.network.PacketDistributor;
 
-/** The key shop. It opens after a prestige, and once the leader closes it, it stays closed until the next one. */
+/** The key shop. It opens after a prestige, and once the leader or an officer closes it, it stays closed until the next one. */
 public class ShopScreen extends ListScreen {
     private boolean islands;
     private boolean sure;
+    private boolean wasOpen;
 
     public ShopScreen() {
         super(Component.translatable("gui.alekseysprestige.shop"));
@@ -49,7 +50,7 @@ public class ShopScreen extends ListScreen {
     @Override
     protected boolean buttonActive(PrestigeSyncPayload.Entry entry) {
         PrestigeSyncPayload s = PrestigeState.get();
-        return s.leader() && s.shopOpen() && s.points() >= entry.price();
+        return s.canDecide() && s.shopOpen() && s.points() >= entry.price();
     }
 
     @Override
@@ -69,11 +70,22 @@ public class ShopScreen extends ListScreen {
         return Component.translatable(islands ? "gui.alekseysprestige.no_islands" : "gui.alekseysprestige.no_keys");
     }
 
+    /** A teammate closed the shop: nothing left to buy here. */
+    @Override
+    public void tick() {
+        if (wasOpen && !PrestigeState.get().shopOpen()) {
+            super.onClose();
+            return;
+        }
+        wasOpen = PrestigeState.get().shopOpen();
+        super.tick();
+    }
+
     /** Escape and the Leave button: the first press warns, the second closes the shop for good. */
     @Override
     public void onClose() {
         PrestigeSyncPayload s = PrestigeState.get();
-        if (s.shopOpen() && s.leader()) {
+        if (s.shopOpen() && s.canDecide()) {
             if (!sure) {
                 sure = true;
                 rebuildWidgets();

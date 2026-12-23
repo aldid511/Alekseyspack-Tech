@@ -9,7 +9,9 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Vec3i;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.entity.Display;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.decoration.Painting;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
@@ -34,6 +36,12 @@ public final class Hub {
     /** Protected space around the structure. */
     private static final int MARGIN = 48;
     private static final int SIZE = 135;
+
+    /** Raise this to have every world build its hub again, even if hub.nbt is the same. */
+    private static final int LAYOUT = 2;
+    private static final String MARK = "alekseysprestige_hub";
+    /** Checksum of the hub being placed right now, 0 otherwise. */
+    private static long placing;
 
     private Hub() {}
 
@@ -81,11 +89,40 @@ public final class Hub {
         StructureTemplate template = level.getStructureManager().get(AlekseysPrestige.id("hub"))
                 .orElseThrow(() -> new IOException("The hub structure is missing"));
         if (data.hubChecksum != 0) clear(level);
-        if (!template.placeInWorld(level, ORIGIN, ORIGIN, new StructurePlaceSettings(), level.getRandom(), 2)) {
-            throw new IOException("Could not place the hub");
-        }
         data.hubChecksum = checksum;
         data.setDirty();
+        placing = checksum;
+        try {
+            if (!template.placeInWorld(level, ORIGIN, ORIGIN, new StructurePlaceSettings(), level.getRandom(), 2)) {
+                data.hubChecksum = -1;
+                throw new IOException("Could not place the hub");
+            }
+        } finally {
+            placing = 0;
+        }
+    }
+
+    static boolean isPlacing() {
+        return placing != 0;
+    }
+
+    static void mark(Entity entity) {
+        entity.getPersistentData().putLong(MARK, placing);
+    }
+
+    /** True for people, paintings and labels of a hub that has been replaced. Pets and dropped items are left alone. */
+    static boolean isLeftover(ServerLevel level, Entity entity) {
+        boolean scenery = entity instanceof HubNpc || entity instanceof Painting || entity instanceof Display;
+        return scenery && entity.getPersistentData().getLong(MARK) != PrestigeData.get(level.getServer()).hubChecksum;
+    }
+
+    /** The island a gate is named after, or empty for the others. Same places as ISLAND_GATES in scripts/islands/hub.py. */
+    static String gateIsland(BlockPos pos) {
+        int x = pos.getX() - ORIGIN.getX() - 110;       // from the middle of the gate hall
+        int z = pos.getZ() - ORIGIN.getZ() - 66;
+        if (Math.hypot(x, z) > 22) return "";
+        if (x >= 11) return z < -4 ? "lone_tree" : z <= 4 ? "pond" : "old_school";
+        return z < 0 ? "classic" : "sapling";
     }
 
     /** Empties the old hub's space, so a changed hub doesn't keep pieces of it. */
@@ -104,7 +141,7 @@ public final class Hub {
             if (in == null) throw new IOException("hub.nbt is missing from the mod");
             CRC32 crc = new CRC32();
             crc.update(in.readAllBytes());
-            return crc.getValue() + 1;      // never 0, which means no hub
+            return crc.getValue() + LAYOUT;      // never 0, which means no hub
         }
     }
 }
