@@ -1,0 +1,273 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "island_cold_athanor"
+	group: ""
+	icon: {
+		id: "minecraft:soul_campfire"
+	}
+	id: "4B8567D19524A457"
+	images: [
+		{
+			height: 16.9d
+			image: "alekseyspack:textures/quests/island_cold_athanor_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 22.62d
+			x: -0.30000000000000004d
+			y: 0.05d
+		}
+		{
+			height: 2.4d
+			image: "alekseyspack:textures/quests/island_cold_athanor_banner.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.83d
+			x: -0.30000000000000004d
+			y: -5.7d
+		}
+	]
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1156971D2B229C43"
+			rewards: [
+				{
+					amount: 40
+					id: "0DEFD791845DD57D"
+					type: "questshop:coins"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "17F8D0CCA5CCD6E2"
+					stage: "prestige_island_cold_athanor"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"1156971D2B229C43"
+			]
+			hide_until_deps_complete: true
+			id: "3E1A3BBB9BF8BABD"
+			rewards: [
+				{
+					amount: 40
+					id: "5EDA4E856678BA22"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "2A45DBCFAAF606B9"
+					item: {
+						count: 1
+						id: "minecraft:crimson_stem"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"3E1A3BBB9BF8BABD"
+			]
+			hide_until_deps_complete: true
+			id: "5E243EDE8CBC9E8C"
+			rewards: [
+				{
+					amount: 40
+					id: "61616A4EB4C724AA"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "66AB39A08EEB5998"
+					item: {
+						count: 1
+						id: "minecraft:stone_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					id: "715797E08DB7BD7B"
+					item: {
+						count: 1
+						id: "minecraft:furnace"
+					}
+					type: "item"
+				}
+			]
+			x: -2.2d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"3E1A3BBB9BF8BABD"
+			]
+			hide_until_deps_complete: true
+			id: "54952CC2E7CB33B6"
+			rewards: [
+				{
+					amount: 40
+					id: "262F46B75922920B"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "091BECBF987CEF57"
+					item: {
+						count: 1
+						id: "exdeorum:crimson_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 3.6d
+		}
+		{
+			dependencies: [
+				"54952CC2E7CB33B6"
+			]
+			hide_until_deps_complete: true
+			id: "7ACD4B0A9F3B9AB4"
+			rewards: [
+				{
+					amount: 40
+					id: "3A3E9323EB264B84"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "5AFEF13A2DD2A410"
+					item: {
+						count: 1
+						id: "minecraft:dirt"
+					}
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 1.8d
+		}
+		{
+			dependencies: [
+				"7ACD4B0A9F3B9AB4"
+			]
+			hide_until_deps_complete: true
+			id: "2EC75D5DAD34F180"
+			rewards: [
+				{
+					amount: 40
+					id: "5A71A16FCCE4572A"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "518B175CFE7D6A4C"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2EC75D5DAD34F180"
+			]
+			hide_until_deps_complete: true
+			id: "03C2EA239C18DFB0"
+			rewards: [
+				{
+					amount: 40
+					id: "665DEF41B4DC0F51"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					id: "583DD92CED5F250A"
+					item: {
+						count: 1
+						id: "exdeorum:crimson_sieve"
+					}
+					type: "item"
+				}
+			]
+			x: 0.6d
+			y: -1.8d
+		}
+		{
+			dependencies: [
+				"03C2EA239C18DFB0"
+				"5E243EDE8CBC9E8C"
+			]
+			hide_until_deps_complete: true
+			id: "7C98B9DB3F1B8622"
+			rewards: [
+				{
+					amount: 200
+					id: "2B4C0E0FBC0FFC3F"
+					type: "questshop:coins"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 3 island_cold_athanor.cold_stores"
+					id: "20F56A98D366C7FA"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					consume_items: true
+					count: 512L
+					id: "2EF37D1143B4C7BE"
+					item: {
+						count: 1
+						id: "minecraft:netherrack"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "24A13180FAA5F28F"
+					item: {
+						count: 1
+						id: "minecraft:nether_wart"
+					}
+					type: "item"
+				}
+			]
+			x: -1.2d
+			y: -3.4d
+		}
+	]
+}
