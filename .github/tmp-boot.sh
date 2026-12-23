@@ -10,6 +10,12 @@ curl -sfLo packwiz-installer.jar https://github.com/packwiz/packwiz-installer/re
 java -jar b.jar --bootstrap-no-update -g -s client http://localhost:8080/pack.toml > $OUT/install.log 2>&1
 [ -d saves/TechTest ] && [ -d mods ] || { echo install failed; tail -40 $OUT/install.log; exit 0; }
 ls mods shaderpacks > $OUT/files.txt
+pip install -q nbtlib
+python -c "
+import nbtlib
+f=nbtlib.load('saves/TechTest/level.dat')
+d=f['Data']; d['confirmedExperimentalSettings']=nbtlib.Byte(1); f.save()
+"
 printf 'onboardAccessibility:false\nnarrator:0\nrenderDistance:6\nsimulationDistance:5\nmaxFps:30\npauseOnLostFocus:false\nfullscreen:false\ntutorialStep:none\nguiScale:2\nskipMultiplayerWarning:true\njoinedFirstServer:true\n' > options.txt
 unzip -p shaderpacks/Complementary*.zip shaders/lib/common.glsl > $OUT/common.glsl
 unzip -p shaderpacks/Complementary*.zip shaders/shaders.properties > $OUT/shaders.properties
@@ -35,7 +41,8 @@ shot(){ import -window root -resize 960x540 -quality 85 $OUT/$1.jpg; }
 for i in $(seq 72); do
   sleep 10
   # the test world asks to confirm its experimental settings once
-  [ $((i % 3)) = 0 ] && xdotool mousemove 800 309 click 1
+  # any confirm dialog left: focus its first button and press it
+  if [ $((i % 6)) = 0 ] && ! grep -q "Starting integrated" /tmp/client.log; then xdotool key Tab; sleep 2; xdotool key Return; fi
   grep -q "Dev joined the game" /tmp/client.log && break
   kill -0 $PID || break
   grep -qE "FATAL|Crash Report|Missing or unsupported" /tmp/client.log && break
