@@ -12,8 +12,9 @@ CHAPTERS = {
         "subtitle": "don't drop the sapling",
         "pos": {
             "welcome": (0, 0),
-            "start_classic": (-2.5, -3), "start_lone_tree": (-2.5, -1.5), "start_sapling": (-2.5, 0),
-            "start_pond": (-2.5, 1.5), "start_old_school": (-2.5, 3),
+            "start_pick": (-2, 0),
+            "start_classic": (-4.5, -3), "start_lone_tree": (-4.5, -1.5), "start_sapling": (-4.5, 0),
+            "start_pond": (-4.5, 1.5), "start_old_school": (-4.5, 3),
             "crook": (2, -1.5), "barrel": (2, 1.5),
             "silkworm": (4, -3), "water_crucible": (4, -0.5), "dirt": (4, 1.5),
             "string": (6, -3),
@@ -22,7 +23,7 @@ CHAPTERS = {
             "porcelain": (14, -0.5), "lava_crucible": (16, -0.5),
             "cobblegen": (18, -1.5),
         },
-        "labels": [("Your Island", -2.5, -4.6), ("Wood and Leaves", 4, -4.6), ("Stone", 12, 3.1)],
+        "labels": [("Your Island", -4.5, -4.6), ("Wood and Leaves", 4, -4.6), ("Stone", 12, 3.1)],
     },
     "ores_from_dust": {
         "color": "8c8c94",

@@ -14,7 +14,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 12.46d
-			x: 7.75d
+			x: 6.75d
 			y: -6.9d
 		}
 		{
@@ -23,7 +23,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 4.3d
-			x: -2.5d
+			x: -4.5d
 			y: -4.6d
 		}
 		{
@@ -76,6 +76,22 @@
 			dependencies: [
 				"7A992470E2A7ECC0"
 			]
+			id: "4609088EAD1F8EA6"
+			max_completable_dependents: 1
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3BC28B9DCD85B506"
+					type: "checkmark"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4609088EAD1F8EA6"
+			]
 			id: "1166D4D863A54401"
 			optional: true
 			rewards: [
@@ -96,42 +112,28 @@
 					type: "checkmark"
 				}
 			]
-			x: -2.5d
+			x: -4.5d
 			y: -3.0d
 		}
 		{
 			dependencies: [
-				"7A992470E2A7ECC0"
+				"4609088EAD1F8EA6"
 			]
 			id: "3B5CB5722A6FAEBA"
 			optional: true
 			shape: "square"
 			tasks: [
 				{
-					count: 2L
 					id: "5811E07D51FC0A07"
-					item: {
-						count: 1
-						id: "minecraft:oak_sapling"
-					}
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "411B001E8D4A13FC"
-					item: {
-						count: 1
-						id: "minecraft:oak_log"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
-			x: -2.5d
+			x: -4.5d
 			y: -1.5d
 		}
 		{
 			dependencies: [
-				"7A992470E2A7ECC0"
+				"4609088EAD1F8EA6"
 			]
 			id: "2B7019304DBDF1FA"
 			optional: true
@@ -149,21 +151,16 @@
 			shape: "square"
 			tasks: [
 				{
-					count: 4L
 					id: "46681C5ECE2CBB4A"
-					item: {
-						count: 1
-						id: "minecraft:oak_log"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
-			x: -2.5d
+			x: -4.5d
 			y: 0.0d
 		}
 		{
 			dependencies: [
-				"7A992470E2A7ECC0"
+				"4609088EAD1F8EA6"
 			]
 			id: "0F2449BC511D0DEC"
 			optional: true
@@ -174,28 +171,23 @@
 					type: "checkmark"
 				}
 			]
-			x: -2.5d
+			x: -4.5d
 			y: 1.5d
 		}
 		{
 			dependencies: [
-				"7A992470E2A7ECC0"
+				"4609088EAD1F8EA6"
 			]
 			id: "48E57667234013C8"
 			optional: true
 			shape: "square"
 			tasks: [
 				{
-					count: 16L
 					id: "33B993CC4357E3E5"
-					item: {
-						count: 1
-						id: "minecraft:cobblestone"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
-			x: -2.5d
+			x: -4.5d
 			y: 3.0d
 		}
 		{
