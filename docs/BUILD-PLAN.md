@@ -56,7 +56,7 @@ Pieces 1, 2, 4 and 6 can run side by side once their answers are in. These share
 
 ### 5. Late-game recipes
 - Add a material found only in created dimensions, and use it in the best items.
-- Change the Creative Energy Cell recipe to need it. The recipe uses nothing from RFTools now, so the finale never requires a created world.
+- Change the Creative Energy Cell recipe to need it. The recipe uses nothing from RFTools now, so it can be crafted without one (only the quest asks for it).
 
 **Done when:** the finale can't be crafted without spending time in a created world.
 
@@ -103,5 +103,5 @@ This is too big for one PR. Do one chapter first as a sample, then the rest in s
 | `custom-mods/alekseysprestige/` (code, description, `en_us.json`) | XP bar, perk shop, Classic island after each prestige | 1, 3 |
 | `scripts/quests/book.py`, `scripts/gen-quests.py` | Almost every quest pays prestige XP | 6 |
 | `scripts/quests/text.py`, `layout.py` | A lone castaway; the cell is the end of the book | 8 |
-| `kubejs/server_scripts/recipes.js` | A finale that needs no created world | 5 |
+| `kubejs/server_scripts/recipes.js` | A Creative Energy Cell recipe that needs no created world | 5 |
 | `scripts/islands/gen_islands.py` | Five islands and no hub | 2, 9 |
