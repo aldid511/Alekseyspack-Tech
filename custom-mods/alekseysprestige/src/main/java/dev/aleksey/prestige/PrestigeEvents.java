@@ -68,8 +68,9 @@ public final class PrestigeEvents {
     private static void refresh(ServerPlayer player) {
         Teams.of(player).ifPresent(mine -> {
             PrestigeData.Member seen = PrestigeData.get(player.server).members.get(player.getUUID());
+            if (seen == null) return;       // welcome comes first, it decides where a new player starts
             PrestigeActions.catchUp(player, mine);
-            boolean moved = seen == null || !seen.team().equals(mine.team().getId());
+            boolean moved = !seen.team().equals(mine.team().getId());
             if (Teams.syncStages(mine) || moved) PrestigeSync.send(player, mine);
         });
     }
@@ -84,6 +85,10 @@ public final class PrestigeEvents {
     private static void welcome(ServerPlayer player) {
         MinecraftServer server = player.server;
         if (server.getPlayerList().getPlayer(player.getUUID()) != player) return;
+        if (Teams.of(player).isEmpty()) {
+            later(20, () -> welcome(player));
+            return;
+        }
         Teams.of(player).ifPresent(mine -> {
             PrestigeData data = PrestigeData.get(server);
             boolean firstTime = !data.members.containsKey(player.getUUID());
