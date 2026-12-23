@@ -1,0 +1,10 @@
+[
+  {"item": "rechiseled:chisel", "amount": 1, "cost": 10, "category": "alekseyspack:workshop"},
+  {"item": "framedblocks:framed_cube", "amount": 32, "cost": 6, "category": "alekseyspack:workshop"},
+  {"item": "framedblocks:framed_hammer", "amount": 1, "cost": 4, "category": "alekseyspack:workshop"},
+  {"item": "framedblocks:framing_saw", "amount": 1, "cost": 8, "category": "alekseyspack:workshop"},
+  {"item": "elevatorid:elevator_white", "amount": 2, "cost": 30, "category": "alekseyspack:workshop"},
+  {"item": "toms_storage:inventory_cable", "amount": 16, "cost": 8, "category": "alekseyspack:workshop"},
+  {"item": "toms_storage:storage_terminal", "amount": 1, "cost": 20, "category": "alekseyspack:workshop"},
+  {"item": "toms_storage:inventory_connector", "amount": 1, "cost": 75, "category": "alekseyspack:workshop"}
+]

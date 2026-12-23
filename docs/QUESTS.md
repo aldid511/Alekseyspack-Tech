@@ -67,6 +67,10 @@ Shop shelves live in `kubejs/data/alekseyspack/questshop/` (`shop_categories/*.j
 | the_end | The End |
 | boss_drops | The Dragon |
 
+Two more shelves are open from the start: "Builder's Yard" (building and storage mods) and "Alchemist's Counter" (EMC supplies).
+
+**Price rule:** one coin buys at most 140 EMC of goods (ProjectE's default values), so no shelf is a cheaper way into EMC than another. Check new entries against it.
+
 Players open the shop with the sidebar button or `/hqs shop`. Mob coin drops are off (`config/questshop-common.toml`).
 
 ## Prestige points and second lines
