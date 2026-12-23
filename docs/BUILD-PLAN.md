@@ -13,10 +13,10 @@ Aleksey has cleared all of it to be built. Each large update gets its own PR, me
 | Hub: World Forge, gate hall, tribunal, market | [6](https://github.com/aldid511/Alekseyspack-Tech/pull/6) | Merged; Aleksey has seen it in game |
 | Prestige: team points, the judgement, key shop, island gates, new worlds start in the hub | [7](https://github.com/aldid511/Alekseyspack-Tech/pull/7) | Merged |
 | Hub, second round: moving forge, Orrery of Worlds, paintings, people | [8](https://github.com/aldid511/Alekseyspack-Tech/pull/8) | Open |
+| Custom islands: Cold Athanor and Broken Ring, sold in the key shop ([ISLANDS.md](ISLANDS.md)) | [14](https://github.com/aldid511/Alekseyspack-Tech/pull/14) | Merged |
+| Official server: install, update and backup scripts, cosmetics datapack ([SERVER.md](SERVER.md), [SERVER-STORE.md](SERVER-STORE.md)). Never run on a real server | [26](https://github.com/aldid511/Alekseyspack-Tech/pull/26) | Merged |
 
 Only the first hub has been seen running in the game. Everything else compiles or passes its checks, but hasn't been played.
-| Custom islands: Cold Athanor and Broken Ring, sold in the key shop ([ISLANDS.md](ISLANDS.md)) | [14](https://github.com/aldid511/Alekseyspack-Tech/pull/14) | Merged |
-| Official server: install, update and backup scripts, cosmetics datapack ([SERVER.md](SERVER.md), [SERVER-STORE.md](SERVER-STORE.md)). Never run on a real server | Server PR | Merged |
 
 ## Under way
 
