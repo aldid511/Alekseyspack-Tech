@@ -4,6 +4,8 @@ A NeoForge 1.21.1 Skyblock progression modpack managed with [packwiz](https://pa
 
 Skyblock start → strict FTB Quests line (`Create` → `Immersive Engineering` → `Mekanism / Powah` → `AE2` → `Draconic Evolution` → `RFTools Dimensions`), custom AgriCraft + Mystical Agriculture breeding tree, QuestShop coins, and **Aleksey's Prestige** reset/perk loop.
 
+**Where it's heading:** a story about exiled alchemists who gather EMC from worlds they create, with prestige points earned only through quests. None of that is in the game yet. See the [vision](docs/VISION.md) and the [build plan](docs/BUILD-PLAN.md).
+
 _(Looking for the 7D2D blood-moon defense pack? See **[Alekseyspack (Horde)](https://github.com/aldid511/Alekseyspack)**.)_
 
 ## Layout

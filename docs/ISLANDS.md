@@ -12,3 +12,5 @@ Pick one in the world creation screen under Customize, or as an op with `/skyblo
 | Old School | The L-shaped island from the old skyblock maps, with a chest of lava, ice and bone meal. |
 
 All of them are our own builds of these well-known starts, not copies of another pack's files.
+
+Planned: a hub, island-specific rewards, and bonus prestige quests for harder islands. See [VISION.md](VISION.md).

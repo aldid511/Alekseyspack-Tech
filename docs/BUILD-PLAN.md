@@ -1,0 +1,107 @@
+# Build plan
+
+The work that turns the current pack into [VISION.md](VISION.md). **Nothing here starts until Aleksey says the patch is fleshed out.**
+
+## Pieces of work
+
+Sizes are relative. Owners are the roles in [AGENTS.md](../AGENTS.md).
+
+| # | Piece | Owner | Size | Needs first |
+|---|---|---|---|---|
+| 1 | Prestige points and keys | `@prestige-mod` | Large | Answers on: sharing, resets, next island, perk shop |
+| 2 | Hub | `@crops-islands` | Medium | Nothing (names only for signs) |
+| 3 | The prestige moment | `@prestige-mod` | Large | 1, 2 |
+| 4 | EMC mod and its gates | `@progression` | Large | Answer on: when EMC unlocks |
+| 5 | Late-game recipes | `@progression` | Medium | 4 |
+| 6 | Quest generator features | `@quests` | Medium | PR 3 merged; the names agreed in piece 1 |
+| 7 | Quality-of-life mods | `@progression` | Small | Aleksey's pick of mods |
+| 8 | Chapters and story text | `@quests` | Large | 1, 4, 5, 6, 7; answers on: names, ending |
+| 9 | Art and sound | On Aleksey's computer | Large | Names; one approved sample scene; 6 to show scenes in game |
+| 10 | Integration and playtest | `@verifier` | Medium | Everything in the release |
+
+Pieces 1, 2, 4 and 6 can run side by side once their answers are in. These share files, so run them one after another: 1 then 3, 4 then 5, 6 then 8.
+
+### 1. Prestige points and keys
+- Replace XP, the bar and pending points with a points balance that only quests add to.
+- Store owned keys. FTB Quests has supported team stages [since 2101.1.20](https://github.com/FTBTeam/FTB-Quests/blob/main/CHANGELOG.md) and the pack has 2101.1.41, so a key can be a team stage. Test that stages survive `ftbquests change_progress ... reset-all`; if not, the mod grants them again after the reset.
+- Check on the server that a purchase happens during a prestige. Today `buyPerk` accepts one at any time.
+- Fix team play: a prestige now resets quests for the whole team but wipes only the player who pressed the button.
+- Decide what happens to the points and perks in existing saves.
+- Update the mod's description (`neoforge.mods.toml`), `en_us.json` and the class comments, which all describe the XP bar.
+
+**Done when:** a quest reward adds points, a key bought during a prestige opens its line, and a purchase at any other time is refused.
+
+### 2. Hub
+- Build the hub in the island generator. `templates.json5` has an unused `mainSpawnIsland` setting; check whether it can hold the hub.
+- Mark an arrival spot for the teleport. Keep the hub unbreakable and safe from mobs.
+
+**Done when:** a new world has the hub and players can't damage it.
+
+### 3. The prestige moment
+- Add a command players can run. All of `/prestige` is operator-only today.
+- Fade out, sound, story text, a judgement that depends on the run, teleport the team, fade in, open the key shop.
+- Save the open shop on the server, so a crash doesn't cost the player their purchase. Ask for confirmation before closing it.
+- Include a way from the hub to the next island.
+
+**Done when:** the sequence works in singleplayer and with two players on a server, including a disconnect halfway.
+
+### 4. EMC mod and its gates
+- Add ProjectE. It has a [NeoForge 1.21.1 release](https://www.curseforge.com/minecraft/mc-mods/projecte) (PE1.1.0). Find out first how that version sets and removes EMC values.
+- Gate the Transmutation Table in `progression.js`.
+- Remove EMC from the best items: cores, the Ultimate Catalyst, the Creative Energy Cell and its main parts.
+- Remove or gate passive EMC generators.
+- Look for loops where crafting, crops, chickens, bees or 5x ore processing make EMC from nothing.
+
+**Done when:** no gated item can be transmuted, and every tier's entry machine still needs the tier before it.
+
+### 5. Late-game recipes
+- Add a material found only in created dimensions, and use it in the best items.
+- Change the Creative Energy Cell recipe to need it. The recipe uses nothing from RFTools now, so the finale never requires a created world.
+
+**Done when:** the finale can't be crafted without spending time in a created world.
+
+### 6. Quest generator features
+- Add: prestige point rewards, lines locked by a key, repeatable turn-ins, and a full background scene per chapter.
+- Replace `prestige_xp()` in `book.py`, which pays XP for almost every quest.
+- Keep chapter file names and quest keys. Titles can change freely.
+
+**Done when:** a test chapter shows two lines, one locked, over a background scene.
+
+### 7. Quality-of-life mods
+- Propose a short list for storage, movement and building, each with a working 1.21.1 NeoForge build. The pack already has backpacks, drawers, AE2, jetpacks, Angel Ring, Building Gadgets and wands, so only fill gaps.
+
+### 8. Chapters and story text
+- Rewrite chapter titles and all quest text for the exiled alchemists. Keep the style: a quip plus a hint.
+- Split each chapter into two lines, and set point rewards and key prices together, so the first prestige can always buy at least one key.
+- Add chapters for EMC, the sacrifice and the finale, and turn Storage and Getting Around into the quality-of-life chapters.
+- Add the island rewards and the bonus turn-ins for harder islands.
+
+This is too big for one PR. Do one chapter first as a sample, then the rest in small groups.
+
+### 9. Art and sound
+- Make one chapter scene and get Aleksey's approval before making more.
+- Use free Minecraft world-generation tools, or Aleksey's Gemini API key. **The limit is $10 in total, across all work.** Log each spend in project memory before starting the next batch.
+- The key is the `GEMINI_API_KEY` variable on Aleksey's computer. Work that uses it runs there. Never print it, copy it or commit it.
+- Use original characters and symbols. FFXIV is a mood reference, not a source.
+- Island types and upgrades are part of this too. Hand finished island designs to `@crops-islands`.
+
+### 10. Integration and playtest
+- Run the checklist in AGENTS.md, refresh the index, and bump `mod_version` once.
+- Play the first prestige from start to finish on an easy island and a hard one.
+
+## Release order
+
+1. Merge [PR 2](https://github.com/aldid511/Alekseyspack-Tech/pull/2) (version notes) and [PR 3](https://github.com/aldid511/Alekseyspack-Tech/pull/3) (island lock).
+2. Release the new prestige jar before the quests that use it. The workflow adds the jar to the pack only after a merge to `main`, so quests in the same PR would call a command players don't have yet. Keep `/prestige addxp` as a command that does nothing until the new quests are out.
+3. Ship EMC only together with its gates (piece 4 as a whole).
+4. Give each merged piece its own chapter in `docs/versions/`.
+
+## Where the old direction still lives
+
+| Place | What it still says | Changes in |
+|---|---|---|
+| `custom-mods/alekseysprestige/` (code, description, `en_us.json`) | XP bar, perk shop, Classic island after each prestige | 1, 3 |
+| `scripts/quests/book.py`, `scripts/gen-quests.py` | Almost every quest pays prestige XP | 6 |
+| `scripts/quests/text.py`, `layout.py` | A lone castaway; the cell is the end of the book | 8 |
+| `kubejs/server_scripts/recipes.js` | A finale that needs no created world | 5 |
+| `scripts/islands/gen_islands.py` | Five islands and no hub | 2, 9 |
