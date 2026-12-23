@@ -856,6 +856,11 @@ hash = "7473ccda73be00ce183d5d61823483882ebad28f98867f5b46e85b4338666975"
 metafile = true
 
 [[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "eacf1448a13b8df46bcb39e78ad164be69c4b199269255da6df38768bbe48c30"
+metafile = true
+
+[[files]]
 file = "mods/angel-ring.pw.toml"
 hash = "8aac17572b78194ed9e51bb0e9f06d6e65ada660958fcd40c1dcf205dfe70f13"
 metafile = true
@@ -903,6 +908,11 @@ metafile = true
 [[files]]
 file = "mods/create.pw.toml"
 hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
+metafile = true
+
+[[files]]
+file = "mods/creativecore.pw.toml"
+hash = "928ff43562ac66871ebfbf2085c2bbd6a81a4c7d80a8a5ce69f3529f3efb6911"
 metafile = true
 
 [[files]]
@@ -991,6 +1001,11 @@ hash = "ed3ea4a28a0e9c706c4d69a9cec0211caa51883068a9df631c53176fc06a4096"
 metafile = true
 
 [[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
+metafile = true
+
+[[files]]
 file = "mods/guideme.pw.toml"
 hash = "afbf995d300c4337cc36704087731f5c9a3d7bc49f9110bcfe72b9c345f24bd7"
 metafile = true
@@ -1011,6 +1026,11 @@ hash = "ba23075f690dafeee159499714c2810736e37f362e509763fcf3a838027181d0"
 metafile = true
 
 [[files]]
+file = "mods/iris.pw.toml"
+hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
+metafile = true
+
+[[files]]
 file = "mods/iron-jetpacks.pw.toml"
 hash = "58cddb3182d3d893550c75d9fb43864177d3a57ddd851f6f19f805e76c46b02a"
 metafile = true
@@ -1023,6 +1043,11 @@ metafile = true
 [[files]]
 file = "mods/kubejs.pw.toml"
 hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
 metafile = true
 
 [[files]]
@@ -1163,6 +1188,16 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
 hash = "082d6240dde738b17d1d928400884455e3e5c04c2f67e25af131d89bcd871628"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "63eeeb6266ee35ddc518c48ff10e46918e9f947ff484c73c40b529aeb0e985ee"
+metafile = true
+
+[[files]]
+file = "mods/subtle-effects.pw.toml"
+hash = "abea1aaa824128a43a6c6769e0e006e1fad8ac3b2073a5490f932d9cabe36178"
 metafile = true
 
 [[files]]
@@ -1324,3 +1359,8 @@ preserve = true
 file = "saves/TechTest/serverconfig/readme.txt"
 hash = "b1022ab932f8f0ea0cf78d9f312e95b85a4f96f59ca430e63f9a435e512d1186"
 preserve = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "80af4c44d04126210e622677a7f0331bb6fb17abda4be5fb7fe9561f3a0fe470"
+metafile = true
