@@ -11,7 +11,7 @@ Sizes are relative. Owners are the roles in [AGENTS.md](../AGENTS.md).
 | 1 | Prestige points, keys and islands | `@prestige-mod` | Large | Nothing |
 | 2 | Hub | `@crops-islands` | Medium | Nothing |
 | 3 | The prestige moment | `@prestige-mod` | Large | 1, 2 |
-| 4 | EMC mod and its gates | `@progression` | Large | Answer on: how early EMC arrives, and what endless mode is |
+| 4 | EMC mod and its gates | `@progression` | Large | Answer on: how early EMC arrives |
 | 5 | Late-game recipes | `@progression` | Medium | 4 |
 | 6 | Quest generator features | `@quests` | Medium | PR 3 merged; the names agreed in piece 1 |
 | 7 | Quality-of-life mods | `@progression` | Small | Aleksey's pick of mods |
@@ -52,11 +52,11 @@ Pieces 1, 2, 4 and 6 can run side by side once their answers are in. These share
 ### 4. EMC mod and its gates
 - Add ProjectE. It has a [NeoForge 1.21.1 release](https://www.curseforge.com/minecraft/mc-mods/projecte) (PE1.1.0). Find out first how that version sets and removes EMC values.
 - Make the Transmutation Table available early, at the point Aleksey picks, through its recipe in `progression.js`.
-- Lock every EMC generator (collectors and anything else that makes EMC without giving up items) until endless mode.
+- Lock everything that gives free EMC, such as collectors, until endless mode, which opens after the finale. Leave condensers and anything else that only converts items unlocked.
 - Remove EMC from the best items: cores, the Ultimate Catalyst, the Creative Energy Cell and its main parts.
 - Early EMC can make sieving, crops and ore processing pointless, so review the values of cheap, farmable items first. Look for loops where crafting, crops, chickens, bees or 5x ore processing make EMC from nothing.
 
-**Done when:** no gated item can be transmuted, nothing generates EMC before endless mode, and every tier's entry machine still needs the tier before it.
+**Done when:** no gated item can be transmuted, nothing gives free EMC before endless mode, and every tier's entry machine still needs the tier before it.
 
 ### 5. Late-game recipes
 - Add a material found only in created dimensions, and use it in the best items.
