@@ -138,5 +138,17 @@
   "npc.alekseysprestige.guard.1": "The Triumvirate does not repeat itself. Neither do I.",
   "npc.alekseysprestige.gardener": "Gardener",
   "npc.alekseysprestige.gardener.0": "They grow faster when you hum.",
-  "npc.alekseysprestige.gardener.1": "Please do not break the crystals. They remember."
+  "npc.alekseysprestige.gardener.1": "Please do not break the crystals. They remember.",
+  "subtitles.alekseysprestige.judgement.fall": "The world fades",
+  "subtitles.alekseysprestige.judgement.voice1": "A voice speaks",
+  "subtitles.alekseysprestige.judgement.voice2": "A voice speaks",
+  "subtitles.alekseysprestige.judgement.voice3": "A voice speaks",
+  "subtitles.alekseysprestige.judgement.verdict": "The verdict falls",
+  "subtitles.alekseysprestige.gate.travel": "Gate opens",
+  "subtitles.alekseysprestige.gate.hum": "Gate hums",
+  "subtitles.alekseysprestige.forge.strike": "World Forge strikes",
+  "subtitles.alekseysprestige.forge.rumble": "World Forge breathes",
+  "subtitles.alekseysprestige.shop.key": "Key turns",
+  "subtitles.alekseysprestige.shop.closed": "Stone door shuts",
+  "subtitles.alekseysprestige.points.earned": "Prestige points earned"
 }

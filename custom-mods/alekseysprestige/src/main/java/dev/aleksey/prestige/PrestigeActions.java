@@ -16,6 +16,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.sounds.SoundSource;
 import net.neoforged.neoforge.network.PacketDistributor;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -59,7 +60,10 @@ public final class PrestigeActions {
         team.points += points;
         team.runPoints += points;
         changed(mine);
-        for (ServerPlayer member : mine.online()) member.displayClientMessage(msg("earned", points), true);
+        for (ServerPlayer member : mine.online()) {
+            member.displayClientMessage(msg("earned", points), true);
+            member.playNotifySound(PrestigeSounds.POINTS.get(), SoundSource.PLAYERS, 0.7f, 1f);
+        }
         return true;
     }
 
@@ -182,6 +186,7 @@ public final class PrestigeActions {
         team.points -= price.get();
         owned.add(id);
         changed(mine);
+        player.playNotifySound(PrestigeSounds.KEY.get(), SoundSource.PLAYERS, 1f, 1f);
     }
 
     public static void closeShop(ServerPlayer player) {
@@ -189,7 +194,10 @@ public final class PrestigeActions {
         if (mine == null || !mine.data().shopOpen || !mine.canDecide(player)) return;
         mine.data().shopOpen = false;
         changed(mine);
-        for (ServerPlayer member : mine.online()) tell(member, "shop_done");
+        for (ServerPlayer member : mine.online()) {
+            tell(member, "shop_done");
+            member.playNotifySound(PrestigeSounds.SHOP_CLOSED.get(), SoundSource.PLAYERS, 1f, 1f);
+        }
     }
 
     /** The tribunal seal: the key shop while it is open, otherwise the prestige window. */
@@ -275,6 +283,7 @@ public final class PrestigeActions {
         player.stopRiding();
         player.teleportTo(level, team.home.getX() + 0.5, team.home.getY(), team.home.getZ() + 0.5, team.homeYaw, 0f);
         player.resetFallDistance();
+        player.playNotifySound(PrestigeSounds.GATE_TRAVEL.get(), SoundSource.PLAYERS, 0.8f, 1f);
     }
 
     /** /hub. Worlds from before this version have no home saved, so the island the player leaves from becomes it. */
@@ -292,6 +301,7 @@ public final class PrestigeActions {
             changed(mine);
         }
         toHub(player, false);
+        player.playNotifySound(PrestigeSounds.GATE_TRAVEL.get(), SoundSource.PLAYERS, 0.8f, 0.8f);
     }
 
     /** Moves a player to the hub. Without an island to go back to, they also respawn there. */
