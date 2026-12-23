@@ -577,3 +577,27 @@ STORY.update({
     'replaced_seats': 'The envoy counts, stops, and counts again. Then offers three seats in the Concordance. The Triumvirate declines all three without looking at each other.',
     'replaced_thrones': 'The white lights over the great hall turn violet one by one. There are four thrones now. The fourth is yours, and it is warm.',
 })
+
+# Transmutation
+DESC.update({
+    'phil_stone': 'Andesite alloy around the usual stone. It turns blocks into other blocks in the world, and it is the heart of the table.',
+    'trans_table': 'Burn items into the table to earn EMC, then buy back anything you have burned before. A prestige empties both.',
+    'condenser': 'Feed it EMC or items and it copies the item in its top slot.',
+    'relay': 'Moves EMC from stored fuel into your stars and condensers.',
+    'klein': 'A Klein Star carries EMC in your pocket.',
+    'dark_matter': 'Needs AE2 engineering processors and a draconium core. It opens the matter tools and armour.',
+    'endless_open': 'Opens after the finale, when the envoy has given a verdict. The Athanor Sigil unlocks what makes something from nothing.',
+    'collector': 'Energy Collectors make EMC from light. Use the sigil in the recipe, you keep it.',
+    'collector_two': 'The second collector.',
+    'collector_three': 'The third collector.',
+    'tome': 'The Tome of Knowledge teaches the table every item at once.',
+})
+STORY.update({
+    'phil_stone': 'The art the Concordance teaches in year one, and forbade us on the way out.',
+    'trans_table': 'Everything has a measure. The table remembers yours until the fire is reset.',
+    'condenser': 'Gather the measure and pour it into one shape.',
+    'klein': 'The keeper wore one on a cord and never said why.',
+    'dark_matter': 'Matter with the light taken out. The Triumvirate asks that you not leave it on the table.',
+    'endless_open': 'There was one rule nobody broke. Until now.',
+    'tome': 'Every name the Concordance ever filed, and yours.',
+})

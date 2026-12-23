@@ -73,6 +73,10 @@ file = "config/ftbquests/quests/chapters/storage.snbt"
 hash = "c7030e8dc0ebc7b876d3a1713aa6efc0b37e918645b3174ef98f2098661cb5ac"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/transmutation.snbt"
+hash = "a341326618804146712a3a0cba280b370b6192c9b474770fe8bec276da68fc43"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/verdict.snbt"
 hash = "18ab7fc598895a5fabd1d467aaba80945e103c7b14ed0fa12773986a43ad0f0b"
 
@@ -82,7 +86,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "b38c99850409f78bd6736435aecd4ccfaedbd67160d44b55e55278b53c16d369"
+hash = "980602084379d527bbdfc25d2529e39ca056587c8b112d61812ef085b5c15a1f"
 
 [[files]]
 file = "config/questshop-common.toml"
@@ -327,6 +331,18 @@ hash = "710252c9168a5ecd7b000e8d8267495872fd06eb50c95100976cb223f86fda8f"
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/storage_label0.png"
 hash = "407a639f4ae3ec07071d7e7791d7d5c9ad6ce9ec450d047fb1abaa7b295dcaaf"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/transmutation_banner.png"
+hash = "5ac869f487b0e99a4939cc33a8b4d421585cec4bdc69f6b4f4e381592dd7556b"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/transmutation_bg.png"
+hash = "812fcbc11faae94b2795c7b216998d363e4a0443bf340a5bfe3b135928820132"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/transmutation_label0.png"
+hash = "cf4a3f06111ad8d0e1f3e5491f2fc25a441d057fce749a8f0b734199966d9689"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/verdict_banner.png"
