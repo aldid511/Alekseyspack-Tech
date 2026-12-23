@@ -689,8 +689,16 @@ file = "kubejs/data/alekseyspack/recipe/sieve/gravel_netherite_prosperity.json"
 hash = "1b0e157ff4ca8dee9f3fac57018f43571f6c3b206afa231f5e5b1d9f317a375c"
 
 [[files]]
+file = "kubejs/data/alekseyspack/structure/islands/broken_ring.nbt"
+hash = "8138b8a421f34137d63cf4a02c1dfa229585ce0f8580de0d7ae6fe901c401787"
+
+[[files]]
+file = "kubejs/data/alekseyspack/structure/islands/cold_athanor.nbt"
+hash = "228113d7d7d0b5ef9573fe30c74f6139172e2dfcaff2b4f9e5d0dd97db584af6"
+
+[[files]]
 file = "kubejs/data/alekseysprestige/prestige_shop.json"
-hash = "bd19b1564e188eda9c9531cc19cf1eb5fc16923e063b4b1113388ea267715bcb"
+hash = "69db9e11f4ba776816da29fcd1e22d4681f60a505c456865bdac38d772e345c9"
 
 [[files]]
 file = "kubejs/server_scripts/end_teleport.js"
