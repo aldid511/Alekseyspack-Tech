@@ -245,18 +245,18 @@ def paths():
 
 
 AREAS = [  # number, name, badge position, label position (blocks), what it is, blocks
-    (1, "World Forge", (0, -17.5), None, "A half-made world on the anvil, under a hanging hammer. 59 blocks tall, in a round hall 49 blocks wide.",
+    (1, "World Forge", (0, -17.5), None, "A half-made world on the anvil, under a falling hammer, with a hearth on each side. 59 blocks tall, in a round hall 49 blocks wide.",
      "Extended Crafting core and pedestals, Draconic energy core, Powah energizing orb"),
     (2, "Arrival terrace", (0, 54.5), (0, 58.5), "Where you land from your island. The forge's hearth faces you.", None),
-    (3, "Tribunal", (-13, -61), (0, -66.5), "Three thrones. A prestige brings the team to the ring in front of them, and the key shop opens.", None),
+    (3, "Tribunal", (-13, -61), (0, -66.5), "Three thrones and benches for the onlookers. A prestige brings the team to the seal in the middle, and the key shop opens.", None),
     (4, "Gate hall", (46, -14), (46, -21.5), "Nine gates to islands: five open for the starting ones, four sealed until more are unlocked.",
      "Mekanism teleporter frame and glass, AE2 spatial pylons, RFTools dimension builder"),
-    (5, "Market", (-59, -10), (-48, -16.5), "The coin shop counter and six stalls, one per kind of goods.", None),
+    (5, "Market", (-59, -10), (-48, -16.5), "The coin shop counter and six stalls, one per kind of goods, under striped cloth and a turning coin.", None),
     (6, "Archive", (-29.5, -40), (-37, -50.5), "Bookcases and storage around a glowing core.",
      "AE2 controller, fluix and vibrant glass, Create item vault"),
     (7, "Workshop", (-30, 36), (-37, 51.5), "Great cogwheels and a boiler, seen from the walkway.",
      "Create cogwheels, shafts, casings, fluid tank, girders"),
-    (8, "Observatory", (37, -29.5), (37, -50.5), "A brass star dial on its own rock, looking at the rift. Scenery.", None),
+    (8, "Orrery of Worlds", (37, -29.5), (37, -50.5), "A turning model of every world the team has made. A world will light up for each one.", None),
     (9, "Crystal garden", (37, 44.5), (37, 51.5), "A quiet broken rock overgrown with amethyst. Scenery.", None),
 ]
 

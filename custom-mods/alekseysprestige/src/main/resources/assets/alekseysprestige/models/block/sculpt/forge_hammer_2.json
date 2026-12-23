@@ -1,1 +1,1 @@
-{"textures":{"particle":"alekseysprestige:block/sculpt/steel","pale_steel":"alekseysprestige:block/sculpt/pale_steel"},"elements":[{"from":[0.0,2.0,0.0],"to":[16.0,16.0,16.0],"faces":{"west":{"texture":"#pale_steel"},"down":{"texture":"#pale_steel"}}}]}
+{"textures":{"particle":"alekseysprestige:block/sculpt/steel","pale_steel":"alekseysprestige:block/sculpt/pale_steel"},"elements":[{"from":[4.0,2.0,0.0],"to":[16.0,16.0,16.0],"faces":{"west":{"texture":"#pale_steel"},"down":{"texture":"#pale_steel"}}}]}

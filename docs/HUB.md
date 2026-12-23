@@ -3,7 +3,8 @@
 The base of the Ninth Athanor: the World Forge in the middle, eight areas around it. Plan from above: [hub/hub-plan.svg](hub/hub-plan.svg).
 
 - `scripts/islands/hub_plan.py` draws the plan. Floors, walkways and rock in the build come from it.
-- `scripts/islands/sculpt.py` sculpts the custom blocks (forge, gates, judges) out of voxels and cuts them into block models. A new sculpture needs no Java.
+- `scripts/islands/sculpt.py` sculpts the custom blocks (forge, gates, judges, furniture) out of voxels and cuts them into block models. Light, particles, sounds and movement are set there too. A new sculpture needs no Java.
+- `scripts/islands/hub_art.py` makes the paintings from the pack's artwork and draws the skins of the hub's people. It needs the source pictures; see its first lines.
 - `scripts/islands/hub.py` builds the structure and writes it into the prestige mod.
 
 After a change, run them in that order, then build the mod.
@@ -17,3 +18,9 @@ The prestige mod places the hub in the overworld at -64 100 -20000 the first tim
 - Operators can run `/prestige rebuildhub`.
 
 What the mod's blocks do goes by block name (`hub/HubEvents.java`): `island_gate`, `sealed_gate`, `return_portal`, `tribunal_seal`, `coin_counter`. See [PRESTIGE.md](PRESTIGE.md).
+
+## People, paintings and labels
+
+All three are entities inside the structure. `hub.py` places them with `person`, `painting` and `label`. The people are placeholders: their lines are `npc.alekseysprestige.*` in the mod's language file. Labels are text displays, so walls hide them.
+
+The Orrery of Worlds is scenery for now.

@@ -16,14 +16,14 @@ from PIL import Image
 HERE = pathlib.Path(__file__).resolve().parent
 ASSETS = HERE.parents[1] / "custom-mods/alekseysprestige/src/main/resources/assets/alekseysprestige"
 MOD = "alekseysprestige"
-STEEL, PALE, GOLD, STONE, GLOW, COPPER, VEIL, SEAL, ROBE, HEM = range(1, 11)
-NAMES = {STEEL: "steel", PALE: "pale_steel", GOLD: "gold", STONE: "stone", GLOW: "glow", COPPER: "copper", SEAL: "seal", ROBE: "robe", HEM: "hem"}
+STEEL, PALE, GOLD, STONE, GLOW, COPPER, VEIL, SEAL, ROBE, HEM, MOSS, SEA = range(1, 13)
+NAMES = {STEEL: "steel", PALE: "pale_steel", GOLD: "gold", STONE: "stone", GLOW: "glow", COPPER: "copper", SEAL: "seal", ROBE: "robe", HEM: "hem", MOSS: "moss", SEA: "sea"}
 # base colour, shadow, highlight; from docs/theme/THEME.md
 COLOURS = {STEEL: ("#372a48", "#261a36", "#4c3b60"), PALE: ("#8d84a0", "#6f6784", "#b3aac6"), GOLD: ("#c39d34", "#9a7b20", "#e6c65c"),
            STONE: ("#2b2138", "#1c1428", "#40324f"), COPPER: ("#8f6152", "#6d463c", "#b27d69"), SEAL: ("#1b1030", "#11081a", "#3d1f66"),
            ROBE: ("#6a38a6", "#54298a", "#8450c4"), HEM: ("#3d1c66", "#2f1350", "#4f2a80"),
+           MOSS: ("#4c7038", "#38562a", "#65904b"), SEA: ("#2c5f9e", "#204a80", "#4483c4"),
            GLOW: ("#dca2ff", "#b56cff", "#f7e2ff")}
-FRAMES = 24
 
 RUNES = ["..#../.###./#.#.#/..#../..#../.###./#...#", "#...#/#..##/#.#.#/##..#/#...#/#...#/#...#", "..#../.#.#./#...#/#####/..#../..#../..#..",
          "####./#...#/####./#.#../#..#./#...#/.....", "..#../..#../#####/..#../.#.#./#...#/#...#", ".###./#...#/#.#.#/#...#/.###./..#../.###."]
@@ -239,21 +239,317 @@ def judge(x, y, z):
     return m
 
 
+def at_centre(shape, scale, y):
+    """The same shape, drawn bigger around its own middle, with height y of the original at 0."""
+    return lambda X, Y, Z: shape((X - .5) / scale + .5, Y / scale + y, (Z - .5) / scale + .5)
+
+
+def hammer(x, y, z):
+    """The great hammer on its shaft. The anchor block is the middle of its head."""
+    m = at_centre(forge_hammer, 1.25, 44)(x, y - .5, z)
+    X, Y, Z = x - .5, y - .5, z - .5
+    shaft = (abs(X) < .7) & (abs(Z) < .7) & (abs(X) + abs(Z) < 1.05) & (Y > 2)
+    paint(m, shaft, STEEL)
+    paint(m, (Y > 2.3) & (Y < 9.5) & (abs(X) < .8) & (abs(Z) < .8) & (Y % 2 < .25), GOLD)
+    paint(m, (Y > 2.3) & (Y < 2.9) & (abs(X) < 1.1) & (abs(Z) < 1.1), COPPER)
+    return m
+
+
+def hearth(x, y, z):
+    """One face of the forge's base: a barred firebox under an arch, between two pilasters."""
+    U, V, W = z - .5, y, x
+    aU, m = abs(U), np.zeros(U.shape, np.uint8)
+    r, a = np.hypot(U, V - 1.9), np.degrees(np.arctan2(V - 1.9, U))
+    hole = (aU < 2) & (V < 1.9) & (V > .35) | (r < 2) & (V >= 1.9)
+    paint(m, (aU < 4.4) & (W > .7), STEEL)
+    paint(m, (aU < 4.45) & (V < .35) & (W > .15), STONE)
+    paint(m, hole & (W < 1.9), 0)
+    paint(m, hole & (W > 1.75), SEAL)
+    flame = 1.5 + .75 * np.sin(U * 2.1 + 1) + .45 * np.sin(U * 5.3) - .28 * U * U
+    paint(m, hole & (V < flame) & (W > 1.55), GLOW)
+    paint(m, hole & (V < flame * .55) & (W > 1.3), GLOW)
+    coal = .62 + .16 * np.sin(U * 9) * np.sin(W * 11)
+    paint(m, hole & (V < coal) & (W > .9), np.where((np.floor(U * 5) + np.floor(W * 5)) % 3 == 0, GLOW, STONE)[hole & (V < coal) & (W > .9)])
+    paint(m, hole & (abs((U + .3) % .6 - .3) < .05) & (abs(W - .85) < .06), COPPER)
+    paint(m, hole & (abs(V - 1.75) < .07) & (abs(W - .85) < .09), GOLD)
+    ring = (V >= 1.9) & (r >= 2) & (r < 2.55)
+    paint(m, ring & (W > .4) & (((a + 9) % 18 > 1.4) | (W > .55)), STONE)
+    paint(m, ring & ((r < 2.12) | (r > 2.43)) & (W > .3), GOLD)
+    for i in range(9):                                          # nine runes on the arch
+        mid = 18 * i + 18
+        ink = rune(i, ((mid - a) * math.pi / 180 * r) / .34 + .5, (r - 2.15) / .27)
+        paint(m, ring & (abs(a - mid) < 7) & ink & (W > .4) & (W < .6), GLOW)
+        paint(m, ring & (abs(a - mid) < 7) & ink & (W <= .42), 0)
+    paint(m, (V > .35) & (V < 4.1) & (abs(aU - 3.6) < .55) & (W > .3), STONE)
+    paint(m, (V > .6) & (V < 3.8) & (abs(aU - 3.6) < .36) & (W < .5) & (W > .2), STEEL)
+    paint(m, (V > 1.0) & (V < 3.3) & (abs(aU - 3.6) < .3) & (W > .3) & (W < .5) & rune(3, (aU - 3.6) / .5 + .5, ((V - 1.05) % 1.1) / .9), GLOW)
+    paint(m, (V > 1.0) & (V < 3.3) & (abs(aU - 3.6) < .3) & (W <= .3) & rune(3, (aU - 3.6) / .5 + .5, ((V - 1.05) % 1.1) / .9), 0)
+    paint(m, (V >= 4.1) & (V < 4.35) & (abs(aU - 3.6) < .7) & (W > .15), GOLD)
+    paint(m, (V >= 4.55) & (aU < 4.48) & (W > .1), STONE)
+    paint(m, (V >= 4.62) & (V < 4.8) & (aU < 4.5) & (W > .02), GOLD)
+    paint(m, ((abs(aU - 2.75) - .05) ** 2 + (V - 3.95) ** 2 < .05) & (W > .55), GOLD)
+    return m
+
+
+def floor_seal(radius, inner, star):
+    """A thin inlay lying on the floor: gold rings, runes between them, and a nine-pointed star."""
+    def shape(x, y, z):
+        X, Z = x - .5, z - .5
+        r, a = np.hypot(X, Z), np.degrees(np.arctan2(X, Z)) % 360
+        low, m = y < .07, np.zeros(X.shape, np.uint8)
+        for q, w in ((radius - .1, .1), (inner, .08), (radius - .45, .035)):
+            paint(m, low & (abs(r - q) < w), GOLD)
+        mid = (inner + radius - .45) / 2
+        tall = min((radius - .45 - inner) * .62, 1.5)
+        n = int(2 * math.pi * mid / (tall * 1.05)) // 3 * 3
+        for i in range(n):
+            off = (a - i * 360 / n + 180) % 360 - 180
+            paint(m, low & (abs(off) < 180 / n) & rune(i, off * math.pi / 180 * mid / (tall * .62) + .5, (r - mid) / tall + .5), GLOW)
+        if star:
+            s = inner - .15
+            pts = [(s * math.sin(math.radians(k * 40)), -s * math.cos(math.radians(k * 40))) for k in range(9)]
+            for k in range(9):
+                (x0, z0), (x1, z1) = pts[k], pts[(k + 4) % 9]
+                d = abs((x1 - x0) * (Z - z0) - (z1 - z0) * (X - x0)) / math.hypot(x1 - x0, z1 - z0)
+                paint(m, low & (r < s) & (d < .05), GLOW if k % 3 == 0 else GOLD)
+            for px, pz in pts:
+                paint(m, low & (np.hypot(X - px, Z - pz) < .26), GOLD)
+                paint(m, low & (np.hypot(X - px, Z - pz) < .15), GLOW)
+            paint(m, low & (r < .75), GOLD)
+            paint(m, low & (r < .62), SEAL)
+            paint(m, low & (abs(X) < (.42 - Z) * .5) & (Z < .3) & (Z > -.42), GLOW)
+        return m
+    return shape
+
+
+def return_portal(x, y, z):
+    """The great ring on the arrival terrace: gold and copper around a rift. The anchor block is its middle."""
+    X, Y, Z = x - .5, y - .5, z - .5
+    r, a, m = np.hypot(Y, Z), np.degrees(np.arctan2(Y, Z)) % 360, np.zeros(X.shape, np.uint8)
+    paint(m, (r < 5.1) & (abs(X) < .07), VEIL)
+    paint(m, (r >= 4.9) & (r < 6.3) & (abs(X) < .85), STEEL)
+    paint(m, (r >= 4.9) & (r < 5.12) & (abs(X) < 1.1), GOLD)
+    paint(m, (r >= 6.12) & (r < 6.4) & (abs(X) < 1.1), GOLD)
+    for i in range(24):                                         # runes on both faces
+        off = (a - i * 15 + 180) % 360 - 180
+        ink = (abs(off) < 6.5) & rune(i, off * math.pi / 180 * 5.6 / .62 + .5, (r - 5.18) / .86)
+        paint(m, ink & (r > 5.18) & (r < 6.05) & (abs(X) > .72) & (abs(X) < 1), 0)
+        paint(m, ink & (r > 5.18) & (r < 6.05) & (abs(X) > .5) & (abs(X) <= .72), GLOW)
+    for i in range(9):                                          # nine gems on the rim
+        g = np.hypot(Y - 6.4 * math.cos(math.radians(i * 40)), Z - 6.4 * math.sin(math.radians(i * 40)))
+        paint(m, (g < .55) & (abs(X) < 1.2), GOLD)
+        paint(m, (g < .34) & (abs(X) < 1.35), GLOW)
+    return m
+
+
+def brazier(x, y, z):
+    X, Z = x - .5, z - .5
+    r, m = np.hypot(X, Z), np.zeros(X.shape, np.uint8)
+    paint(m, (y < .15) & (r < .42), STEEL)
+    paint(m, (y >= .15) & (y < 1) & (r < .12 + .05 * (np.sin(np.arctan2(X, Z) * 6) > 0)), STEEL)
+    paint(m, (abs(y - .55) < .07) & (r < .24), GOLD)
+    bowl = (y >= .95) & (y < 1.35) & (r < .2 + (y - .95) * .75)
+    paint(m, bowl, COPPER)
+    paint(m, (y >= 1.35) & (y < 1.45) & (r < .5), GOLD)
+    paint(m, (y >= 1.3) & (y < 1.45) & (r < .4), GLOW)
+    paint(m, (y >= 1.45) & (y < 2.2) & (np.hypot(X + .1 * np.sin(y * 6), Z + .1 * np.cos(y * 5)) < .33 * np.clip(1 - (y - 1.45) / .75, 0, 1) ** .8), GLOW)
+    return m
+
+
+def bench(x, y, z):
+    U, W, m = z - .5, x, np.zeros(x.shape, np.uint8)
+    paint(m, (abs(abs(U) - 1.1) < .16) & (y < .4) & (W > .2) & (W < .85), STEEL)
+    paint(m, (y >= .4) & (y < .55) & (abs(U) < 1.48) & (W > .1) & (W < .95), STONE)
+    paint(m, (y >= .4) & (y < .48) & (abs(U) < 1.5) & (W > .06) & (W < .12), GOLD)
+    return m
+
+
+def shelf(x, y, z):
+    """A rack of jars, three blocks wide, standing against a wall."""
+    U, V, W, m = z - .5, y, x, np.zeros(x.shape, np.uint8)
+    aU = abs(U)
+    paint(m, (aU < 1.48) & (W > .85) & (V < 2.8), STEEL)
+    paint(m, (abs(aU - 1.4) < .08) & (W > .25) & (V < 2.8), COPPER)
+    for i, v in enumerate((.1, 1.0, 1.9, 2.75)):
+        paint(m, (aU < 1.48) & (W > .25) & (abs(V - v) < .06), GOLD if i == 3 else COPPER)
+        if i == 3:
+            continue
+        for k, u in enumerate((-1.05, -.52, 0, .52, 1.05)):
+            q, h = np.hypot(U - u, W - .55), V - v - .06
+            kind = (i * 2 + k * 3) % 5
+            tall = (.5, .38, .55, .3, .45)[kind]
+            paint(m, (q < .19) & (h > 0) & (h < tall), (GLOW, MOSS, SEA, COPPER, ROBE)[kind])
+            paint(m, (q < .1) & (h >= tall) & (h < tall + .1), PALE)
+    return m
+
+
+def tool_rack(x, y, z):
+    """Hammers and tongs hung on a frame."""
+    U, V, W, m = z - .5, y, x, np.zeros(x.shape, np.uint8)
+    aU = abs(U)
+    paint(m, (abs(aU - 1.3) < .1) & (W > .55) & (W < .8) & (V < 2.6), STEEL)
+    paint(m, (aU < 1.45) & (abs(V - 2.45) < .1) & (W > .5) & (W < .85), GOLD)
+    paint(m, (aU < 1.3) & (abs(V - 1.3) < .05) & (W > .62) & (W < .75), STEEL)
+    for u in (-.85, .8):
+        paint(m, (abs(U - u) < .06) & (V > .7) & (V < 2.4) & (abs(W - .45) < .07), COPPER)
+        paint(m, (abs(U - u) < .3) & (abs(V - 2.05) < .16) & (abs(W - .42) < .16), PALE)
+    for s in (-1, 1):
+        paint(m, (abs(U - s * (.05 + abs(V - 1.6) * .16)) < .05) & (V > .6) & (V < 2.4) & (abs(W - .45) < .06), PALE)
+    return m
+
+
+def chandelier(x, y, z):
+    """Nine flames on a gold ring. The anchor block is its middle."""
+    X, Y, Z = x - .5, y - .5, z - .5
+    r, a, m = np.hypot(X, Z), np.degrees(np.arctan2(X, Z)) % 40, np.zeros(x.shape, np.uint8)
+    paint(m, (abs(r - 3) < .16) & (abs(Y) < .13), GOLD)
+    paint(m, (abs(r - 3) < .22) & (abs(Y) < .06), STEEL)
+    paint(m, (r < 3) & (abs(Y) < .06) & (np.minimum(np.degrees(np.arctan2(X, Z)) % 120, 120 - np.degrees(np.arctan2(X, Z)) % 120) * math.pi / 180 * r < .08), STEEL)
+    paint(m, (r < .4) & (abs(Y) < .25), GOLD)
+    near = np.minimum(a, 40 - a) * math.pi / 180 * r
+    paint(m, (abs(r - 3) < .24) & (near < .24) & (Y > .1) & (Y < .25), COPPER)
+    paint(m, (np.hypot(r - 3, near) < .14) & (Y > .2) & (Y < .75), GLOW)
+    return m
+
+
+def orrery(x, y, z):
+    """The stand and the sun of the orrery. Its rings turn, so they are separate."""
+    X, Z = x - .5, z - .5
+    r, a, m = np.hypot(X, Z), np.arctan2(X, Z), np.zeros(X.shape, np.uint8)
+    paint(m, (y < .5) & (r < 3.2), STONE)
+    paint(m, (y >= .5) & (y < 1) & (r < 2.5), STEEL)
+    paint(m, (abs(y - .5) < .08) & (r < 3.26), GOLD)
+    paint(m, (y >= 1) & (y < 1.12) & (r < 2.55) & (r > 2.3), GOLD)
+    stem = .42 + .75 * np.clip(1 - (y - 1) / 1.6, 0, 1) ** 2 + .05 * (np.sin(a * 8) > 0)
+    paint(m, (y >= 1) & (y < 6.6) & (r < stem), STEEL)
+    for v in (2.9, 4.6, 6.3):
+        paint(m, (abs(y - v) < .12) & (r < .68), GOLD)
+    S = np.sqrt(X ** 2 + Z ** 2 + (y - 8.5) ** 2)
+    paint(m, S < 1.75, GLOW)
+    paint(m, (S < 1.95) & (np.minimum(abs(y - 8.5), abs(np.sin(a * 2)) * r) < .13), GOLD)
+    return m
+
+
+def orbit(radius, tilt, turn, worlds):
+    """One ring of the orrery, tilted, carrying small worlds: (angle, size, material, second material)."""
+    def shape(x, y, z):
+        X, Y, Z = x - .5, y - .5, z - .5
+        c, s = math.cos(math.radians(turn)), math.sin(math.radians(turn))
+        P, Q = X * c + Z * s, Z * c - X * s
+        r, h, m = np.hypot(X, Z), Y - P * tilt, np.zeros(X.shape, np.uint8)
+        a = np.degrees(np.arctan2(Q, P)) % 10
+        paint(m, (abs(r - radius) < .16) & (abs(h) < .13), GOLD)
+        paint(m, (abs(r - radius) < .26) & (abs(h) < .07) & (np.minimum(a, 10 - a) < 1.2), COPPER)
+        for ang, size, one, two in worlds:
+            p, q = radius * math.cos(math.radians(ang)), radius * math.sin(math.radians(ang))
+            d = np.sqrt((P - p) ** 2 + (Q - q) ** 2 + (Y - p * tilt) ** 2)
+            patch = np.sin(P * 3.1 + ang) * np.cos(Q * 2.7) + .8 * np.sin(Y * 3.7) > .15
+            paint(m, d < size, two)
+            paint(m, (d < size) & patch, one)
+        return m
+    return shape
+
+
+def great_coin(x, y, z):
+    X, Y, Z = x - .5, y - .5, z - .5
+    r, aX, m = np.hypot(Y, Z), abs(X), np.zeros(X.shape, np.uint8)
+    paint(m, (r < 2.4) & (aX < .19), GOLD)
+    paint(m, (r < 2.4) & (r > 2.1) & (aX < .32), GOLD)
+    paint(m, (r < 1.95) & (r > 1.85) & (aX < .26), COPPER)
+    n = np.arctan2(Y, Z) / (2 * math.pi) * 9 % 1
+    paint(m, (abs(r - 1.6) < .1) & (abs(n - .5) < .09) & (aX < .26), GLOW)
+    tri = (Y > -.75) & (abs(Z) < (1.15 - Y) * .55)
+    paint(m, tri & (r < 1.4) & (aX < .3), COPPER)
+    paint(m, (Y > -.52) & (abs(Z) < (.75 - Y) * .55) & (aX < .3), 0)
+    paint(m, (Y > -.52) & (abs(Z) < (.75 - Y) * .55) & (aX < .2), GLOW)
+    return m
+
+
+def coin_counter(x, y, z):
+    """The coin shop's counter: coins on its front, a scale and piles of coins on top."""
+    U, V, W, m = z - .5, y, x, np.zeros(x.shape, np.uint8)
+    aU = abs(U)
+    paint(m, (aU < 4.35) & (V < 1.05) & (W > .35) & (W < 1.75), STEEL)
+    paint(m, (aU < 4.45) & (V < .18) & (W > .25) & (W < 1.85), STONE)
+    paint(m, (aU < 4.48) & (V >= 1.05) & (V < 1.22) & (W > .12) & (W < 1.9), GOLD)
+    paint(m, (aU < 4.3) & (V >= 1.12) & (V < 1.24) & (W > .3) & (W < 1.75), SEAL)
+    for u in (-3.2, -1.6, 0, 1.6, 3.2):
+        q = np.hypot(U - u, V - .62)
+        paint(m, (q < .36) & (W > .22) & (W < .4), GOLD)
+        paint(m, (q < .2) & (W > .22) & (W < .3), COPPER)
+        paint(m, (q < .11) & (W > .16) & (W < .3), GLOW)
+        paint(m, (abs(U - u - .8) < .07) & (V < 1.05) & (W > .22) & (W < .4), GOLD)
+    for i, (u, w) in enumerate(((-3.9, .7), (-3.5, .9), (-3.7, 1.3), (-3.1, .65), (-2.8, 1.1), (1.9, .7), (2.2, 1.1), (3.9, 1.2))):
+        h = .15 + .14 * ((i * 5) % 4)
+        paint(m, (np.hypot(U - u, W - w) < .17) & (V >= 1.24) & (V < 1.24 + h), GOLD)
+    paint(m, (np.hypot(U - 3, W - 1) < .3) & (V > 1.2) & (V < 1.35), GOLD)     # the scale
+    paint(m, (np.hypot(U - 3, W - 1) < .07) & (V > 1.2) & (V < 2.5), GOLD)
+    paint(m, (abs(U - 3) < .85) & (abs(W - 1) < .06) & (abs(V - 2.4 - (U - 3) * .12) < .05), GOLD)
+    for s in (-1, 1):
+        top = 2.4 + s * .8 * .12
+        paint(m, (abs(np.hypot(U - 3 - s * .8, W - 1) - .02) < .04) & (V > top - .55) & (V < top), COPPER)
+        paint(m, (np.hypot(U - 3 - s * .8, W - 1) < .33) & (abs(V - top + .58) < .05), GOLD)
+    paint(m, (np.hypot(U - 3.8, W - 1) < .14) & (V > 1.93) & (V < 2.1), GLOW)
+    paint(m, (abs(U + .2) < .5) & (abs(W - 1) < .35) & (V >= 1.24) & (V < 1.33), PALE)
+    paint(m, (abs(U + .2) < .03) & (abs(W - 1) < .35) & (V >= 1.24) & (V < 1.37), GOLD)
+    return m
+
+
 BIG, SMALL = 20, 9
 _span = math.hypot(6, 6)
 _pb, _ps = _span * BIG / (BIG + SMALL), _span * SMALL / (BIG + SMALL)
 _line = math.atan2(6, -6)                                       # from the big gear to the small one
-# name: shape, voxels per block, corner block, size in blocks
+
+
+def flat_gear(pitch, teeth, phase):
+    """A gear centred on its anchor block, facing east and west."""
+    base = gear(0, 0, pitch, teeth, phase)
+    return lambda x, y, z: base(x + 9, y, z)
+
+
+# name: shape, voxels per block, corner block, size in blocks, light, is it placed in more than one direction
 SCULPTURES = {
-    "forge_anvil": (forge_anvil, 8, (-6, 21, -3), (12, 5, 7)),
-    "forge_hammer": (forge_hammer, 8, (-4, 42, -3), (8, 4, 7)),
-    "forge_gear": (gear(8, 0, _pb, BIG, _line), 8, (9, 1, -7), (1, 15, 15)),
-    "forge_pinion": (gear(14, -6, _ps, SMALL, _line + math.pi + math.pi / SMALL), 8, (9, 10, -10), (1, 9, 9)),
-    "island_gate": (gate(False), 16, (0, 0, -3), (2, 10, 7)),
-    "sealed_gate": (gate(True), 16, (0, 0, -3), (2, 10, 7)),
-    "judge": (judge, 16, (0, 0, -2), (3, 9, 5)),
+    "forge_anvil": (at_centre(forge_anvil, 1.4, 21), 8, (-9, 0, -4), (18, 8, 9), 9, False),
+    "forge_hammer": (hammer, 8, (-5, -3, -4), (11, 14, 9), 0, False),
+    "forge_gear": (flat_gear(_pb, BIG, _line), 8, (0, -7, -7), (1, 15, 15), 0, False),
+    "forge_pinion": (flat_gear(_ps, SMALL, _line + math.pi + math.pi / SMALL), 8, (0, -4, -4), (1, 9, 9), 0, False),
+    "forge_hearth": (hearth, 16, (0, 0, -4), (2, 5, 9), 13, True),
+    "forge_circle": (floor_seal(12.2, 8.9, False), 8, (-13, 0, -13), (27, 1, 27), 5, False),
+    "island_gate": (gate(False), 16, (0, 0, -3), (2, 10, 7), 11, True),
+    "sealed_gate": (gate(True), 16, (0, 0, -3), (2, 10, 7), 3, True),
+    "return_portal": (return_portal, 8, (-2, -7, -7), (5, 15, 15), 13, True),
+    "judge": (judge, 16, (0, 0, -2), (3, 9, 5), 10, True),
+    "tribunal_seal": (floor_seal(5.4, 3.9, True), 16, (-6, 0, -6), (13, 1, 13), 11, False),
+    "chandelier": (chandelier, 8, (-4, -1, -4), (9, 3, 9), 14, False),
+    "brazier": (brazier, 16, (0, 0, 0), (1, 3, 1), 14, False),
+    "bench": (bench, 16, (0, 0, -1), (1, 1, 3), 0, True),
+    "shelf": (shelf, 16, (0, 0, -1), (1, 3, 3), 4, True),
+    "tool_rack": (tool_rack, 16, (0, 0, -1), (1, 3, 3), 0, True),
+    "coin_counter": (coin_counter, 16, (0, 0, -4), (2, 3, 9), 6, True),
+    "great_coin": (great_coin, 8, (0, -3, -3), (1, 7, 7), 0, False),
+    "orrery": (orrery, 8, (-4, 0, -4), (9, 11, 9), 14, False),
+    "orbit_inner": (orbit(3.4, .3, 20, ((0, .55, GLOW, COPPER), (190, .45, PALE, STEEL))), 8, (-5, -3, -5), (11, 7, 11), 0, False),
+    "orbit_middle": (orbit(5.2, -.22, 75, ((40, .85, MOSS, SEA), (210, .6, GOLD, COPPER))), 8, (-7, -3, -7), (15, 7, 15), 0, False),
+    "orbit_outer": (orbit(7.1, .16, 140, ((100, 1.05, SEA, MOSS), (230, .7, SEAL, GLOW), (340, .8, PALE, SEA))), 8, (-9, -3, -9), (19, 7, 19), 0, False),
 }
-LIGHT = {"forge_anvil": 7, "forge_hammer": 7, "forge_gear": 0, "forge_pinion": 0, "island_gate": 11, "sealed_gate": 3, "judge": 10}
+# sculptures that move. Each has its own invisible block, and the mod draws the parts around it.
+# spin: axis and degrees a second. strike: how far it falls, and the ticks between blows.
+MOVERS = {
+    "forge_hammer": {"strike": 4.4, "every": 160}, "forge_gear": {"spin": "x", "speed": 9},
+    "forge_pinion": {"spin": "x", "speed": -20}, "great_coin": {"spin": "y", "speed": 40},
+    "orbit_inner": {"spin": "y", "speed": 16}, "orbit_middle": {"spin": "y", "speed": -9}, "orbit_outer": {"spin": "y", "speed": 5},
+}
+# particles and sound near a sculpture: particle, chance a tick, sound, chance a tick, volume
+EFFECTS = {
+    "island_gate": ["minecraft:portal", .1, "minecraft:block.portal.ambient", .0004, .15],
+    "return_portal": ["minecraft:portal", .06, "minecraft:block.portal.ambient", .0004, .2],
+    "sealed_gate": ["minecraft:witch", .004, "", 0, 0],
+    "forge_hearth": ["minecraft:witch", .03, "minecraft:block.blastfurnace.fire_crackle", .01, .6],
+    "brazier": ["minecraft:witch", .15, "minecraft:block.campfire.crackle", .03, .4],
+    "tribunal_seal": ["minecraft:enchant", .06, "minecraft:block.beacon.ambient", .0008, .3],
+    "orrery": ["minecraft:end_rod", .01, "minecraft:block.amethyst_block.chime", .001, .5],
+    "forge_anvil": ["minecraft:electric_spark", .01, "", 0, 0],
+}
 TURNS = {"west": 0, "north": 90, "east": 180, "south": 270}
 FACES = {"west": (0, -1), "east": (0, 1), "down": (1, -1), "up": (1, 1), "north": (2, -1), "south": (2, 1)}
 
@@ -274,7 +570,7 @@ def boxes(cell):
     return out
 
 
-def model(grid, hidden, at, res):
+def model(grid, hidden, at, res, veil):
     """Block model for one cell. Faces that no one can see are left out."""
     lo = [c * res for c in at]
     cell = grid[tuple(slice(a, a + res) for a in lo)]
@@ -285,7 +581,7 @@ def model(grid, hidden, at, res):
             box = [slice(lo[i] + f[i], lo[i] + t[i]) for i in range(3)]
             box[axis] = lo[axis] + (t[axis] - 1 if sign > 0 else f[axis])
             if not hidden[name][tuple(box)].all():
-                key = f"veil_{at[2]}_{at[1]}" if k == VEIL else NAMES[k]
+                key = f"{veil}_{at[2]}_{at[1]}" if k == VEIL else NAMES[k]
                 used.add(key)
                 faces[name] = {"texture": "#" + key}
         if faces:
@@ -311,24 +607,30 @@ def textures(out):
         n = np.clip((n - .5) * (1.5 if k != GLOW else .8), -1, 1)[..., None]
         im = base + np.where(n > 0, (light - base) * n, (base - dark) * n)
         Image.fromarray(im.clip(0, 255).astype(np.uint8)).save(out / f"{name}.png")
-    # the gate's veil: one swirl, cut into a tile per block, every tile looping in step
+    # the veils: one swirl each, cut into a tile per block, every tile looping in step
+    swirl(out, "veil", 7, 10, 3.5, 3.3, range(7), range(2, 5), 24)
+    swirl(out, "rift", 15, 15, 7.5, 7.5, range(2, 13), range(2, 13), 12)
+
+
+def swirl(out, name, wide, high, cu, cv, rows, columns, frames):
+    rgb = lambda h: np.array([int(h[i:i + 2], 16) for i in (1, 3, 5)], float)
     deep, mid, hot = rgb("#3a1266"), rgb("#b56cff"), rgb("#f7e2ff")
-    w, h = 7 * 16, 10 * 16
-    v, u = np.mgrid[0:h, 0:w] + .5
-    U, V = u / 16 - 3.5, 10 - v / 16 - 3.3
-    r, a = np.hypot(U * 1.5, V), np.arctan2(V, U * 1.5)
+    v, u = np.mgrid[0:high * 16, 0:wide * 16] + .5
+    big = name == "rift"
+    U, V = u / 16 - cu, high - v / 16 - cv
+    r, a = np.hypot(U * (.62 if big else 1.5), V * (.62 if big else 1)), np.arctan2(V, U * (1 if big else 1.5))
     sheets = []
-    for f in range(FRAMES):
-        t = 2 * np.pi * f / FRAMES
+    for f in range(frames):
+        t = 2 * np.pi * f / frames
         s = .5 + .5 * np.sin(2 * a + 3.2 * r - t) + .16 * np.sin(5 * a - 6 * r + 2 * t)
         s = np.clip(s * .75 + .75 * np.exp(-r * 1.6), 0, 1)
         s = (np.round(s * 7) / 7)[..., None]
         sheets.append(np.where(s < .55, deep + (mid - deep) * s / .55, mid + (hot - mid) * (s - .55) / .45))
-    for cy in range(7):
-        for cz in range(2, 5):
-            tile = [s[(9 - cy) * 16:(10 - cy) * 16, cz * 16:(cz + 1) * 16] for s in sheets]
-            Image.fromarray(np.vstack(tile).clip(0, 255).astype(np.uint8)).save(out / f"veil_{cz}_{cy}.png")
-            (out / f"veil_{cz}_{cy}.png.mcmeta").write_text('{"animation": {"frametime": 2}}\n')
+    for cy in rows:
+        for cz in columns:
+            tile = [s[(high - 1 - cy) * 16:(high - cy) * 16, cz * 16:(cz + 1) * 16] for s in sheets]
+            Image.fromarray(np.vstack(tile).clip(0, 255).astype(np.uint8)).save(out / f"{name}_{cz}_{cy}.png")
+            (out / f"{name}_{cz}_{cy}.png.mcmeta").write_text('{"animation": {"frametime": %d}}\n' % (48 // frames))
 
 
 def main():
@@ -338,15 +640,16 @@ def main():
         d.mkdir(parents=True)
     (ASSETS / "blockstates").mkdir(exist_ok=True)
     textures(tex)
+    (models / "unseen.json").write_text(json.dumps({"textures": {"particle": f"{MOD}:block/sculpt/steel"}}) + "\n")
     parts, blocks = {}, {}
-    for name, (shape, res, corner, size) in SCULPTURES.items():
+    for name, (shape, res, corner, size, light, turns) in SCULPTURES.items():
         axes = [corner[i] + (np.arange(size[i] * res) + .5) / res for i in range(3)]
         grid = shape(*np.meshgrid(*axes, indexing="ij"))
         full = np.pad(grid > 0, 1)
         hidden = {n: np.roll(full, -s, a)[1:-1, 1:-1, 1:-1] for n, (a, s) in FACES.items()}
         shapes, seen, where, count = [], {}, {}, 0
         for at in np.ndindex(*size):
-            m = model(grid, hidden, at, res)
+            m = model(grid, hidden, at, res, "rift" if name == "return_portal" else "veil")
             if m is None:
                 continue
             count += len(m["elements"])
@@ -358,10 +661,18 @@ def main():
                 solid = np.argwhere((lambda c: (c > 0) & (c != VEIL))(grid[tuple(slice(a * res, a * res + res) for a in at)]))
                 shapes.append([int(v * 16 // res) for v in (*solid.min(0), *(solid.max(0) + 1))] if len(solid) else [])
             where[",".join(str(corner[i] + at[i]) for i in range(3))] = seen[text]
-        (ASSETS / f"blockstates/{name}.json").write_text(json.dumps({"variants": {
-            f"facing={side},part={n}": {"model": f"{MOD}:block/sculpt/{name}_{n}", **({"y": turn} if turn else {})}
-            for side, turn in TURNS.items() for n in range(len(seen))}}, separators=(",", ":")) + "\n")
-        blocks[name] = {"light": LIGHT[name], "shapes": shapes}
+        variants = {f"facing={side},part={n}" if turns else f"part={n}":
+                    {"model": f"{MOD}:block/sculpt/{name}_{n}", **({"y": turn} if turn else {})}
+                    for side, turn in TURNS.items() if turns or not turn for n in range(len(seen))}
+        (ASSETS / f"blockstates/{name}.json").write_text(json.dumps({"variants": variants}, separators=(",", ":")) + "\n")
+        blocks[name] = {"light": light, "turns": turns, "shapes": shapes}
+        if name in EFFECTS:
+            blocks[name]["effect"] = EFFECTS[name]
+        if name in MOVERS:
+            (ASSETS / f"blockstates/{name}_mover.json").write_text(json.dumps({"variants": {"": {"model": f"{MOD}:block/sculpt/unseen"}}}) + "\n")
+            reach = max(max(abs(c), abs(c + s)) for c, s in zip(corner, size))
+            blocks[name]["mover"] = {**MOVERS[name], "reach": reach,
+                                     "parts": [[*map(int, k.split(",")), n] for k, n in where.items()]}
         parts[name] = where
         print(f"{name}: {len(where)} blocks, {len(seen)} parts, {count} boxes")
     (ASSETS.parents[1] / "sculptures.json").write_text(json.dumps(blocks, separators=(",", ":")) + "\n")
