@@ -220,7 +220,8 @@ def build(known_ids):
             auto = book.coin_reward(order, q)
             points = book.POINTS.get(q.key)
             extra = ([{"type": "coins", "amount": auto}] if auto else []) + (
-                [{"type": "command", "command": "/prestige award %d %s.%s" % (points, filename, q.key), "shared": True}] if points else [])
+                [{"type": "command", "command": "/prestige award %d %s.%s" % (points, filename, q.key), "shared": True}] if points else []) + (
+                [{"type": "command", "command": "/prestige award %d" % book.REPEAT_POINTS[q.key], "shared": True}] if q.key in book.REPEAT_POINTS else [])
             for n, r in enumerate(q.rewards + extra):
                 rew = {"id": qid(filename, q.key, "reward", str(n)), "type": r["type"]}
                 if r["type"] == "item":
@@ -255,6 +256,10 @@ def build(known_ids):
                 quest["size"] = float(q.size)
             if q.optional:
                 quest["optional"] = True
+            if q.repeat:
+                quest["can_repeat"] = True
+            if q.secret:
+                quest["hide_until_deps_complete"] = True
             if q.hide_lines:
                 quest["hide_dependency_lines"] = True
             if q.max_dependents:

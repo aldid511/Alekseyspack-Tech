@@ -28,7 +28,7 @@ Renaming a key or a chapter file name gives the quest a new id and players lose 
 13. Magnum Opus: everything the Creative Energy Cell is made of
 
 The story is the exiled Ninth Athanor (docs/VISION.md). Story lines live in `STORY` in `text.py` and are shown above
-a quest's hint. The Sacrifice chapter and EMC quests are not in the book yet.
+a quest's hint. EMC quests are not in the book yet.
 
 ## Not done yet
 - AStages gating (quests only guide for now; items are not locked).
@@ -73,4 +73,5 @@ Players open the shop with the sidebar button or `/hqs shop`. Mob coin drops are
 - Every chapter has a second line (`second_line` in `book.py`). Chapters 1 to 5 have theirs open.
   Chapters 6 to 13 are sealed until the team buys that chapter's key in the prestige shop.
 - A full first run pays 27 points from the main lines and 16 from second lines. The numbers are estimates and haven't been played.
-
+- The Sacrifice (`sacrifice`) pays 10 points once per run from the main turn-ins, and 1 point for each repeat of the last one.
+  Island chapters (`island_<id>`) open with the `prestige_island_<id>` stage.

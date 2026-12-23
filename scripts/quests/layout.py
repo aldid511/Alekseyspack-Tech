@@ -130,6 +130,33 @@ CHAPTERS = {
         },
         "labels": [],
     },
+    "sacrifice": {
+        # an altar with a long flight of steps
+        "subtitle": "what will you give",
+        "pos": {
+            "altar": (0, 3), "offer_stone": (-2.4, 1.8), "offer_steel": (-2.4, 0), "offer_circuits": (-1.2, -1.6),
+            "offer_draconium": (1.2, -1.6), "offer_shards": (2.4, 0), "offer_endless": (2.4, 2),
+            "isle_classic": (-4.8, 6.4), "isle_pond": (-2.4, 6.4), "isle_old_school": (0, 6.4),
+            "isle_lone_tree": (2.4, 6.4), "isle_sapling": (4.8, 6.4),
+            "lone_timber": (2.4, 8.2), "lone_apples": (2.4, 10), "sapling_earth": (4.8, 8.2), "sapling_green": (4.8, 10),
+        },
+        "labels": [("Your island", -2.4, 4.8)],
+    },
+    "island_cold_athanor": {
+        # a dead chimney
+        "subtitle": "nothing grows here yet",
+        "pos": {
+            "cold_seal": (0, 7), "cold_stems": (0, 5), "cold_tools": (-2.2, 3.4), "cold_barrel": (1.6, 3.6),
+            "cold_soil": (1.6, 1.8), "cold_green": (1.6, 0), "cold_sieve": (0.6, -1.8), "cold_stores": (-1.2, -3.4),
+        },
+        "labels": [],
+    },
+    "island_broken_ring": {
+        # nine shards around a candle
+        "subtitle": "bridge them in any order",
+        "pos": {"ring_seal": (0.0, 4.5), "ring_one": (-2.9, 3.4), "ring_two": (-4.4, 0.8), "ring_three": (-3.9, -2.2), "ring_four": (-1.5, -4.2), "ring_five": (1.5, -4.2), "ring_six": (3.9, -2.3), "ring_seven": (4.4, 0.8), "ring_eight": (2.9, 3.4), "ring_whole": (0, 0)},
+        "labels": [],
+    },
     "magnum_opus": {
         # the red stone at the centre of an alchemical circle
         "subtitle": "the last recipe",
