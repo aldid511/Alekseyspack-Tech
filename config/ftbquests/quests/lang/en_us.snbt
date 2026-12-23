@@ -468,6 +468,12 @@
 		"There are no strongholds out here, so there's no portal to find. Give the eyes to the book and it'll open the way for you. Pearls come from endermen, and endermen love dark places."
 	]
 	quest.2130818BF3BCBF14.title: "Twelve Eyes"
+	quest.21471CCCBD157330.quest_desc: [
+		"Every world the faction makes leaves a little of itself on your boots. The Concordance never stayed anywhere long enough to notice."
+		""
+		"Worldsalt comes from time spent in a world you made with RFTools Dimensions: one for every 5 minutes, for each player there. Standing around counts. Nothing else makes it, and EMC cannot."
+	]
+	quest.21471CCCBD157330.title: "Salt of Other Worlds"
 	quest.2161E4BA59946777.quest_desc: [
 		"Three ingots per ore. Smells like oxygen."
 		""
@@ -704,6 +710,12 @@
 		"The Powah manual has the shape. Keep it cool."
 	]
 	quest.30638276005CB286.title: "Powah Reactor"
+	quest.31FE94E8F549FF81.quest_desc: [
+		"A star, packed in the dust of places that did not exist until you asked."
+		""
+		"Eight Worldsalt around a nether star make one Worldheart. The Creative Energy Cell takes four."
+	]
+	quest.31FE94E8F549FF81.title: "Four Worldhearts"
 	quest.322C27C0B5218967.quest_desc: [
 		"Crops."
 	]
@@ -995,7 +1007,7 @@
 	]
 	quest.4A6C1B9CB0C4A205.title: "Wiring It Up"
 	quest.4A900E1AE879AECA.quest_desc: [
-		"Twenty-four blocks. The dragon sends its regards."
+		"Twenty blocks. The dragon sends its regards."
 		""
 		"Fusion crafting, over and over. Automate what feeds it."
 	]
@@ -1500,6 +1512,8 @@
 		"You started on one tree. Now you're making planets."
 		""
 		"Put the pieces together and build it. Step inside if you dare."
+		""
+		"Stay a while: every 5 minutes in a created world gives each player there one Worldsalt, which the finale needs."
 	]
 	quest.729C578FA9A0A350.title: "A World of Your Own"
 	quest.72E50EBB2603E6B7.quest_desc: [

@@ -180,6 +180,7 @@ CHAPTERS = {
         "pos": {
             "opus_begin": (0, 8),
             "opus_table": (0, 0),
+            "opus_salt": (-1.9, -2.3), "opus_worldheart": (1.9, -2.3),
             "opus_ready": (0, -8),
             "opus_awakened": (-1.5, 4.8),
             "opus_crystaltine": (-4.0, 2.9),

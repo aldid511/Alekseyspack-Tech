@@ -42,7 +42,7 @@ hash = "99e2b26d291687ed934b43f0082939d7e11f12400dcb3c6c7a1b3558262633d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magnum_opus.snbt"
-hash = "666f0de9f3c751e3274c716e5f10d6ae087f9c6bc9c592895a6f012ed9188e03"
+hash = "6931cb9f861f6a85b699b76e9b5bd5182c21cbf138c06662171a26da0b1e296d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
@@ -86,7 +86,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "980602084379d527bbdfc25d2529e39ca056587c8b112d61812ef085b5c15a1f"
+hash = "a791fdeedb48db69186759771c866bab4232b631e16886657649e7e2a8a1a772"
 
 [[files]]
 file = "config/questshop-common.toml"

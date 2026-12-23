@@ -103,7 +103,7 @@
 			]
 			tasks: [
 				{
-					count: 24L
+					count: 20L
 					id: "04E3E8B1D4F75585"
 					item: {
 						count: 1
@@ -114,6 +114,59 @@
 			]
 			x: -1.5d
 			y: 4.8d
+		}
+		{
+			dependencies: [
+				"38ADD6B37A3594A7"
+			]
+			id: "21471CCCBD157330"
+			rewards: [
+				{
+					amount: 40
+					id: "3E0531AA601DFCF1"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "2DC1FB648B968CC5"
+					item: {
+						count: 1
+						id: "alekseyspack:worldsalt"
+					}
+					type: "item"
+				}
+			]
+			x: -1.9d
+			y: -2.3d
+		}
+		{
+			dependencies: [
+				"21471CCCBD157330"
+			]
+			id: "31FE94E8F549FF81"
+			rewards: [
+				{
+					amount: 120
+					id: "77B3790B4DB225B2"
+					type: "questshop:coins"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 4L
+					id: "3879F244AC7C230A"
+					item: {
+						count: 1
+						id: "alekseyspack:worldheart"
+					}
+					type: "item"
+				}
+			]
+			x: 1.9d
+			y: -2.3d
 		}
 		{
 			dependencies: [
@@ -361,6 +414,7 @@
 				"6F222BF5FBB523F5"
 				"51CF3A9745432676"
 				"7B4173595DAD5D13"
+				"31FE94E8F549FF81"
 			]
 			hide_dependency_lines: true
 			id: "10B2BC598888778A"

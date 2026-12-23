@@ -371,7 +371,9 @@ c = chapter("magnum_opus", "13. Magnum Opus", "extendedcrafting:the_ultimate_cat
 c += [
     Q("opus_begin", "The Great Work", [check()], ["first_dim", "chaos"], shape="hexagon", size=1.5),
     Q("opus_table", "A Table Big Enough", [item("extendedcrafting:ultimate_table")], ["opus_begin"], shape="diamond"),
-    Q("opus_awakened", "The Dragon's Share", [item("draconicevolution:awakened_draconium_block", 24)], ["opus_table"]),
+    Q("opus_awakened", "The Dragon's Share", [item("draconicevolution:awakened_draconium_block", 20)], ["opus_table"]),
+    Q("opus_salt", "Salt of Other Worlds", [item("alekseyspack:worldsalt", 8)], ["opus_table"]),
+    Q("opus_worldheart", "Four Worldhearts", [item("alekseyspack:worldheart", 4)], ["opus_salt"], shape="diamond"),
     Q("opus_crystaltine", "Sixteen Crystals", [item("extendedcrafting:crystaltine_block", 16)], ["opus_table"]),
     Q("opus_supremium", "Twelve Harvests", [item("mysticalagriculture:supremium_block", 12)], ["opus_table"]),
     Q("opus_insanium", "Past Supremium", [item("mysticalagradditions:insanium_block", 4)], ["opus_table"]),
@@ -381,7 +383,7 @@ c += [
     Q("opus_nitro", "Nitro", [item("powah:energy_cell_nitro", 4)], ["opus_table"]),
     Q("opus_antimatter", "Antimatter", [item("mekanism:pellet_antimatter", 4)], ["opus_table"]),
     Q("opus_cube", "The Ultimate Cube", [item("mekanism:ultimate_energy_cube", 4)], ["opus_table"]),
-    Q("opus_ready", "All Things Gathered", [check()], ["opus_awakened", "opus_crystaltine", "opus_supremium", "opus_insanium", "opus_ultimate_block", "opus_ender_star", "opus_chaotic", "opus_nitro", "opus_antimatter", "opus_cube"], shape="gear", size=2.0, rewards=[xp(50)], hide_lines=True),
+    Q("opus_ready", "All Things Gathered", [check()], ["opus_awakened", "opus_crystaltine", "opus_supremium", "opus_insanium", "opus_ultimate_block", "opus_ender_star", "opus_chaotic", "opus_nitro", "opus_antimatter", "opus_cube", "opus_worldheart"], shape="gear", size=2.0, rewards=[xp(50)], hide_lines=True),
 ]
 
 
