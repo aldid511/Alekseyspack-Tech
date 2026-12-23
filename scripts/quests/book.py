@@ -25,6 +25,7 @@ class Q:
     optional: bool = False
     any_dep: bool = False  # True: any one dependency unlocks it (default: all of them)
     hide_lines: bool = False  # don't draw the lines into this quest (for quests with many requirements)
+    line: int = 1                 # 2 = the chapter's second line
     max_dependents: int = 0  # >0: only this many of the quests behind this one can be completed; the rest lock
 
 
@@ -39,6 +40,11 @@ def check():
 def consume(id, count=1):
     """Item task that takes the items away when the quest completes."""
     return {"type": "item", "id": id, "count": count, "consume": True}
+
+
+def stage(name):
+    """Task that completes when the team holds a game stage (the key shop grants these)."""
+    return {"type": "gamestage", "stage": name}
 
 
 def command(cmd):
@@ -82,17 +88,6 @@ def coin_reward(chapter_index, q):
         return 0
     if any(r["type"] == "coins" for r in q.rewards):
         return None  # set by hand
-    base = CHAPTER_COINS[min(chapter_index, len(CHAPTER_COINS) - 1)]
-    mult = SHAPE_BONUS.get(q.shape, 1)
-    if q.size >= 2.0:
-        mult += 1
-    return base * mult
-
-
-def prestige_xp(chapter_index, q):
-    """Prestige XP for completing a quest: the same size as its automatic coin reward."""
-    if q.key.startswith("start_") or q.key == "welcome":
-        return 0
     base = CHAPTER_COINS[min(chapter_index, len(CHAPTER_COINS) - 1)]
     mult = SHAPE_BONUS.get(q.shape, 1)
     if q.size >= 2.0:
@@ -364,6 +359,101 @@ c += [
     Q("opus_ready", "All Things Gathered", [check()], ["opus_awakened", "opus_crystaltine", "opus_supremium", "opus_insanium", "opus_ultimate_block", "opus_ender_star", "opus_chaotic", "opus_nitro", "opus_antimatter", "opus_cube"], shape="gear", size=2.0, rewards=[xp(50)], hide_lines=True),
 ]
 
+
+# ---------------------------------------------------------------- prestige points
+# Paid once per run on the last quest of each chapter's main line (numbers from the
+# "Prestige timing and progression" write-up; unplayed estimates).
+POINTS = {
+    "diamond_crop": 1, "steam": 1, "arc_furnace": 2, "five_x": 2, "autocraft": 2, "angel_ring": 1,
+    "quarry_builder": 1, "chaos": 4, "first_dim": 5, "opus_ready": 8,
+}
+
+
+def second_line(filename, after, keyed, points, steps):
+    """A second quest line under a chapter. steps: (key, title, tasks). Keyed lines need a key from the shop."""
+    quests = next(c[3] for c in CHAPTERS if c[0] == filename)
+    prev = after
+    if keyed:
+        prev = f"key_{filename}"
+        quests.append(Q(prev, "Under Seal", [stage(f"prestige_key_{filename}")], [after], shape="hexagon", line=2, optional=True))
+    for n, (key, title, tasks) in enumerate(steps):
+        last = n == len(steps) - 1
+        quests.append(Q(key, title, tasks, [prev], line=2, shape="diamond" if last else "", optional=True))
+        prev = key
+        if last and points:
+            POINTS[key] = points
+
+
+AE = "ae2"
+DE = "draconicevolution"
+
+second_line("island_life", "cobblegen", False, 0, [
+    ("stock_cobble", "A Wall of Cobble", [item("minecraft:cobblestone", 256)]),
+    ("stock_gravel", "Gravel in Reserve", [item("minecraft:gravel", 128)]),
+    ("stock_logs", "Timber Stores", [item("minecraft:oak_log", 64)]),
+])
+second_line("ores_from_dust", "iron", False, 0, [
+    ("bulk_iron", "Iron by the Stack", [item("minecraft:iron_ingot", 64)]),
+    ("bulk_copper", "Copper by the Stack", [item("minecraft:copper_ingot", 64)]),
+    ("bulk_redstone", "Red Dust", [item("minecraft:redstone", 128)]),
+])
+second_line("mystical_breeding", "inferium_essence", False, 1, [
+    ("tithe_inferium", "The First Tithe", [item(f"{MA}:inferium_essence", 256)]),
+    ("tithe_prudentium", "The Second Tithe", [item(f"{MA}:prudentium_essence", 64)]),
+    ("tithe_iron", "Harvested Iron", [item(f"{MA}:iron_essence", 64)]),
+])
+second_line("create", "andesite_alloy", False, 1, [
+    ("shop_alloy", "Alloy for the Workshop", [item(f"{CR}:andesite_alloy", 128)]),
+    ("shop_cogs", "Every Cog", [item(f"{CR}:cogwheel", 64)]),
+    ("shop_brass", "Brass Fittings", [item(f"{CR}:brass_ingot", 32)]),
+    ("shop_precision", "Eight Mechanisms", [item(f"{CR}:precision_mechanism", 8)]),
+])
+second_line("immersive_engineering", "manual", True, 1, [
+    ("levy_coke", "Coke for the Levy", [item(f"{IE}:coal_coke", 256)]),
+    ("levy_steel", "A Steel Levy", [item(f"{IE}:ingot_steel", 128)]),
+    ("levy_blocks", "Frames of the Foundry", [item(f"{IE}:light_engineering", 32), item(f"{IE}:heavy_engineering", 32)]),
+])
+second_line("mekanism", "osmium", True, 1, [
+    ("vat_osmium", "Osmium Vaults", [item(f"{MEK}:ingot_osmium", 256)]),
+    ("vat_casings", "Casings in Rows", [item(f"{MEK}:steel_casing", 32)]),
+    ("vat_circuits", "Thinking Metal", [item(f"{MEK}:basic_control_circuit", 64)]),
+    ("vat_alloy", "Infused Alloy", [item(f"{MEK}:alloy_infused", 64)]),
+])
+second_line("storage", "certus", True, 1, [
+    ("archive_certus", "Crystal Archive", [item(f"{AE}:certus_quartz_crystal", 256)]),
+    ("archive_fluix", "Fluix in Bulk", [item(f"{AE}:fluix_crystal", 128)]),
+    ("archive_logic", "Sixty Four Thoughts", [item(f"{AE}:logic_processor", 64), item(f"{AE}:calculation_processor", 64),
+                                             item(f"{AE}:engineering_processor", 64)]),
+])
+second_line("gear", "jetpack", True, 1, [
+    ("outfit_coils", "Coils for the Company", [item("ironjetpacks:basic_coil", 16), item("ironjetpacks:strap", 16)]),
+    ("outfit_helmet", "A Sealed Helm", [item(f"{MEK}:mekasuit_helmet")]),
+    ("outfit_legs", "Armoured Stride", [item(f"{MEK}:mekasuit_pants"), item(f"{MEK}:mekasuit_boots")]),
+])
+second_line("atelier", "chisel", True, 1, [
+    ("hall_stone", "Floors for a Hall", [item("minecraft:smooth_stone", 512)]),
+    ("hall_brick", "Walls for a Hall", [item("minecraft:bricks", 256)]),
+    ("hall_glass", "Windows for a Hall", [item("minecraft:glass", 256)]),
+    ("hall_light", "Light for a Hall", [item("minecraft:sea_lantern", 64)]),
+])
+second_line("beyond_the_wither", "nether", True, 2, [
+    ("war_blaze", "Fire in Store", [item("minecraft:blaze_rod", 128)]),
+    ("war_stars", "Eight Stars", [item("minecraft:nether_star", 8)]),
+    ("war_draconium", "The Dragon Hoard", [item(f"{DE}:draconium_ingot", 128)]),
+    ("war_cores", "Cores for the War", [item(f"{DE}:draconium_core", 32)]),
+])
+second_line("new_worlds", "shards", True, 3, [
+    ("rift_shards", "Shards by the Crate", [item("rftoolsbase:dimensionalshard", 256)]),
+    ("rift_frames", "Sixteen Frames", [item("rftoolsbase:machine_frame", 16)]),
+    ("rift_dimlets", "Blank Worlds", [item("rftoolsdim:empty_dimlet", 64)]),
+    ("rift_crystaltine", "Crystaltine Stores", [item("extendedcrafting:crystaltine_ingot", 64)]),
+])
+second_line("magnum_opus", "opus_begin", True, 4, [
+    ("echo_supremium", "A Second Harvest", [item(f"{MA}:supremium_block", 32)]),
+    ("echo_awakened", "A Second Hoard", [item(f"{DE}:awakened_draconium_block", 32)]),
+    ("echo_antimatter", "A Second Sun", [item(f"{MEK}:pellet_antimatter", 16)]),
+    ("echo_cubes", "Eight Cubes", [item(f"{MEK}:ultimate_energy_cube", 8)]),
+])
 
 # ---------------------------------------------------------------- descriptions
 from text import DESC, STORY  # noqa: E402

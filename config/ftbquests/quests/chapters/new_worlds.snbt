@@ -9,13 +9,13 @@
 	id: "714FF253FC6E3556"
 	images: [
 		{
-			height: 15.7d
+			height: 18.5d
 			image: "alekseyspack:textures/quests/new_worlds_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 21.02d
+			width: 24.76d
 			x: 0.0d
-			y: -1.75d
+			y: -0.35d
 		}
 		{
 			height: 2.4d
@@ -25,6 +25,15 @@
 			width: 10.8d
 			x: 0.0d
 			y: -6.9d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/new_worlds_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.3d
+			x: 0.0d
+			y: 6.0d
 		}
 	]
 	order_index: 11
@@ -41,13 +50,6 @@
 					amount: 40
 					id: "690CCCD9A1C8E7B1"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 40"
-					id: "4972C616EB8CA082"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -76,13 +78,6 @@
 					id: "545BB619C89CEFED"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 40"
-					id: "73A0DC8CF68BE28C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -107,13 +102,6 @@
 					amount: 40
 					id: "43A6D4FDDEF36531"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 40"
-					id: "58D7C2CBAC685C8B"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -148,13 +136,6 @@
 					id: "56567D3F9DB3F4ED"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 40"
-					id: "616D97CEF44F23B5"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -182,13 +163,6 @@
 					id: "6FB05FF1840E2EAE"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 40"
-					id: "4FDFA597BC9835BC"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -213,13 +187,6 @@
 					amount: 40
 					id: "5307C82868F1D964"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 40"
-					id: "586603BB93335040"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -252,10 +219,12 @@
 					type: "questshop:coins"
 				}
 				{
-					command: "/prestige addxp 160"
+					auto: "enabled"
+					command: "/prestige award 5 new_worlds.first_dim"
 					id: "166D775E5DA02AC4"
 					permission_level: 2
 					silent: true
+					team_reward: true
 					type: "command"
 				}
 			]
@@ -285,13 +254,6 @@
 					id: "653A9C434DEEF4D3"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 40"
-					id: "01A9F4F3477BC0BE"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			tasks: [
@@ -318,13 +280,6 @@
 					amount: 40
 					id: "11BAC6F0E2C7273F"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 40"
-					id: "46770256EEAAE59B"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -364,13 +319,6 @@
 					id: "76AB65500F4A5781"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 160"
-					id: "6E40B5DA519F7757"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "gear"
 			size: 1.5d
@@ -398,13 +346,6 @@
 					amount: 40
 					id: "7258FF4F7430085F"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 40"
-					id: "557A8A1F1B75C172"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -437,13 +378,6 @@
 					id: "45443C6EF6F7F101"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 200"
-					id: "3F94FC908DD4E8C9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "gear"
 			size: 3.0d
@@ -459,6 +393,149 @@
 			]
 			x: 0.0d
 			y: -1.2d
+		}
+		{
+			dependencies: [
+				"0CB32B2444BD6B27"
+			]
+			id: "23A30F4B063FA545"
+			optional: true
+			rewards: [
+				{
+					amount: 40
+					id: "6118A9ECADF75180"
+					type: "questshop:coins"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4BEEBA8CC7692A08"
+					stage: "prestige_key_new_worlds"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: -4.0d
+			y: 7.3999999999999995d
+		}
+		{
+			dependencies: [
+				"23A30F4B063FA545"
+			]
+			id: "6925DC95B43E7035"
+			optional: true
+			rewards: [
+				{
+					amount: 40
+					id: "24779E950ACC183C"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 256L
+					id: "0E6C2CF8CCE184A5"
+					item: {
+						count: 1
+						id: "rftoolsbase:dimensionalshard"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 7.3999999999999995d
+		}
+		{
+			dependencies: [
+				"6925DC95B43E7035"
+			]
+			id: "14E2CC93E18BA498"
+			optional: true
+			rewards: [
+				{
+					amount: 40
+					id: "0B2F0AEDB19A4E1F"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "1ED4F03C0AEDB775"
+					item: {
+						count: 1
+						id: "rftoolsbase:machine_frame"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.3999999999999995d
+		}
+		{
+			dependencies: [
+				"14E2CC93E18BA498"
+			]
+			id: "29A03F26FD7977E6"
+			optional: true
+			rewards: [
+				{
+					amount: 40
+					id: "58AE2158F46320A2"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "69A8D01EEBADDC11"
+					item: {
+						count: 1
+						id: "rftoolsdim:empty_dimlet"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 7.3999999999999995d
+		}
+		{
+			dependencies: [
+				"29A03F26FD7977E6"
+			]
+			id: "3DCFE55AA1A2A325"
+			optional: true
+			rewards: [
+				{
+					amount: 120
+					id: "4DBC4DC958C7032B"
+					type: "questshop:coins"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 3 new_worlds.rift_crystaltine"
+					id: "6CC6D12BC5840BCB"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 64L
+					id: "35A83AD0EB35EB6D"
+					item: {
+						count: 1
+						id: "extendedcrafting:crystaltine_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 7.3999999999999995d
 		}
 	]
 }
