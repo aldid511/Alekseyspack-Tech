@@ -874,6 +874,11 @@ hash = "7aa8bf129e51bda25386e18ebcd0db7eae278e95227406e8101a320cacf2f9b6"
 metafile = true
 
 [[files]]
+file = "mods/projecte.pw.toml"
+hash = "bdca798ffe4124bf43ea13f1fa5f0593a7539762240edb56c47b1976b413ebc4"
+metafile = true
+
+[[files]]
 file = "mods/quest-shop.pw.toml"
 hash = "d14630719675db51eb4d04288b9cccbc35d04fab6def7dea89e769b19623c2c6"
 metafile = true
