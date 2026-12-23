@@ -308,4 +308,56 @@ DESC = {
                   "Bring back pieces of the Chaos Guardian. Fusion crafting takes it from there.",
     "creative": "That's the book. Infinite power, from one tree and some dirt.\n\n"
                 "One last recipe on the biggest table. It wants a little of everything. You did it. Nice work.",
+
+    # ------------------------------------------------------------ The Atelier
+    "chisel": "Same block, forty looks. Decisions, decisions.\n\nHold a block next to the chisel and see what else it could have been.",
+    "stone_wand": "Placing blocks one at a time is for people with nothing to do.\n\nClick a wall and it grows.",
+    "iron_wand": "The same trick, further.\n\nBetter material, more blocks per click.",
+    "diamond_wand": "Diamonds, for decorating. The Concordance would be appalled.\n\nBigger again.",
+    "infinity_wand": "It does not run out. Your blocks will.\n\nA nether star goes a long way.",
+    "quarry_builder": "A machine that does your building while you complain about other things.\n\nThe RFTools Technology Guide explains it.",
+    "shape_card": "Tell it what you want in a language it understands.\n\nThe card describes the shape. The builder does the rest.",
+
+    # ------------------------------------------------------------ Magnum Opus
+    "opus_begin": "A dimension of your own and a dragon's chaos in your pocket. Good. Now the hard part.\n\nTick this when you're ready to start collecting.",
+    "opus_table": "Nine by nine. Your desk was never going to cut it.\n\nOnly the biggest Extended Crafting table will do.",
+    "opus_awakened": "Twenty-four blocks. The dragon sends its regards.\n\nFusion crafting, over and over. Automate what feeds it.",
+    "opus_crystaltine": "Sixteen blocks of very expensive glitter.\n\nMake the ingots while you're away doing something else.",
+    "opus_supremium": "Twelve blocks of the best your farm can grow.\n\nA bigger field and better stats pay off now.",
+    "opus_insanium": "There is a tier past the last tier. Of course there is.\n\nMystical Agradditions knows the way.",
+    "opus_ultimate_block": "A block that is mostly other blocks.\n\nEMI will show you the shopping list. Sit down first.",
+    "opus_ender_star": "Four stars, not the sky kind.\n\nExtended Crafting again.",
+    "opus_chaotic": "One Chaotic Core was an achievement. The recipe wants four.\n\nThe Guardian is not the only one of its kind.",
+    "opus_nitro": "Four of the biggest batteries Powah sells.\n\nThe Powah manual has the chain of crystals behind them.",
+    "opus_antimatter": "Please store it carefully.\n\nMekanism's far end: waste in, the opposite of matter out.",
+    "opus_cube": "Four cubes that hold a silly amount of power.\n\nUpgrade your way up from the basic one.",
+    "opus_ready": "Everything on the list, in one place. Somebody check it twice.\n\nNow go to the table. The cell is waiting in Rifts.",
+}
+
+# What the Ninth Athanor tells you, shown above the hint on the quests that move the story along.
+STORY = {
+    "welcome": "The Concordance has spoken: the Ninth Athanor is exiled, all of it, and you with it. "
+               "The Triumvirate expects you to be useful anyway. Start with not dying.",
+    "sieve": "Everything is matter, the Athanor teaches, and matter has worth. Begin by sorting it.",
+    "flint_mesh": "The Concordance kept the mines. The Athanor keeps sieves.",
+    "inferium_essence": "Essence: matter that hasn't decided what it is yet. The old colleges forbade farming it. You are no longer in the old colleges.",
+    "andesite_alloy": "An athanor is a furnace that never goes out. Before you can keep one, you need things that turn.",
+    "auto_sieve": "The Triumvirate noticed your machines. They did not say anything nice. That counts.",
+    "chickens": "Even exiles need eggs.",
+    "bees": "The faction's banners carry a bee. Nobody remembers why. Keep some anyway.",
+    "manual": "Steel built the Concordance's walls. Time the Athanor had some of its own.",
+    "steel": "Real steel. Somewhere, a very old alchemist almost approves.",
+    "osmium": "In the Refinery nothing is wasted: one measure of ore goes in and five come out. The Triumvirate calls that the minimum.",
+    "backpack": "Exiles travel light. Then they collect everything.",
+    "me_network": "The Lattice: every item you own, held as light in crystal. The Concordance has one. Yours is newer.",
+    "jetpack": "An island is only a prison if you have to walk.",
+    "chisel": "A faction without a hall is just a crowd. Build something the Concordance would envy.",
+    "nether": "The Descent. The Athanor's records of what waits below are short, and the last page is scorched.",
+    "wither": "They will tell you no exile has managed this. They are wrong, but not by much.",
+    "dragon": "The Dragon's price: its death powers everything that comes after.",
+    "chaos": "What you took from the Guardian was never meant to be held. The Triumvirate wants it anyway.",
+    "shards": "Shards of places that do not exist yet. This is what the Athanor was exiled for.",
+    "first_dim": "A world the Concordance never charted and cannot tax. It is yours. The Triumvirate will say it is theirs.",
+    "opus_begin": "The Magnum Opus. The Concordance declared it impossible, which is usually how they describe things they didn't think of.",
+    "creative": "The work is done. Power without end, made by people they threw away.",
 }

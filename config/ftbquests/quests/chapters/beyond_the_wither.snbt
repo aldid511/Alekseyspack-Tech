@@ -22,12 +22,12 @@
 			image: "alekseyspack:textures/quests/beyond_the_wither_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 9.69d
+			width: 10.8d
 			x: 8.2d
 			y: -4.9d
 		}
 	]
-	order_index: 9
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{

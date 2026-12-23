@@ -41,7 +41,7 @@ CHAPTERS = {
     },
     "create": {
         # two meshed gears
-        "subtitle": "make it spin",
+        "subtitle": "create: make it spin",
         "pos": {
             "water_wheel": (0, 0), "andesite_alloy": (0, 3.6), "goggles": (-3.1, 1.9), "millstone": (-3.6, -0.4),
             "fan": (-2.4, -2.6), "auto_sieve": (0, -3.6), "press": (2.4, -2.6), "mixer": (3.6, -0.4),
@@ -51,7 +51,7 @@ CHAPTERS = {
     },
     "resource_animals": {
         # two nests
-        "subtitle": "optional but fun",
+        "subtitle": "chickens and bees",
         "pos": {
             "chickens": (-2.6, 1), "chicken_breeder": (-1.2, -1), "bees": (2.6, 1), "bee_breeding": (1.2, -1),
         },
@@ -59,7 +59,7 @@ CHAPTERS = {
     },
     "immersive_engineering": {
         # the arches of an aqueduct
-        "subtitle": "steel and copper wire",
+        "subtitle": "immersive engineering",
         "pos": {
             "manual": (0, 3.4), "hammer_ie": (0.8, 1.2), "coke_oven": (2.6, 0), "coke": (4.4, 1.2),
             "blast_furnace": (5.2, 3.4), "steel": (6, 1.2), "dynamo": (7.8, 0), "engineering": (7.6, 2.6),
@@ -70,7 +70,7 @@ CHAPTERS = {
     },
     "mekanism": {
         # an alchemist's flask
-        "subtitle": "more ore per ore",
+        "subtitle": "mekanism: five for one",
         "pos": {
             "osmium": (0, -5.2), "casing": (0, -3.2), "enrichment": (-1.8, -1.4), "purification": (-3.2, 0.4),
             "injection": (-2.8, 2.6), "five_x": (-1, 3.8), "fission": (1.2, 3.8), "energy_cube": (1.8, -1.4),
@@ -80,7 +80,7 @@ CHAPTERS = {
     },
     "storage": {
         # the columns of a temple
-        "subtitle": "clean up that mess",
+        "subtitle": "storage and ae2",
         "pos": {
             "backpack": (0, 6), "drawers": (-2.6, 6), "pipez": (2.6, 6), "certus": (2.6, 4),
             "inscriber": (2.6, 2), "processors": (2.6, 0), "me_network": (0, -2), "autocraft": (-2.6, 0),
@@ -89,7 +89,7 @@ CHAPTERS = {
     },
     "gear": {
         # a pair of wings
-        "subtitle": "fly and build big",
+        "subtitle": "fly and fly further",
         "pos": {
             "jetpack": (-1, 0), "angel_ring": (-3, -1.2), "meka": (-5, -2.8), "building_gadget": (1, 0),
             "exchanger": (3, -1.2), "copy_paste": (5, -2.8), "wands": (2.4, 1.8),
@@ -98,7 +98,7 @@ CHAPTERS = {
     },
     "beyond_the_wither": {
         # a dragon, tail to wings
-        "subtitle": "the fun part",
+        "subtitle": "nether to draconic",
         "pos": {
             "nether": (0, 6), "blaze": (1.6, 4.8), "wither_skulls": (1.6, 7.2), "wither": (3.2, 6),
             "star_crop": (4.2, 7.8), "end_eyes": (4.8, 4.6), "end": (6.2, 3.2), "dragon": (6.2, 1),
@@ -108,13 +108,42 @@ CHAPTERS = {
         },
         "labels": [],
     },
+    "atelier": {
+        # a column with its capital and base
+        "subtitle": "build something worth seeing",
+        "pos": {
+            "chisel": (0, 6), "stone_wand": (0, 4), "iron_wand": (0, 2), "diamond_wand": (-2, 0),
+            "infinity_wand": (-3.6, -1.8), "quarry_builder": (2, 0), "shape_card": (3.6, -1.8),
+        },
+        "labels": [],
+    },
     "new_worlds": {
         # a ring gate
-        "subtitle": "the last page",
+        "subtitle": "rftools dimensions",
         "pos": {
             "shards": (0, 4.6), "machine_frame": (-2.8, 3.6), "researcher": (-4.4, 1.4), "dimlets": (-4.4, -1.4),
             "builder": (-2.8, -3.6), "power": (0, -4.6), "first_dim": (2.8, -3.6), "ec_tables": (2.8, 3.6),
             "ec_components": (4.4, 1.4), "chaos_link": (4.4, -1.4), "ultimate": (0, 1.2), "creative": (0, -1.2),
+        },
+        "labels": [],
+    },
+    "magnum_opus": {
+        # the red stone at the centre of an alchemical circle
+        "subtitle": "the last recipe",
+        "pos": {
+            "opus_begin": (0, 9),
+            "opus_table": (0, 7),
+            "opus_ready": (0, 0),
+            "opus_awakened": (-1.5, 4.8),
+            "opus_crystaltine": (-4.0, 2.9),
+            "opus_supremium": (-5.0, 0.0),
+            "opus_insanium": (-4.0, -2.9),
+            "opus_ultimate_block": (-1.5, -4.8),
+            "opus_ender_star": (1.5, -4.8),
+            "opus_chaotic": (4.0, -2.9),
+            "opus_nitro": (5.0, -0.0),
+            "opus_antimatter": (4.0, 2.9),
+            "opus_cube": (1.5, 4.8),
         },
         "labels": [],
     },

@@ -22,12 +22,12 @@
 			image: "alekseyspack:textures/quests/new_worlds_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 8.22d
+			width: 10.8d
 			x: 0.0d
 			y: -6.9d
 		}
 	]
-	order_index: 10
+	order_index: 11
 	quest_links: [ ]
 	quests: [
 		{
@@ -390,6 +390,7 @@
 		{
 			dependencies: [
 				"7D042E0B7C9757A1"
+				"156136EC279BD56C"
 			]
 			id: "061EF93321298488"
 			rewards: [
@@ -422,6 +423,7 @@
 		{
 			dependencies: [
 				"554F44C18BDBF896"
+				"10B2BC598888778A"
 			]
 			id: "40E2EF55C70C7B7E"
 			rewards: [

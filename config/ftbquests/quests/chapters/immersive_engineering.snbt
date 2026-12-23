@@ -22,7 +22,7 @@
 			image: "alekseyspack:textures/quests/immersive_engineering_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 12.28d
+			width: 12.09d
 			x: 6.7d
 			y: -2.3d
 		}

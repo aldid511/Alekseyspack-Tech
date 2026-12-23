@@ -1,0 +1,256 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "atelier"
+	group: ""
+	icon: {
+		id: "rechiseled:chisel"
+	}
+	id: "416E1D1677E9D70F"
+	images: [
+		{
+			height: 2.4d
+			image: "alekseyspack:textures/quests/atelier_banner.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.78d
+			x: 0.0d
+			y: -4.1d
+		}
+	]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4C01183E8773242E"
+			]
+			id: "0510F43F94016182"
+			rewards: [
+				{
+					amount: 25
+					id: "10E65C9E0E276FBB"
+					type: "questshop:coins"
+				}
+				{
+					command: "/prestige addxp 25"
+					id: "2867908FB844885B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2B510214973D5620"
+					item: {
+						count: 1
+						id: "rechiseled:chisel"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"0510F43F94016182"
+			]
+			id: "39633212D667D894"
+			rewards: [
+				{
+					amount: 25
+					id: "32C3F4A258224054"
+					type: "questshop:coins"
+				}
+				{
+					command: "/prestige addxp 25"
+					id: "770151F629E3F5E5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "68072DFB8691AA69"
+					item: {
+						count: 1
+						id: "reconstructedwands:stone_wand"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"39633212D667D894"
+			]
+			id: "63C29F10AC65513F"
+			rewards: [
+				{
+					amount: 25
+					id: "5E0CD5F6B008CE25"
+					type: "questshop:coins"
+				}
+				{
+					command: "/prestige addxp 25"
+					id: "170F7C42DA0A6B56"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "5EC3CCD8E2A1D57C"
+					item: {
+						count: 1
+						id: "reconstructedwands:iron_wand"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"63C29F10AC65513F"
+				"5D98E4F8A6EEA310"
+			]
+			id: "0E59236DD1AE5B7F"
+			rewards: [
+				{
+					amount: 25
+					id: "73E52B3C71FCF083"
+					type: "questshop:coins"
+				}
+				{
+					command: "/prestige addxp 25"
+					id: "3D2BCEF5CE111F6C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "445DC3264EC5C86C"
+					item: {
+						count: 1
+						id: "reconstructedwands:diamond_wand"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0E59236DD1AE5B7F"
+				"774AB65FFC3B9B1B"
+			]
+			id: "00375F87DBA63184"
+			optional: true
+			rewards: [
+				{
+					amount: 25
+					id: "327289FA05B0C03C"
+					type: "questshop:coins"
+				}
+				{
+					command: "/prestige addxp 25"
+					id: "57AF0E220374DE4E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "66E5E0B93E65B5ED"
+					item: {
+						count: 1
+						id: "reconstructedwands:infinity_wand"
+					}
+					type: "item"
+				}
+			]
+			x: -3.6d
+			y: -1.8d
+		}
+		{
+			dependencies: [
+				"63C29F10AC65513F"
+				"0CB32B2444BD6B27"
+			]
+			id: "190F65F7F67CD23E"
+			rewards: [
+				{
+					amount: 75
+					id: "1000E4E5AEA44DD1"
+					type: "questshop:coins"
+				}
+				{
+					command: "/prestige addxp 75"
+					id: "2E21D1C595900785"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1237800F07A5B022"
+					item: {
+						count: 1
+						id: "rftoolsbuilder:builder"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"190F65F7F67CD23E"
+			]
+			id: "5531A589C980629E"
+			rewards: [
+				{
+					amount: 25
+					id: "5A5A17823E6577EF"
+					type: "questshop:coins"
+				}
+				{
+					command: "/prestige addxp 25"
+					id: "224FD7D780F5F1F9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "2A24B82EE0728408"
+					item: {
+						count: 1
+						id: "rftoolsbuilder:shape_card_def"
+					}
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: -1.8d
+		}
+	]
+}

@@ -22,7 +22,7 @@
 			image: "alekseyspack:textures/quests/gear_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 9.88d
+			width: 11.35d
 			x: 0.0d
 			y: -5.1d
 		}
