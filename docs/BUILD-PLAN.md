@@ -13,9 +13,12 @@ Aleksey has cleared all of it to be built. Each large update gets its own PR, me
 | Hub: World Forge, gate hall, tribunal, market | [6](https://github.com/aldid511/Alekseyspack-Tech/pull/6) | Merged; Aleksey has seen it in game |
 | Prestige: team points, the judgement, key shop, island gates, new worlds start in the hub | [7](https://github.com/aldid511/Alekseyspack-Tech/pull/7) | Merged |
 | Hub, second round: moving forge, Orrery of Worlds, paintings, people | [8](https://github.com/aldid511/Alekseyspack-Tech/pull/8) | Open |
+| Custom islands: Cold Athanor and Broken Ring, sold in the key shop ([ISLANDS.md](ISLANDS.md)) | [14](https://github.com/aldid511/Alekseyspack-Tech/pull/14) | Merged |
+| Officers decide too, and named gates | [15](https://github.com/aldid511/Alekseyspack-Tech/pull/15) | Merged |
+| Original sounds for the judgement, gates, key shop and forge | [17](https://github.com/aldid511/Alekseyspack-Tech/pull/17) | Merged |
+| The two endings and endless mode, in the mod ([PRESTIGE.md](PRESTIGE.md#the-endings)) | PRNUM | Merged; the last quest still has to call it |
 
 Only the first hub has been seen running in the game. Everything else compiles or passes its checks, but hasn't been played.
-| Custom islands: Cold Athanor and Broken Ring, sold in the key shop ([ISLANDS.md](ISLANDS.md)) | [14](https://github.com/aldid511/Alekseyspack-Tech/pull/14) | Merged |
 
 ## Under way
 
@@ -37,8 +40,7 @@ Work in the same lane shares files, so run it one piece at a time, in this order
 | D. Late-game recipes | Recipes | Medium | ProjectE merged |
 | E. Coin shop refresh | Recipes | Small | D |
 | G. Quality-of-life mods | Mods | Medium | Nothing |
-| H. Sound | Mod code | Medium | The hub thread's current PR |
-| I. Endings and endless mode | Mod code, then quests | Large | B, D, H |
+| I. Endings and endless mode: the quests | Quests | Medium | The mod part, B |
 | J. Version notes | Docs | Small | Nothing |
 | K. Balance and playtest | All | Medium | Everything above |
 
@@ -64,11 +66,8 @@ Add shelves for the new mods and the market in the hub. No item may be worth mor
 ### G. Quality-of-life mods
 Pick a short list for storage, movement and building, each with a working NeoForge 1.21.1 build. The pack already has backpacks, drawers, AE2, jetpacks, Angel Ring, Building Gadgets, wands and Rechiseled, so only fill gaps. List each mod and its reason in the PR, so any of them can be dropped.
 
-### H. Sound
-The prestige scene uses vanilla sounds. Add original or freely licensed sound for the judgement, the World Forge, the gates and the hub. Record where each file came from and its licence.
-
-### I. Endings and endless mode
-The ending depends on how many prestige point quests the team has completed; the mod already keeps that count. There are two: the Concordance takes you back, or you replace it. Aleksey wants them fleshed out as much as possible, so give each its own scene, text and judgement. After the finale, open endless mode and unlock the items that give free EMC. Mod code first, then the quests that use it.
+### I. Endings and endless mode: the quests
+The mod plays both endings and opens endless mode. The last quest has to run `/prestige finale`, and a closing chapter follows the stages in [PRESTIGE.md](PRESTIGE.md#the-endings). Then take the Athanor Sigil's crafting recipe out, so endless mode only opens through the ending.
 
 ### J. Version notes
 Write a chapter in `docs/versions/0.1.md` for each merged PR that doesn't have one yet.

@@ -79,6 +79,8 @@ public final class Teams {
     public static boolean syncStages(Mine mine) {
         Set<String> wanted = new HashSet<>();
         for (String key : mine.data().keys) wanted.add(STAGE + "key_" + key);
+        for (String ending : mine.data().endings) wanted.add(STAGE + "ending_" + ending);
+        if (!mine.data().endings.isEmpty()) wanted.add(STAGE + "endless");
         if (!mine.data().island.isEmpty()) wanted.add(STAGE + "island_" + mine.data().island);
 
         Set<String> stale = new HashSet<>();

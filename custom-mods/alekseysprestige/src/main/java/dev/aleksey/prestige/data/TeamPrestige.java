@@ -22,6 +22,10 @@ public final class TeamPrestige {
     /** Every prestige quest ever finished, and how many times in total. Kept for the ending. */
     public final Set<String> questsEver = new LinkedHashSet<>();
     public int questsTotal;
+    /** Endings the team has reached. Any one of them means endless mode, for good. */
+    public final Set<String> endings = new LinkedHashSet<>();
+    /** Members who got their Athanor Sigil in this run. */
+    public final Set<String> sigils = new LinkedHashSet<>();
     /** Bought chapter keys and islands. Kept through a prestige. */
     public final Set<String> keys = new LinkedHashSet<>();
     public final Set<String> islands = new LinkedHashSet<>();
@@ -42,6 +46,8 @@ public final class TeamPrestige {
         t.put("runQuests", strings(runQuests));
         t.put("questsEver", strings(questsEver));
         t.putInt("questsTotal", questsTotal);
+        t.put("endings", strings(endings));
+        t.put("sigils", strings(sigils));
         t.put("keys", strings(keys));
         t.put("islands", strings(islands));
         t.put("finishedIslands", strings(finishedIslands));
@@ -62,6 +68,8 @@ public final class TeamPrestige {
         read(t, "runQuests", p.runQuests);
         read(t, "questsEver", p.questsEver);
         p.questsTotal = t.getInt("questsTotal");
+        read(t, "endings", p.endings);
+        read(t, "sigils", p.sigils);
         read(t, "keys", p.keys);
         read(t, "islands", p.islands);
         read(t, "finishedIslands", p.finishedIslands);

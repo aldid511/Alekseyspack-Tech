@@ -25,6 +25,20 @@ To let everyone decide, make every member an officer in FTB Teams.
 
 Quest ids are one word: letters, digits, `_`, `.`, `-`, `+`. `/prestige addxp` is left over from the old XP bar and does nothing.
 
+## The endings
+
+The last quest runs `/prestige finale` (permission level 2, silent, team reward). `Finale.java` picks the ending:
+
+- **You replace the Concordance** with at least `ending_quests` prestige quests, counted over all runs. The number is in `prestige_shop.json`, now 45: one full run has about 24, and quests done again in a later run count again.
+- **The Concordance takes you back** with fewer. The team can prestige and finish again for the other ending.
+
+Everyone online sees the scene and wakes in the tribunal. Nothing is wiped. `/prestige epilogue` plays the scene again, for whoever missed it. The text is under `ending.alekseysprestige.*` in `en_us.json`. Later judgements open with a different line.
+
+Either ending opens endless mode for good:
+
+- The team gets the stages `prestige_endless` and `prestige_ending_returned` or `prestige_ending_replaced`, for `gamestage` tasks.
+- Each member gets an Athanor Sigil (`alekseyspack:athanor_sigil`) once per run, also after a prestige. The recipes that make free EMC need it.
+
 ## What the shop sells
 
 `kubejs/data/alekseysprestige/prestige_shop.json`. An island with price 0 is open from the start. A paid island shows only its `chapter` until it is bought:
@@ -38,4 +52,4 @@ Quest ids are one word: letters, digits, `_`, `.`, `-`, `+`. `/prestige addxp` i
 
 ## Operator commands
 
-`/prestige award <points>`, `/prestige closeshop`, `/prestige reset` (points, keys, islands and count of your team), `/prestige rebuildhub`.
+`/prestige award <points> [quest_id]`, `/prestige finale`, `/prestige closeshop`, `/prestige reset` (points, keys, islands and count of your team), `/prestige rebuildhub`.

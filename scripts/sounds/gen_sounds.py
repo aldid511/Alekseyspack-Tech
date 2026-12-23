@@ -190,6 +190,25 @@ def points_earned(rng):
     return hall(rng, mix(1.6, (bell(659, 1.3), 0, .6), (bell(988, 1.4), .11, .6), (noise(rng, .8, 5000, 11000) * np.exp(-t(.8) * 6), .1, .08)), 1.2, .3, 7000)
 
 
+def ending_returned(rng):
+    """Forgiven: a slow minor choir that settles on the note it started from."""
+    chords = ((110, 131, 165), (87, 131, 175), (98, 123, 147), (110, 131, 165))
+    parts = [(fade(sum(whisper(rng, f, 2.4, (OO, OH, OO), .05) for f in chord) / 3, .5, .8), i * 1.7, .8) for i, chord in enumerate(chords)]
+    return hall(rng, mix(8, *parts, (bell(55, 5), 5.1, .5)), 3, .5)
+
+
+def ending_replaced(rng):
+    """The far lights turn violet: low brass climbing into a full major chord, with great bells."""
+    def horn(f, s):
+        env = np.minimum(1, t(s) / .25) * np.exp(-t(s) * .35)
+        return fade(sum(sine(f * k * (1 + .002 * np.sin(2 * np.pi * 5 * t(s))), s, k) / k ** (2.2 - 1.1 * k / 12) for k in range(1, 12)) * env, .02, .6)
+    steps = ((73.4, 110), (87.3, 131), (98, 147), (110, 165))
+    parts = [(horn(f, 1.6), i * .85, .28) for i, pair in enumerate(steps) for f in pair]
+    parts += [(horn(f, 5), 3.4, .24) for f in (73.4, 110, 146.8, 185, 220, 293.7)]
+    parts += [(bell(f, 4), 3.4 + i * .5, .3) for i, f in enumerate((146.8, 220, 293.7, 370))]
+    return hall(rng, mix(9, *parts), 3, .4, 6000)
+
+
 # name: (function, loudness 0..1, subtitle, attenuation distance in blocks or None)
 SOUNDS = {
     "judgement.fall": (judgement_fall, .95, "The world fades", None),
@@ -198,6 +217,9 @@ SOUNDS = {
     "judgement.voice2": (voice(131, (EH, EE, AH, EE), .22, 1.8), .8, "A voice speaks", None),
     "judgement.voice3": (voice(73, (OO, OH, AH, OO), .15, 2.6), .85, "A voice speaks", None),
     "judgement.verdict": (verdict, .95, "The verdict falls", None),
+    "ending.envoy": (voice(165, (EE, EH, AH, EH, EE), .02, 2.0), .75, "The envoy speaks", None),
+    "ending.returned": (ending_returned, .85, "A choir settles", None),
+    "ending.replaced": (ending_replaced, .95, "Horns and great bells", None),
     "gate.travel": (gate_travel, .8, "Gate opens", 16),
     "gate.hum": (gate_hum, .5, "Gate hums", 12),
     "forge.strike": (forge_strike, .95, "World Forge strikes", 64),

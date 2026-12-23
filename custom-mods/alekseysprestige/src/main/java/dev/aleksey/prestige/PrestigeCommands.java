@@ -19,8 +19,8 @@ import net.neoforged.neoforge.event.RegisterCommandsEvent;
 import net.neoforged.neoforge.network.PacketDistributor;
 
 /**
- * For players: /hub, and /prestige, which opens the prestige window. For quests and operators:
- * /prestige award &lt;points&gt; [quest id], closeshop, reset and rebuildhub.
+ * For players: /hub, /prestige, which opens the prestige window, and /prestige epilogue. For quests and operators:
+ * /prestige award &lt;points&gt; [quest id], finale, closeshop, reset and rebuildhub.
  */
 @EventBusSubscriber(modid = AlekseysPrestige.MODID)
 public final class PrestigeCommands {
@@ -42,6 +42,15 @@ public final class PrestigeCommands {
                                 .executes(ctx -> award(ctx, null))
                                 .then(Commands.argument("quest", StringArgumentType.word())
                                         .executes(ctx -> award(ctx, StringArgumentType.getString(ctx, "quest"))))))
+                .then(Commands.literal("finale").requires(s -> s.hasPermission(2))
+                        .executes(ctx -> {
+                            Finale.play(ctx.getSource().getPlayerOrException());
+                            return 1;
+                        }))
+                .then(Commands.literal("epilogue").executes(ctx -> {
+                    Finale.replay(ctx.getSource().getPlayerOrException());
+                    return 1;
+                }))
                 // Prestige XP is gone. Quests from before that still call this, so it stays and does nothing.
                 .then(Commands.literal("addxp").requires(s -> s.hasPermission(2))
                         .then(Commands.argument("amount", LongArgumentType.longArg(1)).executes(ctx -> 1)))
