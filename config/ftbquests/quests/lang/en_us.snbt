@@ -5,6 +5,7 @@
 	chapter.140D6D56B9922BE6.title: "5. Living Stock"
 	chapter.1D0E41FC5C3BECC1.title: "14. The Sacrifice"
 	chapter.1E8B8B9F5C68C68A.title: "1. Exile"
+	chapter.2116E36648747DD2.title: "16. Transmutation"
 	chapter.2185B56913185F49.title: "Nine Small Flames"
 	chapter.22342087C3E31DF2.title: "4. The Athanor"
 	chapter.416E1D1677E9D70F.title: "10. The Atelier"
@@ -35,6 +36,12 @@
 		"It needs a mold to know what to make. The manual has the build. Click the checkmark when it runs."
 	]
 	quest.014E2854DB5DD399.title: "Metal Press"
+	quest.020E76FA391A2F64.quest_desc: [
+		"The keeper wore one on a cord and never said why."
+		""
+		"A Klein Star carries EMC in your pocket."
+	]
+	quest.020E76FA391A2F64.title: "A Star to Hold It"
 	quest.032C7DF9A960F086.quest_desc: [
 		"Iron from a living thing, with no furnace and no fire. The Concordance called it theft from nature. Nature has not filed a complaint."
 		""
@@ -173,6 +180,12 @@
 		"It runs on XP while you fly. A mob farm suddenly sounds like a good idea."
 	]
 	quest.0A749D52605A3662.title: "Angel Ring"
+	quest.0A947D18457573C7.quest_desc: [
+		"Everything has a measure. The table remembers yours until the fire is reset."
+		""
+		"Burn items into the table to earn EMC, then buy back anything you have burned before. A prestige empties both."
+	]
+	quest.0A947D18457573C7.title: "The Table"
 	quest.0AC4C975FD36195C.quest_desc: [
 		"64 apples, taken."
 	]
@@ -241,6 +254,12 @@
 		"Mystical Agradditions knows the way."
 	]
 	quest.0FC2BA32BBF3622B.title: "Past Supremium"
+	quest.107C09B4666E3D0B.quest_desc: [
+		"Matter with the light taken out. The Triumvirate asks that you not leave it on the table."
+		""
+		"Needs AE2 engineering processors and a draconium core. It opens the matter tools and armour."
+	]
+	quest.107C09B4666E3D0B.title: "Dark Matter"
 	quest.10B2BC598888778A.quest_desc: [
 		"The Triumvirate is watching. None of them is pretending not to."
 		""
@@ -375,6 +394,10 @@
 		"The offer, and the answer. Tick it when you're ready."
 	]
 	quest.1C876D05315E251B.title: "Three Seats Declined"
+	quest.1CDAC7B2E4DE570C.quest_desc: [
+		"The third collector."
+	]
+	quest.1CDAC7B2E4DE570C.title: "Without End"
 	quest.1D3CC2D7B030FD59.quest_desc: [
 		"Every exile eats. Keep the count."
 		""
@@ -505,6 +528,12 @@
 		"Patterns tell it how, crafting units give it room to think. The Guide has a whole section on this."
 	]
 	quest.26BC43AC28354B3D.title: "Autocrafting"
+	quest.27297EDA2FF41F4A.quest_desc: [
+		"Every name the Concordance ever filed, and yours."
+		""
+		"The Tome of Knowledge teaches the table every item at once."
+	]
+	quest.27297EDA2FF41F4A.title: "Every Name"
 	quest.27E5A184C4AEE1DF.quest_desc: [
 		"The faction archive lost its catalogue in the move. Start a new one."
 		""
@@ -537,6 +566,12 @@
 		"A better mesh means better loot. Keep an eye out for anything glittery."
 	]
 	quest.29100D3A78AACD69.title: "Iron Mesh"
+	quest.2950EAD9D092F3D8.quest_desc: [
+		"Gather the measure and pour it into one shape."
+		""
+		"Feed it EMC or items and it copies the item in its top slot."
+	]
+	quest.2950EAD9D092F3D8.title: "Condense"
 	quest.2956E672E25DCF24.quest_desc: [
 		"A stack of cogwheels. Some of them will even be used."
 	]
@@ -749,6 +784,10 @@
 		"Make the ingots while you're away doing something else."
 	]
 	quest.3972B483211082B8.title: "Sixteen Crystals"
+	quest.39F13F89AD018DB9.quest_desc: [
+		"Energy Collectors make EMC from light. Use the sigil in the recipe, you keep it."
+	]
+	quest.39F13F89AD018DB9.title: "Something from Nothing"
 	quest.3A0369B879203EBB.quest_desc: [
 		"There is always more to give. That is the trap."
 		""
@@ -885,6 +924,10 @@
 		"Ender stuff and sparkly stuff. The big tables need both."
 	]
 	quest.458B4CED9E8A57DB.title: "Ender and Crystaltine"
+	quest.4592DF87F4B7BF14.quest_desc: [
+		"Moves EMC from stored fuel into your stars and condensers."
+	]
+	quest.4592DF87F4B7BF14.title: "Relay"
 	quest.4609088EAD1F8EA6.quest_desc: [
 		"The Athanor dropped its people wherever there was rock to hold them. This is the record of where you landed."
 		""
@@ -1225,6 +1268,12 @@
 		"Hotter bricks, same idea. Check the manual."
 	]
 	quest.5EBD18A2C5A0C832.title: "Blast Furnace"
+	quest.5F75C4B9069ACCCB.quest_desc: [
+		"The art the Concordance teaches in year one, and forbade us on the way out."
+		""
+		"Andesite alloy around the usual stone. It turns blocks into other blocks in the world, and it is the heart of the table."
+	]
+	quest.5F75C4B9069ACCCB.title: "The Stone"
 	quest.5FCAC87B81E8A18F.quest_desc: [
 		"Yes, you can farm nether stars. No, it isn't fair."
 		""
@@ -1381,6 +1430,12 @@
 		"The book keeps the faction's correspondence. A new letter appears as you progress. Click the checkmark once you've read it."
 	]
 	quest.6E7D0D0BE84036B7.title: "The First Letter"
+	quest.6E95393715EF8330.quest_desc: [
+		"There was one rule nobody broke. Until now."
+		""
+		"Opens after the finale, when the envoy has given a verdict. The Athanor Sigil unlocks what makes something from nothing."
+	]
+	quest.6E95393715EF8330.title: "Behind the Sigil"
 	quest.6EA49059B20398E8.quest_desc: [
 		"Earth, water, air, fire. The colleges teach that they can't be grown. The colleges are wrong."
 		""
@@ -1411,6 +1466,10 @@
 		"Thirty two steel casings."
 	]
 	quest.6F8079680B9A7080.title: "Casings in Rows"
+	quest.6F95C3C7DA3BE043.quest_desc: [
+		"The second collector."
+	]
+	quest.6F95C3C7DA3BE043.title: "More from Nothing"
 	quest.6FA298F885A90BD5.quest_desc: [
 		"A locked line. The key to Movement is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own."
 	]

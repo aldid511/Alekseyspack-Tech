@@ -572,6 +572,25 @@ c += [
     Q("replaced_thrones", "Four Thrones", [check()], ["replaced_seats"], shape="diamond", secret=True, optional=True, rewards=[coins(50)]),
 ]
 
+# ---------------------------------------------------------------- 16
+# ProjectE. Gates and EMC values: docs/EMC.md.
+PE = "projecte"
+c = chapter("transmutation", "16. Transmutation", f"{PE}:philosophers_stone")
+c += [
+    Q("phil_stone", "The Stone", [item(f"{PE}:philosophers_stone")], ["andesite_alloy"], shape="hexagon", size=1.5),
+    Q("trans_table", "The Table", [item(f"{PE}:transmutation_table")], ["phil_stone"]),
+    Q("condenser", "Condense", [item(f"{PE}:condenser_mk1")], ["trans_table"], shape="diamond"),
+    Q("relay", "Relay", [item(f"{PE}:relay_mk1")], ["condenser"], optional=True),
+    Q("klein", "A Star to Hold It", [item(f"{PE}:klein_star_ein")], ["condenser"]),
+    Q("dark_matter", "Dark Matter", [item(f"{PE}:dark_matter")], ["klein", "processors", "draconium_core"], shape="gear", size=2.0),
+    Q("endless_open", "Behind the Sigil", [stage("prestige_endless")], [], shape="hexagon", size=1.5, optional=True),
+    Q("collector", "Something from Nothing", [item(f"{PE}:collector_mk1")], ["endless_open"], secret=True, optional=True),
+    Q("collector_two", "More from Nothing", [item(f"{PE}:collector_mk2")], ["collector"], secret=True, optional=True),
+    Q("collector_three", "Without End", [item(f"{PE}:collector_mk3")], ["collector_two"], shape="diamond", secret=True, optional=True),
+    Q("tome", "Every Name", [item(f"{PE}:tome")], ["endless_open"], shape="diamond", secret=True, optional=True),
+]
+POINTS.update({"condenser": 1, "dark_matter": 2})
+
 # ---------------------------------------------------------------- descriptions
 from text import DESC, STORY  # noqa: E402
 
