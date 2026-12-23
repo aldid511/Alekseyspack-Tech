@@ -13,7 +13,7 @@ Sizes are relative. Owners are the roles in [AGENTS.md](../AGENTS.md).
 | 3 | The prestige moment | `@prestige-mod` | Large | 1, 2 |
 | 4 | EMC mod and its gates | `@progression` | Large | Answer on: how early EMC arrives |
 | 5 | Late-game recipes | `@progression` | Medium | 4 |
-| 6 | Quest generator features | `@quests` | Medium | PR 3 merged; the names agreed in piece 1 |
+| 6 | Quest generator features | `@quests` | Medium | The names agreed in piece 1 |
 | 7 | Quality-of-life mods | `@progression` | Small | Aleksey's pick of mods |
 | 8 | Chapters and story text | `@quests` | Large | 1, 4, 5, 6, 7; answers on: the goal, the endings, extra island quests |
 | 9 | Art and sound | On Aleksey's computer | Large | One approved sample scene; 6 to show scenes in game |
@@ -96,7 +96,7 @@ This is too big for one PR. Do one chapter first as a sample, then the rest in s
 
 ## Release order
 
-1. Merge [PR 2](https://github.com/aldid511/Alekseyspack-Tech/pull/2) (version notes) and [PR 3](https://github.com/aldid511/Alekseyspack-Tech/pull/3) (island lock).
+1. Merge [PR 2](https://github.com/aldid511/Alekseyspack-Tech/pull/2) (version notes). [PR 3](https://github.com/aldid511/Alekseyspack-Tech/pull/3) (island lock) is already in.
 2. Release the new prestige jar before the quests that use it. The workflow adds the jar to the pack only after a merge to `main`, so quests in the same PR would call a command players don't have yet. Keep `/prestige addxp` as a command that does nothing until the new quests are out.
 3. Ship EMC only together with its gates (piece 4 as a whole).
 4. Give each merged piece its own chapter in `docs/versions/`.
