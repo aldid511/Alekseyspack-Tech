@@ -60,3 +60,10 @@ mr quest-shop
 # Decoration: Chisel has no 1.21.1 build; Rechiseled is the closest match (Fusion = connected textures)
 mr rechiseled
 mr fusion-connected-textures
+# Quality of life: early searchable storage, lifts, bulk mining, shaped building blocks, small UI helpers
+mr toms-storage
+mr elevatormod
+cf ftb-ultimine-forge
+mr framedblocks
+mr mouse-tweaks
+mr appleskin
