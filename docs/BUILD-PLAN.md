@@ -15,7 +15,7 @@ Aleksey has cleared all of it to be built. Each large update gets its own PR, me
 | Hub, second round: moving forge, Orrery of Worlds, paintings, people | [8](https://github.com/aldid511/Alekseyspack-Tech/pull/8) | Open |
 
 Only the first hub has been seen running in the game. Everything else compiles or passes its checks, but hasn't been played.
-| Custom islands: Cold Athanor and Broken Ring, sold in the key shop ([ISLANDS.md](ISLANDS.md)) | [12](https://github.com/aldid511/Alekseyspack-Tech/pull/12) | Merged |
+| Custom islands: Cold Athanor and Broken Ring, sold in the key shop ([ISLANDS.md](ISLANDS.md)) | [14](https://github.com/aldid511/Alekseyspack-Tech/pull/14) | Merged |
 
 ## Under way
 
