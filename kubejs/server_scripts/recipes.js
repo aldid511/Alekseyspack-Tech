@@ -12,7 +12,7 @@ ServerEvents.recipes(event => {
     "type": "extendedcrafting:shaped_table",
     "tier": 4,
     "pattern": [
-      "BAAAUAAAB",
+      "BAWAUAWAB",
       "ANCCECCNA",
       "ACDDKDDCA",
       "ACDPMPDCA",
@@ -20,7 +20,7 @@ ServerEvents.recipes(event => {
       "ACDPMPDCA",
       "ACDDKDDCA",
       "ANCCECCNA",
-      "BAAAUAAAB"
+      "BAWAUAWAB"
     ],
     "key": {
       "T": {
@@ -55,6 +55,9 @@ ServerEvents.recipes(event => {
       },
       "D": {
         "item": "mysticalagriculture:supremium_block"
+      },
+      "W": {
+        "item": "alekseyspack:worldheart"
       }
     },
     "result": {
@@ -62,4 +65,9 @@ ServerEvents.recipes(event => {
       "count": 1
     }
   }).id('alekseyspack:extended/creative_energy_cell')
+
+  // Worldheart: eight Worldsalt, about 40 minutes in created worlds. The Creative Energy Cell takes four.
+  event.shaped('alekseyspack:worldheart', ['SSS', 'SNS', 'SSS'], {
+    S: 'alekseyspack:worldsalt', N: 'minecraft:nether_star'
+  }).id('alekseyspack:worldheart')
 })

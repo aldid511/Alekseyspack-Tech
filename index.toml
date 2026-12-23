@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/ProjectE/custom_emc.json"
-hash = "c48415a4e17bb67b88da49a961a2c350551a890dc61a903dc38ae56416b88101"
+hash = "d1304f1b8b490697f30cf3b1c47c8ba7387e7ebe7837dcd149753b2e008eebc2"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -123,6 +123,14 @@ hash = "d6eb00897cbb72088379651d4cd3e652e65e17f9df25c047c42b5650812baaf8"
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/item/athanor_sigil.png"
 hash = "7b5fa9a0ee9398d23816fb2c6357a58760ee06d2343b80ad9acfd970a11d24eb"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/worldheart.png"
+hash = "639db7bbb0a4bf27a66777caeeb68864cd490275d1714868e11acb79848ee406"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/worldsalt.png"
+hash = "865ffc82145db85f04bf1f2a38872d4dddc13df478d1a055c05307881485943a"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/atelier_banner.png"
@@ -790,7 +798,7 @@ hash = "69db9e11f4ba776816da29fcd1e22d4681f60a505c456865bdac38d772e345c9"
 
 [[files]]
 file = "kubejs/server_scripts/emc.js"
-hash = "6f8562833ef7fe821007579566938018dcb1ea49c40425a2bc02a2c911b859f4"
+hash = "e32a455050dcebf637e41298b0083665b3735136e094c990b38fd6b3b413431e"
 
 [[files]]
 file = "kubejs/server_scripts/end_teleport.js"
@@ -802,15 +810,19 @@ hash = "74eda7bdb65046bcf64e57ad67795bc9abce30d71a08e639be3b4a448534ee5d"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "ed3305416dab4a5362fc6f9e97ad89b8abd73b3b160cbf29a942aaa405abd06f"
+hash = "ac0806b9c4e15a7c36d5aa2d6a69dd9acd0a33e385744912c2af1089daf2cfe0"
 
 [[files]]
 file = "kubejs/server_scripts/twerk_growth.js"
 hash = "2a311a0432a3120e0a106160df992279a46bcdc6c968f3e407c4fdcbd50d4823"
 
 [[files]]
+file = "kubejs/server_scripts/worldsalt.js"
+hash = "134ecad1aebb173a59e51c5226518882b8470fab579b7f62debc18155c61609f"
+
+[[files]]
 file = "kubejs/startup_scripts/items.js"
-hash = "2619309e28651703ae47f8e5f8bf08075a0c61970d12dd3cb24e1e68b3650ec3"
+hash = "2488e52060da17de4a158af62d5b62a473fad9fef5973e4fc06d48bc35d64957"
 
 [[files]]
 file = "mods/ae2.pw.toml"

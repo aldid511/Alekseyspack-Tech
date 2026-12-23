@@ -27,6 +27,10 @@
     {"id": "mekanism:pellet_antimatter", "emc": 0},
     {"id": "mekanism:ultimate_energy_cube", "emc": 0},
     {"id": "mysticalagradditions:insanium_block", "emc": 0},
-    {"id": "mysticalagriculture:supremium_block", "emc": 0}
+    {"id": "mysticalagriculture:supremium_block", "emc": 0},
+    {"id": "alekseyspack:worldsalt", "emc": 0},
+    {"id": "alekseyspack:worldheart", "emc": 0},
+    {"id": "projecte:red_matter", "emc": 0},
+    {"id": "projecte:red_matter_block", "emc": 0}
   ]
 }

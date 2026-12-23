@@ -21,6 +21,13 @@ ServerEvents.recipes(function (event) {
     P: 'ae2:engineering_processor', C: 'draconicevolution:draconium_core'
   }, 'dark_matter')
 
+  // ---- Red Matter, the strongest matter tier, takes a created world ----
+  event.remove({ id: 'projecte:red_matter' })
+  event.remove({ id: 'projecte:red_matter_alt' })
+  replace('projecte:red_matter', ['AWA', 'DDD', 'AAA'], {
+    A: 'projecte:aeternalis_fuel', D: 'projecte:dark_matter', W: 'alekseyspack:worldsalt'
+  }, 'red_matter')
+
   // ---- Alchemical Bags would carry items through a prestige ----
   event.remove({ output: /^projecte:[a-z_]+_alchemical_bag$/ })
 
