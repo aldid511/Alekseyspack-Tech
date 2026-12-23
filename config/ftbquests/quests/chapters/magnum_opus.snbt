@@ -9,13 +9,13 @@
 	id: "725BF27F58EB4992"
 	images: [
 		{
-			height: 22.5d
+			height: 25.3d
 			image: "alekseyspack:textures/quests/magnum_opus_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 30.12d
+			width: 33.87d
 			x: 0.0d
-			y: -1.75d
+			y: -0.35d
 		}
 		{
 			height: 2.4d
@@ -25,6 +25,15 @@
 			width: 9.14d
 			x: 0.0d
 			y: -10.3d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/magnum_opus_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.3d
+			x: 0.0d
+			y: 9.4d
 		}
 	]
 	order_index: 12
@@ -41,13 +50,6 @@
 					amount: 40
 					id: "3FCDE263ECFE489B"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 40"
-					id: "1EAFBEAFA73CE50F"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -71,13 +73,6 @@
 					amount: 120
 					id: "001616D21781A281"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 120"
-					id: "32F09312AA0A2A4A"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -105,13 +100,6 @@
 					id: "5B311D7D5677DA3A"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 40"
-					id: "23C8C44A5875132B"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -137,13 +125,6 @@
 					amount: 40
 					id: "42B29310697D8B16"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 40"
-					id: "024AB8983F47ADDA"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -171,13 +152,6 @@
 					id: "1E249825845D7EB3"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 40"
-					id: "012A7CDF382E4F13"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -203,13 +177,6 @@
 					amount: 40
 					id: "3127E0700411C3CA"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 40"
-					id: "414A2C2B87F8F22B"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -237,13 +204,6 @@
 					id: "0363868076E3A607"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 40"
-					id: "632E1D0BB6C29D1D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -269,13 +229,6 @@
 					amount: 40
 					id: "33D8DA8AA0935DA3"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 40"
-					id: "45144C8782DAF31C"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -303,13 +256,6 @@
 					id: "37D3EEECB03010E6"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 40"
-					id: "56E6C0DE8A4E0605"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -335,13 +281,6 @@
 					amount: 40
 					id: "0EE19CCBA57B938A"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 40"
-					id: "7BAAA739175E242F"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -369,13 +308,6 @@
 					id: "14353F5D7714A65C"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 40"
-					id: "4C84FE1D4E93AF2D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -401,13 +333,6 @@
 					amount: 40
 					id: "544368D5159D4597"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 40"
-					id: "327AD6BF0674C970"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -451,10 +376,12 @@
 					type: "questshop:coins"
 				}
 				{
-					command: "/prestige addxp 200"
+					auto: "enabled"
+					command: "/prestige award 8 magnum_opus.opus_ready"
 					id: "1691248CE1392219"
 					permission_level: 2
 					silent: true
+					team_reward: true
 					type: "command"
 				}
 			]
@@ -468,6 +395,149 @@
 			]
 			x: 0.0d
 			y: -8.0d
+		}
+		{
+			dependencies: [
+				"644E3F6318887088"
+			]
+			id: "099AE462746B219C"
+			optional: true
+			rewards: [
+				{
+					amount: 40
+					id: "361EFFDB02E76D2B"
+					type: "questshop:coins"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6075C5132AA454CC"
+					stage: "prestige_key_magnum_opus"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: -4.0d
+			y: 10.8d
+		}
+		{
+			dependencies: [
+				"099AE462746B219C"
+			]
+			id: "269C1FCDBE179975"
+			optional: true
+			rewards: [
+				{
+					amount: 40
+					id: "0B5C9509335EBD7F"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "59AFA88F6514C29A"
+					item: {
+						count: 1
+						id: "mysticalagriculture:supremium_block"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 10.8d
+		}
+		{
+			dependencies: [
+				"269C1FCDBE179975"
+			]
+			id: "269C91D4B292CC91"
+			optional: true
+			rewards: [
+				{
+					amount: 40
+					id: "3DDB7457D2D1E987"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "54E43BA8FFDDB9B5"
+					item: {
+						count: 1
+						id: "draconicevolution:awakened_draconium_block"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.8d
+		}
+		{
+			dependencies: [
+				"269C91D4B292CC91"
+			]
+			id: "146EA475DD3DB6A6"
+			optional: true
+			rewards: [
+				{
+					amount: 40
+					id: "663DEB623D391B23"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "693C36BBD00AB9BC"
+					item: {
+						count: 1
+						id: "mekanism:pellet_antimatter"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 10.8d
+		}
+		{
+			dependencies: [
+				"146EA475DD3DB6A6"
+			]
+			id: "0D59E880A5C57B83"
+			optional: true
+			rewards: [
+				{
+					amount: 120
+					id: "44B6D55CA07F4356"
+					type: "questshop:coins"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 4 magnum_opus.echo_cubes"
+					id: "131A00470631532F"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 8L
+					id: "6C9FEE41487CB95A"
+					item: {
+						count: 1
+						id: "mekanism:ultimate_energy_cube"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 10.8d
 		}
 	]
 }

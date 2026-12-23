@@ -9,13 +9,13 @@
 	id: "092D47EA7BBF4EA1"
 	images: [
 		{
-			height: 21.9d
+			height: 24.7d
 			image: "alekseyspack:textures/quests/mystical_breeding_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 29.31d
+			width: 33.06d
 			x: 0.0d
-			y: -1.45d
+			y: -0.05d
 		}
 		{
 			height: 2.4d
@@ -25,6 +25,15 @@
 			width: 8.22d
 			x: 0.0d
 			y: -9.7d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/mystical_breeding_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.3d
+			x: 0.0d
+			y: 9.4d
 		}
 	]
 	order_index: 2
@@ -40,13 +49,6 @@
 					amount: 10
 					id: "06DC8706FE9D4BD6"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 10"
-					id: "5710B7E389B51A35"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -76,13 +78,6 @@
 					id: "2BDA7778E0137007"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 10"
-					id: "61D397DC5809F92F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -109,13 +104,6 @@
 					id: "60CDE8124766330C"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 10"
-					id: "491F3540B4167F8D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -141,13 +129,6 @@
 					amount: 10
 					id: "32F93D7E4D021CCD"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 10"
-					id: "33DC7EEE894F5340"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -187,13 +168,6 @@
 					amount: 30
 					id: "7E70C365062F8BE2"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 30"
-					id: "14EF2A9C02776654"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -246,13 +220,6 @@
 					id: "53870C6C546CBCD9"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 10"
-					id: "49F0B9A845B0FC60"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -278,13 +245,6 @@
 					amount: 10
 					id: "7A52A6D77BCAD237"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 10"
-					id: "147621F4FE0B9809"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -329,13 +289,6 @@
 					id: "6ACDCA6552B3A2BF"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 10"
-					id: "416FD07F554CFEB1"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -361,13 +314,6 @@
 					amount: 10
 					id: "0DD91556B7A95229"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 10"
-					id: "577E37F0DA7D7D3C"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -403,13 +349,6 @@
 					amount: 10
 					id: "6346077A0ACDA1F7"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 10"
-					id: "1B9309B03124FFC9"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -449,13 +388,6 @@
 					id: "3DF9936B486B0217"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 30"
-					id: "71D068702F65E0DD"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "diamond"
 			size: 1.5d
@@ -486,13 +418,6 @@
 					id: "41E110FA2DCEB42A"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 10"
-					id: "5073B2714ADDE588"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -513,13 +438,6 @@
 					amount: 10
 					id: "72600DEABEA179D1"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 10"
-					id: "5CCE6401B6021991"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -553,10 +471,12 @@
 					type: "questshop:coins"
 				}
 				{
-					command: "/prestige addxp 30"
+					auto: "enabled"
+					command: "/prestige award 1 mystical_breeding.diamond_crop"
 					id: "79FB2E9363B771A6"
 					permission_level: 2
 					silent: true
+					team_reward: true
 					type: "command"
 				}
 			]
@@ -588,13 +508,6 @@
 					id: "7DE3AE09745BCEE9"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 10"
-					id: "6902E1549EE58DB1"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -608,6 +521,97 @@
 			]
 			x: -2.8d
 			y: -4.4d
+		}
+		{
+			dependencies: [
+				"646ECEEB0B7B8EBC"
+			]
+			id: "64865F59BF32D5FE"
+			optional: true
+			rewards: [
+				{
+					amount: 10
+					id: "65E696D43AE056A1"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 256L
+					id: "1F6103B57396AF9F"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 10.8d
+		}
+		{
+			dependencies: [
+				"64865F59BF32D5FE"
+			]
+			id: "581D131F5D2F1D56"
+			optional: true
+			rewards: [
+				{
+					amount: 10
+					id: "0AF16A214E689A75"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "5F055306D9234495"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prudentium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.8d
+		}
+		{
+			dependencies: [
+				"581D131F5D2F1D56"
+			]
+			id: "0AC688C788338AB5"
+			optional: true
+			rewards: [
+				{
+					amount: 30
+					id: "41DF2FE677D9F9A2"
+					type: "questshop:coins"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 1 mystical_breeding.tithe_iron"
+					id: "5CA4FD16D58D9F4F"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 64L
+					id: "0F78C4C5C9438B68"
+					item: {
+						count: 1
+						id: "mysticalagriculture:iron_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 10.8d
 		}
 	]
 }

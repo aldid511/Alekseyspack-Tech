@@ -9,13 +9,13 @@
 	id: "10138904D2605D92"
 	images: [
 		{
-			height: 15.5d
+			height: 18.3d
 			image: "alekseyspack:textures/quests/mekanism_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 20.75d
+			width: 24.5d
 			x: 1.1d
-			y: -2.45d
+			y: -1.05d
 		}
 		{
 			height: 2.4d
@@ -35,6 +35,15 @@
 			x: 5.6d
 			y: -4.4d
 		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/mekanism_label1.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.3d
+			x: 1.1d
+			y: 5.199999999999999d
+		}
 	]
 	order_index: 6
 	quest_links: [ ]
@@ -49,13 +58,6 @@
 					amount: 20
 					id: "3B26565B61211E40"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 20"
-					id: "44CCA07ECB79DFF7"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -84,13 +86,6 @@
 					id: "140AF90E26C9C06E"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 20"
-					id: "01E6F9ADC1AEFC6C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -115,13 +110,6 @@
 					amount: 20
 					id: "1325E778C3B5D49D"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 20"
-					id: "6AB9A2373071292D"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -148,13 +136,6 @@
 					id: "477FE32219B8DF0F"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 20"
-					id: "00396E3B996CF85B"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -179,13 +160,6 @@
 					amount: 20
 					id: "0065FD0E8523F50D"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 20"
-					id: "6164D60A4A01BACD"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -218,10 +192,12 @@
 					type: "questshop:coins"
 				}
 				{
-					command: "/prestige addxp 60"
+					auto: "enabled"
+					command: "/prestige award 2 mekanism.five_x"
 					id: "6183D9698DBF024A"
 					permission_level: 2
 					silent: true
+					team_reward: true
 					type: "command"
 				}
 			]
@@ -267,13 +243,6 @@
 					id: "043C1D5DC2637815"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 20"
-					id: "261812EDFF715E1A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -300,13 +269,6 @@
 					id: "6B898FE4AEB2FAB2"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 20"
-					id: "4C4808C9414773B2"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -331,13 +293,6 @@
 					amount: 20
 					id: "64AE89E0F5E9135D"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 20"
-					id: "70B90A6AC5CA98D1"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -371,13 +326,6 @@
 					amount: 20
 					id: "58F33DDD63167E73"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 20"
-					id: "0F273B521A1DEE41"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -413,13 +361,6 @@
 					id: "21255FC948769AED"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 20"
-					id: "54A59970D085E558"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -447,13 +388,6 @@
 					id: "6EDB669BE2079282"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 20"
-					id: "6BE36FEDB45E7762"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -468,6 +402,149 @@
 			]
 			x: 1.2d
 			y: 3.8d
+		}
+		{
+			dependencies: [
+				"2FFB22C0A92AC872"
+			]
+			id: "460B4FA41F05869D"
+			optional: true
+			rewards: [
+				{
+					amount: 20
+					id: "76351F82ABDE3BDC"
+					type: "questshop:coins"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "006460933389BEE9"
+					stage: "prestige_key_mekanism"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: -2.9d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"460B4FA41F05869D"
+			]
+			id: "14F9B1EC98A2895E"
+			optional: true
+			rewards: [
+				{
+					amount: 20
+					id: "295CB303B5E6076C"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 256L
+					id: "7030D4CF0B390C1C"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					type: "item"
+				}
+			]
+			x: -0.9d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"14F9B1EC98A2895E"
+			]
+			id: "6F8079680B9A7080"
+			optional: true
+			rewards: [
+				{
+					amount: 20
+					id: "5571B8E1AC460B19"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "0F8A1C40C06A2ACD"
+					item: {
+						count: 1
+						id: "mekanism:steel_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 1.1d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"6F8079680B9A7080"
+			]
+			id: "77AD48C7F50C235A"
+			optional: true
+			rewards: [
+				{
+					amount: 20
+					id: "5C1B3A5E39E2DFAE"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "3487044090E55187"
+					item: {
+						count: 1
+						id: "mekanism:basic_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			x: 3.1d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"77AD48C7F50C235A"
+			]
+			id: "7EA61521DDA45455"
+			optional: true
+			rewards: [
+				{
+					amount: 60
+					id: "0EA67780EB6FC89D"
+					type: "questshop:coins"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 1 mekanism.vat_alloy"
+					id: "264DF1DEAD51865B"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 64L
+					id: "44F65E7B3FA56463"
+					item: {
+						count: 1
+						id: "mekanism:alloy_infused"
+					}
+					type: "item"
+				}
+			]
+			x: 5.1d
+			y: 6.6d
 		}
 	]
 }
