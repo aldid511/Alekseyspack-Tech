@@ -586,7 +586,7 @@ DESC.update({
     'relay': 'Moves EMC from stored fuel into your stars and condensers.',
     'klein': 'A Klein Star carries EMC in your pocket.',
     'dark_matter': 'Needs AE2 engineering processors and a draconium core. It opens the matter tools and armour.',
-    'endless_open': 'Opens after the finale, when the envoy has given a verdict. The Athanor Sigil unlocks what makes something from nothing.',
+    'endless_open': 'Opens after the finale, when the envoy has given a verdict. The envoy leaves each of you an Athanor Sigil, which unlocks what makes something from nothing.',
     'collector': 'Energy Collectors make EMC from light. Use the sigil in the recipe, you keep it.',
     'collector_two': 'The second collector.',
     'collector_three': 'The third collector.',

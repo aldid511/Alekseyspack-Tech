@@ -54,7 +54,7 @@ hash = "ea40488239e96d7f6825b48e8926c33a94efc8e1bc2e96f5e5f6920cb12308ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/new_worlds.snbt"
-hash = "ee6a6c6247520adcc58f8b068626728ffdd16b8e130e78a1eaef611bc2aa2bd2"
+hash = "11f98723a148f156e6919278e0dc898dc7fa7c6e38fc4680399c3e96c3b4e74e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ores_from_dust.snbt"
@@ -86,7 +86,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a791fdeedb48db69186759771c866bab4232b631e16886657649e7e2a8a1a772"
+hash = "52b7e521f37768391471e187fa791b199fb87ab37c125040b8b6b380c19e6e75"
 
 [[files]]
 file = "config/questshop-common.toml"
@@ -814,7 +814,7 @@ hash = "9383303f7861225a6a173f0cf4e42cacc61caa04076321d52508cba5cab0065b"
 
 [[files]]
 file = "kubejs/server_scripts/emc.js"
-hash = "e32a455050dcebf637e41298b0083665b3735136e094c990b38fd6b3b413431e"
+hash = "f6d04ad73ba9c20aeffe340c9c8a8385b562e9c694be4d67b566dfeff74d9411"
 
 [[files]]
 file = "kubejs/server_scripts/end_teleport.js"

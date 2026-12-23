@@ -362,7 +362,7 @@ c += [
       ["ec_components", "first_dim", "chaos_link", "chaos"], shape="gear", size=1.5),
     Q("chaos_link", "Chaotic Core", [item("draconicevolution:chaotic_core")], ["ec_tables", "chaos"]),
     Q("creative", "Unlimited Power", [item("powah:energy_cell_creative")], ["ultimate", "opus_ready"], shape="gear", size=3.0,
-      rewards=[xp(100)]),
+      rewards=[xp(100), {"type": "command", "command": "/prestige finale", "shared": True}]),
 ]
 
 # ---------------------------------------------------------------- 13
