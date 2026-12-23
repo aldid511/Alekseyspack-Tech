@@ -38,6 +38,8 @@ cf rftools-utility
 mr mystical-agriculture
 mr mystical-agradditions
 cf agricraft-rereloaded
+# Alchemy (EMC). Gates: kubejs/server_scripts/emc.js
+cf projecte
 mr modern-chickens
 mr productivebees
 # Power, storage, utility
