@@ -431,6 +431,12 @@
 		"Ender stuff and sparkly stuff. The big tables need both."
 	]
 	quest.458B4CED9E8A57DB.title: "Ender and Crystaltine"
+	quest.4609088EAD1F8EA6.quest_desc: [
+		"Five rocks in the void, and you only get to be stuck on one."
+		""
+		"Tick the square for the island you actually started on. Choose carefully: the other four lock for good."
+	]
+	quest.4609088EAD1F8EA6.title: "Which Rock Is Yours?"
 	quest.46C7849D3C241F65.quest_desc: [
 		"Crunchy magic rocks."
 		""
@@ -780,7 +786,7 @@
 		""
 		"Whatever you do, don't lose that tree without saplings to replace it."
 		""
-		"Grab your bread, then find the little square quest for the island you picked. The other four aren't your problem."
+		"Grab your bread, then tell the book which island you picked."
 		""
 		"Quests pay in coins. Spend them in the shop (the coin button on the sidebar, or /hqs shop). Big milestones open new shelves."
 	]

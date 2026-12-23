@@ -1,18 +1,20 @@
 package dev.aleksey.prestige.client;
 
-import dev.aleksey.prestige.net.PrestigeRequestPayload;
+import dev.aleksey.prestige.net.ActionPayload;
 import dev.aleksey.prestige.net.PrestigeSyncPayload;
 import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
 import net.neoforged.neoforge.network.PacketDistributor;
 
-/** The prestige window: expanded XP bar, info fields, the red Prestige button and the point balance. */
+/** The prestige window: the team's points, how the run is going, and the Prestige button, which asks twice. */
 public class PrestigeScreen extends Screen {
     private static final int PW = 230;
-    private static final int PH = 212;
+    private static final int PH = 186;
 
-    private final PrestigeUi.Bar bar = new PrestigeUi.Bar();
+    private Button button;
+    private boolean sure;
 
     public PrestigeScreen() {
         super(Component.translatable("gui.alekseysprestige.title"));
@@ -22,14 +24,31 @@ public class PrestigeScreen extends Screen {
     protected void init() {
         int px = (width - PW) / 2;
         int py = (height - PH) / 2;
-        addRenderableWidget(net.minecraft.client.gui.components.Button.builder(Component.literal("Shop"),
-                b -> minecraft.setScreen(new PrestigeShopScreen())).bounds(px + PW - 56, py + 4, 48, 14).build());
-        addRenderableWidget(new PrestigeUi.RedButton(px + 10, py + 112, PW - 20, 20,
-                Component.translatable("gui.alekseysprestige.button").withStyle(s -> s.withBold(true)),
-                font, 1.0f, b -> {
-                    PacketDistributor.sendToServer(new PrestigeRequestPayload());
-                    onClose();
-                }));
+        button = addRenderableWidget(new PrestigeUi.GoldButton(font, px + 10, py + PH - 30, PW - 20, 20, Component.empty(), b -> press()));
+        refresh();
+    }
+
+    @Override
+    public void tick() {
+        refresh();
+    }
+
+    private void refresh() {
+        PrestigeSyncPayload s = PrestigeState.get();
+        button.active = s.leader() && (s.shopOpen() || s.runPoints() > 0);
+        button.setMessage(Component.translatable("gui.alekseysprestige." + (s.shopOpen() ? "open_shop" : sure ? "button_sure" : "button")));
+    }
+
+    private void press() {
+        if (PrestigeState.get().shopOpen()) {
+            minecraft.setScreen(new ShopScreen());
+        } else if (!sure) {
+            sure = true;
+            refresh();
+        } else {
+            PacketDistributor.sendToServer(new ActionPayload(ActionPayload.Action.PRESTIGE, ""));
+            onClose();
+        }
     }
 
     @Override
@@ -38,40 +57,26 @@ public class PrestigeScreen extends Screen {
     }
 
     @Override
-    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
-        renderBackground(g, mouseX, mouseY, partialTick);
+    public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        super.renderBackground(g, mouseX, mouseY, partialTick);
         PrestigeSyncPayload s = PrestigeState.get();
         int px = (width - PW) / 2;
         int py = (height - PH) / 2;
-
-        // window
-        g.fill(px - 2, py - 2, px + PW + 2, py + PH + 2, 0xFF5B2A7A);
-        g.fill(px, py, px + PW, py + PH, 0xFF120E1C);
-
-        g.drawCenteredString(font, Component.translatable("gui.alekseysprestige.title"), px + PW / 2, py + 6, 0xFFE8B84A);
-        g.drawCenteredString(font, Component.translatable("gui.alekseysprestige.experience", s.xp(), s.xpNeeded()),
-                px + PW / 2, py + 20, 0xFFFFFFFF);
-        int barX = px + 10;
-        int barY = py + 33;
-        int barW = PW - 20;
-        int barH = 14;
-        bar.draw(g, barX, barY, barW, barH, PrestigeState.fraction());
-
-        PrestigeUi.drawField(g, font, px + 10, py + 54, PW - 20, 16,
-                Component.translatable("gui.alekseysprestige.count"), String.valueOf(s.rank()));
-        PrestigeUi.drawField(g, font, px + 10, py + 72, PW - 20, 16,
-                Component.translatable("gui.alekseysprestige.tier"), s.highestTier() + " (" + s.currentTier() + ")");
-        PrestigeUi.drawField(g, font, px + 10, py + 90, PW - 20, 16,
-                Component.translatable("gui.alekseysprestige.earned"), String.valueOf(s.earnedPreview()));
-
-        PrestigeUi.drawBigBlueField(g, font, px + 10, py + 138, PW - 20, 62,
+        PrestigeUi.drawWindow(g, font, px, py, PW, PH, title);
+        PrestigeUi.drawBalance(g, font, px + 10, py + 22, PW - 20, 44,
                 Component.translatable("gui.alekseysprestige.points"), String.valueOf(s.points()));
+        PrestigeUi.drawField(g, font, px + 10, py + 72, PW - 20, 16,
+                Component.translatable("gui.alekseysprestige.run_points"), String.valueOf(s.runPoints()));
+        PrestigeUi.drawField(g, font, px + 10, py + 90, PW - 20, 16,
+                Component.translatable("gui.alekseysprestige.quests"), String.valueOf(s.questsTotal()));
+        PrestigeUi.drawField(g, font, px + 10, py + 108, PW - 20, 16,
+                Component.translatable("gui.alekseysprestige.count"), String.valueOf(s.runs()));
 
-        super.render(g, mouseX, mouseY, partialTick);
-
-        if (mouseX >= barX && mouseX < barX + barW && mouseY >= barY && mouseY < barY + barH) {
-            g.renderTooltip(font, Component.translatable("gui.alekseysprestige.hover_xp", s.xp(), s.xpNeeded()),
-                    mouseX, mouseY);
+        String hint = s.shopOpen() ? "hint_shop" : !s.leader() ? "hint_leader" : s.runPoints() < 1 ? "hint_earn" : sure ? "hint_sure" : "hint";
+        int y = py + 129;
+        for (var line : font.split(Component.translatable("gui.alekseysprestige." + hint), PW - 20)) {
+            g.drawCenteredString(font, line, px + PW / 2, y, sure ? 0xFFFF8A8A : PrestigeUi.MUTED);
+            y += 10;
         }
     }
 }

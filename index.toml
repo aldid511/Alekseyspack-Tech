@@ -22,7 +22,7 @@ hash = "961770020b5fceae0f3aa10604653b9aa2647ad8414b044af7bc8e7915f7474d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_life.snbt"
-hash = "f502fb99a381c543a6d8360a3b701d3907d8286af817b9f7fe63c26fabce78d9"
+hash = "bcfd770bac353d8e0e0249470eba31fd6c2147fbbb6ece68d7a045345647b3bd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
@@ -54,7 +54,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4af57e2e6ebeb5682c623c40d33fe0693e8a71a2f79d50ced28d544183914743"
+hash = "62b5ff154893ce77541a44a1c69c700355e0e492aa42f8b61511080aaa16bb77"
 
 [[files]]
 file = "config/questshop-common.toml"
@@ -629,6 +629,10 @@ file = "kubejs/data/alekseyspack/recipe/sieve/gravel_netherite_prosperity.json"
 hash = "1b0e157ff4ca8dee9f3fac57018f43571f6c3b206afa231f5e5b1d9f317a375c"
 
 [[files]]
+file = "kubejs/data/alekseysprestige/prestige_shop.json"
+hash = "bd19b1564e188eda9c9531cc19cf1eb5fc16923e063b4b1113388ea267715bcb"
+
+[[files]]
 file = "kubejs/server_scripts/end_teleport.js"
 hash = "60e0c580185ecd5579622261f3da72bd7d2b68f8d14b440cea953474b2abcdc3"
 
@@ -656,7 +660,7 @@ metafile = true
 
 [[files]]
 file = "mods/aleksey-s-prestige.pw.toml"
-hash = "5796d04d1443a57ed9ab1c2b129bf5f9970769f32c93990f2a40b1e7bbb542d8"
+hash = "b36f92e9fe6a4116a87c48fe66b5732b9dcb24796db8beb2a9e7d3a4af68209c"
 metafile = true
 
 [[files]]

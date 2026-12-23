@@ -7,7 +7,7 @@ description: >-
 
 # Aleksey's Prestige Mod Development & Release
 
-`custom-mods/alekseysprestige/` is a Java 21 NeoForge `21.1.268` mod (`dev.aleksey.prestige`) providing per-player Prestige XP, HUD bar, Prestige reset (new Skyblock Builder island + inventory/XP wipe + `ftbquests change_progress reset-all`), and the Prestige perk shop.
+`custom-mods/alekseysprestige/` is a Java 21 NeoForge `21.1.268` mod (`dev.aleksey.prestige`) providing team-shared prestige points paid by quests, the prestige itself (cutscene, wipe, quest reset), the key shop, and the hub with its gates. Read `docs/PRESTIGE.md` first.
 
 ## Steps
 

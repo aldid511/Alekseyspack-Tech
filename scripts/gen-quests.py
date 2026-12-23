@@ -212,6 +212,8 @@ def build(known_ids):
                 quest["size"] = float(q.size)
             if q.optional:
                 quest["optional"] = True
+            if q.max_dependents:
+                quest["max_completable_dependents"] = q.max_dependents
             if q.any_dep:
                 quest["dependency_requirement"] = "one_completed"
             if q.icon:

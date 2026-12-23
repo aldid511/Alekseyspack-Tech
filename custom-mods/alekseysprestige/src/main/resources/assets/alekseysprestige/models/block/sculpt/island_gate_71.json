@@ -1,0 +1,1 @@
+{"textures":{"particle":"alekseysprestige:block/sculpt/steel","veil_2_4":"alekseysprestige:block/sculpt/veil_2_4"},"elements":[{"from":[3.0,0.0,0.0],"to":[5.0,16.0,16.0],"faces":{"west":{"texture":"#veil_2_4"},"east":{"texture":"#veil_2_4"}},"shade":false,"neoforge_data":{"block_light":15,"sky_light":15}}]}

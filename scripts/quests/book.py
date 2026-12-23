@@ -24,6 +24,7 @@ class Q:
     size: float = 0.0
     optional: bool = False
     any_dep: bool = False  # True: any one dependency unlocks it (default: all of them)
+    max_dependents: int = 0  # >0: only this many of the quests behind this one can be completed; the rest lock
 
 
 def item(id, count=1):
@@ -119,15 +120,17 @@ c = chapter("island_life", "1. Stranded", f"{ED}:crook")
 c += [
     Q("welcome", "Well, Here We Are", [check()], shape="gear", size=2.0,
       rewards=[give("minecraft:bread", 8)]),
-    # Which island did you pick? Optional, so the ones you didn't pick don't block the chapter.
-    Q("start_classic", "Classic: Lawn Care", [check()], ["welcome"], optional=True, shape="square",
+    # Which island did you pick? Claiming one locks the other four (max_dependents). The claims are
+    # checkmarks on purpose: an item task would complete by itself and lock in the wrong island.
+    # Optional, so the locked ones don't block the chapter.
+    Q("start_pick", "Which Rock Is Yours?", [check()], ["welcome"], shape="hexagon", max_dependents=1),
+    Q("start_classic", "Classic: Lawn Care", [check()], ["start_pick"], optional=True, shape="square",
       rewards=[give("minecraft:oak_sapling", 2)]),
-    Q("start_lone_tree", "Lone Tree: Down From the Leaves", [item("minecraft:oak_sapling", 2), item("minecraft:oak_log", 4)],
-      ["welcome"], optional=True, shape="square"),
-    Q("start_sapling", "Sapling: Grow Up", [item("minecraft:oak_log", 4)], ["welcome"], optional=True, shape="square",
+    Q("start_lone_tree", "Lone Tree: Down From the Leaves", [check()], ["start_pick"], optional=True, shape="square"),
+    Q("start_sapling", "Sapling: Grow Up", [check()], ["start_pick"], optional=True, shape="square",
       rewards=[give("minecraft:bone_meal", 2)]),
-    Q("start_pond", "Pond: Free Water", [check()], ["welcome"], optional=True, shape="square"),
-    Q("start_old_school", "Old School: Lava, Ice, Panic", [item("minecraft:cobblestone", 16)], ["welcome"],
+    Q("start_pond", "Pond: Free Water", [check()], ["start_pick"], optional=True, shape="square"),
+    Q("start_old_school", "Old School: Lava, Ice, Panic", [check()], ["start_pick"],
       optional=True, shape="square"),
     Q("crook", "Crook", [item(f"{ED}:crook")], ["welcome"]),
     Q("barrel", "Rot Barrel", [item(f"{ED}:oak_barrel")], ["welcome"]),
