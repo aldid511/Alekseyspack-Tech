@@ -131,9 +131,9 @@ CHAPTERS = {
         # the red stone at the centre of an alchemical circle
         "subtitle": "the last recipe",
         "pos": {
-            "opus_begin": (0, 9),
-            "opus_table": (0, 7),
-            "opus_ready": (0, 0),
+            "opus_begin": (0, 8),
+            "opus_table": (0, 0),
+            "opus_ready": (0, -8),
             "opus_awakened": (-1.5, 4.8),
             "opus_crystaltine": (-4.0, 2.9),
             "opus_supremium": (-5.0, 0.0),

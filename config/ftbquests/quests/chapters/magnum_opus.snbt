@@ -9,13 +9,13 @@
 	id: "725BF27F58EB4992"
 	images: [
 		{
-			height: 20.3d
+			height: 22.5d
 			image: "alekseyspack:textures/quests/magnum_opus_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 27.17d
+			width: 30.12d
 			x: 0.0d
-			y: 0.35d
+			y: -1.75d
 		}
 		{
 			height: 2.4d
@@ -24,7 +24,7 @@
 			rotation: 0.0d
 			width: 9.14d
 			x: 0.0d
-			y: -7.1d
+			y: -10.3d
 		}
 	]
 	order_index: 12
@@ -59,7 +59,7 @@
 				}
 			]
 			x: 0.0d
-			y: 9.0d
+			y: 8.0d
 		}
 		{
 			dependencies: [
@@ -92,7 +92,7 @@
 				}
 			]
 			x: 0.0d
-			y: 7.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -437,6 +437,7 @@
 				"51CF3A9745432676"
 				"7B4173595DAD5D13"
 			]
+			hide_dependency_lines: true
 			id: "10B2BC598888778A"
 			rewards: [
 				{
@@ -466,7 +467,7 @@
 				}
 			]
 			x: 0.0d
-			y: 0.0d
+			y: -8.0d
 		}
 	]
 }

@@ -24,6 +24,7 @@ class Q:
     size: float = 0.0
     optional: bool = False
     any_dep: bool = False  # True: any one dependency unlocks it (default: all of them)
+    hide_lines: bool = False  # don't draw the lines into this quest (for quests with many requirements)
     max_dependents: int = 0  # >0: only this many of the quests behind this one can be completed; the rest lock
 
 
@@ -360,7 +361,7 @@ c += [
     Q("opus_nitro", "Nitro", [item("powah:energy_cell_nitro", 4)], ["opus_table"]),
     Q("opus_antimatter", "Antimatter", [item("mekanism:pellet_antimatter", 4)], ["opus_table"]),
     Q("opus_cube", "The Ultimate Cube", [item("mekanism:ultimate_energy_cube", 4)], ["opus_table"]),
-    Q("opus_ready", "All Things Gathered", [check()], ["opus_awakened", "opus_crystaltine", "opus_supremium", "opus_insanium", "opus_ultimate_block", "opus_ender_star", "opus_chaotic", "opus_nitro", "opus_antimatter", "opus_cube"], shape="gear", size=2.0, rewards=[xp(50)]),
+    Q("opus_ready", "All Things Gathered", [check()], ["opus_awakened", "opus_crystaltine", "opus_supremium", "opus_insanium", "opus_ultimate_block", "opus_ender_star", "opus_chaotic", "opus_nitro", "opus_antimatter", "opus_cube"], shape="gear", size=2.0, rewards=[xp(50)], hide_lines=True),
 ]
 
 

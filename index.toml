@@ -30,7 +30,7 @@ hash = "65d42cbb189c8467d631bc1f32c93eea670397941e107bdadfa0dde0bb047bb7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magnum_opus.snbt"
-hash = "0ea2a3b6664b8f0241d57c6d3c304b3b65e784fd8a60161851f4c5118d2165e2"
+hash = "b2118eaf94edf321379d0a44d93def281bf1eb2b57fa63e2966c9144eef13721"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
