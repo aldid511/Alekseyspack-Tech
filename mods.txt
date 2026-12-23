@@ -73,4 +73,5 @@ mr complementary-reimagined
 mr ambientsounds
 mr sound-physics-remastered
 mr lambdynamiclights
+mr kotlin-for-forge
 mr subtle-effects

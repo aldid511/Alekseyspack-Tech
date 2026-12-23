@@ -30,7 +30,8 @@ timeout 1200 python /tmp/launch.py > /tmp/client.log 2>&1 &
 PID=$!
 shot(){ import -window root -resize 960x540 -quality 85 $OUT/$1.jpg; }
 # wait until the player is in the world, or the game dies
-for i in $(seq 90); do sleep 10; grep -q "Dev joined the game" /tmp/client.log && break; kill -0 $PID || break; done
+for i in $(seq 90); do sleep 10; grep -q "Dev joined the game" /tmp/client.log && break; kill -0 $PID || break; grep -qE "FATAL|Crash Report|Missing or unsupported" /tmp/client.log && break; done
+if ! grep -q "joined the game" /tmp/client.log; then shot 01-failed; cp /tmp/client.log $OUT/client.log; grep -nE "FATAL|Exception|requires|Missing" $OUT/client.log | head -80 > $OUT/errors.txt; cp $G/crash-reports/* $OUT/; exit 0; fi
 shot 01-joined
 sleep 90; shot 02-settled
 say(){ xdotool key t; sleep 3; xdotool type --delay 80 "$1"; sleep 1; xdotool key Return; sleep 3; }
