@@ -250,7 +250,7 @@ def paths():
 AREAS = [  # number, name, badge position, label position (blocks), what it is, blocks
     (1, "World Forge", (0, -17.5), None, "A half-made world on the anvil, under a hanging hammer. 59 blocks tall, in a round hall 49 blocks wide.",
      "Extended Crafting core and pedestals, Draconic energy core, Powah energizing orb"),
-    (2, "Arrival terrace", (0, 54.5), (0, 58.5), "Where you land from your island. The furnace's hearth faces you.", None),
+    (2, "Arrival terrace", (0, 54.5), (0, 58.5), "Where you land from your island. The forge's hearth faces you.", None),
     (3, "Tribunal", (-13, -61), (0, -66.5), "Three thrones. A prestige brings the team to the ring in front of them, and the key shop opens.", None),
     (4, "Gate hall", (46, -14), (46, -21.5), "Nine arches to islands: five lit for the starting ones, four sealed until more are unlocked.",
      "Mekanism teleporter frame and glass, AE2 spatial pylons, RFTools dimension builder"),
