@@ -6,7 +6,9 @@ $(go env GOPATH)/bin/packwiz serve -p 8080 >/tmp/serve.log 2>&1 &
 sleep 5
 cd $G
 curl -sLo b.jar https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar
-java -jar b.jar -g -s client http://localhost:8080/pack.toml > $OUT/install.log 2>&1
+curl -sfLo packwiz-installer.jar https://github.com/packwiz/packwiz-installer/releases/latest/download/packwiz-installer.jar
+java -jar b.jar --bootstrap-no-update -g -s client http://localhost:8080/pack.toml > $OUT/install.log 2>&1
+[ -d saves/TechTest ] && [ -d mods ] || { echo install failed; tail -40 $OUT/install.log; exit 0; }
 ls mods shaderpacks > $OUT/files.txt
 printf 'onboardAccessibility:false\nnarrator:0\nrenderDistance:6\nsimulationDistance:5\nmaxFps:30\npauseOnLostFocus:false\nfullscreen:false\ntutorialStep:none\nguiScale:2\nskipMultiplayerWarning:true\njoinedFirstServer:true\n' > options.txt
 unzip -p shaderpacks/Complementary*.zip shaders/lib/common.glsl > $OUT/common.glsl
