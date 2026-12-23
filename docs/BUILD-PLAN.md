@@ -8,7 +8,7 @@ Sizes are relative. Owners are the roles in [AGENTS.md](../AGENTS.md).
 
 | # | Piece | Owner | Size | Needs first |
 |---|---|---|---|---|
-| 1 | Prestige points and keys | `@prestige-mod` | Large | Answers on: sharing, resets, next island, perk shop |
+| 1 | Prestige points, keys and islands | `@prestige-mod` | Large | Answers on: team sharing, first-run islands |
 | 2 | Hub | `@crops-islands` | Medium | Nothing |
 | 3 | The prestige moment | `@prestige-mod` | Large | 1, 2 |
 | 4 | EMC mod and its gates | `@progression` | Large | Answer on: how early EMC arrives, and what endless mode is |
@@ -21,19 +21,21 @@ Sizes are relative. Owners are the roles in [AGENTS.md](../AGENTS.md).
 
 Pieces 1, 2, 4 and 6 can run side by side once their answers are in. These share files, so run them one after another: 1 then 3, 4 then 5, 6 then 8.
 
-### 1. Prestige points and keys
-- Replace XP, the bar and pending points with a points balance that only quests add to.
+### 1. Prestige points, keys and islands
+- Replace XP, the bar and pending points with a points balance that only quests add to. Remove the perks.
+- Store which islands are unlocked and which one the player is on. The mod places the island, so the quest book can follow it instead of trusting a click. That replaces the island claim quests from PR 3 later on.
 - Count completed prestige point quests and keep the count through resets, because it decides the ending.
 - Store owned keys. FTB Quests has supported team stages [since 2101.1.20](https://github.com/FTBTeam/FTB-Quests/blob/main/CHANGELOG.md) and the pack has 2101.1.41, so a key can be a team stage. Test that stages survive `ftbquests change_progress ... reset-all`; if not, the mod grants them again after the reset.
 - Check on the server that a purchase happens during a prestige. Today `buyPerk` accepts one at any time.
 - Fix team play: a prestige now resets quests for the whole team but wipes only the player who pressed the button.
-- Decide what happens to the points and perks in existing saves.
+- Keep keys, unlocked islands and unspent points through the reset. Decide what happens to points and perks in existing saves.
 - Update the mod's description (`neoforge.mods.toml`), `en_us.json` and the class comments, which all describe the XP bar.
 
 **Done when:** a quest reward adds points, a key bought during a prestige opens its line, and a purchase at any other time is refused.
 
 ### 2. Hub
 - Build the hub in the island generator. `templates.json5` has an unused `mainSpawnIsland` setting; check whether it can hold the hub.
+- The world creation screen offers every island in `templates.json5`. Find a way to hide locked ones there that still lets the mod place them.
 - Mark an arrival spot for the teleport. Keep the hub unbreakable and safe from mobs.
 
 **Done when:** a new world has the hub and players can't damage it.
@@ -42,7 +44,8 @@ Pieces 1, 2, 4 and 6 can run side by side once their answers are in. These share
 - Add a command players can run. All of `/prestige` is operator-only today.
 - Fade out, sound, story text, a judgement that depends on the run, teleport the team, fade in, open the key shop.
 - Save the open shop on the server, so a crash doesn't cost the player their purchase. Ask for confirmation before closing it.
-- Include a way from the hub to the next island.
+- Sell keys and islands in the shop. Show a locked island only by its chapter's name.
+- From the hub, let the player pick one of their unlocked islands and go there. Check that the coin shop opens in both places.
 
 **Done when:** the sequence works in singleplayer and with two players on a server, including a disconnect halfway.
 
@@ -62,7 +65,7 @@ Pieces 1, 2, 4 and 6 can run side by side once their answers are in. These share
 **Done when:** the finale can't be crafted without spending time in a created world.
 
 ### 6. Quest generator features
-- Add: prestige point rewards, lines locked by a key, repeatable turn-ins, and a full background scene per chapter.
+- Add: prestige point rewards, lines locked by a key, repeatable turn-ins, and a full background scene per chapter, and island chapters that show only their name until unlocked.
 - Replace `prestige_xp()` in `book.py`, which pays XP for almost every quest.
 - Keep chapter file names and quest keys. Titles can change freely.
 
@@ -75,7 +78,7 @@ Pieces 1, 2, 4 and 6 can run side by side once their answers are in. These share
 - Rewrite chapter titles and all quest text for the exiled alchemists. Keep the style: a quip plus a hint.
 - Split each chapter into two lines, and set point rewards and key prices together, so the first prestige can always buy at least one key.
 - Add chapters for EMC, the sacrifice and the finale, and turn Storage and Getting Around into the quality-of-life chapters.
-- Add the island rewards, and the extra turn-ins for harder islands if Aleksey keeps them. No island multiplies prestige points.
+- Write one chapter with its own quest line for each island. Add the island rewards, and the extra turn-ins for harder islands if Aleksey keeps them. No island multiplies prestige points.
 - Write the endings, chosen by the number of prestige point quests completed.
 
 This is too big for one PR. Do one chapter first as a sample, then the rest in small groups.

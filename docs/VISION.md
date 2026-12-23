@@ -15,7 +15,9 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 **Prestige**
 - Every prestige point comes from quest chains. Nothing else pays them.
 - There are two parallel quest lines. In the first few chapters both are open inside the chapter. In later chapters, a line has to be unlocked with a chapter key.
-- Keys cost prestige points and are sold only at the moment of prestige.
+- Prestige points buy only chapter keys and islands. Keys are sold only at the moment of prestige; islands are read here as sold in the same shop.
+- A prestige wipes the player's items and all quest progress. Keys and unspent points are kept, and so are unlocked islands.
+- Coins and the coin shop stay, for buying items. The coin shop works both in the hub and on the island.
 - The prestige moment, in order: the screen fades out, with sound and story text; the Triumvirate judges the run, harshly and dismissively, based on how well it went; the team is returned to the hub; the key shop opens. Once the shop is closed, it stays closed until the next prestige.
 
 **EMC and the late game**
@@ -26,6 +28,8 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 
 **Islands**
 - Picking a starting island locks the other choices.
+- More starting islands are unlocked with prestige points. Each has its own quest chapter and quest line.
+- Before unlocking an island, the player is told only the name of its chapter.
 - Some quests give island-specific rewards.
 - Harder islands get no prestige multiplier.
 
@@ -45,15 +49,13 @@ Don't build on an answer to these until Aleksey gives one. The suggestions are C
 | How early does EMC arrive, and what is endless mode? | The Transmutation Table comes with Create. Endless mode is what opens after the finale | EMC gates |
 | Do harder islands still get extra turn-in quests? | Aleksey asked for these on 2026-12-22, then ruled out a prestige modifier. If they stay, they pay the normal rate, for items that can be mass-produced | Island quests |
 | Are prestige points shared by the team? | Yes, and the team leader buys keys | Prestige mod |
-| What does a prestige reset? | Today it wipes the player's items and all quest progress. Keep that, but keep keys and unspent points | Prestige mod, point prices |
-| Which island comes after a prestige? | The mod remembers the island. If quests reset, the island claim resets too, and a player could claim an island they never started on | Prestige mod, island quests |
-| What happens to the perk shop? | Remove it, so points buy only keys | Prestige mod |
-| Do coins and the QuestShop stay? | Yes, for everyday items, kept separate from prestige points | Quest rewards |
+| Which islands are open on a first run? | No suggestion yet | Prestige mod, island chapters |
+| Do coins survive a prestige? | Yes. Today's mod doesn't touch them | Coin rewards and prices |
 
 ## What this replaces
 
 - Prestige XP, the bar that fills with it, and points paid per filled bar.
-- A perk shop that can be opened at any time.
+- The perk shop, and its perks.
 - Landing on a new Classic island straight after a prestige, with no hub in between.
 - The earlier server plans.
 
