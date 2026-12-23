@@ -2,10 +2,12 @@
 """Builds the hub of the Ninth Athanor.
 
 Floors, walkways and rock outlines come straight from hub_plan.py (docs/hub/hub-plan.svg), so the plan and
-the build can't drift apart. This file adds the height. Run: python3 scripts/islands/hub.py <out.nbt>
+the build can't drift apart. This file adds the height. Run: python3 scripts/islands/hub.py [out.nbt]
+Without a path it writes the structure into the prestige mod, so an operator standing where the arrival terrace
+should be can place it with: /place template alekseysprestige:hub ~-64 ~-31 ~-110
 Coordinates: x east, y up, z south, from the centre of the World Forge. The floor is y 0.
 """
-import math, pathlib, random, sys
+import json, math, pathlib, random, sys
 
 import hub_plan
 from gen_islands import Island, write_nbt
@@ -18,6 +20,7 @@ BACK = {"north": "south", "south": "north", "west": "east", "east": "west"}
 BRICK, TILE = "polished_blackstone_bricks", "deepslate_tiles"
 COPPER, GOLD_STAIR = "waxed_exposed_cut_copper", "bamboo_mosaic_stairs"   # bamboo mosaic reads as antique gold
 GLOW, GLASS = "pearlescent_froglight", "purple_stained_glass"
+PARTS = json.loads(pathlib.Path(__file__).with_name("sculpt_parts.json").read_text())   # written by sculpt.py
 
 
 class Build(Island):
@@ -27,6 +30,14 @@ class Build(Island):
     def mod(self, x, y, z, block, **props):
         """A block from one of the pack's mods. Only for looks: the hub is protected."""
         self.set(x, y, z, block, **props)
+
+    def sculpture(self, name, at=(0, 0, 0), facing="west"):
+        """One of the custom sculptures from sculpt.py. They are drawn facing west and turned from there."""
+        for spot, part in PARTS[name].items():
+            x, y, z = map(int, spot.split(","))
+            for _ in range(("west", "north", "east", "south").index(facing)):
+                x, z = -z, x
+            self.set(at[0] + x, at[1] + y, at[2] + z, "alekseysprestige:" + name, facing=facing, part=part)
 
     def cut(self, x, y, z):
         self.blocks.pop((x, y, z), None)
@@ -247,12 +258,12 @@ def forge(b):
                 b.put(x - k * sx, 17, z, "purpur_pillar", axis="x")
             b.put(x - sx, 13, z, "waxed_exposed_copper")
 
-    anvil(b, 0, 21, 0, 5, 2)
+    b.sculpture("forge_anvil")
     world(b, 34)
     cradle(b, 34)
 
     # two meshing cogwheels on the east face
-    cog(b, 9, 8, 0, 5, 12); cog(b, 9, 14, -6, 2, 8)
+    b.sculpture("forge_gear"); b.sculpture("forge_pinion")
 
     # modded: the transmutation core burning in the hearth, its pedestals, and orbs by the steps
     b.mod(0, 4, 5, "extendedcrafting:crafting_core")
@@ -345,11 +356,7 @@ def cradle(b, cy):
     for k in range(9):                                          # nine small lights on the crown
         x, z = polar(0, 0, 5.4, k * 40)
         b.put(x, top + 2, z, "purple_candle", candles=4, lit=True, waterlogged=False)
-    for y in range(cy + 8, cy + 12):                            # hammer head
-        for x in range(-3, 4):
-            for z in range(-2, 3):
-                end = abs(x) == 3
-                b.put(x, y, z, "bamboo_mosaic" if abs(x) == 2 and abs(z) == 2 else "polished_deepslate" if end else "chiseled_polished_blackstone" if z in (-2, 2) and x == 0 else "polished_blackstone")
+    b.sculpture("forge_hammer")
     for y in range(cy + 12, cy + 22):
         for x, z in octagon(1):
             b.put(x, y, z, "polished_basalt", axis="y")
@@ -630,7 +637,7 @@ def tribunal(b):
 
 
 def judge(b, tx, tz, h):
-    """One of the Triumvirate: a robed stone figure with a gold mask on a high throne, violet fire below."""
+    """One of the Triumvirate: a robed stone figure in a gold mask on a high throne, violet fire below."""
     for x in range(-3, 4):
         for z in range(-2, 4):
             b.cut(tx + x, 1, tz + z)
@@ -649,67 +656,41 @@ def judge(b, tx, tz, h):
             p(x, y, -2, "gold_block" if abs(x) == w and y != 1 else "obsidian")
     p(0, 12, -2, "lightning_rod", facing="up", powered=False, waterlogged=False)
     p(0, 10, -2, GLOW, axis="y")
-    for x in (-2, 2):
-        for z in (-1, 0, 1):
-            p(x, 1, z, "polished_blackstone"); p(x, 2, z, "purpur_block"); p(x, 3, z, "gold_block" if z == 1 else "purple_wool")
-    for x in (-1, 0, 1):
-        p(x, 1, -1, "polished_blackstone"); p(x, 1, 0, "polished_blackstone"); p(x, 2, -1, "purple_wool")
-        p(x, 1, 1, "purple_wool"); p(x, 2, 1, "purple_concrete" if x else "purple_wool"); p(x, 2, 0, "purple_wool")
-        p(x, 3, 0, "purple_wool" if x else "purple_concrete"); p(x, 3, 1, "purple_wool")
-        for y in (3, 4, 5):
-            p(x, y, -1, "purple_concrete" if x == 0 else "purple_wool")
-        p(x, 7, -1, "purple_wool")
-        p(x, 6, -1, "purple_wool")
-    for x in (-2, 2):
-        p(x, 4, -1, "purple_wool"); p(x, 5, -1, "purple_wool")
-        p(x, 4, 0, "purple_wool")
-    p(0, 8, -1, "purple_wool")
-    for x in (-1, 0, 1):                                        # hood and mask
-        p(x, 8, 0, "purple_wool"); p(x, 7, 0, "gold_block"); p(x, 6, 0, "purple_wool" if x else "gold_block")
-        if x:
-            p(x, 7, 1, "polished_blackstone_button", face="wall", facing="south", powered=False)
+    b.sculpture("judge", (tx, h + 1, tz + 1), "south")
 
 
 def gates(b):
-    """Nine arches. The middle five are lit, the outer four are walled up."""
+    """Nine gates in a horseshoe wall, three to a side. The five at the far end are open, the other four sealed."""
     cx, cz = 46, 0
     for x, z, d, a in cells(cx, cz, 18.7):
-        off = a - 90
-        if d > 17.3 and not (3 < a < 177) and not 255 < a < 285:
+        a = (a + 90) % 360 - 90                                 # -90 at the way in, 90 at the far end
+        walled = -46 <= a <= 226
+        if d > 17.3 and not walled and not 255 < a % 360 < 285:
             for y in range(1, 4):
                 b.put(x, y, z, masonry(x, y, z) if y < 3 else "polished_blackstone_brick_wall")
-        if d < 14.6 or not 0 <= a <= 180:
+        if not walled or not 15.2 <= d < 18.1:
             continue
-        k = max(-4, min(4, round(off / 21)))
-        t = abs((off - k * 21) * math.radians(1) * d)
-        lit = abs(k) <= 2
-        for y in range(1, 13):
-            arch = t <= 1.55 and y <= 6 or t <= .8 and y == 7
-            if arch and d < 16.4:
-                b.cut(x, y, z)
-            elif arch and d < 17.4:
-                if lit:
-                    b.put(x, y, z, "magenta_stained_glass" if (y + round(off * .3)) % 3 == 0 else GLASS)
-                else:
-                    b.put(x, y, z, "crying_obsidian" if (y * 3 + round(t * 2)) % 7 == 0 else "obsidian")
-            elif arch and lit and d < 17.9:
-                b.put(x, y, z, GLOW, axis="y")
-            elif d >= 15.2 or y in (11, 12):
-                if y == 12:
-                    b.put(x, y, z, "bamboo_mosaic" if d < 15.6 or d > 17.8 else TILE)
-                elif y == 11:
-                    b.put(x, y, z, COPPER)
-                elif y == 8 and t <= 1 and d < 16.3:
-                    b.put(x, y, z, GLOW if lit else "gilded_blackstone", **({"axis": "y"} if lit else {}))
-                elif t > 1.55 and t < 2.4 and d < 16.3 and y < 8:
-                    b.put(x, y, z, "purpur_pillar" if lit else "polished_basalt", axis="y")
-                else:
-                    b.put(x, y, z, masonry(x, y, z))
-    for k in range(-4, 5):
-        for off in ((k - .5) * 21, (k + .5) * 21):
-            x, z = polar(cx, cz, 16.5, 90 + off)
-            if 0 <= 90 + off <= 180:
-                b.put(x, 13, z, "chiseled_polished_blackstone"); lamp(b, x, 14, z)
+        for y in range(1, 14):
+            if y == 13:
+                b.put(x, y, z, "bamboo_mosaic" if d < 15.9 or d > 17.6 else TILE)
+            else:
+                b.put(x, y, z, COPPER if y == 12 else masonry(x, y, z))
+    for a in range(-42, 224, 24):
+        x, z = polar(cx, cz, 16.6, a)
+        b.put(x, 14, z, "chiseled_polished_blackstone"); lamp(b, x, 15, z)
+    for facing, (fx, fz) in (("west", (-1, 0)), ("south", (0, 1)), ("north", (0, -1))):
+        for side in (-8, 0, 8):
+            back = 14 if side == 0 else 12
+            gx, gz = cx - fx * back + abs(fz) * side, cz - fz * back + abs(fx) * side
+            for u in range(-3, 4):                              # clear the wall in front, close it behind
+                for y in range(1, 12):
+                    for w in range(1, 4):
+                        b.cut(gx + fx * w + abs(fz) * u, y, gz + fz * w + abs(fx) * u)
+                    x, z = gx - fx * 2 + abs(fz) * u, gz - fz * 2 + abs(fx) * u
+                    if not b.name(x, y, z) and y < 9:
+                        b.put(x, y, z, masonry(x, y, z))
+            is_open = facing == "west" or side == 8
+            b.sculpture("island_gate" if is_open else "sealed_gate", (gx, 1, gz), facing)
     # a small world hanging over the middle, in a tilted ring, above a ring of travel machinery
     for x in range(-9, 10):
         for y in range(-9, 10):
@@ -1018,5 +999,8 @@ def hub():
 if __name__ == "__main__":
     b = hub()
     mn, nbt = b.structure()
-    write_nbt(pathlib.Path(sys.argv[1]), nbt)
-    print("corner", mn, "size", [int(v) for v in nbt["size"]], len(b.blocks), "blocks", pathlib.Path(sys.argv[1]).stat().st_size, "bytes")
+    out = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parents[2] / (
+        "custom-mods/alekseysprestige/src/main/resources/data/alekseysprestige/structure/hub.nbt")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    write_nbt(out, nbt)
+    print("corner", mn, "size", [int(v) for v in nbt["size"]], len(b.blocks), "blocks", out.stat().st_size, "bytes")

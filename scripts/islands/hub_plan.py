@@ -133,18 +133,15 @@ def build():
         rect(tx - 3, tz - 2, tx + 3, tz + 3, "inlay"); rect(tx - 2, tz - 2, tx + 2, tz + 2, "sealed")
         rect(tx - 1, tz - 1, tx + 1, tz, "gold"); rect(tx - 1, tz + 1, tx + 1, tz + 1, "glow")
 
-    # 4 gate hall, east: nine arches in a half ring
-    disc(46, 0, 18, "hall", "hall2"); ring(46, 0, 18, "wall", 1.2, 0, 235); ring(46, 0, 18, "wall", 1.2, 305, 360)
+    # 4 gate hall, east: nine gates in a horseshoe wall, three to a side
+    disc(46, 0, 18, "hall", "hall2"); ring(46, 0, 18, "wall", 2.4, 0, 226); ring(46, 0, 18, "wall", 2.4, 314, 360)
     ring(46, 0, 10, "inlay"); ring(46, 0, 6, "gold", .9); disc(46, 0, 3, "mod"); disc(46, 0, 1, "hot")
-    for k in range(9):
-        a = 90 + (k - 4) * 21
-        lit = 2 <= k <= 6
-        for o in (-2, 2):
-            put(*polar(46, 0, 15.5, a + math.degrees(o / 15.5)), "column")
-            put(*polar(46, 0, 16.5, a + math.degrees(o / 16.5)), "column")
-        for r in (15.5, 16.5):
-            for o in (-1, -.5, 0, .5, 1):
-                put(*polar(46, 0, r, a + math.degrees(o / r)), "glow" if lit else "sealed")
+    for turn, (fx, fz) in enumerate(((-1, 0), (0, 1), (0, -1))):
+        for side in (-8, 0, 8):
+            back = 14 if side == 0 else 12
+            for u in range(-3, 4):
+                kind = "column" if abs(u) > 1 else "glow" if turn == 0 or side == 8 else "sealed"
+                put(46 - fx * back + abs(fz) * (side + u), -fz * back + abs(fx) * (side + u), kind)
 
     # 5 market, west
     rect(-62, -13, -34, 13, "hall", "hall2"); frame(-62, -13, -34, 13, "wall"); rect(-34, -3, -34, 3, "floor")
@@ -252,7 +249,7 @@ AREAS = [  # number, name, badge position, label position (blocks), what it is, 
      "Extended Crafting core and pedestals, Draconic energy core, Powah energizing orb"),
     (2, "Arrival terrace", (0, 54.5), (0, 58.5), "Where you land from your island. The forge's hearth faces you.", None),
     (3, "Tribunal", (-13, -61), (0, -66.5), "Three thrones. A prestige brings the team to the ring in front of them, and the key shop opens.", None),
-    (4, "Gate hall", (46, -14), (46, -21.5), "Nine arches to islands: five lit for the starting ones, four sealed until more are unlocked.",
+    (4, "Gate hall", (46, -14), (46, -21.5), "Nine gates to islands: five open for the starting ones, four sealed until more are unlocked.",
      "Mekanism teleporter frame and glass, AE2 spatial pylons, RFTools dimension builder"),
     (5, "Market", (-59, -10), (-48, -16.5), "The coin shop counter and six stalls, one per kind of goods.", None),
     (6, "Archive", (-29.5, -40), (-37, -50.5), "Bookcases and storage around a glowing core.",
