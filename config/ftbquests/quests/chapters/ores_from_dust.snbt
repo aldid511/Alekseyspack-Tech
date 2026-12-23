@@ -9,13 +9,13 @@
 	id: "7A368C212343BD20"
 	images: [
 		{
-			height: 14.3d
+			height: 17.1d
 			image: "alekseyspack:textures/quests/ores_from_dust_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 19.14d
+			width: 22.89d
 			x: -1.2999999999999998d
-			y: 2.15d
+			y: 3.55d
 		}
 		{
 			height: 2.4d
@@ -25,6 +25,15 @@
 			width: 10.8d
 			x: -1.2999999999999998d
 			y: -2.3d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/ores_from_dust_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.3d
+			x: -1.2999999999999998d
+			y: 9.2d
 		}
 	]
 	order_index: 1
@@ -40,13 +49,6 @@
 					amount: 8
 					id: "16DE6E25A3CF9BCE"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 8"
-					id: "5A7F3E5AAE5162CA"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -78,13 +80,6 @@
 					amount: 8
 					id: "666AC54C4D038879"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 8"
-					id: "62FF653525B39123"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -121,13 +116,6 @@
 					id: "343CF296AE73FD6C"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 8"
-					id: "51369AF900FA92F5"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -162,13 +150,6 @@
 					amount: 8
 					id: "04EA5CC889D969D9"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 8"
-					id: "078C08699F35361D"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -205,13 +186,6 @@
 					id: "64ECDE0AF59455AA"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 8"
-					id: "6BF98CFE9BF74EB3"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			tasks: [
@@ -238,13 +212,6 @@
 					id: "2730CF3F5AED7979"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 8"
-					id: "19277802F3FFA9CB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -269,13 +236,6 @@
 					amount: 8
 					id: "7439C6EFA51FC97D"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 8"
-					id: "38C396A4555FFA0E"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -308,13 +268,6 @@
 					id: "5E55EA7A58DA4088"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 8"
-					id: "077C4956008B1E06"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -339,13 +292,6 @@
 					amount: 8
 					id: "00EB68E2DE63E181"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 8"
-					id: "19ECDA7E33A1F6A7"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -374,13 +320,6 @@
 					id: "333FB479440D58A9"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 8"
-					id: "29ADCCB2664AACFC"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -406,13 +345,6 @@
 					id: "0ED8762639DCE668"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 32"
-					id: "775282B7141635BE"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "gear"
 			tasks: [
@@ -427,6 +359,88 @@
 			]
 			x: -4.6d
 			y: 7.8d
+		}
+		{
+			dependencies: [
+				"4C01183E8773242E"
+			]
+			id: "29686C598621F944"
+			optional: true
+			rewards: [
+				{
+					amount: 8
+					id: "10F7A3D2EB18CF35"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "052AC8A261ACB146"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -3.3d
+			y: 10.6d
+		}
+		{
+			dependencies: [
+				"29686C598621F944"
+			]
+			id: "482A75BD350EC346"
+			optional: true
+			rewards: [
+				{
+					amount: 8
+					id: "284B28CD6BFB8356"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "2D966C3B5FEC737C"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -1.3d
+			y: 10.6d
+		}
+		{
+			dependencies: [
+				"482A75BD350EC346"
+			]
+			id: "6956D288926C6A3C"
+			optional: true
+			rewards: [
+				{
+					amount: 24
+					id: "559C75A3F7C8C7E8"
+					type: "questshop:coins"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 128L
+					id: "2C826CDF7424A680"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+			]
+			x: 0.7d
+			y: 10.6d
 		}
 	]
 }

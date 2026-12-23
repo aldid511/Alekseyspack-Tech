@@ -169,10 +169,23 @@ def build(known_ids):
         keys = {q.key for q in quests}
         for k in spec.get("pos", {}):
             assert k in keys, f"{filename}: layout names unknown quest {k}"
-        missing = keys - set(spec.get("pos", {}))
+        missing = {q.key for q in quests if q.line == 1} - set(spec.get("pos", {}))
         if spec and missing:
             print(f"warning: {filename}: no hand position for {sorted(missing)}, using auto layout for them")
         pos.update({k: (float(x), float(y)) for k, (x, y) in spec.get("pos", {}).items()})
+        # second lines run in a row (two if long) under the main shape
+        second = [q.key for q in quests if q.line == 2]
+        labels = list(spec.get("labels", []))
+        if second:
+            main = [pos[q.key] for q in quests if q.line == 1]
+            left, right = min(p[0] for p in main), max(p[0] for p in main)
+            low = max([p[1] for p in main] + [l[2] for l in labels])
+            mid = (left + right) / 2
+            for i, k in enumerate(second):
+                pos[k] = (round(mid + (i - (len(second) - 1) / 2) * 2.0, 2), low + 2.8)
+            locked = second[0].startswith("key_")
+            labels.append(("Sealed line" if locked else "Second line", mid, low + 1.4))
+            spec = dict(spec, labels=labels)
         images = chapter_art(filename, title, spec, pos) if spec else []
         lang = {}
         out_quests = []
@@ -191,14 +204,17 @@ def build(known_ids):
                 elif t["type"] == "kill":
                     task["entity"] = t["entity"]
                     task["value"] = Long(t["count"])
+                elif t["type"] == "gamestage":
+                    task["stage"] = t["stage"]
+                    task["team_stage"] = True
                 elif t["type"] == "dimension":
                     task["dimension"] = t["dimension"]
                 tasks.append(task)
             rewards = []
             auto = book.coin_reward(order, q)
-            pxp = book.prestige_xp(order, q)
+            points = book.POINTS.get(q.key)
             extra = ([{"type": "coins", "amount": auto}] if auto else []) + (
-                [{"type": "command", "command": "/prestige addxp %d" % pxp}] if pxp else [])
+                [{"type": "command", "command": "/prestige award %d %s.%s" % (points, filename, q.key), "shared": True}] if points else [])
             for n, r in enumerate(q.rewards + extra):
                 rew = {"id": qid(filename, q.key, "reward", str(n)), "type": r["type"]}
                 if r["type"] == "item":
@@ -211,6 +227,9 @@ def build(known_ids):
                     rew["command"] = r["command"]
                     rew["permission_level"] = 2
                     rew["silent"] = True
+                    if r.get("shared"):  # once per team, claimed at once so a prestige can't lose it
+                        rew["team_reward"] = True
+                        rew["auto"] = "enabled"
                 elif r["type"] == "coins":
                     rew["type"] = "questshop:coins"
                     rew["amount"] = r["amount"]

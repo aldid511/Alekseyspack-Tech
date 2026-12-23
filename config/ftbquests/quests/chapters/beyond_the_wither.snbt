@@ -9,13 +9,13 @@
 	id: "50BF388EADAD05A2"
 	images: [
 		{
-			height: 16.9d
+			height: 19.7d
 			image: "alekseyspack:textures/quests/beyond_the_wither_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 22.62d
+			width: 26.37d
 			x: 8.2d
-			y: 0.85d
+			y: 2.25d
 		}
 		{
 			height: 2.4d
@@ -25,6 +25,15 @@
 			width: 10.8d
 			x: 8.2d
 			y: -4.9d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/beyond_the_wither_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.3d
+			x: 8.2d
+			y: 9.2d
 		}
 	]
 	order_index: 10
@@ -45,13 +54,6 @@
 					amount: 30
 					id: "5224AB459E2E4281"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 30"
-					id: "16CEF53894FB476D"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -75,13 +77,6 @@
 					amount: 30
 					id: "00E16D5E3A1581ED"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 30"
-					id: "451A0779E4F7C429"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -108,13 +103,6 @@
 					amount: 30
 					id: "03D99873E4248187"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 30"
-					id: "1C27D1FE66DAEEE8"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -148,13 +136,6 @@
 					id: "0981DD4DF349B6CB"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 120"
-					id: "7D28E1C5ECD5CA9C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "diamond"
 			size: 2.0d
@@ -179,13 +160,6 @@
 					amount: 30
 					id: "18E87876D0B32C16"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 30"
-					id: "1D241B1C8F030072"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -218,13 +192,6 @@
 					amount: 30
 					id: "0683427E68BC2F85"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 30"
-					id: "5BA3374FC3E79667"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -259,13 +226,6 @@
 					id: "78501475CC25213C"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 30"
-					id: "69BD96E895EF20C1"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -298,13 +258,6 @@
 					id: "49CC22F937626581"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 120"
-					id: "1412D4440BC5EECE"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "diamond"
 			size: 2.0d
@@ -329,13 +282,6 @@
 					amount: 30
 					id: "0299452DC9CD6DD3"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 30"
-					id: "7797CE5BCEF45B0A"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -363,13 +309,6 @@
 					id: "1B4D4F1D453A583F"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 30"
-					id: "1D9D09CCD758C768"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -394,13 +333,6 @@
 					amount: 30
 					id: "7BADFC4FD201C136"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 30"
-					id: "0ADF175352CEFCA5"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -429,13 +361,6 @@
 					id: "5F68C3C476EB000D"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 30"
-					id: "152D589B52938181"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -461,13 +386,6 @@
 					id: "0AFA63AB71C94718"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 30"
-					id: "4E8E688BF848156B"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -492,13 +410,6 @@
 					amount: 30
 					id: "704E1A500D552451"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 30"
-					id: "578B1563FC44A17A"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			tasks: [
@@ -534,13 +445,6 @@
 					id: "23B95ED88B3D387A"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 30"
-					id: "03EAD9ADB80CAC5D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -567,13 +471,6 @@
 					id: "77ED929665A9D061"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 30"
-					id: "344A593CEF7E5AB4"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -598,13 +495,6 @@
 					amount: 120
 					id: "70EAC3040C333135"
 					type: "questshop:coins"
-				}
-				{
-					command: "/prestige addxp 120"
-					id: "6B3823B269CE8F88"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "gear"
@@ -639,10 +529,12 @@
 					type: "questshop:coins"
 				}
 				{
-					command: "/prestige addxp 120"
+					auto: "enabled"
+					command: "/prestige award 4 beyond_the_wither.chaos"
 					id: "6FED302FFC5E97AE"
 					permission_level: 2
 					silent: true
+					team_reward: true
 					type: "command"
 				}
 			]
@@ -674,13 +566,6 @@
 					id: "28B735368BA855F5"
 					type: "questshop:coins"
 				}
-				{
-					command: "/prestige addxp 30"
-					id: "7E6E0062A99650F0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			tasks: [
 				{
@@ -703,6 +588,149 @@
 			]
 			x: 16.4d
 			y: -2.4d
+		}
+		{
+			dependencies: [
+				"088215DD3C16256C"
+			]
+			id: "69766C40A1DD998E"
+			optional: true
+			rewards: [
+				{
+					amount: 30
+					id: "52663C6267ABDB37"
+					type: "questshop:coins"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0345ECC166843814"
+					stage: "prestige_key_beyond_the_wither"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: 4.2d
+			y: 10.6d
+		}
+		{
+			dependencies: [
+				"69766C40A1DD998E"
+			]
+			id: "140C10085D64876D"
+			optional: true
+			rewards: [
+				{
+					amount: 30
+					id: "715CB1EBA96F3EE1"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 128L
+					id: "77ADE5C79AF37E6F"
+					item: {
+						count: 1
+						id: "minecraft:blaze_rod"
+					}
+					type: "item"
+				}
+			]
+			x: 6.2d
+			y: 10.6d
+		}
+		{
+			dependencies: [
+				"140C10085D64876D"
+			]
+			id: "1674638470FBD7E3"
+			optional: true
+			rewards: [
+				{
+					amount: 30
+					id: "6B77B1CF86BE16B0"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "3F3ADEFE22BAB430"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+			]
+			x: 8.2d
+			y: 10.6d
+		}
+		{
+			dependencies: [
+				"1674638470FBD7E3"
+			]
+			id: "4E1DA015F3C4A2E8"
+			optional: true
+			rewards: [
+				{
+					amount: 30
+					id: "3BBDE14894D61654"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					count: 128L
+					id: "1C78962653ED70DE"
+					item: {
+						count: 1
+						id: "draconicevolution:draconium_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 10.2d
+			y: 10.6d
+		}
+		{
+			dependencies: [
+				"4E1DA015F3C4A2E8"
+			]
+			id: "69116ED22D1B7B53"
+			optional: true
+			rewards: [
+				{
+					amount: 90
+					id: "45A0ECB021735BFB"
+					type: "questshop:coins"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 2 beyond_the_wither.war_cores"
+					id: "179B1AFD9B749969"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 32L
+					id: "687A50F877E94FAA"
+					item: {
+						count: 1
+						id: "draconicevolution:draconium_core"
+					}
+					type: "item"
+				}
+			]
+			x: 12.2d
+			y: 10.6d
 		}
 	]
 }
