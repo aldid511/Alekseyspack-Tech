@@ -14,26 +14,8 @@
 			order: 1
 			rotation: 0.0d
 			width: 8.22d
-			x: 10.0d
-			y: -5.7d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/mystical_breeding_label0.png"
-			order: 1
-			rotation: 0.0d
-			width: 4.3d
-			x: 2.0d
-			y: -3.0d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/mystical_breeding_label1.png"
-			order: 1
-			rotation: 0.0d
-			width: 5.11d
-			x: 13.0d
-			y: -3.4d
+			x: 0.0d
+			y: -9.7d
 		}
 	]
 	order_index: 2
@@ -72,7 +54,7 @@
 				}
 			]
 			x: 0.0d
-			y: 0.0d
+			y: 8.0d
 		}
 		{
 			dependencies: [
@@ -104,8 +86,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -1.0d
+			x: -1.4d
+			y: 6.4d
 		}
 		{
 			dependencies: [
@@ -137,8 +119,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 1.0d
+			x: 1.4d
+			y: 6.4d
 		}
 		{
 			dependencies: [
@@ -177,8 +159,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 1.0d
+			x: 2.4d
+			y: 4.8d
 		}
 		{
 			dependencies: [
@@ -241,8 +223,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: 0.0d
+			y: 4.6d
 		}
 		{
 			dependencies: [
@@ -274,8 +256,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 1.5d
+			x: -2.6d
+			y: 2.4d
 		}
 		{
 			dependencies: [
@@ -322,8 +304,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -1.0d
+			x: 0.0d
+			y: 2.8d
 		}
 		{
 			dependencies: [
@@ -356,8 +338,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -1.0d
+			x: 0.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -399,8 +381,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 0.0d
+			x: -1.4d
+			y: -0.4d
 		}
 		{
 			dependencies: [
@@ -439,8 +421,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 0.0d
+			y: -1.8d
 		}
 		{
 			dependencies: [
@@ -479,8 +461,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 0.0d
+			x: 0.0d
+			y: -3.6d
 		}
 		{
 			dependencies: [
@@ -509,8 +491,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 16.0d
-			y: 2.0d
+			x: 2.8d
+			y: -4.4d
 		}
 		{
 			dependencies: [
@@ -542,8 +524,8 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 0.0d
+			x: 0.0d
+			y: -5.6d
 		}
 		{
 			dependencies: [
@@ -582,8 +564,8 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
-			y: 0.0d
+			x: 0.0d
+			y: -7.4d
 		}
 		{
 			dependencies: [
@@ -615,8 +597,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: -2.0d
+			x: -2.8d
+			y: -4.4d
 		}
 	]
 }

@@ -14,8 +14,8 @@
 			order: 1
 			rotation: 0.0d
 			width: 12.46d
-			x: 6.75d
-			y: -6.9d
+			x: 4.0d
+			y: -3.9d
 		}
 		{
 			height: 0.75d
@@ -23,26 +23,8 @@
 			order: 1
 			rotation: 0.0d
 			width: 4.3d
-			x: -4.5d
-			y: -4.6d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/island_life_label1.png"
-			order: 1
-			rotation: 0.0d
-			width: 5.93d
-			x: 4.0d
-			y: -4.6d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/island_life_label2.png"
-			order: 1
-			rotation: 0.0d
-			width: 2.11d
-			x: 12.0d
-			y: 3.1d
+			x: 4.8d
+			y: 9.8d
 		}
 	]
 	order_index: 0
@@ -70,7 +52,7 @@
 				}
 			]
 			x: 0.0d
-			y: 0.0d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -85,8 +67,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -2.0d
-			y: 0.0d
+			x: 4.8d
+			y: 4.4d
 		}
 		{
 			dependencies: [
@@ -112,8 +94,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -4.5d
-			y: -3.0d
+			x: 2.4d
+			y: 6.2d
 		}
 		{
 			dependencies: [
@@ -128,8 +110,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -4.5d
-			y: -1.5d
+			x: 3.4d
+			y: 7.6d
 		}
 		{
 			dependencies: [
@@ -155,8 +137,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -4.5d
-			y: 0.0d
+			x: 4.8d
+			y: 8.2d
 		}
 		{
 			dependencies: [
@@ -171,8 +153,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -4.5d
-			y: 1.5d
+			x: 6.2d
+			y: 7.6d
 		}
 		{
 			dependencies: [
@@ -187,8 +169,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -4.5d
-			y: 3.0d
+			x: 7.2d
+			y: 6.2d
 		}
 		{
 			dependencies: [
@@ -219,8 +201,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -1.5d
+			x: 0.0d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -251,8 +233,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 1.5d
+			x: 1.8d
+			y: 4.8d
 		}
 		{
 			dependencies: [
@@ -289,8 +271,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 1.5d
+			x: 1.8d
+			y: 2.8d
 		}
 		{
 			dependencies: [
@@ -321,8 +303,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -3.0d
+			x: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: [
@@ -354,8 +336,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -3.0d
+			x: 0.6d
+			y: 0.2d
 		}
 		{
 			dependencies: [
@@ -389,8 +371,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 1.5d
+			x: 7.2d
+			y: -1.2d
 		}
 		{
 			dependencies: [
@@ -421,8 +403,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -0.5d
+			x: -1.8d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -453,8 +435,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 1.5d
+			x: 9.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -509,8 +491,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 1.5d
+			x: 9.8d
+			y: 1.6d
 		}
 		{
 			dependencies: [
@@ -552,8 +534,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 0.0d
+			x: 4.8d
+			y: -1.6d
 		}
 		{
 			dependencies: [
@@ -586,8 +568,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: -0.5d
+			x: 9.8d
+			y: 3.4d
 		}
 		{
 			dependencies: [
@@ -618,8 +600,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: -0.5d
+			x: 9.8d
+			y: 5.2d
 		}
 		{
 			dependencies: [
@@ -658,8 +640,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 18.0d
-			y: -1.5d
+			x: 9.8d
+			y: 7.0d
 		}
 	]
 }

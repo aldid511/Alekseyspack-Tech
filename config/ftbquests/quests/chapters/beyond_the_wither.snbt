@@ -14,17 +14,8 @@
 			order: 1
 			rotation: 0.0d
 			width: 9.69d
-			x: 12.75d
-			y: -6.9d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/beyond_the_wither_label0.png"
-			order: 1
-			rotation: 0.0d
-			width: 7.02d
-			x: 15.0d
-			y: -4.6d
+			x: 8.2d
+			y: -4.9d
 		}
 	]
 	order_index: 9
@@ -63,7 +54,7 @@
 				}
 			]
 			x: 0.0d
-			y: 0.0d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -95,8 +86,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -1.5d
+			x: 1.6d
+			y: 4.8d
 		}
 		{
 			dependencies: [
@@ -128,8 +119,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 1.5d
+			x: 1.6d
+			y: 7.2d
 		}
 		{
 			dependencies: [
@@ -166,8 +157,8 @@
 					value: 1L
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: 3.2d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -198,8 +189,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.0d
+			x: 4.2d
+			y: 7.8d
 		}
 		{
 			dependencies: [
@@ -240,8 +231,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -1.0d
+			x: 4.8d
+			y: 4.6d
 		}
 		{
 			dependencies: [
@@ -274,8 +265,8 @@
 					type: "dimension"
 				}
 			]
-			x: 8.0d
-			y: -1.0d
+			x: 6.2d
+			y: 3.2d
 		}
 		{
 			dependencies: [
@@ -316,8 +307,8 @@
 					value: 1L
 				}
 			]
-			x: 10.0d
-			y: -3.0d
+			x: 6.2d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -349,8 +340,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -1.0d
+			x: 8.0d
+			y: 3.6d
 		}
 		{
 			dependencies: [
@@ -381,8 +372,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: -1.0d
+			x: 9.8d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -414,8 +405,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: -1.0d
+			x: 11.0d
+			y: 1.4d
 		}
 		{
 			dependencies: [
@@ -447,8 +438,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: -1.0d
+			x: 11.0d
+			y: -0.6d
 		}
 		{
 			dependencies: [
@@ -479,8 +470,8 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: -3.0d
+			x: 9.2d
+			y: -2.6d
 		}
 		{
 			dependencies: [
@@ -520,8 +511,8 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 1.0d
+			x: 12.8d
+			y: -2.6d
 		}
 		{
 			dependencies: [
@@ -553,8 +544,8 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: -1.0d
+			x: 13.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -585,8 +576,8 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
-			y: -1.0d
+			x: 14.8d
+			y: 1.2d
 		}
 		{
 			dependencies: [
@@ -619,8 +610,8 @@
 					type: "item"
 				}
 			]
-			x: 22.0d
-			y: -3.5d
+			x: 14.8d
+			y: 3.2d
 		}
 		{
 			dependencies: [
@@ -658,8 +649,8 @@
 					type: "item"
 				}
 			]
-			x: 23.0d
-			y: -1.0d
+			x: 16.4d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -701,8 +692,8 @@
 					type: "item"
 				}
 			]
-			x: 25.5d
-			y: 0.5d
+			x: 16.4d
+			y: -2.4d
 		}
 	]
 }

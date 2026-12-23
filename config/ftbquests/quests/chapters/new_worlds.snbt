@@ -14,26 +14,8 @@
 			order: 1
 			rotation: 0.0d
 			width: 8.22d
-			x: 8.5d
-			y: -6.1d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/new_worlds_label0.png"
-			order: 1
-			rotation: 0.0d
-			width: 7.02d
-			x: 6.0d
-			y: -3.8d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/new_worlds_label1.png"
-			order: 1
-			rotation: 0.0d
-			width: 6.75d
-			x: 1.5d
-			y: 4.2d
+			x: 0.0d
+			y: -6.9d
 		}
 	]
 	order_index: 10
@@ -72,7 +54,7 @@
 				}
 			]
 			x: 0.0d
-			y: -2.0d
+			y: 4.6d
 		}
 		{
 			dependencies: [
@@ -103,8 +85,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -2.0d
+			x: -2.8d
+			y: 3.6d
 		}
 		{
 			dependencies: [
@@ -143,8 +125,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -2.0d
+			x: -4.4d
+			y: 1.4d
 		}
 		{
 			dependencies: [
@@ -176,8 +158,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -2.0d
+			x: -4.4d
+			y: -1.4d
 		}
 		{
 			dependencies: [
@@ -209,8 +191,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -2.0d
+			x: -2.8d
+			y: -3.6d
 		}
 		{
 			dependencies: [
@@ -241,8 +223,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -2.0d
+			x: 0.0d
+			y: -4.6d
 		}
 		{
 			dependencies: [
@@ -280,8 +262,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: -2.0d
+			x: 2.8d
+			y: -3.6d
 		}
 		{
 			dependencies: [
@@ -314,8 +296,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 2.0d
+			x: 2.8d
+			y: 3.6d
 		}
 		{
 			dependencies: [
@@ -356,8 +338,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 1.25d
+			x: 4.4d
+			y: 1.4d
 		}
 		{
 			dependencies: [
@@ -393,8 +375,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 0.0d
+			y: 1.2d
 		}
 		{
 			dependencies: [
@@ -425,8 +407,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 2.75d
+			x: 4.4d
+			y: -1.4d
 		}
 		{
 			dependencies: [
@@ -464,8 +446,8 @@
 					type: "item"
 				}
 			]
-			x: 17.0d
-			y: 0.0d
+			x: 0.0d
+			y: -1.2d
 		}
 	]
 }
