@@ -12,9 +12,11 @@ DESC = {
     # ------------------------------------------------------------ 1. Stranded
     "welcome": "One tree. A bit of dirt. Population: you. Good luck.\n\n"
                "Whatever you do, don't lose that tree without saplings to replace it.\n\n"
-               "Grab your bread, then find the little square quest for the island you picked. The other four aren't your problem.\n\n"
+               "Grab your bread, then tell the book which island you picked.\n\n"
                "Quests pay in coins. Spend them in the shop (the coin button on the sidebar, or /hqs shop). "
                "Big milestones open new shelves.",
+    "start_pick": "Five rocks in the void, and you only get to be stuck on one.\n\n"
+                  "Tick the square for the island you actually started on. Choose carefully: the other four lock for good.",
     "start_classic": "The comfy start. A whole lawn. Practically a mansion.\n\n"
                      "Grass spreads. A second tree is cheap insurance against one bad swing.",
     "start_lone_tree": "One block of grass and a tree, and you're standing in the leaves. Don't look down.\n\n"
