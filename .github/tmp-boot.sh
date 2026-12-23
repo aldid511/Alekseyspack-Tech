@@ -34,6 +34,8 @@ shot(){ import -window root -resize 960x540 -quality 85 $OUT/$1.jpg; }
 # wait until the player is in the world, or the game dies
 for i in $(seq 72); do
   sleep 10
+  # the test world asks to confirm its experimental settings once
+  [ $((i % 3)) = 0 ] && xdotool mousemove 800 309 click 1
   grep -q "Dev joined the game" /tmp/client.log && break
   kill -0 $PID || break
   grep -qE "FATAL|Crash Report|Missing or unsupported" /tmp/client.log && break
