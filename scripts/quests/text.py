@@ -321,7 +321,7 @@ DESC = {
     # ------------------------------------------------------------ Magnum Opus
     "opus_begin": "A dimension of your own and a dragon's chaos in your pocket. Good. Now the hard part.\n\nTick this when you're ready to start collecting.",
     "opus_table": "Nine by nine. Your desk was never going to cut it.\n\nOnly the biggest Extended Crafting table will do.",
-    "opus_awakened": "Twenty-four blocks. The dragon sends its regards.\n\nFusion crafting, over and over. Automate what feeds it.",
+    "opus_awakened": "Twenty blocks. The dragon sends its regards.\n\nFusion crafting, over and over. Automate what feeds it.",
     "opus_crystaltine": "Sixteen blocks of very expensive glitter.\n\nMake the ingots while you're away doing something else.",
     "opus_supremium": "Twelve blocks of the best your farm can grow.\n\nA bigger field and better stats pay off now.",
     "opus_insanium": "There is a tier past the last tier. Of course there is.\n\nMystical Agradditions knows the way.",
@@ -601,3 +601,14 @@ STORY.update({
     'endless_open': 'There was one rule nobody broke. Until now.',
     'tome': 'Every name the Concordance ever filed, and yours.',
 })
+
+# Worldsalt (docs/LATE-GAME.md)
+DESC.update({
+    "opus_salt": "Worldsalt comes from time spent in a world you made with RFTools Dimensions: one for every 5 minutes, for each player there. Standing around counts. Nothing else makes it, and EMC cannot.",
+    "opus_worldheart": "Eight Worldsalt around a nether star make one Worldheart. The Creative Energy Cell takes four.",
+})
+STORY.update({
+    "opus_salt": "Every world the faction makes leaves a little of itself on your boots. The Concordance never stayed anywhere long enough to notice.",
+    "opus_worldheart": "A star, packed in the dust of places that did not exist until you asked.",
+})
+DESC["first_dim"] += "\n\nStay a while: every 5 minutes in a created world gives each player there one Worldsalt, which the finale needs."
