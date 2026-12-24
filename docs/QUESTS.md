@@ -27,6 +27,8 @@ Renaming a key or a chapter file name gives the quest a new id and players lose 
 12. Rifts: RFTools Dimensions, Extended Crafting, the Creative Energy Cell
 13. Magnum Opus: everything the Creative Energy Cell is made of
 
+`worldgates` (The Worldgates) is a side chapter: nine dungeons, each quest giving the gate to the next (docs/WORLDGATES.md).
+
 The story is the exiled Ninth Athanor (docs/VISION.md). Story lines live in `STORY` in `text.py` and are shown above
 a quest's hint.
 

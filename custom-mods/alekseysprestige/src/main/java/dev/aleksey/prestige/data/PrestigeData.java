@@ -30,6 +30,8 @@ public final class PrestigeData extends SavedData {
     public final Map<UUID, UUID> movedTo = new HashMap<>();
     /** Number of islands placed so far; the next one goes in the next slot. */
     public int islandCounter;
+    /** Number of dungeons given out so far, over all teams, so no two gates ever lead to the same one. */
+    public int dungeonCounter;
     /** Checksum of the hub structure standing in this world, 0 if there is none. */
     public long hubChecksum;
     /** True in worlds created with this version: new players start in the hub. */
@@ -49,6 +51,7 @@ public final class PrestigeData extends SavedData {
     private static PrestigeData load(CompoundTag tag, HolderLookup.Provider registries) {
         PrestigeData data = new PrestigeData();
         data.islandCounter = tag.getInt("islandCounter");
+        data.dungeonCounter = tag.getInt("dungeonCounter");
         data.hubChecksum = tag.getLong("hubChecksum");
         data.startInHub = tag.getBoolean("startInHub");
         ListTag teams = tag.getList("teams", Tag.TAG_COMPOUND);
@@ -110,6 +113,7 @@ public final class PrestigeData extends SavedData {
         tag.put("members", memberList);
         tag.put("movedTo", movedList);
         tag.putInt("islandCounter", islandCounter);
+        tag.putInt("dungeonCounter", dungeonCounter);
         tag.putLong("hubChecksum", hubChecksum);
         tag.putBoolean("startInHub", startInHub);
         return tag;
