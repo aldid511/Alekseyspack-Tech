@@ -2,20 +2,20 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "atelier"
-	group: ""
+	group: "097503D344895135"
 	icon: {
 		id: "rechiseled:chisel"
 	}
 	id: "416E1D1677E9D70F"
 	images: [
 		{
-			height: 17.1d
+			height: 21.62d
 			image: "alekseyspack:textures/quests/atelier_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 22.89d
-			x: 0.0d
-			y: 1.75d
+			width: 28.94d
+			x: -2.512255244755244d
+			y: 0.35d
 		}
 		{
 			height: 2.4d
@@ -31,12 +31,12 @@
 			image: "alekseyspack:textures/quests/atelier_label0.png"
 			order: 1
 			rotation: 0.0d
-			width: 4.3d
-			x: 0.0d
-			y: 7.4d
+			width: 8.11d
+			x: -8.86d
+			y: 1.8d
 		}
 	]
-	order_index: 9
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
@@ -183,6 +183,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 1 atelier.quarry_builder"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "2E21D1C595900785"
 					permission_level: 2
 					silent: true
@@ -231,9 +234,9 @@
 			y: -1.8d
 		}
 		{
-			dependencies: [
-				"0510F43F94016182"
-			]
+			icon: {
+				id: "minecraft:tripwire_hook"
+			}
 			id: "2F94B6609401A9F1"
 			optional: true
 			rewards: [
@@ -246,14 +249,17 @@
 			shape: "hexagon"
 			tasks: [
 				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
 					id: "79F0DF999C8C337A"
 					stage: "prestige_key_atelier"
 					team_stage: true
 					type: "gamestage"
 				}
 			]
-			x: -4.0d
-			y: 8.8d
+			x: -8.86d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -279,12 +285,12 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: 8.8d
+			x: -10.36d
+			y: 4.5d
 		}
 		{
 			dependencies: [
-				"06A306E4AD0D4159"
+				"2F94B6609401A9F1"
 			]
 			id: "3340D7DB0FB3F9F8"
 			optional: true
@@ -306,12 +312,12 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 8.8d
+			x: -8.86d
+			y: 4.5d
 		}
 		{
 			dependencies: [
-				"3340D7DB0FB3F9F8"
+				"2F94B6609401A9F1"
 			]
 			id: "40A13064C9817928"
 			optional: true
@@ -333,11 +339,13 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 8.8d
+			x: -7.36d
+			y: 4.5d
 		}
 		{
 			dependencies: [
+				"06A306E4AD0D4159"
+				"3340D7DB0FB3F9F8"
 				"40A13064C9817928"
 			]
 			id: "038AF2DD37301DD9"
@@ -351,6 +359,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 1 atelier.hall_light"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "331938C620DDAE57"
 					permission_level: 2
 					silent: true
@@ -370,8 +381,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 8.8d
+			x: -8.86d
+			y: 6.0d
 		}
 	]
 }

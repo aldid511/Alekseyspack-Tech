@@ -9,13 +9,13 @@
 	id: "46241502AD047BC9"
 	images: [
 		{
-			height: 13.75d
+			height: 22.8d
 			image: "alekseyspack:textures/quests/immersive_engineering_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 18.4d
-			x: 6.7d
-			y: 1.35d
+			width: 30.52d
+			x: 2.317954545454545d
+			y: -0.45d
 		}
 		{
 			height: 2.4d
@@ -24,19 +24,19 @@
 			rotation: 0.0d
 			width: 12.09d
 			x: 6.7d
-			y: -2.3d
+			y: -3.1d
 		}
 		{
 			height: 0.75d
 			image: "alekseyspack:textures/quests/immersive_engineering_label0.png"
 			order: 1
 			rotation: 0.0d
-			width: 4.3d
-			x: 6.7d
-			y: 4.8d
+			width: 7.57d
+			x: -4.98d
+			y: -0.8d
 		}
 	]
-	order_index: 5
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
@@ -180,6 +180,7 @@
 					xp_levels: 10
 				}
 				{
+					auto: "enabled"
 					category: "alekseyspack:metals"
 					id: "0CD69E0A8085C442"
 					type: "questshop:category"
@@ -364,6 +365,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 2 immersive_engineering.arc_furnace"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "4A3E10549AFB9295"
 					permission_level: 2
 					silent: true
@@ -409,9 +413,9 @@
 			y: 3.4d
 		}
 		{
-			dependencies: [
-				"3A1BFFDF85EB4FB7"
-			]
+			icon: {
+				id: "minecraft:tripwire_hook"
+			}
 			id: "79C0AF9309FBAA2C"
 			optional: true
 			rewards: [
@@ -424,14 +428,17 @@
 			shape: "hexagon"
 			tasks: [
 				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
 					id: "6465A84624E589DC"
 					stage: "prestige_key_immersive_engineering"
 					team_stage: true
 					type: "gamestage"
 				}
 			]
-			x: 3.7d
-			y: 6.199999999999999d
+			x: -4.98d
+			y: 0.4d
 		}
 		{
 			dependencies: [
@@ -457,12 +464,12 @@
 					type: "item"
 				}
 			]
-			x: 5.7d
-			y: 6.199999999999999d
+			x: -5.73d
+			y: 1.9d
 		}
 		{
 			dependencies: [
-				"18CB655A64483FE1"
+				"79C0AF9309FBAA2C"
 			]
 			id: "4F6A7A8037696A2D"
 			optional: true
@@ -484,11 +491,12 @@
 					type: "item"
 				}
 			]
-			x: 7.7d
-			y: 6.199999999999999d
+			x: -4.23d
+			y: 1.9d
 		}
 		{
 			dependencies: [
+				"18CB655A64483FE1"
 				"4F6A7A8037696A2D"
 			]
 			id: "07521CA5E055F7FB"
@@ -502,6 +510,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 1 immersive_engineering.levy_blocks"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "3CB94862F2C8F597"
 					permission_level: 2
 					silent: true
@@ -530,8 +541,8 @@
 					type: "item"
 				}
 			]
-			x: 9.7d
-			y: 6.199999999999999d
+			x: -4.98d
+			y: 3.4d
 		}
 	]
 }

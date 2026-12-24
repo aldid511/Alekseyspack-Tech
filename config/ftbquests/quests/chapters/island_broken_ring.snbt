@@ -2,18 +2,18 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "island_broken_ring"
-	group: ""
+	group: "36F185B41FF85CF7"
 	icon: {
 		id: "minecraft:candle"
 	}
 	id: "2185B56913185F49"
 	images: [
 		{
-			height: 15.2d
+			height: 17.73d
 			image: "alekseyspack:textures/quests/island_broken_ring_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 20.35d
+			width: 23.74d
 			x: 0.0d
 			y: -1.6d
 		}
@@ -27,7 +27,7 @@
 			y: -6.5d
 		}
 	]
-	order_index: 15
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -43,6 +43,9 @@
 			size: 1.5d
 			tasks: [
 				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
 					id: "136A02957CB3FF43"
 					stage: "prestige_island_broken_ring"
 					team_stage: true
@@ -295,6 +298,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 3 island_broken_ring.ring_whole"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "76BAD90247E93322"
 					permission_level: 2
 					silent: true

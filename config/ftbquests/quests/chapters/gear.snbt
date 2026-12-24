@@ -2,20 +2,20 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "gear"
-	group: ""
+	group: "097503D344895135"
 	icon: {
 		id: "angelring:angel_ring"
 	}
 	id: "459194B83D1E22FC"
 	images: [
 		{
-			height: 13.9d
+			height: 20.43d
 			image: "alekseyspack:textures/quests/gear_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 18.61d
-			x: 0.0d
-			y: -0.85d
+			width: 27.35d
+			x: 4.043583916083916d
+			y: -2.25d
 		}
 		{
 			height: 2.4d
@@ -49,12 +49,12 @@
 			image: "alekseyspack:textures/quests/gear_label2.png"
 			order: 1
 			rotation: 0.0d
-			width: 4.3d
-			x: 0.0d
-			y: 3.2d
+			width: 7.57d
+			x: 9.98d
+			y: -2.4d
 		}
 	]
-	order_index: 8
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -110,6 +110,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 1 gear.angel_ring"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "34DCAC40805DA573"
 					permission_level: 2
 					silent: true
@@ -258,9 +261,9 @@
 			y: -2.8d
 		}
 		{
-			dependencies: [
-				"3BED08094D020C6F"
-			]
+			icon: {
+				id: "minecraft:tripwire_hook"
+			}
 			id: "6FA298F885A90BD5"
 			optional: true
 			rewards: [
@@ -273,14 +276,17 @@
 			shape: "hexagon"
 			tasks: [
 				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
 					id: "65FC1A7D2DD1F423"
 					stage: "prestige_key_gear"
 					team_stage: true
 					type: "gamestage"
 				}
 			]
-			x: -3.0d
-			y: 4.6d
+			x: 9.98d
+			y: -1.2d
 		}
 		{
 			dependencies: [
@@ -315,12 +321,12 @@
 					type: "item"
 				}
 			]
-			x: -1.0d
-			y: 4.6d
+			x: 9.23d
+			y: 0.3d
 		}
 		{
 			dependencies: [
-				"1112BAA784608BBE"
+				"6FA298F885A90BD5"
 			]
 			id: "37D87F62C16AFA0E"
 			optional: true
@@ -341,11 +347,12 @@
 					type: "item"
 				}
 			]
-			x: 1.0d
-			y: 4.6d
+			x: 10.73d
+			y: 0.3d
 		}
 		{
 			dependencies: [
+				"1112BAA784608BBE"
 				"37D87F62C16AFA0E"
 			]
 			id: "2B785F08124567C3"
@@ -359,6 +366,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 1 gear.outfit_legs"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "7C32A873BC668A02"
 					permission_level: 2
 					silent: true
@@ -385,8 +395,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 4.6d
+			x: 9.98d
+			y: 1.8d
 		}
 	]
 }

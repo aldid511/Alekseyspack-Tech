@@ -9,13 +9,13 @@
 	id: "10138904D2605D92"
 	images: [
 		{
-			height: 18.3d
+			height: 20.7d
 			image: "alekseyspack:textures/quests/mekanism_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 24.5d
-			x: 1.1d
-			y: -1.05d
+			width: 27.71d
+			x: -2.6391783216783224d
+			y: -2.45d
 		}
 		{
 			height: 2.4d
@@ -40,12 +40,12 @@
 			image: "alekseyspack:textures/quests/mekanism_label1.png"
 			order: 1
 			rotation: 0.0d
-			width: 4.3d
-			x: 1.1d
-			y: 5.199999999999999d
+			width: 8.11d
+			x: -8.46d
+			y: -0.4d
 		}
 	]
-	order_index: 6
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
@@ -194,6 +194,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 2 mekanism.five_x"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "6183D9698DBF024A"
 					permission_level: 2
 					silent: true
@@ -404,9 +407,9 @@
 			y: 3.8d
 		}
 		{
-			dependencies: [
-				"2FFB22C0A92AC872"
-			]
+			icon: {
+				id: "minecraft:tripwire_hook"
+			}
 			id: "460B4FA41F05869D"
 			optional: true
 			rewards: [
@@ -419,14 +422,17 @@
 			shape: "hexagon"
 			tasks: [
 				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
 					id: "006460933389BEE9"
 					stage: "prestige_key_mekanism"
 					team_stage: true
 					type: "gamestage"
 				}
 			]
-			x: -2.9d
-			y: 6.6d
+			x: -8.46d
+			y: 0.8d
 		}
 		{
 			dependencies: [
@@ -452,12 +458,12 @@
 					type: "item"
 				}
 			]
-			x: -0.9d
-			y: 6.6d
+			x: -9.96d
+			y: 2.3d
 		}
 		{
 			dependencies: [
-				"14F9B1EC98A2895E"
+				"460B4FA41F05869D"
 			]
 			id: "6F8079680B9A7080"
 			optional: true
@@ -479,12 +485,12 @@
 					type: "item"
 				}
 			]
-			x: 1.1d
-			y: 6.6d
+			x: -8.46d
+			y: 2.3d
 		}
 		{
 			dependencies: [
-				"6F8079680B9A7080"
+				"460B4FA41F05869D"
 			]
 			id: "77AD48C7F50C235A"
 			optional: true
@@ -506,11 +512,13 @@
 					type: "item"
 				}
 			]
-			x: 3.1d
-			y: 6.6d
+			x: -6.96d
+			y: 2.3d
 		}
 		{
 			dependencies: [
+				"14F9B1EC98A2895E"
+				"6F8079680B9A7080"
 				"77AD48C7F50C235A"
 			]
 			id: "7EA61521DDA45455"
@@ -524,6 +532,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 1 mekanism.vat_alloy"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "264DF1DEAD51865B"
 					permission_level: 2
 					silent: true
@@ -543,8 +554,8 @@
 					type: "item"
 				}
 			]
-			x: 5.1d
-			y: 6.6d
+			x: -8.46d
+			y: 3.8d
 		}
 	]
 }

@@ -9,13 +9,13 @@
 	id: "1D0E41FC5C3BECC1"
 	images: [
 		{
-			height: 18.1d
+			height: 12.95d
 			image: "alekseyspack:textures/quests/sacrifice_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 24.23d
+			width: 17.33d
 			x: 0.0d
-			y: 2.45d
+			y: -1.05d
 		}
 		{
 			height: 2.4d
@@ -31,12 +31,12 @@
 			image: "alekseyspack:textures/quests/sacrifice_label0.png"
 			order: 1
 			rotation: 0.0d
-			width: 4.3d
-			x: -2.4d
-			y: 4.8d
+			width: 2.39d
+			x: 0.0d
+			y: 0.0d
 		}
 	]
-	order_index: 13
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{
@@ -76,6 +76,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 1 sacrifice.offer_stone"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "3642F409A22AC6B7"
 					permission_level: 2
 					silent: true
@@ -112,6 +115,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 1 sacrifice.offer_steel"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "3A88C5D1962420F3"
 					permission_level: 2
 					silent: true
@@ -148,6 +154,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 2 sacrifice.offer_circuits"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "3EA8795A80CC519E"
 					permission_level: 2
 					silent: true
@@ -184,6 +193,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 3 sacrifice.offer_draconium"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "3775F0B632419F10"
 					permission_level: 2
 					silent: true
@@ -221,6 +233,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 3 sacrifice.offer_shards"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "7FB232239849DB43"
 					permission_level: 2
 					silent: true
@@ -256,6 +271,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 1"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "5F2957EE9C6F7062"
 					permission_level: 2
 					silent: true
@@ -278,336 +296,6 @@
 			]
 			x: 2.4d
 			y: 2.0d
-		}
-		{
-			id: "244CEEAFB275D0EC"
-			optional: true
-			rewards: [
-				{
-					count: 32
-					id: "65E6C1173A029B2F"
-					item: {
-						count: 1
-						id: "minecraft:bone_meal"
-					}
-					type: "item"
-				}
-				{
-					count: 16
-					id: "77A52ACD6D273CC5"
-					item: {
-						count: 1
-						id: "minecraft:apple"
-					}
-					type: "item"
-				}
-				{
-					amount: 40
-					id: "261A795F40220DA8"
-					type: "questshop:coins"
-				}
-			]
-			shape: "hexagon"
-			tasks: [
-				{
-					id: "25D7B1D595DD3CDC"
-					stage: "prestige_island_classic"
-					team_stage: true
-					type: "gamestage"
-				}
-			]
-			x: -4.8d
-			y: 6.4d
-		}
-		{
-			id: "0A73D771B6043432"
-			optional: true
-			rewards: [
-				{
-					id: "147FC68637C64346"
-					item: {
-						count: 1
-						id: "minecraft:fishing_rod"
-					}
-					type: "item"
-				}
-				{
-					count: 32
-					id: "7139EC15E64E580D"
-					item: {
-						count: 1
-						id: "minecraft:clay_ball"
-					}
-					type: "item"
-				}
-				{
-					amount: 40
-					id: "52C1D982CBA1B59F"
-					type: "questshop:coins"
-				}
-			]
-			shape: "hexagon"
-			tasks: [
-				{
-					id: "59DF37A091664AC8"
-					stage: "prestige_island_pond"
-					team_stage: true
-					type: "gamestage"
-				}
-			]
-			x: -2.4d
-			y: 6.4d
-		}
-		{
-			id: "1238B1C3E53BFD57"
-			optional: true
-			rewards: [
-				{
-					id: "5B00F05D9612C9D2"
-					item: {
-						count: 1
-						id: "minecraft:lava_bucket"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "15BB268191FF7A29"
-					item: {
-						count: 1
-						id: "minecraft:ice"
-					}
-					type: "item"
-				}
-				{
-					amount: 40
-					id: "27725645C3C2ED74"
-					type: "questshop:coins"
-				}
-			]
-			shape: "hexagon"
-			tasks: [
-				{
-					id: "313B29F819B1BF0C"
-					stage: "prestige_island_old_school"
-					team_stage: true
-					type: "gamestage"
-				}
-			]
-			x: 0.0d
-			y: 6.4d
-		}
-		{
-			id: "27EC6D1EE000E803"
-			optional: true
-			rewards: [
-				{
-					count: 8
-					id: "51B39547B47A111E"
-					item: {
-						count: 1
-						id: "minecraft:dirt"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "2C2DB89875447E32"
-					item: {
-						count: 1
-						id: "minecraft:birch_sapling"
-					}
-					type: "item"
-				}
-				{
-					amount: 40
-					id: "47EE728A887566DD"
-					type: "questshop:coins"
-				}
-			]
-			shape: "hexagon"
-			tasks: [
-				{
-					id: "49208C65F3D0331C"
-					stage: "prestige_island_lone_tree"
-					team_stage: true
-					type: "gamestage"
-				}
-			]
-			x: 2.4d
-			y: 6.4d
-		}
-		{
-			id: "07789DA1C2D24A6F"
-			optional: true
-			rewards: [
-				{
-					count: 8
-					id: "1C128022AC10F3A7"
-					item: {
-						count: 1
-						id: "minecraft:dirt"
-					}
-					type: "item"
-				}
-				{
-					count: 16
-					id: "4718B30FA07762B4"
-					item: {
-						count: 1
-						id: "minecraft:bone_meal"
-					}
-					type: "item"
-				}
-				{
-					amount: 40
-					id: "3EFC354634AB0A69"
-					type: "questshop:coins"
-				}
-			]
-			shape: "hexagon"
-			tasks: [
-				{
-					id: "239597E93B44E389"
-					stage: "prestige_island_sapling"
-					team_stage: true
-					type: "gamestage"
-				}
-			]
-			x: 4.8d
-			y: 6.4d
-		}
-		{
-			dependencies: [
-				"27EC6D1EE000E803"
-			]
-			id: "27EADAFEECB3896F"
-			optional: true
-			rewards: [
-				{
-					amount: 40
-					id: "18D3D66D1CF0769F"
-					type: "questshop:coins"
-				}
-			]
-			tasks: [
-				{
-					consume_items: true
-					count: 512L
-					id: "5413CA60DFB8B02F"
-					item: {
-						count: 1
-						id: "minecraft:oak_log"
-					}
-					type: "item"
-				}
-			]
-			x: 2.4d
-			y: 8.2d
-		}
-		{
-			dependencies: [
-				"27EADAFEECB3896F"
-			]
-			id: "0AC4C975FD36195C"
-			optional: true
-			rewards: [
-				{
-					amount: 120
-					id: "290FEFA4275C8A91"
-					type: "questshop:coins"
-				}
-				{
-					auto: "enabled"
-					command: "/prestige award 2 sacrifice.lone_apples"
-					id: "619C083DDBE6B738"
-					permission_level: 2
-					silent: true
-					team_reward: true
-					type: "command"
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					consume_items: true
-					count: 64L
-					id: "5E2781898B310850"
-					item: {
-						count: 1
-						id: "minecraft:apple"
-					}
-					type: "item"
-				}
-			]
-			x: 2.4d
-			y: 10.0d
-		}
-		{
-			dependencies: [
-				"07789DA1C2D24A6F"
-			]
-			id: "765D515D111AD658"
-			optional: true
-			rewards: [
-				{
-					amount: 40
-					id: "5E67BE85ABB3D5D0"
-					type: "questshop:coins"
-				}
-			]
-			tasks: [
-				{
-					consume_items: true
-					count: 512L
-					id: "30B6C0E62FD005D1"
-					item: {
-						count: 1
-						id: "minecraft:dirt"
-					}
-					type: "item"
-				}
-			]
-			x: 4.8d
-			y: 8.2d
-		}
-		{
-			dependencies: [
-				"765D515D111AD658"
-			]
-			id: "604474DCF4B73E39"
-			optional: true
-			rewards: [
-				{
-					amount: 120
-					id: "071AF1D7A3BBEE7A"
-					type: "questshop:coins"
-				}
-				{
-					auto: "enabled"
-					command: "/prestige award 2 sacrifice.sapling_green"
-					id: "03E1CA891FDFAE99"
-					permission_level: 2
-					silent: true
-					team_reward: true
-					type: "command"
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					consume_items: true
-					count: 128L
-					id: "1B58EF1DCA6AC10D"
-					item: {
-						count: 1
-						id: "minecraft:oak_sapling"
-					}
-					type: "item"
-				}
-			]
-			x: 4.8d
-			y: 10.0d
 		}
 	]
 }

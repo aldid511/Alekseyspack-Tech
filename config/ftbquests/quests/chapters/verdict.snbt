@@ -2,18 +2,18 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "verdict"
-	group: ""
+	group: "097503D344895135"
 	icon: {
 		id: "minecraft:writable_book"
 	}
 	id: "5870976EE347C702"
 	images: [
 		{
-			height: 23.1d
+			height: 26.95d
 			image: "alekseyspack:textures/quests/verdict_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 30.92d
+			width: 36.07d
 			x: 0.0d
 			y: -4.05d
 		}
@@ -45,7 +45,7 @@
 			y: -5.6d
 		}
 	]
-	order_index: 16
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
@@ -245,6 +245,9 @@
 			size: 1.5d
 			tasks: [
 				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
 					id: "27B1933BD9279571"
 					stage: "prestige_ending_returned"
 					team_stage: true
@@ -315,6 +318,9 @@
 			size: 1.5d
 			tasks: [
 				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
 					id: "15C6FA6052A22432"
 					stage: "prestige_ending_replaced"
 					team_stage: true

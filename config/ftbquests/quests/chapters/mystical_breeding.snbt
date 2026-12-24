@@ -9,13 +9,13 @@
 	id: "092D47EA7BBF4EA1"
 	images: [
 		{
-			height: 24.7d
+			height: 25.55d
 			image: "alekseyspack:textures/quests/mystical_breeding_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 33.06d
-			x: 0.0d
-			y: -0.05d
+			width: 34.2d
+			x: 3.0472902097902095d
+			y: -1.45d
 		}
 		{
 			height: 2.4d
@@ -31,9 +31,9 @@
 			image: "alekseyspack:textures/quests/mystical_breeding_label0.png"
 			order: 1
 			rotation: 0.0d
-			width: 4.3d
-			x: 0.0d
-			y: 9.4d
+			width: 6.2d
+			x: 7.1d
+			y: 5.3d
 		}
 	]
 	order_index: 2
@@ -473,6 +473,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 1 mystical_breeding.diamond_crop"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "79FB2E9363B771A6"
 					permission_level: 2
 					silent: true
@@ -523,9 +526,6 @@
 			y: -4.4d
 		}
 		{
-			dependencies: [
-				"646ECEEB0B7B8EBC"
-			]
 			id: "64865F59BF32D5FE"
 			optional: true
 			rewards: [
@@ -546,13 +546,10 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: 10.8d
+			x: 6.35d
+			y: 6.5d
 		}
 		{
-			dependencies: [
-				"64865F59BF32D5FE"
-			]
 			id: "581D131F5D2F1D56"
 			optional: true
 			rewards: [
@@ -573,11 +570,12 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 10.8d
+			x: 7.85d
+			y: 6.5d
 		}
 		{
 			dependencies: [
+				"64865F59BF32D5FE"
 				"581D131F5D2F1D56"
 			]
 			id: "0AC688C788338AB5"
@@ -591,6 +589,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 1 mystical_breeding.tithe_iron"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "5CA4FD16D58D9F4F"
 					permission_level: 2
 					silent: true
@@ -610,8 +611,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 10.8d
+			x: 7.1d
+			y: 8.0d
 		}
 	]
 }
