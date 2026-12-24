@@ -18,7 +18,7 @@ ProjectE 1.1.0 adds EMC: burn items into it, buy learned items back with it.
 
 ## No EMC value
 
-`config/ProjectE/custom_emc.json` sets these to zero, so they can't be learned, bought or condensed, and anything crafted from them gets no value either: collectors, the Tome, the sigil, the Creative and Nitro Energy Cells, Wyvern / Awakened / Chaotic Cores, chaos shards, awakened draconium, the Extended Crafting ultimate, ender star and crystaltine materials, antimatter pellets, the Ultimate Energy Cube, insanium blocks and supremium blocks, Worldsalt, Worldhearts, Red Matter and its blocks.
+`config/ProjectE/custom_emc.json` sets these to zero, so they can't be learned, bought or condensed, and anything crafted from them gets no value either: collectors, the Tome, the sigil, the Creative and Nitro Energy Cells, Wyvern / Awakened / Chaotic Cores, chaos shards, awakened draconium, the Extended Crafting ultimate, ender star and crystaltine materials, antimatter pellets, the Ultimate Energy Cube, insanium blocks and supremium blocks, Worldsalt, Worldhearts, Red Matter and its blocks, Iron's Spells' mithril and pyrium.
 
 The file ships with the pack, so an update replaces values set in game with `/projecte setemc`.
 
