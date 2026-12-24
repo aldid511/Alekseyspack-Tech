@@ -33,7 +33,7 @@ import org.slf4j.*;
 @EventBusSubscriber(modid = AlekseysPrestige.MODID)
 public final class BootTest {
     static final Logger LOG = LoggerFactory.getLogger("BOOTTEST");
-    static final int[] TRIPS = {1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 8, 9, 9};
+    static final int[] TRIPS = {1, 2, 3, 4, 5, 6, 6, 7, 7, 8, 8, 8, 9, 9, 9};
     static final int EACH = 180;
     static ServerPlayer player; static int tick; static MinecraftServer server;
     static final BlockPos GATE = new BlockPos(3, 180, -400);
@@ -99,26 +99,27 @@ public final class BootTest {
     static void survey(Dungeon d) {
         ServerLevel l = player.serverLevel(); StructureStart s = start(l, d); BoundingBox b = s.getBoundingBox();
         Map<String, Integer> tables = new TreeMap<>(), ores = new TreeMap<>(), mobs = new TreeMap<>(); List<BlockPos> goals = new ArrayList<>(); Map<String, Integer> goalNames = new TreeMap<>();
-        int solid = 0; BlockPos.MutableBlockPos p = new BlockPos.MutableBlockPos();
+        int boxes = 0; BlockPos.MutableBlockPos p = new BlockPos.MutableBlockPos();
         for (int cx = b.minX() >> 4; cx <= b.maxX() >> 4; cx++) for (int cz = b.minZ() >> 4; cz <= b.maxZ() >> 4; cz++) {
             var c = l.getChunk(cx, cz);
             for (BlockPos q : c.getBlockEntitiesPos()) if (c.getBlockEntity(q) instanceof RandomizableContainerBlockEntity r && r.getLootTable() != null) tables.merge(r.getLootTable().location().getPath(), 1, Integer::sum);
+            for (BlockPos q : c.getBlockEntitiesPos()) { var be = c.getBlockEntity(q); String id = BuiltInRegistries.BLOCK.getKey(c.getBlockState(q).getBlock()).getPath(); if (id.contains("chest") || id.contains("barrel")) { if (boxes++ < 3) log("  box " + id + " " + be.getClass() + " " + be.saveWithFullMetadata(l.registryAccess())); } }
             for (int x = 0; x < 16; x++) for (int z = 0; z < 16; z++) for (int y = -60; y < 160; y++) {
                 BlockState st = c.getBlockState(p.set((cx << 4) + x, y, (cz << 4) + z)); if (st.isAir()) continue;
                 String id = BuiltInRegistries.BLOCK.getKey(st.getBlock()).getPath();
                 if (id.endsWith("_ore") || id.equals("ancient_debris")) ores.merge(id, 1, Integer::sum);
-                if (id.equals("cinderous_keystone") || id.equals("trial_spawner") || id.equals("ice_spider_egg")) { goals.add(p.immutable()); goalNames.merge(id, 1, Integer::sum); }
+                if (id.equals("cinderous_soul_rune") || id.equals("trial_spawner") || id.equals("ice_spider_egg")) { goals.add(id.equals("trial_spawner") ? goals.size() : 0, p.immutable()); goalNames.merge(id, 1, Integer::sum); }
             }
         }
         for (Entity e : l.getEntities((Entity) null, AABB.of(b).inflate(8), e -> e instanceof Mob)) {
             String id = BuiltInRegistries.ENTITY_TYPE.getKey(e.getType()).toString(); mobs.merge(id, 1, Integer::sum);
-            if (id.equals(d.guardian.toString()) || id.endsWith("dead_king_corpse")) { goals.add(e.blockPosition()); goalNames.merge(id, 1, Integer::sum); }
+            if (id.equals(d.guardian.toString()) || id.endsWith("dead_king_corpse")) { goals.add(0, e.blockPosition()); goalNames.merge(id, 1, Integer::sum); }
         }
         long t = System.currentTimeMillis(); Set<BlockPos> walked = walk(l, player.blockPosition(), b);
         log("SURVEY " + d + " box y " + b.minY() + ".." + b.maxY() + " size " + b.getXSpan() + "x" + b.getZSpan() + " pieces " + s.getPieces().size() + " first " + s.getPieces().getFirst().getBoundingBox()
                 + " biome " + l.getBiome(player.blockPosition()).unwrapKey().get().location().getPath() + " ground " + l.getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.WORLD_SURFACE, b.minX() - 20, b.minZ() - 20));
-        log("  chests " + tables); log("  mobs " + mobs + " ores " + ores + " goals " + goalNames);
-        int n = 0; for (BlockPos g : goals) if (n++ < 6) log("  goal " + g.toShortString() + " closest walk " + near(walked, g) + " reach " + walked.size());
+        log("  chests " + tables); log("  mobs " + mobs + " ores " + ores + " boxes " + boxes + " goals " + goalNames);
+        int n = 0; for (BlockPos g : goals) if (n++ < 5) log("  goal " + g.toShortString() + " closest walk " + near(walked, g) + " reach " + walked.size());
         log("  walkMs " + (System.currentTimeMillis() - t) + " light " + l.getMaxLocalRawBrightness(player.blockPosition()));
     }
 
