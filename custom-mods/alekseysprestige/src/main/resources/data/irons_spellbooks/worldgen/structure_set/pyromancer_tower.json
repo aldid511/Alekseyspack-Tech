@@ -1,0 +1,12 @@
+{
+ "placement": {
+  "type": "alekseysprestige:dungeon",
+  "tier": 4
+ },
+ "structures": [
+  {
+   "structure": "irons_spellbooks:pyromancer_tower",
+   "weight": 1
+  }
+ ]
+}

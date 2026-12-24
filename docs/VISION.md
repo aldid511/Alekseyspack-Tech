@@ -52,7 +52,7 @@ Build the suggestion until Aleksey says otherwise, and say so in the PR. The sug
 | Question | Suggestion | Holds up |
 |---|---|---|
 | What is the faction's goal? | Finish the Magnum Opus, which the Concordance declared impossible | Last chapter |
-| How many quests does the better ending need? | 45 over all runs; one full run has 19 without any keys and 27 with all of them, plus one on an island with its own turn-ins. Built, and set in `prestige_shop.json` | Endings |
+| How many quests does the better ending need? | 45 over all runs; one full run has 21 without any keys and 29 with all of them, plus one on an island with its own turn-ins. Built, and set in `prestige_shop.json` | Endings |
 | What are the side clusters called? | Offerings (open), Dispensations (need a key), and Tithes for the turn-ins in The Sacrifice. Set in `layout.py` | Nothing |
 | What is hub EMC called? | Quintessence. Set in `lab.json` | Nothing |
 | Can island EMC become hub EMC? | No, or farms would make it unlimited | Nothing |

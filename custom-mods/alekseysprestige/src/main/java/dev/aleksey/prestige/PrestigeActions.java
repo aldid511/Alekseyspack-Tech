@@ -116,6 +116,7 @@ public final class PrestigeActions {
         team.runQuests.clear();
         team.reached.clear();
         team.sigils.clear();
+        team.dungeons.clear();
         team.shopOpen = true;
         if (!team.island.isEmpty()) team.finishedIslands.add(team.island);
         team.island = "";

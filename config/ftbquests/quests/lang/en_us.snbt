@@ -6,6 +6,7 @@
 	chapter.196FFD5A84A1E07E.title: "The Terms"
 	chapter.1D0E41FC5C3BECC1.title: "The Sacrifice"
 	chapter.1E8B8B9F5C68C68A.title: "1. Exile"
+	chapter.1FD4041F4511584D.title: "The Worldgates"
 	chapter.2116E36648747DD2.title: "Transmutation"
 	chapter.2185B56913185F49.title: "Nine Small Flames"
 	chapter.22342087C3E31DF2.title: "4. The Athanor"
@@ -119,6 +120,14 @@
 		"Eight stacks of smooth stone."
 	]
 	quest.06A306E4AD0D4159.title: "Floors for a Hall"
+	quest.06DF0C6FC038D425.quest_desc: [
+		"The other did not. They haven't spoken since."
+		""
+		"The tower burned down. Its owner is fine with that."
+		""
+		"The ruin is the easy part. Look for the stairs, because the pyromancer is in the cellar."
+	]
+	quest.06DF0C6FC038D425.title: "IV. The Pyromancer Tower"
 	quest.071C3756E6A25B23.quest_desc: [
 		"The ring is whole. The ninth flame belongs to the Ninth Athanor."
 		""
@@ -729,6 +738,22 @@
 		"The Powah manual has the shape. Keep it cool."
 	]
 	quest.30638276005CB286.title: "Powah Reactor"
+	quest.312C4D270A43FC73.quest_desc: [
+		"The Concordance's crowns are made of it. So was the lock on your cell."
+		""
+		"Lighter than steel, and harder to find than an honest alchemist."
+		""
+		"Only the dungeons have it, as scrap: in some of the chests, and always on the last two bosses."
+	]
+	quest.312C4D270A43FC73.title: "Mithril"
+	quest.31CA2D20DFC4EA0A.quest_desc: [
+		"The Concordance hires them when it would rather not be seen. The invoices are all here."
+		""
+		"They have a flag, a wall and very poor manners."
+		""
+		"Pillagers and vindicators hold the yard. The archevoker is at the top of the tower, and will not come down for you."
+	]
+	quest.31CA2D20DFC4EA0A.title: "V. The Evoker Fort"
 	quest.31FE94E8F549FF81.quest_desc: [
 		"A star, packed in the dust of places that did not exist until you asked."
 		""
@@ -815,6 +840,16 @@
 		"Make the ingots while you're away doing something else."
 	]
 	quest.3972B483211082B8.title: "Sixteen Crystals"
+	quest.39EF1C6595DD0076.quest_desc: [
+		"The Athanor's scouts mapped nine ruins before the sentence, and folded a door to each into a brass dish. The Concordance never learned what the dishes were."
+		""
+		"A portal that fits in your pocket. The Concordance would like a word."
+		""
+		"Click the checkmark for your first Dungeon Worldgate. Set it down with two free blocks above it and walk into the light. Break it to take it along."
+		""
+		"You also get a Hub Recall. Right-click it and three seconds later you're in the hub, wherever you were."
+	]
+	quest.39EF1C6595DD0076.title: "A Door in a Box"
 	quest.39F13F89AD018DB9.quest_desc: [
 		"Energy Collectors make EMC from light. Use the sigil in the recipe, you keep it."
 	]
@@ -863,6 +898,14 @@
 		"It's made of parts. EMI has them. Charge it before you jump."
 	]
 	quest.3BED08094D020C6F.title: "Jetpack"
+	quest.3D1E9E197D7854AB.quest_desc: [
+		"Two armies, one oath. The armour still keeps it."
+		""
+		"Nobody won."
+		""
+		"The knights rise once you walk to the middle of the field. Bring them down five times."
+	]
+	quest.3D1E9E197D7854AB.title: "VII. The Ancient Battleground"
 	quest.3DCBDB08B90C2321.quest_desc: [
 		"Diamonds, farmed. Took a while, huh."
 		""
@@ -909,6 +952,16 @@
 		"One last recipe on the biggest table. It wants a little of everything. You did it. Nice work."
 	]
 	quest.40E2EF55C70C7B7E.title: "Unlimited Power"
+	quest.40F42E79867B0CAF.quest_desc: [
+		"The First Flamebearer. Nine flames on the Athanor's seal, and the first was lit from his."
+		""
+		"All those gates, and it ends with a bell."
+		""
+		"The gate opens at the edge of the arena, high up in the citadel. Walk to the middle and ring the Cinderous Soulcaller. Tyros answers. Halfway through he takes to the air: hurt him quickly then, or take cover."
+		""
+		"The bell breaks when it works. If he wins, make another from cinder essence, netherite scrap and mithril."
+	]
+	quest.40F42E79867B0CAF.title: "IX. The Citadel"
 	quest.41DDF6384AE8A872.quest_desc: [
 		"Look smart. Also see numbers."
 		""
@@ -979,6 +1032,14 @@
 		"There's no ore for these out here. Your sieve's better meshes might know something. Save them, the farming chapter wants them."
 	]
 	quest.46C7849D3C241F65.title: "Prosperity Shards"
+	quest.477B84EDB249D814.quest_desc: [
+		"He asked the Founder for a way not to die. The Founder refused. Someone else said yes."
+		""
+		"He's only resting."
+		""
+		"You land in the far halls. Find the throne room, and touch the skeleton on the throne when you're ready. Not before. He gets up again when you think it's over."
+	]
+	quest.477B84EDB249D814.title: "VIII. The Catacombs"
 	quest.482A75BD350EC346.quest_desc: [
 		"A stack of copper. Create will eat all of it."
 	]
@@ -1273,6 +1334,16 @@
 		"Read the Information Tablet twice. Build it far away. Then read it again."
 	]
 	quest.5AA6D7750D177A7D.title: "Draconic Reactor"
+	quest.5BDD0C18DCA5ADCD.quest_desc: [
+		"The first name on the scouts' map. The note beside it says only: do not drink anything."
+		""
+		"A nice little cottage. Something is boiling."
+		""
+		"The apothecarist doesn't mind visitors until you start a fight. Start a fight."
+		""
+		"There are no ores out here, so leave the pickaxe at home. What's worth having is in the chests. A gold gate where you land leads back."
+	]
+	quest.5BDD0C18DCA5ADCD.title: "I. The Mangrove Hut"
 	quest.5C70104A1C601A31.quest_desc: [
 		"Four stars, not the sky kind."
 		""
@@ -1593,6 +1664,14 @@
 		"512 oak logs, taken."
 	]
 	quest.75E2D8D7343A8B56.title: "Timber from One Tree"
+	quest.76076D1797C3790A.quest_desc: [
+		"A Concordance ship, sent to find the same ruins. The report says it was never launched."
+		""
+		"Parking was always going to be a problem."
+		""
+		"The crew never left. Put twelve strays to rest and search the captain's quarters."
+	]
+	quest.76076D1797C3790A.title: "II. The Impaled Icebreaker"
 	quest.774AB65FFC3B9B1B.quest_desc: [
 		"They will tell you no exile has managed this. They are wrong, but not by much."
 		""
@@ -1601,6 +1680,14 @@
 		"You know the shape. Bring armor, food, potions, and a backup plan."
 	]
 	quest.774AB65FFC3B9B1B.title: "The Wither"
+	quest.7768E81D52C0485B.quest_desc: [
+		"Two students left the colleges in one winter. One loved the cold."
+		""
+		"Heating not included."
+		""
+		"The cryomancer lives in the tower and answers rudeness with ice. Keep moving."
+	]
+	quest.7768E81D52C0485B.title: "III. The Mountain Tower"
 	quest.77AD48C7F50C235A.quest_desc: [
 		"A stack of basic control circuits. An infuser line helps."
 	]
@@ -1655,6 +1742,14 @@
 		"Ten wart or vines make one dirt."
 	]
 	quest.7ACD4B0A9F3B9AB4.title: "The First Soil"
+	quest.7B30668AE27BD9E9.quest_desc: [
+		"The scouts drew this one very small, and very far from their camp."
+		""
+		"You know that feeling of something on your neck?"
+		""
+		"The fort leads down into the ice. The spiders sleep in frosted eggs, and breaking one wakes it."
+	]
+	quest.7B30668AE27BD9E9.title: "VI. The Ice Spider Den"
 	quest.7B4173595DAD5D13.quest_desc: [
 		"Four cubes that hold a silly amount of power."
 		""
@@ -1726,6 +1821,7 @@
 	reward.00E16D5E3A1581ED.title: "3,000 Quintessence"
 	reward.00EB68E2DE63E181.title: "800 Quintessence"
 	reward.010B77AE74407303.title: "2,000 Quintessence"
+	reward.015723FB0405B073.title: "4,000 Quintessence"
 	reward.0179D0DAD75B722F.title: "2,500 Quintessence"
 	reward.01E6F9ADC1AEFC6C.title: "Lab recipes from this chapter work"
 	reward.028D91F7407AC968.title: "500 Quintessence"
@@ -1776,6 +1872,7 @@
 	reward.0ED8762639DCE668.title: "3,200 Quintessence"
 	reward.0EE19CCBA57B938A.title: "4,000 Quintessence"
 	reward.0EE3A53F13DDB89C.title: "2,000 Quintessence"
+	reward.0F98C8ADCA08B38F.title: "4,000 Quintessence"
 	reward.1000E4E5AEA44DD1.title: "7,500 Quintessence"
 	reward.10269FCF6F51AFBE.title: "2,500 Quintessence"
 	reward.10851CED33D18625.title: "20,000 Quintessence"
@@ -1803,20 +1900,24 @@
 	reward.193FD1C34F37D6C9.title: "4,500 Quintessence"
 	reward.198497BD3022B809.title: "Prestige points: 1"
 	reward.19FB695BE0A85F9C.title: "500 Quintessence"
+	reward.1A4FAA91A090CBC1.title: "Prestige points: 2"
 	reward.1AB08D1E435B19A6.title: "4,000 Quintessence"
 	reward.1B4D4F1D453A583F.title: "3,000 Quintessence"
 	reward.1B71E87635A14C95.title: "The Transmutation Lab can teach: Rift Goods"
 	reward.1D1A09CC3040ECE3.title: "7,500 Quintessence"
 	reward.1D69B934BFAB4605.title: "12,000 Quintessence"
+	reward.1D94C9D3190F1DE2.title: "4,000 Quintessence"
 	reward.1E1C93C8393B9117.title: "2,000 Quintessence"
 	reward.1E249825845D7EB3.title: "4,000 Quintessence"
 	reward.1ECD6802CD7470F2.title: "2,500 Quintessence"
 	reward.20061C93286DF085.title: "The Transmutation Lab can teach: Beasts"
 	reward.20F56A98D366C7FA.title: "Prestige points: 3"
 	reward.21255FC948769AED.title: "2,000 Quintessence"
+	reward.21A762650F5E46EE.title: "4,000 Quintessence"
 	reward.21B643EC427E0D1D.title: "The Transmutation Lab can teach: Draconium"
 	reward.21D7823492CFDD23.title: "1,500 Quintessence"
 	reward.21FA3D7A15687D7D.title: "The Transmutation Lab can teach: The Hearth"
+	reward.224A1152207F0714.title: "4,000 Quintessence"
 	reward.231F82AF40E702F7.title: "7,500 Quintessence"
 	reward.2347FD4B80FB89DA.title: "5,000 Quintessence"
 	reward.23B95ED88B3D387A.title: "3,000 Quintessence"
@@ -1831,6 +1932,7 @@
 	reward.27253F91F0713F9B.title: "Prestige points: 1"
 	reward.2730CF3F5AED7979.title: "800 Quintessence"
 	reward.276DC40454833FB1.title: "3,600 Quintessence"
+	reward.276E889B3058411D.title: "4,000 Quintessence"
 	reward.2838AEB2DD9B83AB.title: "20,000 Quintessence"
 	reward.284B28CD6BFB8356.title: "800 Quintessence"
 	reward.28AA7548A5108380.title: "1,200 Quintessence"
@@ -1914,6 +2016,7 @@
 	reward.44B6D55CA07F4356.title: "12,000 Quintessence"
 	reward.45443C6EF6F7F101.title: "Calls the envoy"
 	reward.45A0ECB021735BFB.title: "9,000 Quintessence"
+	reward.464851B399E1A0B9.title: "Prestige points: 4"
 	reward.470EA9EAFC9A8E62.title: "1,200 Quintessence"
 	reward.47718AD5672C8949.title: "3,000 Quintessence"
 	reward.477FE32219B8DF0F.title: "2,000 Quintessence"
@@ -1924,6 +2027,7 @@
 	reward.49CC22F937626581.title: "The Transmutation Lab can teach: Trophies"
 	reward.4A3E10549AFB9295.title: "Prestige points: 2"
 	reward.4A3EBF2252FE823A.title: "2,500 Quintessence"
+	reward.4A6AF3C7FBD54E9C.title: "20,000 Quintessence"
 	reward.4D6937EE0F52D081.title: "The Transmutation Lab can teach: Steel"
 	reward.4DBC4DC958C7032B.title: "12,000 Quintessence"
 	reward.4E4EDF08442AA3C7.title: "The Transmutation Lab can teach: Chambers"
@@ -1934,6 +2038,7 @@
 	reward.4F9EDBE02ABE090B.title: "500 Quintessence"
 	reward.4FAE0154C58A4295.title: "1,200 Quintessence"
 	reward.5224AB459E2E4281.title: "The Transmutation Lab can teach: Nether"
+	reward.52524160FA1E888A.title: "4,000 Quintessence"
 	reward.52663C6267ABDB37.title: "3,000 Quintessence"
 	reward.5307C82868F1D964.title: "4,000 Quintessence"
 	reward.53870C6C546CBCD9.title: "1,000 Quintessence"
@@ -1999,8 +2104,10 @@
 	reward.665DEF41B4DC0F51.title: "4,000 Quintessence"
 	reward.666AC54C4D038879.title: "800 Quintessence"
 	reward.66E1AFF74A691A6A.title: "1,500 Quintessence"
+	reward.6747C76390EF03D6.title: "4,000 Quintessence"
 	reward.67CEC858A8DD24D4.title: "500 Quintessence"
 	reward.690CCCD9A1C8E7B1.title: "4,000 Quintessence"
+	reward.6A998DC03878511F.title: "12,000 Quintessence"
 	reward.6ABAB5839BE71B19.title: "1,200 Quintessence"
 	reward.6ACDCA6552B3A2BF.title: "1,000 Quintessence"
 	reward.6B77B1CF86BE16B0.title: "3,000 Quintessence"
@@ -2029,6 +2136,7 @@
 	reward.72600DEABEA179D1.title: "1,000 Quintessence"
 	reward.729A3259C9F6372E.title: "1,200 Quintessence"
 	reward.72AA4A765E02E940.title: "4,000 Quintessence"
+	reward.72B61DC2D13A3EF2.title: "4,000 Quintessence"
 	reward.737CC645C30EB588.title: "1,500 Quintessence"
 	reward.73E52B3C71FCF083.title: "2,500 Quintessence"
 	reward.7439C6EFA51FC97D.title: "800 Quintessence"

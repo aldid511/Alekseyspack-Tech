@@ -1,0 +1,12 @@
+{
+ "placement": {
+  "type": "alekseysprestige:dungeon",
+  "tier": 9
+ },
+ "structures": [
+  {
+   "structure": "irons_spellbooks:citadel",
+   "weight": 1
+  }
+ ]
+}

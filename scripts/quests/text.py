@@ -626,3 +626,48 @@ DESC['intro_again'] = 'Pick your next island at a gate in the hub. Quests are fr
 DESC['intro_coins'] = 'Most quests pay Quintessence, the EMC of the hub. It is yours alone, and a prestige never takes it. Island EMC can\'t become Quintessence.\n\nThe Quartermaster runs the Transmutation Lab in the hub. Quests open sets of recipes there. Learn a set with Quintessence or prestige points, then make its items with Quintessence.\n\nYou keep what you learned. Some sets only work once your current run reaches their chapter, and your island\'s Transmutation Table refuses what the lab makes.'
 DESC['intro_ending'] = 'The last quest of Magnum Opus calls the envoy. The ending you get depends on how many prestige quests you have finished across all your runs.\n\nEither ending opens endless mode.'
 DESC['intro_share'] = "Playing with friends? You can share your EMC and learned items. Skip this if you play alone.\n\n1. One teammate types /teamper invite and the friend's name.\n2. The friend clicks Accept in chat. They use the team's EMC and learned items while they stay in it.\n3. /teamper members lists the team. /teamper leave leaves it.\n\nThis team is separate from your FTB team, so keep it inside one FTB team: a prestige empties the whole shared pool. Invitations are lost if the server restarts."
+
+# The Worldgates
+DESC.update({
+    "gate_begin": "A portal that fits in your pocket. The Concordance would like a word.\n\n"
+                  "Click the checkmark for your first Dungeon Worldgate. Set it down with two free blocks above it and walk into the light. "
+                  "Break it to take it along.\n\n"
+                  "You also get a Hub Recall. Right-click it and three seconds later you're in the hub, wherever you were.",
+    "gate_hut": "A nice little cottage. Something is boiling.\n\n"
+                "The apothecarist doesn't mind visitors until you start a fight. Start a fight.\n\n"
+                "There are no ores out here, so leave the pickaxe at home. What's worth having is in the chests. A gold gate where you land leads back.",
+    "gate_wreck": "Parking was always going to be a problem.\n\n"
+                  "The crew never left. Put twelve strays to rest and search the captain's quarters.",
+    "gate_tower": "Heating not included.\n\n"
+                  "The cryomancer lives in the tower and answers rudeness with ice. Keep moving.",
+    "gate_pyre": "The tower burned down. Its owner is fine with that.\n\n"
+                 "The ruin is the easy part. Look for the stairs, because the pyromancer is in the cellar.",
+    "gate_fort": "They have a flag, a wall and very poor manners.\n\n"
+                 "Pillagers and vindicators hold the yard. The archevoker is at the top of the tower, and will not come down for you.",
+    "gate_den": "You know that feeling of something on your neck?\n\n"
+                "The fort leads down into the ice. The spiders sleep in frosted eggs, and breaking one wakes it.",
+    "gate_field": "Nobody won.\n\n"
+                  "The knights rise once you walk to the middle of the field. Bring them down five times.",
+    "gate_king": "He's only resting.\n\n"
+                 "You land in the far halls. Find the throne room, and touch the skeleton on the throne when you're ready. "
+                 "Not before. He gets up again when you think it's over.",
+    "gate_tyros": "All those gates, and it ends with a bell.\n\n"
+                  "The gate opens at the edge of the arena, high up in the citadel. Walk to the middle and ring the Cinderous Soulcaller. Tyros answers. "
+                  "Halfway through he takes to the air: hurt him quickly then, or take cover.\n\n"
+                  "The bell breaks when it works. If he wins, make another from cinder essence, netherite scrap and mithril.",
+    "gate_mithril": "Lighter than steel, and harder to find than an honest alchemist.\n\n"
+                    "Only the dungeons have it, as scrap: in some of the chests, and always on the last two bosses.",
+})
+STORY.update({
+    "gate_begin": "The Athanor's scouts mapped nine ruins before the sentence, and folded a door to each into a brass dish. The Concordance never learned what the dishes were.",
+    "gate_hut": "The first name on the scouts' map. The note beside it says only: do not drink anything.",
+    "gate_wreck": "A Concordance ship, sent to find the same ruins. The report says it was never launched.",
+    "gate_tower": "Two students left the colleges in one winter. One loved the cold.",
+    "gate_pyre": "The other did not. They haven't spoken since.",
+    "gate_fort": "The Concordance hires them when it would rather not be seen. The invoices are all here.",
+    "gate_den": "The scouts drew this one very small, and very far from their camp.",
+    "gate_field": "Two armies, one oath. The armour still keeps it.",
+    "gate_king": "He asked the Founder for a way not to die. The Founder refused. Someone else said yes.",
+    "gate_tyros": "The First Flamebearer. Nine flames on the Athanor's seal, and the first was lit from his.",
+    "gate_mithril": "The Concordance's crowns are made of it. So was the lock on your cell.",
+})

@@ -1,0 +1,12 @@
+{
+ "placement": {
+  "type": "alekseysprestige:dungeon",
+  "tier": 2
+ },
+ "structures": [
+  {
+   "structure": "irons_spellbooks:impaled_icebreaker",
+   "weight": 1
+  }
+ ]
+}

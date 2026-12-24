@@ -12,4 +12,4 @@ The changes are in `kubejs/server_scripts/magic.js`.
 
 ## Iron's Spells
 
-Not gated. Mithril and pyrium have no EMC. Its dungeons can't appear in the void overworld; a separate world for them is being built.
+Not gated. Mithril and pyrium have no EMC. Its dungeons stand in a world of their own, reached through Dungeon Worldgates: see `docs/WORLDGATES.md`.
