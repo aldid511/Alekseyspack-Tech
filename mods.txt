@@ -40,6 +40,8 @@ mr mystical-agradditions
 cf agricraft-rereloaded
 # Alchemy (EMC). Gates: kubejs/server_scripts/emc.js
 cf projecte
+# Shares island EMC and learned items with a /teamper team
+mr teamprojecte-reborn
 mr modern-chickens
 mr productivebees
 # Power, storage, utility
