@@ -24,7 +24,7 @@ public class StandBlock extends BaseEntityBlock {
     public static final int ENDINGS = 16;
     /** The endings in the order of their pedestals. */
     public static final List<String> ENDING_ORDER = List.of(Finale.RETURNED, Finale.REPLACED);
-    public static final IntegerProperty INDEX = IntegerProperty.create("index", 0, 17);
+    public static final IntegerProperty INDEX = IntegerProperty.create("index", 0, 0);
     private static final MapCodec<StandBlock> CODEC = simpleCodec(StandBlock::new);
     private static final VoxelShape SHAPE = Block.box(3, 1, 3, 13, 13, 13);
 
