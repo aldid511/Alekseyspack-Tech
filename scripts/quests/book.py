@@ -630,12 +630,45 @@ c += [
 ]
 POINTS.update({"gate_king": 2, "gate_tyros": 4})
 
+# ---------------------------------------------------------------- 18
+# Theurgy: the chapter follows the order things are built in. Gates and yields: docs/MAGIC.md.
+TH = "theurgy"
+c = chapter("theurgy", "The Hermetic Art", f"{TH}:liquefaction_cauldron")
+
+
+def art(key, title, tasks, deps, **kw):
+    return Q(key, title, tasks, deps, rewards=[essence(800)], **kw)
+
+
+c += [
+    art("th_book", "The Hermetica", [part("modonomicon:modonomicon", {"modonomicon:book_id": "theurgy:the_hermetica"})],
+        ["andesite_alloy"], shape="hexagon", size=1.5),
+    art("th_brazier", "A Better Fire", [item(f"{TH}:pyromantic_brazier")], ["th_book"]),
+    art("th_solvent", "The Solvent", [item(f"{TH}:sal_ammoniac_accumulator"), item(f"{TH}:sal_ammoniac_tank")], ["th_brazier"]),
+    art("th_sulfur", "Sulfur, the Soul", [item(f"{TH}:liquefaction_cauldron"), item(f"{TH}:alchemical_sulfur_iron", 2)], ["th_solvent"],
+        shape="diamond"),
+    art("th_salt", "Salt, the Body", [item(f"{TH}:calcination_oven"), item(f"{TH}:alchemical_salt_mineral", 2)], ["th_brazier"],
+        shape="diamond"),
+    art("th_mercury", "Mercury, the Spirit", [item(f"{TH}:distiller"), item(f"{TH}:mercury_shard", 4)], ["th_brazier"], shape="diamond"),
+    art("th_incubator", "Whole Again", [item(f"{TH}:incubator"), item(f"{TH}:incubator_sulfur_vessel"),
+                                        item(f"{TH}:incubator_salt_vessel"), item(f"{TH}:incubator_mercury_vessel")],
+        ["th_sulfur", "th_salt", "th_mercury"], shape="gear", size=2.0),
+    art("th_reform", "Reformation", [item(f"{TH}:mercury_catalyst"), item(f"{TH}:sulfuric_flux_emitter"),
+                                     item(f"{TH}:reformation_source_pedestal"), item(f"{TH}:reformation_target_pedestal"),
+                                     item(f"{TH}:reformation_result_pedestal")], ["th_incubator"], shape="hexagon", size=1.5),
+    art("th_ferment", "Change of Kind", [item(f"{TH}:fermentation_vat")], ["th_reform"], optional=True),
+    art("th_digest", "Change of Rank", [item(f"{TH}:digestion_vat"), item(f"{TH}:purified_gold")], ["th_reform"], optional=True),
+    art("th_flux", "Fire at a Distance", [item(f"{TH}:caloric_flux_emitter")], ["th_brazier"], optional=True),
+    art("th_logistics", "Quicksilver Roads", [item(f"{TH}:mercurial_wand"), item(f"{TH}:logistics_item_extractor"),
+                                              item(f"{TH}:logistics_item_inserter")], ["th_mercury"], optional=True),
+]
+
 # ---------------------------------------------------------------- book order
 # The Sacrifice (the Tithes) right after The Terms so it is easy to find, then the main story in play order, then the folders. (CHAPTERS keeps its old order so the
 # automatic hub EMC doesn't move.)
 MAIN = ["prologue", "sacrifice", "island_life", "ores_from_dust", "mystical_breeding", "create", "immersive_engineering", "mekanism",
         "storage", "beyond_the_wither", "new_worlds", "magnum_opus"]
-GROUPS = [("side", "Side Works", ["worldgates", "resource_animals", "transmutation", "gear", "atelier", "verdict"]),
+GROUPS = [("side", "Side Works", ["theurgy", "worldgates", "resource_animals", "transmutation", "gear", "atelier", "verdict"]),
           ("isles", "Island Chronicles", ["island_cold_athanor", "island_broken_ring"])]
 
 # The quest that hands the player on to the next main chapter.

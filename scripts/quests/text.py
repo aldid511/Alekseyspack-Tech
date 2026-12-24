@@ -671,3 +671,33 @@ STORY.update({
     "gate_tyros": "The First Flamebearer. Nine flames on the Athanor's seal, and the first was lit from his.",
     "gate_mithril": "The Concordance's crowns are made of it. So was the lock on your cell.",
 })
+
+# The Hermetic Art (Theurgy)
+DESC.update({
+    'th_book': "Theurgy takes matter apart into three principles and puts it back together. Sulfur is what a thing is, Salt is its body, Mercury is its energy.\n\nWhat it gets you: two Sulfur from one ore, so twice the ingots, and later the means to turn one material into another.\n\nThe guide is The Hermetica: a book and two sand in a crafting table. It shows every setup step by step.",
+    'th_brazier': "The Pyromantic Brazier goes under a machine and heats it. Feed it coal or charcoal. Every apparatus here stands on one.",
+    'th_solvent': "The Accumulator drips Sal Ammoniac from water into the Tank under it. Fill the Accumulator with water and wait. A Sal Ammoniac Crystal in the water speeds it up.",
+    'th_sulfur': "Fill the Liquefaction Cauldron with a bucket of Sal Ammoniac, right click it with raw iron or iron ore, and light the brazier below. You get 2 Iron Sulfur.",
+    'th_salt': "Put ores, raw metals or ingots in the Calcination Oven for Mineral Salt. The salt has to match the sulfur: metals and gems take Mineral Salt, plants take Plant Salt.",
+    'th_mercury': "The Distiller turns almost anything into Mercury Shards: crops, stone, sand, food. Cheap things take several for one shard.",
+    'th_incubator': "Put Sulfur, Salt and Mercury in their three vessels around the Incubator and heat it. Out comes the item. This is the whole loop: ore in, twice the ingots out.",
+    'th_reform': "Reformation turns one Sulfur into another of the same kind and rank, such as lapis into quartz. A Mercury Catalyst makes Mercury Flux, the emitter drives the change, and three pedestals hold source, target and result.",
+    'th_ferment': "The Fermentation Vat turns Sulfur into Niter, the idea of its kind. Reform Niter to cross from gems to metals.",
+    'th_digest': "The Digestion Vat joins lesser Niter into greater, such as common metals into rare. This is how iron ends up as gold. Purified Gold is the catalyst.",
+    'th_flux': "A Caloric Flux Emitter heats machines from a distance, so you can retire the coal.",
+    'th_logistics': "Link Mercurial nodes with the wand to move items and liquids between machines. Put an extractor on one end and an inserter on the other.",
+})
+STORY.update({
+    'th_book': "The Concordance lists this art as a hobby. The list of what it forbids says otherwise.",
+    'th_brazier': "The first Athanor was a fire that never went out.",
+    'th_solvent': "Water, waited on.",
+    'th_sulfur': "Take the soul out of a thing and see what is left.",
+    'th_salt': "Ash is honest. It is what stays.",
+    'th_mercury': "It runs from whoever holds it too tightly.",
+    'th_incubator': "Three made one. The elders would have wept, then taxed it.",
+    'th_reform': "Nothing is only what it is.",
+    'th_ferment': "Patience, and a little rot.",
+    'th_digest': "Lead into gold was always a metaphor. Until you do it.",
+    'th_flux': "No more coal under the fingernails.",
+    'th_logistics': "Mercury was also the messenger.",
+})

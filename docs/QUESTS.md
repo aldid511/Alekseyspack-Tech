@@ -27,7 +27,7 @@ Main story, in play order (`MAIN` in `book.py`). The Terms comes first, then The
 10. Magnum Opus: everything the Creative Energy Cell is made of
 
 - The Terms: explains prestige. The Sacrifice: Tithes, the turn-ins that pay prestige points.
-- Side Works: The Worldgates (dungeons), Living Stock (chickens and bees), Transmutation (ProjectE), Movement (jetpacks, Angel Ring, Building Gadgets, MekaSuit), The Atelier (Rechiseled, building wands, RFTools Builder), The Two Letters.
+- Side Works: The Hermetic Art (Theurgy), The Worldgates (dungeons), Living Stock (chickens and bees), Transmutation (ProjectE), Movement (jetpacks, Angel Ring, Building Gadgets, MekaSuit), The Atelier (Rechiseled, building wands, RFTools Builder), The Two Letters.
 - Island Chronicles: What the Fire Left (Cold Athanor), Nine Small Flames (Broken Ring).
 
 `worldgates` (The Worldgates) is a side chapter: nine dungeons, each quest giving the gate to the next (docs/WORLDGATES.md).

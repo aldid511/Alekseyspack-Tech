@@ -1,4 +1,5 @@
 {
+	chapter.06C17FAC00190D88.title: "The Hermetic Art"
 	chapter.092D47EA7BBF4EA1.title: "3. Crop Sticks"
 	chapter.0E77E388D0A9F0D1.title: "7. The Lattice"
 	chapter.10138904D2605D92.title: "6. The Refinery"
@@ -405,6 +406,12 @@
 		"Liquids go in through a Task Screen (The Altar gives one): place it, right click it, pick this quest's liquid and pipe it in. It is taken for good."
 	]
 	quest.14F9B1EC98A2895E.title: "Osmium Vaults"
+	quest.150A2840F003BA54.quest_desc: [
+		"Patience, and a little rot."
+		""
+		"The Fermentation Vat turns Sulfur into Niter, the idea of its kind. Reform Niter to cross from gems to metals."
+	]
+	quest.150A2840F003BA54.title: "Change of Kind"
 	quest.156136EC279BD56C.quest_desc: [
 		"What you took from the Guardian was never meant to be held. The Triumvirate wants it anyway."
 		""
@@ -460,6 +467,16 @@
 		"It's a crop, of course. One parent comes from the Nether side of things, the other from the sand."
 	]
 	quest.1919BE58AF5DC635.title: "Certus Quartz"
+	quest.1A227C1B33D15C44.quest_desc: [
+		"The Concordance lists this art as a hobby. The list of what it forbids says otherwise."
+		""
+		"Theurgy takes matter apart into three principles and puts it back together. Sulfur is what a thing is, Salt is its body, Mercury is its energy."
+		""
+		"What it gets you: two Sulfur from one ore, so twice the ingots, and later the means to turn one material into another."
+		""
+		"The guide is The Hermetica: a book and two sand in a crafting table. It shows every setup step by step."
+	]
+	quest.1A227C1B33D15C44.title: "The Hermetica"
 	quest.1A7D45CBD64E9EAC.quest_desc: [
 		"One tree. They want to see what you make of it."
 		""
@@ -647,6 +664,18 @@
 		"Resource chickens live in roosts and lay what they are. Build a roost: a ring of planks around a hay bale. Here are two ordinary birds to begin with."
 	]
 	quest.281963B7CBFEDD3A.title: "A Place to Roost"
+	quest.283999722905D7C6.quest_desc: [
+		"Water, waited on."
+		""
+		"The Accumulator drips Sal Ammoniac from water into the Tank under it. Fill the Accumulator with water and wait. A Sal Ammoniac Crystal in the water speeds it up."
+	]
+	quest.283999722905D7C6.title: "The Solvent"
+	quest.28DE9CBA973EBEDE.quest_desc: [
+		"Ash is honest. It is what stays."
+		""
+		"Put ores, raw metals or ingots in the Calcination Oven for Mineral Salt. The salt has to match the sulfur: metals and gems take Mineral Salt, plants take Plant Salt."
+	]
+	quest.28DE9CBA973EBEDE.title: "Salt, the Body"
 	quest.29100D3A78AACD69.quest_desc: [
 		"The Athanor's sieves were famous once. This is how they were strung."
 		""
@@ -734,6 +763,12 @@
 		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.2B865C021EE7CBB0.title: "A Forest"
+	quest.2BA299EA76ED859A.quest_desc: [
+		"Three made one. The elders would have wept, then taxed it."
+		""
+		"Put Sulfur, Salt and Mercury in their three vessels around the Incubator and heat it. Out comes the item. This is the whole loop: ore in, twice the ingots out."
+	]
+	quest.2BA299EA76ED859A.title: "Whole Again"
 	quest.2C678BDE14BDA99A.quest_desc: [
 		"Metal that grows. This alone would have had you expelled, if you weren't already."
 		""
@@ -1082,6 +1117,12 @@
 		"You have iron now. Your hammer should too."
 	]
 	quest.43774C7332FA09A6.title: "A Hammer That Lasts"
+	quest.4398A41312EF483D.quest_desc: [
+		"The first Athanor was a fire that never went out."
+		""
+		"The Pyromantic Brazier goes under a machine and heats it. Feed it coal or charcoal. Every apparatus here stands on one."
+	]
+	quest.4398A41312EF483D.title: "A Better Fire"
 	quest.43BDEF5215EE2D70.quest_desc: [
 		"The Athanor goes dark, except for one flame in a jar on the quartermaster's shelf. It is against the rules. Nobody reports it."
 		""
@@ -1094,6 +1135,12 @@
 		"Ingots go in, plates come out. It needs something underneath to press on."
 	]
 	quest.43CDFE0D36955627.title: "Press"
+	quest.44A31B3BDD61205F.quest_desc: [
+		"Nothing is only what it is."
+		""
+		"Reformation turns one Sulfur into another of the same kind and rank, such as lapis into quartz. A Mercury Catalyst makes Mercury Flux, the emitter drives the change, and three pedestals hold source, target and result."
+	]
+	quest.44A31B3BDD61205F.title: "Reformation"
 	quest.450FD4F2B4192C24.quest_desc: [
 		"If you're feeling brave. Keep it cool. Seriously."
 		""
@@ -1596,6 +1643,12 @@
 		"Normal farmland, but with essence. Higher tier crops sulk on lower tier dirt."
 	]
 	quest.661E313AF13F27D0.title: "Proper Farmland"
+	quest.67E33E004C977CF1.quest_desc: [
+		"Take the soul out of a thing and see what is left."
+		""
+		"Fill the Liquefaction Cauldron with a bucket of Sal Ammoniac, right click it with raw iron or iron ore, and light the brazier below. You get 2 Iron Sulfur."
+	]
+	quest.67E33E004C977CF1.title: "Sulfur, the Soul"
 	quest.68EA18DAD19C4C69.quest_desc: [
 		"The Concordance kept the mines. The Athanor keeps sieves."
 		""
@@ -1636,6 +1689,12 @@
 		"There's no stone on this island. There are little stones hiding in the dirt, though. Four small rocks make one big rock."
 	]
 	quest.6C245B34B62AE586.title: "Cobble"
+	quest.6C32699C4DD6C4D3.quest_desc: [
+		"It runs from whoever holds it too tightly."
+		""
+		"The Distiller turns almost anything into Mercury Shards: crops, stone, sand, food. Cheap things take several for one shard."
+	]
+	quest.6C32699C4DD6C4D3.title: "Mercury, the Spirit"
 	quest.6C6175AC0DB7A24C.quest_desc: [
 		"Tiny brains for your big computer."
 		""
@@ -1733,6 +1792,12 @@
 		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.702553FAC4381F6E.title: "Earth from Nothing"
+	quest.718386F9B5D1A07F.quest_desc: [
+		"Mercury was also the messenger."
+		""
+		"Link Mercurial nodes with the wand to move items and liquids between machines. Put an extractor on one end and an inserter on the other."
+	]
+	quest.718386F9B5D1A07F.title: "Quicksilver Roads"
 	quest.7282F25FB1CD05E3.quest_desc: [
 		"Steel is the first thing they respect."
 		""
@@ -1778,6 +1843,12 @@
 		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.751FCFF7E1E61B67.title: "Crystal Archive"
+	quest.75657AA9D539F356.quest_desc: [
+		"No more coal under the fingernails."
+		""
+		"A Caloric Flux Emitter heats machines from a distance, so you can retire the coal."
+	]
+	quest.75657AA9D539F356.title: "Fire at a Distance"
 	quest.75E2D8D7343A8B56.quest_desc: [
 		"Logs from your one tree."
 		""
@@ -1937,6 +2008,12 @@
 		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.7EA61521DDA45455.title: "Infused Alloy"
+	quest.7EC4961DD91BBDF8.quest_desc: [
+		"Lead into gold was always a metaphor. Until you do it."
+		""
+		"The Digestion Vat joins lesser Niter into greater, such as common metals into rare. This is how iron ends up as gold. Purified Gold is the catalyst."
+	]
+	quest.7EC4961DD91BBDF8.title: "Change of Rank"
 	quest.7F0309598260C9A1.quest_desc: [
 		"Armour fit for a member of the Triumvirate. Don't let them see you in it."
 		""
@@ -1978,6 +2055,7 @@
 	reward.077C4956008B1E06.title: "The Transmutation Lab can teach: Gems"
 	reward.079D6A1DF0845226.title: "1,200 Quintessence"
 	reward.07B5D8B35D00FAEA.title: "2,000 Quintessence"
+	reward.08D90B830BFCC631.title: "800 Quintessence"
 	reward.0963587760D3DEC9.title: "1,200 Quintessence"
 	reward.09801B7B12F9AC64.title: "1,200 Quintessence"
 	reward.0981DD4DF349B6CB.title: "12,000 Quintessence"
@@ -2024,6 +2102,7 @@
 	reward.166D775E5DA02AC4.title: "Prestige points: 5"
 	reward.1691248CE1392219.title: "Prestige points: 8"
 	reward.16DE6E25A3CF9BCE.title: "800 Quintessence"
+	reward.16E1BC42009C6880.title: "800 Quintessence"
 	reward.176C66DC6B4DA0E6.title: "500 Quintessence"
 	reward.179B1AFD9B749969.title: "Prestige points: 2"
 	reward.182D5C819F5AE2BA.title: "The Transmutation Lab can teach: Power"
@@ -2075,6 +2154,7 @@
 	reward.2B61B39EF8A052AC.title: "Lab recipes from this chapter work"
 	reward.2BB8E8D86D542D5C.title: "500 Quintessence"
 	reward.2BDA7778E0137007.title: "1,000 Quintessence"
+	reward.2BF955C6517069CD.title: "800 Quintessence"
 	reward.2C11A18D60071E5E.title: "4,000 Quintessence"
 	reward.2C1F02463159CBC2.title: "4,000 Quintessence"
 	reward.2DD0C8F3652ECCBB.title: "500 Quintessence"
@@ -2098,6 +2178,7 @@
 	reward.32FAFD4617B40B34.title: "12,000 Quintessence"
 	reward.331938C620DDAE57.title: "Prestige points: 1"
 	reward.333FB479440D58A9.title: "800 Quintessence"
+	reward.3389595BA3807431.title: "800 Quintessence"
 	reward.33D8DA8AA0935DA3.title: "4,000 Quintessence"
 	reward.343CF296AE73FD6C.title: "800 Quintessence"
 	reward.3496738A9FA9227F.title: "Prestige points: 2"
@@ -2118,6 +2199,7 @@
 	reward.3A75D07AE6D3F14A.title: "The Transmutation Lab can teach: Brass"
 	reward.3A88C5D1962420F3.title: "Prestige points: 1"
 	reward.3B26565B61211E40.title: "2,000 Quintessence"
+	reward.3B3DE452CFFEBAE7.title: "800 Quintessence"
 	reward.3BBDE14894D61654.title: "3,000 Quintessence"
 	reward.3BFFC6BD2DB99FA3.title: "1,200 Quintessence"
 	reward.3CB94862F2C8F597.title: "Prestige points: 1"
@@ -2193,8 +2275,10 @@
 	reward.5B311D7D5677DA3A.title: "4,000 Quintessence"
 	reward.5C0F7E0B808553A8.title: "500 Quintessence"
 	reward.5C1B3A5E39E2DFAE.title: "2,000 Quintessence"
+	reward.5C99025AF12B3F45.title: "800 Quintessence"
 	reward.5CA4FD16D58D9F4F.title: "Prestige points: 1"
 	reward.5D79C3DF4160530E.title: "1,200 Quintessence"
+	reward.5D8AF78564185C3C.title: "800 Quintessence"
 	reward.5DC6BC8E86FA30E7.title: "1,200 Quintessence"
 	reward.5DD1C1699E928717.title: "The Transmutation Lab can teach: Moving Parts"
 	reward.5DFD3EFF95A97B21.title: "4,000 Quintessence"
@@ -2239,6 +2323,7 @@
 	reward.67CEC858A8DD24D4.title: "500 Quintessence"
 	reward.6834ED8E7B7FE142.title: "4,000 Quintessence"
 	reward.690CCCD9A1C8E7B1.title: "4,000 Quintessence"
+	reward.693E947045A0A495.title: "800 Quintessence"
 	reward.6A998DC03878511F.title: "12,000 Quintessence"
 	reward.6ABAB5839BE71B19.title: "1,200 Quintessence"
 	reward.6ACDCA6552B3A2BF.title: "1,000 Quintessence"
@@ -2268,12 +2353,14 @@
 	reward.72600DEABEA179D1.title: "1,000 Quintessence"
 	reward.729A3259C9F6372E.title: "1,200 Quintessence"
 	reward.72B61DC2D13A3EF2.title: "4,000 Quintessence"
+	reward.730589433BE4099F.title: "800 Quintessence"
 	reward.737CC645C30EB588.title: "1,500 Quintessence"
 	reward.73E52B3C71FCF083.title: "2,500 Quintessence"
 	reward.7439C6EFA51FC97D.title: "800 Quintessence"
 	reward.7441D6EBB8950AB7.title: "3,600 Quintessence"
 	reward.74586CE7CD0999EF.title: "6,000 Quintessence"
 	reward.749B785B2817D39E.title: "3,600 Quintessence"
+	reward.74C445BA267242A0.title: "800 Quintessence"
 	reward.74F6A7F34D4862A3.title: "500 Quintessence"
 	reward.7552F9ACECEDD103.title: "20,000 Quintessence"
 	reward.76351F82ABDE3BDC.title: "2,000 Quintessence"
@@ -2283,12 +2370,14 @@
 	reward.77B3790B4DB225B2.title: "12,000 Quintessence"
 	reward.77C700C2B9633E1B.title: "1,200 Quintessence"
 	reward.77ED929665A9D061.title: "3,000 Quintessence"
+	reward.7830EA643D040C7F.title: "800 Quintessence"
 	reward.78501475CC25213C.title: "The Transmutation Lab can teach: The End"
 	reward.79FB2E9363B771A6.title: "Prestige points: 1"
 	reward.7A52A6D77BCAD237.title: "1,000 Quintessence"
 	reward.7A6DEFC6283BA8B9.title: "500 Quintessence"
 	reward.7A8EFF39330CC0BF.title: "500 Quintessence"
 	reward.7AF9628250E6AEB5.title: "500 Quintessence"
+	reward.7B59CA2086734CF4.title: "800 Quintessence"
 	reward.7B601BF9339D2EC8.title: "The Transmutation Lab can teach: Crystals"
 	reward.7BADFC4FD201C136.title: "3,000 Quintessence"
 	reward.7BC8ABFBF53DDB63.title: "The Transmutation Lab can teach: Fine Stone"
