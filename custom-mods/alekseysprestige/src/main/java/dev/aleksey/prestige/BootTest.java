@@ -29,6 +29,7 @@ import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.tick.ServerTickEvent;
+import net.neoforged.neoforge.network.PacketDistributor;
 import net.neoforged.neoforge.network.registration.NetworkRegistry;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -122,7 +123,7 @@ public final class BootTest {
     }
 
     private static void click(int x, int z) {
-        BlockPos p = new BlockPos(x, 132, z);
+        BlockPos p = new BlockPos(x, 133, z);
         var hit = new net.minecraft.world.phys.BlockHitResult(Vec3.atCenterOf(p), net.minecraft.core.Direction.UP, p, false);
         log("click " + p + " " + player.level().getBlockState(p) + " -> "
                 + player.gameMode.useItemOn(player, player.level(), net.minecraft.world.item.ItemStack.EMPTY, InteractionHand.MAIN_HAND, hit));
@@ -160,6 +161,7 @@ public final class BootTest {
     @SubscribeEvent(priority = EventPriority.HIGHEST)
     public static void onTick(ServerTickEvent.Pre event) {
         if (System.getenv("BOOTTEST") == null) return;
+        if (System.getenv("BOOTTEST").equals("client")) { client(event.getServer()); return; }
         tick++;
         int t = tick - START;
         MinecraftServer server = event.getServer();
@@ -211,6 +213,55 @@ public final class BootTest {
             player.doTick();
         } catch (Throwable e) {
             LOG.error("BT t={} [{}] FAILED", t, phase, e);
+        }
+    }
+
+    private static void both(String what) throws Exception {
+        quests(what);
+        Object data = Class.forName("dev.ftb.mods.ftbquests.client.ClientQuestFile").getField("INSTANCE").get(null);
+        data = data.getClass().getField("selfTeamData").get(data);
+        Object file = data.getClass().getMethod("getFile").invoke(data);
+        StringBuilder out = new StringBuilder();
+        for (String id : new String[] {"146B4114DA4D762C", "1156971D2B229C43"}) {
+            Object quest = file.getClass().getMethod("getQuest", long.class).invoke(file, Long.parseLong(id, 16));
+            for (var m : data.getClass().getMethods()) if (m.getName().equals("isCompleted") && m.getParameterCount() == 1) out.append(id).append("=").append(m.invoke(data, quest)).append(" ");
+        }
+        log("CLIENT QUESTS " + what + " " + out);
+    }
+
+    private static int seen;
+
+    private static void client(MinecraftServer server) {
+        if (server.getPlayerList().getPlayers().isEmpty()) return;
+        player = server.getPlayerList().getPlayers().getFirst();
+        tick = ++seen;
+        try {
+            switch (tick - START) {
+                case 400 -> PrestigeActions.visitHub(player);
+                case 500 -> {
+                    phase("choose sapling");
+                    var mine = Teams.of(player).orElseThrow();
+                    mine.data().home = null;
+                    both("before");
+                    PrestigeActions.chooseIsland(player, "sapling");
+                }
+                case 560, 700 -> { look("island"); both("sapling"); }
+                case 710 -> PrestigeActions.visitHub(player);
+                case 760 -> { both("in the hub"); phase("prestige"); run(server, "prestige award 10 test"); PrestigeActions.prestige(player); }
+                case 900 -> { look("after the prestige"); both("after the prestige"); PrestigeActions.buy(player, true, "cold_athanor"); PrestigeActions.closeShop(player); }
+                case 1000 -> { phase("gate"); player.connection.teleport(49, 131, -19931, 20, -10); }
+                case 1300 -> { gates("bought"); log("SHOT gate"); }
+                case 1360 -> { player.connection.teleport(46.5, 131.2, -19920, 0, 0); }
+                case 1420 -> { look("in the gate"); log("SHOT question"); }
+                case 1480 -> { phase("choose cold athanor"); PrestigeActions.chooseIsland(player, "cold_athanor"); }
+                case 1540, 1700 -> { look("island"); both("cold athanor"); }
+                case 1710 -> { phase("sure"); PacketDistributor.sendToPlayer(player, new OpenScreenPayload(OpenScreenPayload.PRESTIGE, "")); }
+                case 1740 -> log("SHOT window");
+                case 1800 -> log("DONE");
+                default -> { }
+            }
+        } catch (Throwable e) {
+            LOG.error("BT t={} [{}] FAILED", tick - START, phase, e);
         }
     }
 }
