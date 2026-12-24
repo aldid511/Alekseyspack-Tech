@@ -15,13 +15,16 @@ import java.util.Set;
 import java.util.UUID;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.network.PacketDistributor;
+import org.jetbrains.annotations.Nullable;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -300,8 +303,8 @@ public final class PrestigeActions {
 
     private static void goHome(ServerPlayer player, TeamPrestige team) {
         ServerLevel level = player.server.overworld();
-        // A bed on the island stays the respawn point. Only one in the hub, or none, is replaced.
-        if (player.getRespawnPosition() == null || respawnsInHub(player)) {
+        // A bed stays the respawn point. Forced ones are the hub's, Skyblock Builder's or an earlier home.
+        if (player.getRespawnPosition() == null || player.isRespawnForced()) {
             player.setRespawnPosition(level.dimension(), team.home, team.homeYaw, true, false);
         }
         BlockPos feet = Hub.clearSpot(level, team.home);     // they may have built on it
@@ -311,23 +314,28 @@ public final class PrestigeActions {
         player.playNotifySound(PrestigeSounds.GATE_TRAVEL.get(), SoundSource.PLAYERS, 0.8f, 1f);
     }
 
-    private static boolean respawnsInHub(ServerPlayer player) {
-        BlockPos respawn = player.getRespawnPosition();
-        ServerLevel level = player.server.getLevel(player.getRespawnDimension());
-        return respawn != null && level != null && Hub.contains(level, respawn.getX(), respawn.getZ());
+    /** Where the game put a player who respawns, and the bed (or anchor) it was for, if they have one. */
+    public record Respawn(ServerLevel level, Vec3 pos, float yaw, @Nullable ResourceKey<Level> bedLevel, @Nullable BlockPos bed, float bedYaw) {
+        public static Respawn of(ServerPlayer player) {
+            boolean bed = player.getRespawnPosition() != null && !player.isRespawnForced();
+            return new Respawn(player.serverLevel(), player.position(), player.getYRot(),
+                    bed ? player.getRespawnDimension() : null, bed ? player.getRespawnPosition() : null, player.getRespawnAngle());
+        }
     }
 
     /**
-     * After a death. Skyblock Builder sends everyone who doesn't respawn at a bed to an island of its own, which is not
-     * the one they picked at the gates. This puts them where the game had them, on their island, or in the hub without one.
+     * After a death. Skyblock Builder sends everyone without a bed to an island of its own, which is not the one they
+     * picked at the gates, and makes them respawn there from then on. This puts them back at their bed, or on their
+     * island, or in the hub if they have none. `before` is from before Skyblock Builder's turn.
      */
-    public static void respawn(ServerPlayer player, ServerLevel level, Vec3 spot, float yaw) {
+    public static void respawn(ServerPlayer player, Respawn before) {
         Teams.Mine mine = Teams.of(player).orElse(null);
         if (mine == null) return;
         TeamPrestige team = mine.data();
         if (team.home == null && team.runs == 0 && !PrestigeData.get(player.server).startInHub) return;   // the old way of starting
-        if (player.getRespawnPosition() != null && !(team.home != null && respawnsInHub(player))) {
-            player.teleportTo(level, spot.x, spot.y, spot.z, yaw, 0f);
+        if (before.bed() != null) {
+            player.setRespawnPosition(before.bedLevel(), before.bed(), before.bedYaw(), false, false);
+            player.teleportTo(before.level(), before.pos().x, before.pos().y, before.pos().z, before.yaw(), 0f);
         } else if (team.home != null) {
             goHome(player, team);
         } else {
