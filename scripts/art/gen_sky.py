@@ -57,9 +57,9 @@ def ring(img, front):
             u = x * math.cos(TILT) + y * math.sin(TILT)
             v = -x * math.sin(TILT) + y * math.cos(TILT)
             e = math.hypot(u, v / 0.26)
-            if not 27 <= e <= 40 or (v > 0) != front or 33 <= e < 34.5:
+            if not 37 <= e <= 54 or (v > 0) != front or 45 <= e < 47:
                 continue
-            shade = GOLD[1] if e < 29.5 else GOLD[2] if e < 33 else GOLD[3] if e < 37 else GOLD[1]
+            shade = GOLD[1] if e < 40.5 else GOLD[2] if e < 45 else GOLD[3] if e < 50.5 else GOLD[1]
             img.putpixel((px, py), shade + (255,))
 
 
@@ -77,10 +77,10 @@ def orbit(img, radius):
 def cell(night):
     img = Image.new("RGBA", (CELL, CELL), (0, 0, 0, 255))
     ring(img, front=False)
-    sphere(img, MID, MID, 21, GIANT, bands=0.14, seed=9)
+    sphere(img, MID, MID, 29, GIANT, bands=0.14, seed=9)
     ring(img, front=True)
     # radius, size, colours, start angle (degrees), eighths of a turn each night
-    moons = [(46, 6.5, ASH, 200, 1), (54, 4.5, EMBER, 20, 2), (61, 3.5, TIDE, 110, 3)]
+    moons = [(55, 7.5, ASH, 200, 1), (59, 5.5, EMBER, 20, 2), (61, 4.5, TIDE, 110, 3)]
     for radius, size, ramp, start, speed in moons:
         orbit(img, radius)
         a = math.radians(start + 45 * speed * night)
