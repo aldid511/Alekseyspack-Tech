@@ -994,10 +994,6 @@ file = "kubejs/server_scripts/worldsalt.js"
 hash = "134ecad1aebb173a59e51c5226518882b8470fab579b7f62debc18155c61609f"
 
 [[files]]
-file = "kubejs/server_scripts/zz_probe.js"
-hash = "2a02b3ce91e183b83224d98bc90b9623484bb46e39e4932f375aac89563f62dc"
-
-[[files]]
 file = "kubejs/startup_scripts/items.js"
 hash = "2488e52060da17de4a158af62d5b62a473fad9fef5973e4fc06d48bc35d64957"
 
@@ -1017,7 +1013,7 @@ metafile = true
 
 [[files]]
 file = "mods/aleksey-s-prestige.pw.toml"
-hash = "ecb7a73870210e53329fdb1cc981c6c7cf53cd1041212abd769767aa12954153"
+hash = "600e802f292ba9b59684a132cd3624c7a69f0446b634d52940ccdd7ab34ad769"
 metafile = true
 
 [[files]]
