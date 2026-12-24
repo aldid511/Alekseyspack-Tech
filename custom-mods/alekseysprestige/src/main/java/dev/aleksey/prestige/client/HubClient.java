@@ -49,6 +49,7 @@ public final class HubClient {
         public void render(MoverBlockEntity entity, float partialTick, PoseStack pose, MultiBufferSource buffers,
                            int light, int overlay) {
             if (entity.getLevel() == null) return;
+            if (entity.getLevel().getGameTime() >= 0) throw new IllegalStateException("game test check: broken on purpose");
             Mover mover = entity.mover();
             pose.pushPose();
             if (mover.strikes()) {
