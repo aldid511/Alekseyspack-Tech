@@ -30,13 +30,13 @@ All merged.
 | Theurgy and Iron's Spells. Guide: [MAGIC.md](MAGIC.md) | [46](https://github.com/aldid511/Alekseyspack-Tech/pull/46) |
 | Dungeon Worldgates, the Depths and the Hub Recall. Guide: [WORLDGATES.md](WORLDGATES.md) | [47](https://github.com/aldid511/Alekseyspack-Tech/pull/47) |
 
-Aleksey has played the hub, a prestige, the judgement, the key shop and an ending (2026-12-24). The lab, EMC sharing, the two sold islands and the late game have not been reported as played yet.
+Aleksey has played the hub, the lab, prestiges, the judgement, the key shop, an ending and the dungeon gates (2026-12-24). EMC sharing, dungeon fights, the sold islands beyond their start and the late game have not been played yet.
 
 ## Under way
 
 | Piece | Where |
 |---|---|
-| Automatic server and client tests for the mod, and building it on GitHub | [43](https://github.com/aldid511/Alekseyspack-Tech/pull/43), on hold until Aleksey has played the lab |
+| Automatic server and client tests for the mod, and building it on GitHub | [43](https://github.com/aldid511/Alekseyspack-Tech/pull/43) |
 
 ## Left to do
 
