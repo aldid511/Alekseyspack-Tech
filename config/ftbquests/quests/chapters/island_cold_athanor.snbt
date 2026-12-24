@@ -34,9 +34,15 @@
 			id: "1156971D2B229C43"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_cold_athanor.cold_seal"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0DEFD791845DD57D"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -63,9 +69,15 @@
 			id: "3E1A3BBB9BF8BABD"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_cold_athanor.cold_stems"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5EDA4E856678BA22"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -90,9 +102,15 @@
 			id: "5E243EDE8CBC9E8C"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_cold_athanor.cold_tools"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "61616A4EB4C724AA"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -124,9 +142,15 @@
 			id: "54952CC2E7CB33B6"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_cold_athanor.cold_barrel"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "262F46B75922920B"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -150,9 +174,15 @@
 			id: "7ACD4B0A9F3B9AB4"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_cold_athanor.cold_soil"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3A3E9323EB264B84"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -177,9 +207,15 @@
 			id: "2EC75D5DAD34F180"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_cold_athanor.cold_green"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5A71A16FCCE4572A"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -204,9 +240,15 @@
 			id: "03C2EA239C18DFB0"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_cold_athanor.cold_sieve"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "665DEF41B4DC0F51"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -231,9 +273,15 @@
 			id: "7C98B9DB3F1B8622"
 			rewards: [
 				{
-					amount: 200
+					auto: "enabled"
+					command: "/prestige essence 20000 island_cold_athanor.cold_stores"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "2B4C0E0FBC0FFC3F"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -242,6 +290,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "20F56A98D366C7FA"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach cold_stores"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "21FA3D7A15687D7D"
 					permission_level: 2
 					silent: true
 					team_reward: true

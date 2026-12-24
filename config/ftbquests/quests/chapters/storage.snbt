@@ -46,9 +46,27 @@
 			id: "54DE44FFAE0A9DDE"
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 storage.backpack"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "010B77AE74407303"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach backpack"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "590E44F4A03559CF"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -72,9 +90,15 @@
 			id: "27E5A184C4AEE1DF"
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 storage.drawers"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "70BB4D6CAA6DE941"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -106,9 +130,15 @@
 			id: "78F893527D93FE5D"
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 storage.pipez"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "4856C7B126C0DDD2"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -142,9 +172,15 @@
 			id: "1919BE58AF5DC635"
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 storage.certus"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "4343B27DE9178B16"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -168,9 +204,15 @@
 			id: "3B7E9F0CBBFDC497"
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 storage.inscriber"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0EE3A53F13DDB89C"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -193,9 +235,27 @@
 			id: "6C6175AC0DB7A24C"
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 storage.processors"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "1E1C93C8393B9117"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach processors"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "7DBCD2F6726AAB4F"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -239,9 +299,27 @@
 					xp_levels: 15
 				}
 				{
-					amount: 60
+					auto: "enabled"
+					command: "/prestige essence 6000 storage.me_network"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0C9A4B9B912AEEC4"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach me_network"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "4E6010AC1C38BFCD"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -282,9 +360,15 @@
 			id: "26BC43AC28354B3D"
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 storage.autocraft"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3220C3629619967A"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -293,6 +377,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "403980DEDEFA3BCA"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach autocraft"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "245FFAE15FDAC2F8"
 					permission_level: 2
 					silent: true
 					team_reward: true
@@ -328,9 +424,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 storage.key_storage"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6D6AAD3CF28D034E"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -356,9 +458,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 storage.archive_certus"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "07B5D8B35D00FAEA"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -383,9 +491,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 storage.archive_fluix"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7C93D44B0145692F"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -411,9 +525,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 60
+					auto: "enabled"
+					command: "/prestige essence 6000 storage.archive_logic"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3DE9AA9552108F96"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -422,6 +542,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "2660C3A42C5630E1"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach archive_logic"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "7B601BF9339D2EC8"
 					permission_level: 2
 					silent: true
 					team_reward: true

@@ -1,5 +1,6 @@
 package dev.aleksey.prestige.data;
 
+import dev.aleksey.prestige.lab.LabPlayer;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.UUID;
@@ -23,6 +24,8 @@ public final class PrestigeData extends SavedData {
 
     public final Map<UUID, TeamPrestige> teams = new HashMap<>();
     public final Map<UUID, Member> members = new HashMap<>();
+    /** Each player's hub EMC and lab recipes. */
+    private final Map<UUID, LabPlayer> lab = new HashMap<>();
     /** Player id to the party that holds their pool. */
     public final Map<UUID, UUID> movedTo = new HashMap<>();
     /** Number of islands placed so far; the next one goes in the next slot. */
@@ -37,6 +40,10 @@ public final class PrestigeData extends SavedData {
 
     public static PrestigeData get(MinecraftServer server) {
         return server.overworld().getDataStorage().computeIfAbsent(FACTORY, NAME);
+    }
+
+    public LabPlayer lab(UUID player) {
+        return lab.computeIfAbsent(player, k -> new LabPlayer());
     }
 
     private static PrestigeData load(CompoundTag tag, HolderLookup.Provider registries) {
@@ -58,6 +65,11 @@ public final class PrestigeData extends SavedData {
         for (int i = 0; i < moved.size(); i++) {
             CompoundTag entry = moved.getCompound(i);
             data.movedTo.put(entry.getUUID("id"), entry.getUUID("party"));
+        }
+        ListTag lab = tag.getList("lab", Tag.TAG_COMPOUND);
+        for (int i = 0; i < lab.size(); i++) {
+            CompoundTag entry = lab.getCompound(i);
+            data.lab.put(entry.getUUID("id"), LabPlayer.load(entry.getCompound("data")));
         }
         return data;
     }
@@ -86,6 +98,14 @@ public final class PrestigeData extends SavedData {
             entry.putUUID("party", party);
             movedList.add(entry);
         });
+        ListTag labList = new ListTag();
+        lab.forEach((id, player) -> {
+            CompoundTag entry = new CompoundTag();
+            entry.putUUID("id", id);
+            entry.put("data", player.save());
+            labList.add(entry);
+        });
+        tag.put("lab", labList);
         tag.put("teams", teamList);
         tag.put("members", memberList);
         tag.put("movedTo", movedList);

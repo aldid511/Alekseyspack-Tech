@@ -32,6 +32,10 @@ Each player has their own EMC and learned items until they join an EMC team. Tea
 
 Leaving gives back what you had before joining, unless a prestige has happened since. A lone player needs none of this.
 
+## The hub
+
+Hub EMC (Quintessence) is a separate, personal balance in the prestige mod, and a prestige leaves it alone. What the Transmutation Lab makes has no EMC on an island: see [LAB.md](LAB.md).
+
 ## Prestige
 
 A prestige sets EMC to zero and forgets learned items for every member of the FTB team, online or not (Aleksey, 2026-12-23), and drops the saved copies from before they joined an EMC team. It empties the whole EMC team's pool, so keep EMC teams within one FTB team: anyone outside it loses the shared EMC too.

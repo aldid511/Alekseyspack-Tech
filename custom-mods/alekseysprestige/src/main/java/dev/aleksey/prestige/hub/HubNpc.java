@@ -1,6 +1,7 @@
 package dev.aleksey.prestige.hub;
 
 import dev.aleksey.prestige.AlekseysPrestige;
+import dev.aleksey.prestige.lab.Lab;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
@@ -30,7 +31,7 @@ import javax.annotation.Nullable;
 
 /**
  * Someone in the hub: a placeholder who stands at their post, or strolls near it, and says a line when spoken to.
- * The quartermaster also opens the coin shop. The role picks the skin (textures/entity/npc) and the lines (npc.alekseysprestige.* in the language file).
+ * The quartermaster also opens the Transmutation Lab. The role picks the skin (textures/entity/npc) and the lines (npc.alekseysprestige.* in the language file).
  */
 public class HubNpc extends PathfinderMob {
     private static final EntityDataAccessor<String> ROLE = SynchedEntityData.defineId(HubNpc.class, EntityDataSerializers.STRING);
@@ -106,7 +107,7 @@ public class HubNpc extends PathfinderMob {
                     .append(Component.translatable(key + "." + spoken % LINES).withStyle(ChatFormatting.WHITE)), false);
             spoken++;
             if (role().equals("quartermaster") && player instanceof ServerPlayer customer) {
-                customer.server.getCommands().performPrefixedCommand(customer.createCommandSourceStack(), "hqs shop");
+                Lab.open(customer);
             }
         }
         return InteractionResult.sidedSuccess(level().isClientSide);

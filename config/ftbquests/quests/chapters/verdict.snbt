@@ -55,9 +55,15 @@
 			id: "6E7D0D0BE84036B7"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 verdict.letter_first"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3520EDEA316D2C67"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -79,9 +85,15 @@
 			id: "1AFADDB9968699DF"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 verdict.letter_reply"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "2DD0C8F3652ECCBB"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -102,9 +114,15 @@
 			id: "529D322843A83F02"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 verdict.letter_second"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3174028C8607F230"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -125,9 +143,15 @@
 			id: "6F4D9D0DD9091149"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 verdict.letter_charges"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6064CA2C7436F8C2"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -148,9 +172,15 @@
 			id: "12563A5F7F1F052E"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 verdict.letter_archive"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "19FB695BE0A85F9C"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -171,9 +201,15 @@
 			id: "16E2FD96D98E9CF7"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 verdict.letter_founder"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7A6DEFC6283BA8B9"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -194,9 +230,15 @@
 			id: "396A4EA79D489A55"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 verdict.letter_third"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5E53D269DCE424C9"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -217,9 +259,15 @@
 			id: "0B08E72CC3FB80A4"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 verdict.letter_envoy"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "042B67AAC9E92C94"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -236,9 +284,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 verdict.end_returned"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "2E50330669831AA1"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -266,9 +320,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 verdict.returned_terms"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "1ECD6802CD7470F2"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -289,9 +349,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 50
+					auto: "enabled"
+					command: "/prestige essence 5000 verdict.returned_flame"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "63A854BB1A0DFD65"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -309,9 +375,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 verdict.end_replaced"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7C112416C191332C"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -339,9 +411,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 verdict.replaced_seats"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "02B9E4745F15B786"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -362,9 +440,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 50
+					auto: "enabled"
+					command: "/prestige essence 5000 verdict.replaced_thrones"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "2347FD4B80FB89DA"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "diamond"

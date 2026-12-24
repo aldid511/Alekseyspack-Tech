@@ -9,6 +9,9 @@ displayName="${mod_name}"
 authors="Aleksey"
 description='''Prestige loop for the Alekseyspack tech pack: prestige points from quests, shared by the team, spent on chapter keys and islands in the hub.'''
 
+[[mixins]]
+config="${mod_id}.mixins.json"
+
 [[dependencies.${mod_id}]]
 modId="neoforge"
 type="required"
