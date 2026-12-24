@@ -13,7 +13,7 @@ CHAPTERS = {
         # the loop, clockwise: earn, prestige, spend, begin again
         "subtitle": "how prestige works",
         "pos": {
-            "intro_terms": (-3.6, -3.4),
+            "intro_terms": (-3.6, -3.4), "intro_share": (-6.4, -3.4),
             "intro_points": (0, -3.4), "intro_sources": (-1.2, -1.6), "intro_names": (1.2, -1.6),
             "intro_prestige": (4.2, 0), "intro_lost": (6.4, -1.2), "intro_kept": (6.4, 1.2),
             "intro_spend": (0, 3.4), "intro_keys": (1.4, 5.2), "intro_islands": (-1.4, 5.2),

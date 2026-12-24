@@ -87,6 +87,23 @@
 				"127304FC211AF178"
 			]
 			icon: {
+				id: "projecte:transmutation_table"
+			}
+			id: "4C3A8C93175FEE2D"
+			tasks: [
+				{
+					id: "7EA728D2EC353062"
+					type: "checkmark"
+				}
+			]
+			x: -6.4d
+			y: -3.4d
+		}
+		{
+			dependencies: [
+				"127304FC211AF178"
+			]
+			icon: {
 				id: "minecraft:amethyst_shard"
 			}
 			id: "59FCEE608EE0F189"

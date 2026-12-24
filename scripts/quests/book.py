@@ -613,6 +613,7 @@ def page(key, title, deps, icon, **kw):
 
 c += [
     page("intro_terms", "The Terms", [], "minecraft:writable_book", shape="hexagon", size=2.0),
+    page("intro_share", "Sharing EMC", ["intro_terms"], "projecte:transmutation_table"),
     page("intro_points", "Earn Points", ["intro_terms"], "minecraft:amethyst_shard", shape="diamond", size=1.5),
     page("intro_sources", "Which Quests Pay", ["intro_points"], "minecraft:soul_lantern"),
     page("intro_names", "Tithes, Offerings, Dispensations", ["intro_points"], "minecraft:name_tag"),

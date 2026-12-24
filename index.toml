@@ -62,7 +62,7 @@ hash = "c18a2cd236927056400377364f06c8041279048c25bbd1fd53925155a53f5ec7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/prologue.snbt"
-hash = "ce5296f8249a2b70dd83b67670fa2688773d0ab128c792046b967c591290d8f2"
+hash = "9418f374db081c0f6586be6941822f28e4e5df00f84c98b4dfac71505f2db54d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/resource_animals.snbt"
@@ -90,7 +90,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "fc9146bf07f873665a79c896a62b5cbc69f12b5960e94d561616fd8df90cae61"
+hash = "747d283f3628e67f0773d032e185cc2c2a29fe160b83289c3919d230da95ea0b"
 
 [[files]]
 file = "config/iris.properties"
