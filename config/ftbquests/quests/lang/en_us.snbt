@@ -53,13 +53,19 @@
 	]
 	quest.032C7DF9A960F086.title: "A Bee That Makes Iron"
 	quest.038AF2DD37301DD9.quest_desc: [
-		"A stack of sea lanterns. Prismarine has to come from somewhere."
+		"Sea lanterns. Prismarine has to come from somewhere."
+		""
+		"8 x Bale of Sea Lanterns: 8 Sea Lanterns around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.038AF2DD37301DD9.title: "Light for a Hall"
 	quest.0396FEBDC50B20B3.quest_desc: [
 		"A measure of thought, poured into the fire."
 		""
-		"256 basic control circuits, taken."
+		"Basic control circuits."
+		""
+		"32 x Bale of Control Circuits: 8 Control Circuits around one string."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.0396FEBDC50B20B3.title: "Tithe of Thought"
 	quest.03C2EA239C18DFB0.quest_desc: [
@@ -117,7 +123,10 @@
 	]
 	quest.0693C6DC58589EB6.title: "Twelve Harvests"
 	quest.06A306E4AD0D4159.quest_desc: [
-		"Eight stacks of smooth stone."
+		"Smooth stone for the floors."
+		""
+		"64 x Bale of Smooth Stone: 8 Smooth Stone around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.06A306E4AD0D4159.title: "Floors for a Hall"
 	quest.06DF0C6FC038D425.quest_desc: [
@@ -131,11 +140,18 @@
 	quest.071C3756E6A25B23.quest_desc: [
 		"The ring is whole. The ninth flame belongs to the Ninth Athanor."
 		""
-		"Nine candles, taken. Both ways round must be finished."
+		"Both ways round must be finished."
+		""
+		"9 x Sealed Candle: one Candle and one string."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.071C3756E6A25B23.title: "Nine Flames Lit"
 	quest.07521CA5E055F7FB.quest_desc: [
 		"Engineering blocks by the crate, for machines you haven't planned yet."
+		""
+		"4 x Bale of Light Engineering Blocks: 8 Light Engineering Blocks around one string."
+		"4 x Bale of Heavy Engineering Blocks: 8 Heavy Engineering Blocks around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.07521CA5E055F7FB.title: "Frames of the Foundry"
 	quest.078495D9254D900B.quest_desc: [
@@ -153,11 +169,13 @@
 	]
 	quest.07E7411EA7166035.title: "Bee Cages"
 	quest.08731904A0A55B01.quest_desc: [
-		"Tithes: goods you hand over in The Sacrifice. They are taken for good."
+		"Tithes: goods you hand over in The Sacrifice, second in this book. They are taken for good."
 		""
-		"Offerings: side quests in a corner of the early chapters, open to anyone."
+		"Offerings: side quests in a corner of the early chapters, open to anyone. Only these ask for things that have EMC."
 		""
 		"Dispensations: corner quests you can only do after buying that chapter's key."
+		""
+		"Tithes and Dispensations ask for things with no EMC, mostly Bales: 8 of an item around one string."
 	]
 	quest.08731904A0A55B01.title: "Tithes, Offerings, Dispensations"
 	quest.088215DD3C16256C.quest_desc: [
@@ -233,7 +251,12 @@
 	]
 	quest.0CB32B2444BD6B27.title: "Dimensional Shards"
 	quest.0D0D09DAC51D939B.quest_desc: [
-		"A stack of each processor. Automate the inscribers."
+		"All three processors. Automate the inscribers."
+		""
+		"8 x Bale of Logic Processors: 8 Logic Processors around one string."
+		"8 x Bale of Calculation Processors: 8 Calculation Processors around one string."
+		"8 x Bale of Engineering Processors: 8 Engineering Processors around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.0D0D09DAC51D939B.title: "Sixty Four Thoughts"
 	quest.0D59E880A5C57B83.quest_desc: [
@@ -288,6 +311,10 @@
 	quest.10B2BC598888778A.title: "All Things Gathered"
 	quest.1112BAA784608BBE.quest_desc: [
 		"Spares for sixteen jetpacks, in case the whole faction wants one."
+		""
+		"2 x Bale of Jetpack Coils: 8 Jetpack Coils around one string."
+		"2 x Bale of Jetpack Straps: 8 Jetpack Straps around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.1112BAA784608BBE.title: "Coils for the Company"
 	quest.1156971D2B229C43.quest_desc: [
@@ -315,7 +342,10 @@
 	quest.13914A683B89F16E.quest_desc: [
 		"Begin with what costs nothing. They will notice anyway."
 		""
-		"2048 cobblestone, taken. A cobble generator and patience."
+		"Cobblestone. A cobble generator and patience."
+		""
+		"256 x Bale of Cobblestone: 8 Cobblestone around one string."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.13914A683B89F16E.title: "Tithe of Stone"
 	quest.1395D414C52007AE.quest_desc: [
@@ -329,7 +359,10 @@
 	]
 	quest.1395D414C52007AE.title: "Five"
 	quest.140C10085D64876D.quest_desc: [
-		"Two stacks of blaze rods."
+		"Fire, stored for later."
+		""
+		"16 x Bale of Blaze Rods: 8 Blaze Rods around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.140C10085D64876D.title: "Fire in Store"
 	quest.146B4114DA4D762C.quest_desc: [
@@ -354,10 +387,16 @@
 	quest.148D26D6A6418165.title: "Hands Off"
 	quest.14E2CC93E18BA498.quest_desc: [
 		"Sixteen machine frames."
+		""
+		"2 x Bale of Machine Frames: 8 Machine Frames around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.14E2CC93E18BA498.title: "Sixteen Frames"
 	quest.14F9B1EC98A2895E.quest_desc: [
-		"Four stacks of osmium ingots."
+		"Osmium for the vaults."
+		""
+		"32 x Bale of Osmium: 8 Osmium around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.14F9B1EC98A2895E.title: "Osmium Vaults"
 	quest.156136EC279BD56C.quest_desc: [
@@ -378,6 +417,9 @@
 	quest.156CDB4BC3C6BA80.title: "Building Gadget"
 	quest.1674638470FBD7E3.quest_desc: [
 		"Eight nether stars. Farm the crop or farm the Wither."
+		""
+		"1 x Bale of Nether Stars: 8 Nether Stars around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.1674638470FBD7E3.title: "Eight Stars"
 	quest.16E2FD96D98E9CF7.quest_desc: [
@@ -387,7 +429,10 @@
 	]
 	quest.16E2FD96D98E9CF7.title: "The Founder's Page"
 	quest.18CB655A64483FE1.quest_desc: [
-		"Four stacks of coal coke. Build a second coke oven."
+		"Coke for the levy. Build a second coke oven."
+		""
+		"32 x Bale of Coal Coke: 8 Coal Coke around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.18CB655A64483FE1.title: "Coke for the Levy"
 	quest.190F65F7F67CD23E.quest_desc: [
@@ -413,7 +458,10 @@
 	]
 	quest.1A7D45CBD64E9EAC.title: "Lone Tree"
 	quest.1A8496088E00668B.quest_desc: [
-		"64 apples, taken."
+		"Apples from your one tree."
+		""
+		"8 x Bale of Apples: 8 Apples around one string."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.1A8496088E00668B.title: "Fruit of One Tree"
 	quest.1AFADDB9968699DF.quest_desc: [
@@ -617,7 +665,10 @@
 	]
 	quest.29686C598621F944.title: "Iron by the Stack"
 	quest.29A03F26FD7977E6.quest_desc: [
-		"A stack of empty dimlets."
+		"Blank dimlets, waiting for worlds."
+		""
+		"8 x Bale of Empty Dimlets: 8 Empty Dimlets around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.29A03F26FD7977E6.title: "Blank Worlds"
 	quest.29FE83B489869BBE.quest_desc: [
@@ -652,16 +703,26 @@
 	quest.2B264995D8DA71A1.title: "Under Seal"
 	quest.2B785F08124567C3.quest_desc: [
 		"The rest of the suit: pants and boots."
+		""
+		"1 x Sealed MekaSuit Pants: one MekaSuit Pants and one string."
+		"1 x Sealed MekaSuit Boots: one MekaSuit Boots and one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.2B785F08124567C3.title: "Armoured Stride"
 	quest.2B7868D18A5DF9D0.quest_desc: [
 		"Proof that the faction can reach worlds the Concordance cannot."
 		""
-		"512 dimensional shards, taken."
+		"Dimensional shards."
+		""
+		"64 x Bale of Dimensional Shards: 8 Dimensional Shards around one string."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.2B7868D18A5DF9D0.title: "Tithe of Other Worlds"
 	quest.2B865C021EE7CBB0.quest_desc: [
-		"128 oak saplings, taken."
+		"Oak saplings."
+		""
+		"16 x Bale of Oak Saplings: 8 Oak Saplings around one string."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.2B865C021EE7CBB0.title: "A Forest"
 	quest.2C678BDE14BDA99A.quest_desc: [
@@ -765,7 +826,10 @@
 	]
 	quest.322C27C0B5218967.title: "The Field"
 	quest.3340D7DB0FB3F9F8.quest_desc: [
-		"Four stacks of brick blocks."
+		"Brick blocks for the walls."
+		""
+		"32 x Bale of Bricks: 8 Bricks around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.3340D7DB0FB3F9F8.title: "Walls for a Hall"
 	quest.348E1A34C8F66CED.quest_desc: [
@@ -798,6 +862,9 @@
 	quest.3746D782BA97C332.title: "Worms!"
 	quest.37D87F62C16AFA0E.quest_desc: [
 		"The MekaSuit helmet."
+		""
+		"1 x Sealed MekaSuit Helmet: one MekaSuit Helmet and one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.37D87F62C16AFA0E.title: "A Sealed Helm"
 	quest.38539B6734AE64E9.quest_desc: [
@@ -857,7 +924,10 @@
 	quest.3A0369B879203EBB.quest_desc: [
 		"There is always more to give. That is the trap."
 		""
-		"1024 dimensional shards for one point, as often as you like. It does not count toward the ending."
+		"One point each time, as often as you like. It does not count toward the ending."
+		""
+		"128 x Bale of Dimensional Shards: 8 Dimensional Shards around one string."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.3A0369B879203EBB.title: "The Endless Tithe"
 	quest.3A1BFFDF85EB4FB7.quest_desc: [
@@ -931,7 +1001,10 @@
 	quest.3E83634E66DDECC4.quest_desc: [
 		"The End paid for it. So will you."
 		""
-		"256 draconium ingots, taken."
+		"Draconium ingots."
+		""
+		"32 x Bale of Draconium: 8 Draconium around one string."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.3E83634E66DDECC4.title: "Tithe of Dragon Metal"
 	quest.3FA6A182C2B40E3B.quest_desc: [
@@ -941,7 +1014,10 @@
 	]
 	quest.3FA6A182C2B40E3B.title: "Building Wands"
 	quest.40A13064C9817928.quest_desc: [
-		"Four stacks of glass."
+		"Glass for the windows."
+		""
+		"32 x Bale of Glass: 8 Glass around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.40A13064C9817928.title: "Windows for a Hall"
 	quest.40E2EF55C70C7B7E.quest_desc: [
@@ -1185,7 +1261,10 @@
 	]
 	quest.4D84340C545B9000.title: "A Wall of Cobble"
 	quest.4E1DA015F3C4A2E8.quest_desc: [
-		"Two stacks of draconium ingots."
+		"Draconium ingots for the hoard."
+		""
+		"16 x Bale of Draconium: 8 Draconium around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.4E1DA015F3C4A2E8.title: "The Dragon Hoard"
 	quest.4F3C75DD6E1D3124.quest_desc: [
@@ -1195,7 +1274,10 @@
 	]
 	quest.4F3C75DD6E1D3124.title: "Dimlets"
 	quest.4F6A7A8037696A2D.quest_desc: [
-		"Two stacks of steel. The arc furnace earns its keep here."
+		"The arc furnace earns its keep here."
+		""
+		"16 x Bale of Steel: 8 Steel around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.4F6A7A8037696A2D.title: "A Steel Levy"
 	quest.4F9B565ACD5EF9A4.quest_desc: [
@@ -1511,11 +1593,17 @@
 	]
 	quest.68EA18DAD19C4C69.title: "Flint Mesh"
 	quest.69116ED22D1B7B53.quest_desc: [
-		"Thirty two draconium cores."
+		"Draconium cores for the war."
+		""
+		"4 x Bale of Draconium Cores: 8 Draconium Cores around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.69116ED22D1B7B53.title: "Cores for the War"
 	quest.6925DC95B43E7035.quest_desc: [
-		"Four stacks of dimensional shards."
+		"Dimensional shards by the crate."
+		""
+		"32 x Bale of Dimensional Shards: 8 Dimensional Shards around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.6925DC95B43E7035.title: "Shards by the Crate"
 	quest.6956D288926C6A3C.quest_desc: [
@@ -1543,7 +1631,10 @@
 	]
 	quest.6C6175AC0DB7A24C.title: "Processors"
 	quest.6C675D16C6F50B68.quest_desc: [
-		"Two stacks of fluix."
+		"Fluix in bulk."
+		""
+		"16 x Bale of Fluix: 8 Fluix around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.6C675D16C6F50B68.title: "Fluix in Bulk"
 	quest.6CBD453C3486F3D1.quest_desc: [
@@ -1595,7 +1686,10 @@
 	]
 	quest.6F4D9D0DD9091149.title: "The Twelve Charges"
 	quest.6F8079680B9A7080.quest_desc: [
-		"Thirty two steel casings."
+		"Casings, stacked in rows."
+		""
+		"4 x Bale of Steel Casings: 8 Steel Casings around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.6F8079680B9A7080.title: "Casings in Rows"
 	quest.6F95C3C7DA3BE043.quest_desc: [
@@ -1621,13 +1715,19 @@
 	]
 	quest.702159AF05644A9F.title: "Precision Mechanism"
 	quest.702553FAC4381F6E.quest_desc: [
-		"512 dirt, taken. Compost helps."
+		"Dirt. Compost helps."
+		""
+		"64 x Bale of Dirt: 8 Dirt around one string."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.702553FAC4381F6E.title: "Earth from Nothing"
 	quest.7282F25FB1CD05E3.quest_desc: [
 		"Steel is the first thing they respect."
 		""
-		"256 steel ingots, taken."
+		"Steel ingots."
+		""
+		"32 x Bale of Steel: 8 Steel around one string."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.7282F25FB1CD05E3.title: "Tithe of Steel"
 	quest.729C578FA9A0A350.quest_desc: [
@@ -1657,11 +1757,17 @@
 	]
 	quest.73C57459C195711E.title: "Sand"
 	quest.751FCFF7E1E61B67.quest_desc: [
-		"Four stacks of certus crystals. Grow them, don't mine them."
+		"Grow the crystals, don't mine them."
+		""
+		"32 x Bale of Certus Quartz: 8 Certus Quartz around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.751FCFF7E1E61B67.title: "Crystal Archive"
 	quest.75E2D8D7343A8B56.quest_desc: [
-		"512 oak logs, taken."
+		"Logs from your one tree."
+		""
+		"64 x Bale of Oak Logs: 8 Oak Logs around one string."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.75E2D8D7343A8B56.title: "Timber from One Tree"
 	quest.76076D1797C3790A.quest_desc: [
@@ -1689,7 +1795,10 @@
 	]
 	quest.7768E81D52C0485B.title: "III. The Mountain Tower"
 	quest.77AD48C7F50C235A.quest_desc: [
-		"A stack of basic control circuits. An infuser line helps."
+		"Basic control circuits. An infuser line helps."
+		""
+		"8 x Bale of Control Circuits: 8 Control Circuits around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.77AD48C7F50C235A.title: "Thinking Metal"
 	quest.78CFB78349AEA7B2.quest_desc: [
@@ -1765,7 +1874,11 @@
 	quest.7C98B9DB3F1B8622.quest_desc: [
 		"The fire is lit. Put something by for whoever comes next."
 		""
-		"512 netherrack and 128 nether wart, taken."
+		"Netherrack and nether wart."
+		""
+		"64 x Bale of Netherrack: 8 Netherrack around one string."
+		"16 x Bale of Nether Wart: 8 Nether Wart around one string."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.7C98B9DB3F1B8622.title: "Stores for the Winter"
 	quest.7CF37A44000B9D83.quest_desc: [
@@ -1803,7 +1916,10 @@
 	]
 	quest.7E30537FAEAF8492.title: "Copper"
 	quest.7EA61521DDA45455.quest_desc: [
-		"A stack of infused alloy."
+		"Infused alloy, for whoever builds next."
+		""
+		"8 x Bale of Infused Alloy: 8 Infused Alloy around one string."
+		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.7EA61521DDA45455.title: "Infused Alloy"
 	quest.7F0309598260C9A1.quest_desc: [

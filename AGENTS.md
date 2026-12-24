@@ -26,6 +26,7 @@ The following paths are **overwritten by generators**. Always edit the generator
 | Generated Output (DO NOT HAND-EDIT) | Source of Truth to Edit | Regenerate Command |
 |---|---|---|
 | `config/ftbquests/quests/**` & `kubejs/assets/alekseyspack/textures/quests/*.png` | `scripts/quests/{book,text,layout,pixelart}.py` | `python3 scripts/gen-quests.py` |
+| Turn-in goods: `kubejs/startup_scripts/tribute_items.js`, `kubejs/server_scripts/tribute_recipes.js`, `kubejs/assets/alekseyspack/textures/item/tribute/`, and their entries in `config/ProjectE/custom_emc.json` | `scripts/quests/tribute.py` & `book.py` | `python3 scripts/gen-quests.py` |
 | `kubejs/data/alekseysprestige/lab_quests.json` (quest names for the lab) | `kubejs/data/alekseysprestige/lab.json` & `scripts/quests/book.py` | `python3 scripts/gen-quests.py` |
 | `kubejs/data/alekseyspack/agricraft/mutations/*.json`, `kubejs/client_scripts/hide_ma_crops.js`, `docs/ma-crop-tree.md` | `scripts/gen-ma-mutations.py` | `python3 scripts/gen-ma-mutations.py` |
 | `config/skyblockbuilder/templates/islands/*.nbt` & `templates.json5` | `scripts/islands/gen_islands.py` | `python3 scripts/islands/gen_islands.py` |

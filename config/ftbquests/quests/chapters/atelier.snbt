@@ -342,11 +342,11 @@
 			]
 			tasks: [
 				{
-					count: 512L
+					count: 64L
 					id: "47D2C00B29D1F949"
 					item: {
 						count: 1
-						id: "minecraft:smooth_stone"
+						id: "alekseyspack:bale_smooth_stone"
 					}
 					type: "item"
 				}
@@ -375,11 +375,11 @@
 			]
 			tasks: [
 				{
-					count: 256L
+					count: 32L
 					id: "27323A6C597BA138"
 					item: {
 						count: 1
-						id: "minecraft:bricks"
+						id: "alekseyspack:bale_bricks"
 					}
 					type: "item"
 				}
@@ -408,11 +408,11 @@
 			]
 			tasks: [
 				{
-					count: 256L
+					count: 32L
 					id: "03D547F246F9ECA8"
 					item: {
 						count: 1
-						id: "minecraft:glass"
+						id: "alekseyspack:bale_glass"
 					}
 					type: "item"
 				}
@@ -468,11 +468,11 @@
 			shape: "diamond"
 			tasks: [
 				{
-					count: 64L
+					count: 8L
 					id: "08F43C0F34A96B72"
 					item: {
 						count: 1
-						id: "minecraft:sea_lantern"
+						id: "alekseyspack:bale_sea_lantern"
 					}
 					type: "item"
 				}

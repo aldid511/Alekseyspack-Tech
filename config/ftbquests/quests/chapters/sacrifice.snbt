@@ -113,11 +113,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 2048L
+					count: 256L
 					id: "6061E3AA60C29009"
 					item: {
 						count: 1
-						id: "minecraft:cobblestone"
+						id: "alekseyspack:bale_cobblestone"
 					}
 					type: "item"
 				}
@@ -170,11 +170,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 256L
+					count: 32L
 					id: "1798A29028628BB4"
 					item: {
 						count: 1
-						id: "immersiveengineering:ingot_steel"
+						id: "alekseyspack:bale_ingot_steel"
 					}
 					type: "item"
 				}
@@ -227,11 +227,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 256L
+					count: 32L
 					id: "7E8E4D6C3D02012C"
 					item: {
 						count: 1
-						id: "mekanism:basic_control_circuit"
+						id: "alekseyspack:bale_basic_control_circuit"
 					}
 					type: "item"
 				}
@@ -285,11 +285,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 256L
+					count: 32L
 					id: "2CDB6CA9AA096FDE"
 					item: {
 						count: 1
-						id: "draconicevolution:draconium_ingot"
+						id: "alekseyspack:bale_draconium_ingot"
 					}
 					type: "item"
 				}
@@ -344,11 +344,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 512L
+					count: 64L
 					id: "5E327F7301BC5217"
 					item: {
 						count: 1
-						id: "rftoolsbase:dimensionalshard"
+						id: "alekseyspack:bale_dimensionalshard"
 					}
 					type: "item"
 				}
@@ -381,11 +381,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 1024L
+					count: 128L
 					id: "0030A3925D72862B"
 					item: {
 						count: 1
-						id: "rftoolsbase:dimensionalshard"
+						id: "alekseyspack:bale_dimensionalshard"
 					}
 					type: "item"
 				}

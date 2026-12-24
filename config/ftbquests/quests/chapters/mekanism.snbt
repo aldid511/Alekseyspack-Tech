@@ -557,11 +557,11 @@
 			]
 			tasks: [
 				{
-					count: 256L
+					count: 32L
 					id: "7030D4CF0B390C1C"
 					item: {
 						count: 1
-						id: "mekanism:ingot_osmium"
+						id: "alekseyspack:bale_ingot_osmium"
 					}
 					type: "item"
 				}
@@ -590,11 +590,11 @@
 			]
 			tasks: [
 				{
-					count: 32L
+					count: 4L
 					id: "0F8A1C40C06A2ACD"
 					item: {
 						count: 1
-						id: "mekanism:steel_casing"
+						id: "alekseyspack:bale_steel_casing"
 					}
 					type: "item"
 				}
@@ -623,11 +623,11 @@
 			]
 			tasks: [
 				{
-					count: 64L
+					count: 8L
 					id: "3487044090E55187"
 					item: {
 						count: 1
-						id: "mekanism:basic_control_circuit"
+						id: "alekseyspack:bale_basic_control_circuit"
 					}
 					type: "item"
 				}
@@ -683,11 +683,11 @@
 			shape: "diamond"
 			tasks: [
 				{
-					count: 64L
+					count: 8L
 					id: "44F65E7B3FA56463"
 					item: {
 						count: 1
-						id: "mekanism:alloy_infused"
+						id: "alekseyspack:bale_alloy_infused"
 					}
 					type: "item"
 				}

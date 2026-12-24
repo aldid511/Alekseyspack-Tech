@@ -10,6 +10,8 @@ Run scripts/gen-quests.py to turn this into FTB Quests files.
 
 from dataclasses import dataclass, field
 
+import tribute
+
 
 @dataclass
 class Q:
@@ -56,6 +58,19 @@ def check():
 def consume(id, count=1):
     """Item task that takes the items away when the quest completes."""
     return {"type": "item", "id": id, "count": count, "consume": True}
+
+
+def bale(source, total, taken=False):
+    """Item task for `total` of an item, packed into Bales of 8 that have no EMC (tribute.py)."""
+    assert total % tribute.BALE == 0, (source, total)
+    task = item(tribute.use("bale", source, tribute.BALE), total // tribute.BALE)
+    return dict(task, consume=True) if taken else task
+
+
+def sealed(source, count=1, taken=False):
+    """The same for things handed in one at a time."""
+    task = item(tribute.use("sealed", source, 1), count)
+    return dict(task, consume=True) if taken else task
 
 
 def stage(name):
@@ -428,43 +443,43 @@ second_line("resource_animals", "chickens", False, 0, [
     ("tally_treats", "Treats", [item("productivebees:honey_treat", 16)]),
 ])
 second_line("immersive_engineering", "manual", True, 1, [
-    ("levy_coke", "Coke for the Levy", [item(f"{IE}:coal_coke", 256)]),
-    ("levy_steel", "A Steel Levy", [item(f"{IE}:ingot_steel", 128)]),
-    ("levy_blocks", "Frames of the Foundry", [item(f"{IE}:light_engineering", 32), item(f"{IE}:heavy_engineering", 32)]),
+    ("levy_coke", "Coke for the Levy", [bale("immersiveengineering:coal_coke", 256)]),
+    ("levy_steel", "A Steel Levy", [bale("immersiveengineering:ingot_steel", 128)]),
+    ("levy_blocks", "Frames of the Foundry", [bale("immersiveengineering:light_engineering", 32), bale("immersiveengineering:heavy_engineering", 32)]),
 ])
 second_line("mekanism", "osmium", True, 1, [
-    ("vat_osmium", "Osmium Vaults", [item(f"{MEK}:ingot_osmium", 256)]),
-    ("vat_casings", "Casings in Rows", [item(f"{MEK}:steel_casing", 32)]),
-    ("vat_circuits", "Thinking Metal", [item(f"{MEK}:basic_control_circuit", 64)]),
-    ("vat_alloy", "Infused Alloy", [item(f"{MEK}:alloy_infused", 64)]),
+    ("vat_osmium", "Osmium Vaults", [bale("mekanism:ingot_osmium", 256)]),
+    ("vat_casings", "Casings in Rows", [bale("mekanism:steel_casing", 32)]),
+    ("vat_circuits", "Thinking Metal", [bale("mekanism:basic_control_circuit", 64)]),
+    ("vat_alloy", "Infused Alloy", [bale("mekanism:alloy_infused", 64)]),
 ])
 second_line("storage", "certus", True, 1, [
-    ("archive_certus", "Crystal Archive", [item(f"{AE}:certus_quartz_crystal", 256)]),
-    ("archive_fluix", "Fluix in Bulk", [item(f"{AE}:fluix_crystal", 128)]),
-    ("archive_logic", "Sixty Four Thoughts", [item(f"{AE}:logic_processor", 64), item(f"{AE}:calculation_processor", 64),
-                                             item(f"{AE}:engineering_processor", 64)]),
+    ("archive_certus", "Crystal Archive", [bale("ae2:certus_quartz_crystal", 256)]),
+    ("archive_fluix", "Fluix in Bulk", [bale("ae2:fluix_crystal", 128)]),
+    ("archive_logic", "Sixty Four Thoughts", [bale("ae2:logic_processor", 64), bale("ae2:calculation_processor", 64),
+                                             bale("ae2:engineering_processor", 64)]),
 ])
 second_line("gear", "jetpack", True, 1, [
-    ("outfit_coils", "Coils for the Company", [item("ironjetpacks:basic_coil", 16), item("ironjetpacks:strap", 16)]),
-    ("outfit_helmet", "A Sealed Helm", [item(f"{MEK}:mekasuit_helmet")]),
-    ("outfit_legs", "Armoured Stride", [item(f"{MEK}:mekasuit_pants"), item(f"{MEK}:mekasuit_boots")]),
+    ("outfit_coils", "Coils for the Company", [bale("ironjetpacks:basic_coil", 16), bale("ironjetpacks:strap", 16)]),
+    ("outfit_helmet", "A Sealed Helm", [sealed("mekanism:mekasuit_helmet")]),
+    ("outfit_legs", "Armoured Stride", [sealed("mekanism:mekasuit_pants"), sealed("mekanism:mekasuit_boots")]),
 ])
 second_line("atelier", "chisel", True, 1, [
-    ("hall_stone", "Floors for a Hall", [item("minecraft:smooth_stone", 512)]),
-    ("hall_brick", "Walls for a Hall", [item("minecraft:bricks", 256)]),
-    ("hall_glass", "Windows for a Hall", [item("minecraft:glass", 256)]),
-    ("hall_light", "Light for a Hall", [item("minecraft:sea_lantern", 64)]),
+    ("hall_stone", "Floors for a Hall", [bale("minecraft:smooth_stone", 512)]),
+    ("hall_brick", "Walls for a Hall", [bale("minecraft:bricks", 256)]),
+    ("hall_glass", "Windows for a Hall", [bale("minecraft:glass", 256)]),
+    ("hall_light", "Light for a Hall", [bale("minecraft:sea_lantern", 64)]),
 ])
 second_line("beyond_the_wither", "nether", True, 2, [
-    ("war_blaze", "Fire in Store", [item("minecraft:blaze_rod", 128)]),
-    ("war_stars", "Eight Stars", [item("minecraft:nether_star", 8)]),
-    ("war_draconium", "The Dragon Hoard", [item(f"{DE}:draconium_ingot", 128)]),
-    ("war_cores", "Cores for the War", [item(f"{DE}:draconium_core", 32)]),
+    ("war_blaze", "Fire in Store", [bale("minecraft:blaze_rod", 128)]),
+    ("war_stars", "Eight Stars", [bale("minecraft:nether_star", 8)]),
+    ("war_draconium", "The Dragon Hoard", [bale("draconicevolution:draconium_ingot", 128)]),
+    ("war_cores", "Cores for the War", [bale("draconicevolution:draconium_core", 32)]),
 ])
 second_line("new_worlds", "shards", True, 3, [
-    ("rift_shards", "Shards by the Crate", [item("rftoolsbase:dimensionalshard", 256)]),
-    ("rift_frames", "Sixteen Frames", [item("rftoolsbase:machine_frame", 16)]),
-    ("rift_dimlets", "Blank Worlds", [item("rftoolsdim:empty_dimlet", 64)]),
+    ("rift_shards", "Shards by the Crate", [bale("rftoolsbase:dimensionalshard", 256)]),
+    ("rift_frames", "Sixteen Frames", [bale("rftoolsbase:machine_frame", 16)]),
+    ("rift_dimlets", "Blank Worlds", [bale("rftoolsdim:empty_dimlet", 64)]),
     ("rift_crystaltine", "Crystaltine Stores", [item("extendedcrafting:crystaltine_ingot", 64)]),
 ])
 second_line("magnum_opus", "opus_begin", True, 4, [
@@ -486,10 +501,10 @@ for _isle, _name, _gift in (
     c.append(Q(f"isle_{_isle}", _name, [stage(f"prestige_island_{_isle}")], [], shape="square", rewards=_gift, optional=True,
                icon="minecraft:grass_block"))
 c += [
-    Q("lone_timber", "Timber from One Tree", [consume("minecraft:oak_log", 512)], ["isle_lone_tree"], optional=True),
-    Q("lone_apples", "Fruit of One Tree", [consume("minecraft:apple", 64)], ["lone_timber"], shape="diamond", optional=True),
-    Q("sapling_earth", "Earth from Nothing", [consume("minecraft:dirt", 512)], ["isle_sapling"], optional=True),
-    Q("sapling_green", "A Forest", [consume("minecraft:oak_sapling", 128)], ["sapling_earth"], shape="diamond", optional=True),
+    Q("lone_timber", "Timber from One Tree", [bale("minecraft:oak_log", 512, taken=True)], ["isle_lone_tree"], optional=True),
+    Q("lone_apples", "Fruit of One Tree", [bale("minecraft:apple", 64, taken=True)], ["lone_timber"], shape="diamond", optional=True),
+    Q("sapling_earth", "Earth from Nothing", [bale("minecraft:dirt", 512, taken=True)], ["isle_sapling"], optional=True),
+    Q("sapling_green", "A Forest", [bale("minecraft:oak_sapling", 128, taken=True)], ["sapling_earth"], shape="diamond", optional=True),
 ]
 
 # ---------------------------------------------------------------- 14
@@ -497,12 +512,12 @@ c += [
 c = chapter("sacrifice", "The Sacrifice: Tithes", "minecraft:soul_lantern")
 c += [
     Q("altar", "The Altar", [check()], ["cobblegen"], shape="hexagon", size=1.5),
-    Q("offer_stone", "Tithe of Stone", [consume("minecraft:cobblestone", 2048)], ["altar"]),
-    Q("offer_steel", "Tithe of Steel", [consume(f"{IE}:ingot_steel", 256)], ["offer_stone"]),
-    Q("offer_circuits", "Tithe of Thought", [consume(f"{MEK}:basic_control_circuit", 256)], ["offer_steel"]),
-    Q("offer_draconium", "Tithe of Dragon Metal", [consume(f"{DE}:draconium_ingot", 256)], ["offer_circuits"], shape="diamond"),
-    Q("offer_shards", "Tithe of Other Worlds", [consume("rftoolsbase:dimensionalshard", 512)], ["offer_draconium"], shape="diamond", size=1.5),
-    Q("offer_endless", "The Endless Tithe", [consume("rftoolsbase:dimensionalshard", 1024)], ["offer_shards"], shape="gear",
+    Q("offer_stone", "Tithe of Stone", [bale("minecraft:cobblestone", 2048, taken=True)], ["altar"]),
+    Q("offer_steel", "Tithe of Steel", [bale("immersiveengineering:ingot_steel", 256, taken=True)], ["offer_stone"]),
+    Q("offer_circuits", "Tithe of Thought", [bale("mekanism:basic_control_circuit", 256, taken=True)], ["offer_steel"]),
+    Q("offer_draconium", "Tithe of Dragon Metal", [bale("draconicevolution:draconium_ingot", 256, taken=True)], ["offer_circuits"], shape="diamond"),
+    Q("offer_shards", "Tithe of Other Worlds", [bale("rftoolsbase:dimensionalshard", 512, taken=True)], ["offer_draconium"], shape="diamond", size=1.5),
+    Q("offer_endless", "The Endless Tithe", [bale("rftoolsbase:dimensionalshard", 1024, taken=True)], ["offer_shards"], shape="gear",
       repeat=True, optional=True),
 ]
 # ---------------------------------------------------------------- island chapters
@@ -516,7 +531,7 @@ c += [
     Q("cold_soil", "The First Soil", [item("minecraft:dirt", 4)], ["cold_barrel"], secret=True),
     Q("cold_green", "Green Again", [item("minecraft:oak_log", 16)], ["cold_soil"], secret=True),
     Q("cold_sieve", "Sifting the Ashes", [item("exdeorum:crimson_sieve")], ["cold_green"], secret=True),
-    Q("cold_stores", "Stores for the Winter", [consume("minecraft:netherrack", 512), consume("minecraft:nether_wart", 128)],
+    Q("cold_stores", "Stores for the Winter", [bale("minecraft:netherrack", 512, taken=True), bale("minecraft:nether_wart", 128, taken=True)],
       ["cold_sieve", "cold_tools"], shape="gear", size=2.0, secret=True),
 ]
 
@@ -531,7 +546,7 @@ c += [
     Q("ring_six", "Fire", [item("minecraft:lava_bucket")], ["ring_seven"], secret=True),
     Q("ring_five", "The Red Shard", [item("minecraft:nether_wart", 16)], ["ring_six"], secret=True),
     Q("ring_four", "Where Both Ways Meet", [item("minecraft:iron_ingot", 6)], ["ring_three", "ring_five"], any_dep=True, secret=True),
-    Q("ring_whole", "Nine Flames Lit", [consume("minecraft:candle", 9)], ["ring_three", "ring_five", "ring_four"],
+    Q("ring_whole", "Nine Flames Lit", [sealed("minecraft:candle", 9, taken=True)], ["ring_three", "ring_five", "ring_four"],
       shape="gear", size=2.0, secret=True),
 ]
 
@@ -657,4 +672,4 @@ for _f, _t, _i, _qs in CHAPTERS:
     for _q in _qs:
         if _q.key not in DESC:
             raise SystemExit(f"quest '{_q.key}' has no description in scripts/quests/text.py")
-        _q.desc = "\n\n".join(filter(None, (STORY.get(_q.key), DESC[_q.key])))
+        _q.desc = "\n\n".join(filter(None, (STORY.get(_q.key), DESC[_q.key], tribute.how(_q.tasks))))
