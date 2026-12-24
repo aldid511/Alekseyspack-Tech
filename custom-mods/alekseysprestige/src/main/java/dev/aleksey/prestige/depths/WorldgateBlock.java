@@ -6,6 +6,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionResult;
@@ -70,15 +71,27 @@ public class WorldgateBlock extends HorizontalDirectionalBlock {
         if (!old.is(this)) project(state, level, pos);
     }
 
-    /** Whatever took the portal away, it comes back once there is room. */
+    /**
+     * Whatever took the portal away, it comes back once there is room. A tick later, because the other half may still
+     * be on its way out.
+     */
     @Override
     protected void neighborChanged(BlockState state, Level level, BlockPos pos, Block block, BlockPos from, boolean moved) {
+        if (!level.isClientSide) level.scheduleTick(pos, this, 1);
+    }
+
+    @Override
+    protected void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
         project(state, level, pos);
     }
 
     private void project(BlockState state, Level level, BlockPos pos) {
-        if (level.isClientSide || level.getBlockState(pos.above()).is(Depths.PORTAL.get())) return;
-        if (!level.getBlockState(pos.above()).canBeReplaced() || !level.getBlockState(pos.above(2)).canBeReplaced()) return;
+        if (level.isClientSide) return;
+        BlockState lower = level.getBlockState(pos.above());
+        BlockState upper = level.getBlockState(pos.above(2));
+        boolean lit = lower.is(Depths.PORTAL.get());
+        boolean topped = upper.is(Depths.PORTAL.get());
+        if (lit && topped || !lit && !lower.canBeReplaced() || !topped && !upper.canBeReplaced()) return;
         BlockState portal = Depths.PORTAL.get().defaultBlockState()
                 .setValue(WorldgatePortalBlock.FACING, state.getValue(FACING)).setValue(WorldgatePortalBlock.TIER, tier);
         // The upper half first: the lower one goes away when it finds nothing above it.
