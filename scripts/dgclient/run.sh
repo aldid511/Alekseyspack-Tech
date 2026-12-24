@@ -13,7 +13,7 @@ s=s[:a]+'''sleep 4; xdotool key F1
 seen=0; end=$((SECONDS+1500))
 while [ $SECONDS -lt $end ]; do
   kill -0 $PID 2>/dev/null || break
-  mapfile -t lines < <(grep -aE "Render thread.*\\\\[CHAT\\\\] dg" "$LOG" | sed 's/.*\\\\[CHAT\\\\] //')
+  mapfile -t lines < <(grep -aE "Render thread.*[[]CHAT[]] dg" "$LOG" | sed 's/.*[[]CHAT[]] //')
   for ((i=seen;i<${#lines[@]};i++)); do
     set -- ${lines[$i]}
     [ "$1" = dgshot ] && import -window root -quality 88 /tmp/out/$2.jpg
@@ -22,7 +22,7 @@ while [ $SECONDS -lt $end ]; do
   done
   seen=${#lines[@]}; sleep 0.4
 done
-grep -a "CHAT\\\\] dg" "$LOG" > /tmp/out/chat.txt
+grep -a "CHAT[]] dg" "$LOG" > /tmp/out/chat.txt
 '''+s[b:]
 open(p,'w').write(s)
 P
