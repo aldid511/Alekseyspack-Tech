@@ -1132,7 +1132,7 @@ metafile = true
 
 [[files]]
 file = "mods/quest-shop.pw.toml"
-hash = "d14630719675db51eb4d04288b9cccbc35d04fab6def7dea89e769b19623c2c6"
+hash = "10f44dddfb88bd1701b46787e8ea2b73bab40897b6fc80d68cb0ec6a7f3e0ea6"
 metafile = true
 
 [[files]]
