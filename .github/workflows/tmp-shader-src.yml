@@ -1,0 +1,23 @@
+name: tmp shader source
+on:
+  push:
+    branches: [claude/project-thread-ujib6b]
+    paths: [".github/tmp-src"]
+permissions:
+  contents: write
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -sfL -o /tmp/s.zip "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip"
+          mkdir -p .github/shader-src && cd .github/shader-src
+          unzip -o -q /tmp/s.zip 'shaders/*' -d /tmp/s
+          cd /tmp/s/shaders && unzip -l /tmp/s.zip > $GITHUB_WORKSPACE/.github/shader-src/list.txt
+          grep -rlE "SUN_MOON_STYLE|isMoon|moonPhase|GetStars|NIGHT_NEBULA" . | while read f; do cp --parents "$f" $GITHUB_WORKSPACE/.github/shader-src/; done
+          cp program/gbuffers_sky*.glsl $GITHUB_WORKSPACE/.github/shader-src/ || true
+          cd $GITHUB_WORKSPACE
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f .github/shader-src && git commit -qm "tmp: shader source" && git push -q
