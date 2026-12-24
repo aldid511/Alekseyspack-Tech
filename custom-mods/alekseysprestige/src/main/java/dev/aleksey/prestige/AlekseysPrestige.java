@@ -1,5 +1,6 @@
 package dev.aleksey.prestige;
 
+import dev.aleksey.prestige.depths.Depths;
 import dev.aleksey.prestige.hub.Sculptures;
 import dev.aleksey.prestige.lab.LabMark;
 import dev.aleksey.prestige.orrery.Orrery;
@@ -22,6 +23,7 @@ public class AlekseysPrestige {
         PrestigeSounds.register(modBus);
         Orrery.register(modBus);
         LabMark.register(modBus);
+        Depths.register(modBus);
         // Everything else registers itself through @EventBusSubscriber classes.
     }
 

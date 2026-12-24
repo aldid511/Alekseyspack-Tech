@@ -46,12 +46,20 @@
 			id: "088215DD3C16256C"
 			rewards: [
 				{
+					id: "5E417CDBD80C410C"
+					item: {
+						count: 1
+						id: "alekseysprestige:depths_rift"
+					}
+					type: "item"
+				}
+				{
 					auto: "enabled"
 					command: "/prestige essence 3000 beyond_the_wither.nether"
 					icon: {
 						id: "minecraft:experience_bottle"
 					}
-					id: "5E417CDBD80C410C"
+					id: "5224AB459E2E4281"
 					permission_level: 2
 					silent: true
 					type: "command"
@@ -62,7 +70,7 @@
 					icon: {
 						id: "minecraft:enchanted_book"
 					}
-					id: "5224AB459E2E4281"
+					id: "16CEF53894FB476D"
 					permission_level: 2
 					silent: true
 					team_reward: true

@@ -159,6 +159,8 @@
 		"You know how portals work. Obsidian isn't as hard to get as it used to be."
 		""
 		"The Nether here is mostly empty space, but fortresses still float out there somewhere."
+		""
+		"Your reward is an Athanor Rift. Set it down and use it to reach the Depths, where the spell-casters' dungeons stand. There are no ores there. Break the rift to take it with you."
 	]
 	quest.088215DD3C16256C.title: "The Nether"
 	quest.099AE462746B219C.quest_desc: [
@@ -1795,6 +1797,7 @@
 	reward.15CDC78F53CDF81C.title: "The Transmutation Lab can teach: Essence"
 	reward.166D775E5DA02AC4.title: "Prestige points: 5"
 	reward.1691248CE1392219.title: "Prestige points: 8"
+	reward.16CEF53894FB476D.title: "The Transmutation Lab can teach: Nether"
 	reward.16DE6E25A3CF9BCE.title: "800 Quintessence"
 	reward.176C66DC6B4DA0E6.title: "500 Quintessence"
 	reward.179B1AFD9B749969.title: "Prestige points: 2"
@@ -1933,7 +1936,7 @@
 	reward.4F050377DFD09C87.title: "12,000 Quintessence"
 	reward.4F9EDBE02ABE090B.title: "500 Quintessence"
 	reward.4FAE0154C58A4295.title: "1,200 Quintessence"
-	reward.5224AB459E2E4281.title: "The Transmutation Lab can teach: Nether"
+	reward.5224AB459E2E4281.title: "3,000 Quintessence"
 	reward.52663C6267ABDB37.title: "3,000 Quintessence"
 	reward.5307C82868F1D964.title: "4,000 Quintessence"
 	reward.53870C6C546CBCD9.title: "1,000 Quintessence"
@@ -1964,7 +1967,6 @@
 	reward.5DFD3EFF95A97B21.title: "4,000 Quintessence"
 	reward.5E07349DF105A353.title: "1,500 Quintessence"
 	reward.5E0CD5F6B008CE25.title: "2,500 Quintessence"
-	reward.5E417CDBD80C410C.title: "3,000 Quintessence"
 	reward.5E53D269DCE424C9.title: "500 Quintessence"
 	reward.5E55EA7A58DA4088.title: "800 Quintessence"
 	reward.5EA0E36D087EB6D7.title: "1,500 Quintessence"

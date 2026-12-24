@@ -229,5 +229,19 @@
   "msg.alekseysprestige.orrery_island": "%s: you finished this island. The way back is closed.",
   "msg.alekseysprestige.orrery_no_ending": "This pedestal waits for an ending your team hasn't reached.",
   "msg.alekseysprestige.orrery_ending_returned": "The Concordance's laurel. It forgave you, and wrote down that it did. /prestige epilogue shows the scene again.",
-  "msg.alekseysprestige.orrery_ending_replaced": "A crown with four points, one for each throne. The fourth is yours. /prestige epilogue shows the scene again."
+  "msg.alekseysprestige.orrery_ending_replaced": "A crown with four points, one for each throne. The fourth is yours. /prestige epilogue shows the scene again.",
+  "block.alekseysprestige.depths_rift": "Athanor Rift",
+  "block.alekseysprestige.depths_way_back": "Way Back",
+  "msg.alekseysprestige.depths_missing": "The Depths don't answer.",
+  "msg.alekseysprestige.depths_arrived": "The Depths. There are no ores here, only what others built. Use the Way Back to return. Nearest places (x, z):",
+  "msg.alekseysprestige.depths_dungeon": "  %s: %s, %s",
+  "structure.alekseysprestige.catacombs": "Catacombs",
+  "structure.alekseysprestige.citadel": "Citadel",
+  "structure.alekseysprestige.ancient_battleground": "Ancient Battleground",
+  "structure.alekseysprestige.mountain_tower": "Mountain Tower",
+  "structure.alekseysprestige.evoker_fort": "Evoker Fort",
+  "structure.alekseysprestige.pyromancer_tower": "Pyromancer Tower",
+  "structure.alekseysprestige.mangrove_hut": "Mangrove Hut",
+  "structure.alekseysprestige.ice_spider_den": "Ice Spider Den",
+  "structure.alekseysprestige.impaled_icebreaker": "Impaled Icebreaker"
 }

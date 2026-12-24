@@ -1,0 +1,14 @@
+{
+ "placement": {
+  "type": "minecraft:random_spread",
+  "salt": 684512,
+  "separation": 9,
+  "spacing": 22
+ },
+ "structures": [
+  {
+   "structure": "irons_spellbooks:evoker_fort",
+   "weight": 1
+  }
+ ]
+}

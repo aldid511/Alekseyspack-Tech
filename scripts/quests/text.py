@@ -229,7 +229,9 @@ DESC = {
     # ------------------------------------------------------------ 10. After the Wither
     "nether": "Bring a bucket of water. Oh wait.\n\n"
               "You know how portals work. Obsidian isn't as hard to get as it used to be.\n\n"
-              "The Nether here is mostly empty space, but fortresses still float out there somewhere.",
+              "The Nether here is mostly empty space, but fortresses still float out there somewhere.\n\n"
+              "Your reward is an Athanor Rift. Set it down and use it to reach the Depths, where the spell-casters' "
+              "dungeons stand. There are no ores there. Break the rift to take it with you.",
     "blaze": "Fire guys. Bring snowballs.\n\n"
              "Fortresses have them. So does your farm, if you breed the right crop.",
     "wither_skulls": "Three spooky heads. Collect them all.\n\n"
