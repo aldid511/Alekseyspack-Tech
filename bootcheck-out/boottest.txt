@@ -1,102 +1,102 @@
-[19:19:09] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] start at -
-[19:19:09] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] chat BootTester60 has made the advancement [Don't Look Down...]
-[19:19:12] [Server thread/INFO] [BOOTTEST/]: BT t=60 [join] joined 0.50 131.000 -19889.50 in minecraft:overworld hub=true feet=Block{minecraft:air} below=Block{minecraft:magenta_stained_glass} respawn=BlockPos{x=0, y=131, z=-19890} home= null
-[19:19:12] [Server thread/INFO] [BOOTTEST/]: BT t=60 [join] QUESTS start 146B4114DA4D762C quest=true done=false canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[] gameTime=119
-[19:19:12] [Server thread/INFO] [BOOTTEST/]: BT t=60 [join] GATE start z=-19948 {Block{alekseysprestige:sealed_gate}=134, Block{minecraft:air}=74, Block{minecraft:polished_blackstone_bricks}=2} {"text":"Sealed Gate","extra":[{"text":"\nNot yet unlocked","color":"#E0DCE6","bold":false}],"color":"#E6C65C","bold":true}
-[19:19:12] [Server thread/INFO] [BOOTTEST/]: BT t=60 [join] GATE start z=-19920 {Block{alekseysprestige:sealed_gate}=134, Block{minecraft:air}=74, Block{minecraft:polished_blackstone_bricks}=2} {"text":"Sealed Gate","extra":[{"text":"\nNot yet unlocked","color":"#E0DCE6","bold":false}],"color":"#E6C65C","bold":true}
-[19:19:12] [Server thread/INFO] [BOOTTEST/]: BT t=70 [sapling gate] start at 0.50 131.000 -19889.50 in minecraft:overworld hub=true
-[19:19:14] [Server thread/INFO] [BOOTTEST/]: BT t=100 [sapling gate] after the first try, not yet 54.50 131.125 -19921.90 in minecraft:overworld hub=true feet=Block{alekseysprestige:island_gate}[facing=north,part=3] below=Block{minecraft:purple_stained_glass} respawn=BlockPos{x=0, y=131, z=-19890} home= null
-[19:19:14] [Server thread/INFO] [BOOTTEST/]: BT t=112 [sapling gate again, half a second later] start at 54.50 131.125 -19921.90 in minecraft:overworld hub=true
-[19:19:15] [Server thread/INFO] [BOOTTEST/]: BT t=117 [sapling gate again, half a second later] SCREEN OpenScreenPayload[screen=2, focus=sapling]
-[19:19:15] [Server thread/INFO] [BOOTTEST/]: BT t=127 [sapling gate again, half a second later] SCREEN OpenScreenPayload[screen=2, focus=sapling]
-[19:19:16] [Server thread/INFO] [BOOTTEST/]: BT t=140 [sapling gate again, half a second later] after the second try 54.50 131.125 -19921.50 in minecraft:overworld hub=true feet=Block{alekseysprestige:island_gate}[facing=north,part=3] below=Block{minecraft:purple_stained_glass} respawn=BlockPos{x=0, y=131, z=-19890} home= null
-[19:19:16] [Server thread/INFO] [BOOTTEST/]: BT t=150 [pond gate] start at 54.50 131.125 -19921.50 in minecraft:overworld hub=true
-[19:19:18] [Server thread/INFO] [BOOTTEST/]: BT t=185 [pond gate] SCREEN OpenScreenPayload[screen=2, focus=pond]
-[19:19:18] [Server thread/INFO] [BOOTTEST/]: BT t=190 [pond gate] after pond 59.40 131.000 -19933.50 in minecraft:overworld hub=true feet=Block{minecraft:air} below=Block{minecraft:deepslate_tiles} respawn=BlockPos{x=0, y=131, z=-19890} home= null
-[19:19:19] [Server thread/INFO] [BOOTTEST/]: BT t=200 [sealed gates] start at 59.40 131.000 -19933.50 in minecraft:overworld hub=true
-[19:19:19] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] chat This gate is sealed. Nothing is known of what lies behind it.
-[19:19:19] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] click BlockPos{x=38, y=133, z=-19922} Block{alekseysprestige:sealed_gate}[facing=north,part=16] -> SUCCESS
-[19:19:19] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] chat This gate is sealed. Behind it: What the Fire Left. The key shop sells the way in after a prestige.
-[19:19:19] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] click BlockPos{x=46, y=133, z=-19920} Block{alekseysprestige:sealed_gate}[facing=north,part=16] -> SUCCESS
-[19:19:19] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] chat This gate is sealed. Nothing is known of what lies behind it.
-[19:19:19] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] click BlockPos{x=38, y=133, z=-19946} Block{alekseysprestige:sealed_gate}[facing=south,part=16] -> SUCCESS
-[19:19:19] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] chat This gate is sealed. Behind it: Nine Small Flames. The key shop sells the way in after a prestige.
-[19:19:19] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] click BlockPos{x=46, y=133, z=-19948} Block{alekseysprestige:sealed_gate}[facing=south,part=16] -> SUCCESS
-[19:19:19] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] click BlockPos{x=54, y=133, z=-19946} Block{minecraft:air} -> PASS
-[19:19:20] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] start at 46.50 131.000 -19933.50 in minecraft:overworld hub=true
-[19:19:20] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] now 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
-[19:19:20] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] QUESTS at once 146B4114DA4D762C quest=true done=false canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[prestige_island_sapling] gameTime=279
-[19:19:20] [Server thread/INFO] [BOOTTEST/]: BT t=221 [choose sapling] chat +500 Quintessence
-[19:19:21] [Server thread/INFO] [BOOTTEST/]: BT t=245 [choose sapling] on the island 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
-[19:19:21] [Server thread/INFO] [BOOTTEST/]: BT t=245 [choose sapling] QUESTS later 146B4114DA4D762C quest=true done=true canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[prestige_island_sapling] gameTime=304
-[19:19:25] [Server thread/INFO] [BOOTTEST/]: BT t=330 [choose sapling] on the island 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
-[19:19:25] [Server thread/INFO] [BOOTTEST/]: BT t=330 [choose sapling] QUESTS later 146B4114DA4D762C quest=true done=true canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[prestige_island_sapling] gameTime=389
-[19:19:26] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] start at 5001.50 65.000 4000.50 in minecraft:overworld hub=false
-[19:19:26] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] chat BootTester60 was killed
-[19:19:26] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] dead=true
-[19:19:26] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] respawned from the island 5001.50 65.100 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
-[19:19:26] [Server thread/INFO] [BOOTTEST/]: BT t=350 [die on the island] ten ticks later 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
-[19:19:27] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] start at 5001.50 65.000 4000.50 in minecraft:overworld hub=false
-[19:19:27] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] run testkit 8
-[19:19:27] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] chat BootTester60 has completed the challenge [Cover Me in Debris]
-[19:19:28] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] chat Tier VIII: Catacombs
-[19:19:28] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] in the dungeon -66065.50 -17.000 519.50 in alekseysprestige:depths hub=false feet=Block{minecraft:air} below=Block{minecraft:stone_bricks} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
-[19:19:28] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] ARMOR [1 minecraft:netherite_boots, 1 minecraft:netherite_leggings, 1 minecraft:netherite_chestplate, 1 minecraft:netherite_helmet] [1 minecraft:netherite_sword, 1 minecraft:bow, 8 minecraft:golden_apple, 64 minecraft:arrow, 32 minecraft:cooked_beef]
-[19:19:29] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] chat BootTester60 has made the advancement [Dungeon Delving]
-[19:19:32] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] start at -66065.50 -17.000 519.50 in alekseysprestige:depths hub=false
-[19:19:32] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] dead=false
-[19:19:32] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] respawned from the dungeon 5001.50 65.100 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
-[19:19:32] [Server thread/INFO] [BOOTTEST/]: BT t=410 [die in the dungeon] ten ticks later 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
-[19:19:33] [Server thread/INFO] [BOOTTEST/]: BT t=420 [bed] start at 5001.50 65.000 4000.50 in minecraft:overworld hub=false
-[19:19:33] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] chat BootTester60 was killed
-[19:19:33] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] dead=true
-[19:19:33] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] respawned at a bed 5001.50 69.563 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:red_bed}[facing=north,occupied=false,part=foot] below=Block{minecraft:stone} respawn=BlockPos{x=5001, y=69, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
-[19:19:33] [Server thread/INFO] [BOOTTEST/]: BT t=428 [broken bed] start at 5001.50 69.563 4000.50 in minecraft:overworld hub=false
-[19:19:33] [Server thread/INFO] [BOOTTEST/]: BT t=430 [broken bed] chat BootTester60 was killed
-[19:19:33] [Server thread/INFO] [BOOTTEST/]: BT t=430 [broken bed] dead=true
-[19:19:33] [Server thread/INFO] [BOOTTEST/]: BT t=430 [broken bed] respawned with a broken bed 3.50 72.000 4.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:oak_leaves}[distance=3,persistent=false,waterlogged=false] respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
-[19:19:33] [Server thread/INFO] [BOOTTEST/]: BT t=434 [skyblock builder's point] start at 3.50 72.000 4.50 in minecraft:overworld hub=false
-[19:19:33] [Server thread/INFO] [BOOTTEST/]: BT t=436 [skyblock builder's point] chat BootTester60 was killed
-[19:19:33] [Server thread/INFO] [BOOTTEST/]: BT t=436 [skyblock builder's point] dead=true
-[19:19:33] [Server thread/INFO] [BOOTTEST/]: BT t=436 [skyblock builder's point] respawned with a forced point elsewhere 2.50 68.100 4.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:grass_block}[snowy=false] respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
-[19:19:34] [Server thread/INFO] [BOOTTEST/]: BT t=440 [hub] start at 2.50 68.000 4.50 in minecraft:overworld hub=false
-[19:19:36] [Server thread/INFO] [BOOTTEST/]: BT t=480 [hub] QUESTS back in the hub 146B4114DA4D762C quest=true done=true canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[prestige_island_sapling] gameTime=539
-[19:19:36] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] start at 0.50 131.000 -19889.50 in minecraft:overworld hub=true
-[19:19:36] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] run prestige award 10 test
-[19:19:36] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] chat +10 prestige points for the team
-[19:19:36] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] chat Paid 10 prestige points to the team.
-[19:19:38] [Server thread/INFO] [BOOTTEST/]: BT t=521 [prestige] chat +500 Quintessence
-[19:19:40] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] after 0.50 131.063 -19975.50 in minecraft:overworld hub=true feet=Block{alekseysprestige:tribunal_seal}[part=53] below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=0, y=132, z=-19976} home= null
-[19:19:40] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] QUESTS after the prestige 146B4114DA4D762C quest=true done=true canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[prestige_island_sapling] gameTime=619
-[19:19:40] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] chat BootTester60 was killed
-[19:19:40] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] dead=true
-[19:19:40] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] respawned without an island 0.50 132.100 -19975.50 in minecraft:overworld hub=true feet=Block{minecraft:air} below=Block{alekseysprestige:tribunal_seal}[part=53] respawn=BlockPos{x=0, y=132, z=-19976} home= null
-[19:19:42] [Server thread/INFO] [BOOTTEST/]: BT t=600 [buy] start at 0.50 131.063 -19975.50 in minecraft:overworld hub=true
-[19:19:42] [Server thread/INFO] [BOOTTEST/]: BT t=600 [buy] chat The offer is withdrawn. The gate hall is open: pick your next island there.
-[19:19:45] [Server thread/INFO] [BOOTTEST/]: BT t=660 [buy] GATE after buying z=-19948 {Block{alekseysprestige:sealed_gate}=134, Block{minecraft:air}=74, Block{minecraft:polished_blackstone_bricks}=2} {"text":"Sealed Gate","extra":[{"text":"\nNot yet unlocked","color":"#E0DCE6","bold":false}],"color":"#E6C65C","bold":true}
-[19:19:45] [Server thread/INFO] [BOOTTEST/]: BT t=660 [buy] GATE after buying z=-19920 {Block{alekseysprestige:island_gate}=123, Block{minecraft:air}=85, Block{minecraft:polished_blackstone_bricks}=2} {"text":"","extra":[{"text":"Cold Athanor","color":"#E6C65C","bold":true},{"text":"\nIsland gate","color":"#E0DCE6"}]}
-[19:19:45] [Server thread/INFO] [BOOTTEST/]: BT t=670 [walk into the bought gate] start at 46.50 131.000 -19933.50 in minecraft:overworld hub=true
-[19:19:47] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] after 46.50 131.125 -19919.90 in minecraft:overworld hub=true feet=Block{alekseysprestige:island_gate}[facing=north,part=3] below=Block{minecraft:obsidian} respawn=BlockPos{x=0, y=132, z=-19976} home= null
-[19:19:47] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] SCREEN OpenScreenPayload[screen=2, focus=cold_athanor]
-[19:19:47] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] click BlockPos{x=43, y=133, z=-19920} Block{alekseysprestige:island_gate}[facing=north,part=14] -> SUCCESS
-[19:19:47] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] chat This gate is sealed. Nothing is known of what lies behind it.
-[19:19:47] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] click BlockPos{x=38, y=133, z=-19922} Block{alekseysprestige:sealed_gate}[facing=north,part=16] -> SUCCESS
-[19:19:47] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] chat This gate is sealed. Behind it: Nine Small Flames. The key shop sells the way in after a prestige.
-[19:19:47] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] click BlockPos{x=46, y=133, z=-19948} Block{alekseysprestige:sealed_gate}[facing=south,part=16] -> SUCCESS
-[19:19:48] [Server thread/INFO] [BOOTTEST/]: BT t=720 [choose cold athanor] start at 46.50 131.125 -19919.90 in minecraft:overworld hub=true
-[19:19:48] [Server thread/INFO] [BOOTTEST/]: BT t=720 [choose cold athanor] now 10009.50 79.000 4014.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=10009, y=79, z=4014} home=cold_athanor BlockPos{x=10009, y=79, z=4014}
-[19:19:48] [Server thread/INFO] [BOOTTEST/]: BT t=721 [choose cold athanor] chat +4,000 Quintessence
-[19:19:53] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] later 10009.50 79.000 4014.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=10009, y=79, z=4014} home=cold_athanor BlockPos{x=10009, y=79, z=4014}
-[19:19:53] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] QUESTS later 146B4114DA4D762C quest=true done=true canStart=true; 1156971D2B229C43 quest=true done=true canStart=true; locked=false stages=[prestige_island_cold_athanor, prestige_island_sapling] gameTime=889
-[19:19:53] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] chat BootTester60 was killed
-[19:19:53] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] dead=true
-[19:19:53] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] respawned from cold athanor 10009.50 79.100 4014.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=10009, y=79, z=4014} home=cold_athanor BlockPos{x=10009, y=79, z=4014}
-[19:19:54] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] start at 10009.50 79.000 4014.50 in minecraft:overworld hub=false
-[19:19:54] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] chat BootTester60 left the game
-[19:19:54] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] chat BootTester910 has made the advancement [Don't Look Down...]
-[19:19:58] [Server thread/INFO] [BOOTTEST/]: BT t=930 [second player] joined 0.50 131.000 -19889.50 in minecraft:overworld hub=true feet=Block{minecraft:air} below=Block{minecraft:magenta_stained_glass} respawn=BlockPos{x=0, y=131, z=-19890} home= null
-[19:19:58] [Server thread/INFO] [BOOTTEST/]: BT t=930 [second player] SCREEN OpenScreenPayload[screen=2, focus=cold_athanor]
-[19:19:58] [Server thread/INFO] [BOOTTEST/]: BT t=930 [second player] chose without buying 15009.50 79.000 4014.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=15009, y=79, z=4014} home=cold_athanor BlockPos{x=15009, y=79, z=4014}
-[19:19:59] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] chat +4,000 Quintessence
-[19:20:04] [Server thread/INFO] [BOOTTEST/]: BT t=1040 [second player] QUESTS second player 146B4114DA4D762C quest=true done=false canStart=true; 1156971D2B229C43 quest=true done=true canStart=true; locked=false stages=[prestige_island_cold_athanor] gameTime=1099
-[19:20:04] [Server thread/INFO] [BOOTTEST/]: BT t=1040 [second player] DONE
+[19:26:41] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] start at -
+[19:26:42] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] chat BootTester60 has made the advancement [Don't Look Down...]
+[19:26:44] [Server thread/INFO] [BOOTTEST/]: BT t=60 [join] joined 0.50 131.000 -19889.50 in minecraft:overworld hub=true feet=Block{minecraft:air} below=Block{minecraft:magenta_stained_glass} respawn=BlockPos{x=0, y=131, z=-19890} home= null
+[19:26:44] [Server thread/INFO] [BOOTTEST/]: BT t=60 [join] QUESTS start 146B4114DA4D762C quest=true done=false canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[] gameTime=119
+[19:26:44] [Server thread/INFO] [BOOTTEST/]: BT t=60 [join] GATE start z=-19948 {Block{alekseysprestige:sealed_gate}=134, Block{minecraft:air}=74, Block{minecraft:polished_blackstone_bricks}=2} {"text":"Sealed Gate","extra":[{"text":"\nNot yet unlocked","color":"#E0DCE6","bold":false}],"color":"#E6C65C","bold":true}
+[19:26:44] [Server thread/INFO] [BOOTTEST/]: BT t=60 [join] GATE start z=-19920 {Block{alekseysprestige:sealed_gate}=134, Block{minecraft:air}=74, Block{minecraft:polished_blackstone_bricks}=2} {"text":"Sealed Gate","extra":[{"text":"\nNot yet unlocked","color":"#E0DCE6","bold":false}],"color":"#E6C65C","bold":true}
+[19:26:45] [Server thread/INFO] [BOOTTEST/]: BT t=70 [sapling gate] start at 0.50 131.000 -19889.50 in minecraft:overworld hub=true
+[19:26:46] [Server thread/INFO] [BOOTTEST/]: BT t=100 [sapling gate] after the first try, not yet 54.50 131.125 -19921.90 in minecraft:overworld hub=true feet=Block{alekseysprestige:island_gate}[facing=north,part=3] below=Block{minecraft:purple_stained_glass} respawn=BlockPos{x=0, y=131, z=-19890} home= null
+[19:26:47] [Server thread/INFO] [BOOTTEST/]: BT t=112 [sapling gate again, half a second later] start at 54.50 131.125 -19921.90 in minecraft:overworld hub=true
+[19:26:47] [Server thread/INFO] [BOOTTEST/]: BT t=117 [sapling gate again, half a second later] SCREEN OpenScreenPayload[screen=2, focus=sapling]
+[19:26:48] [Server thread/INFO] [BOOTTEST/]: BT t=127 [sapling gate again, half a second later] SCREEN OpenScreenPayload[screen=2, focus=sapling]
+[19:26:48] [Server thread/INFO] [BOOTTEST/]: BT t=140 [sapling gate again, half a second later] after the second try 54.50 131.125 -19921.50 in minecraft:overworld hub=true feet=Block{alekseysprestige:island_gate}[facing=north,part=3] below=Block{minecraft:purple_stained_glass} respawn=BlockPos{x=0, y=131, z=-19890} home= null
+[19:26:49] [Server thread/INFO] [BOOTTEST/]: BT t=150 [pond gate] start at 54.50 131.125 -19921.50 in minecraft:overworld hub=true
+[19:26:51] [Server thread/INFO] [BOOTTEST/]: BT t=185 [pond gate] SCREEN OpenScreenPayload[screen=2, focus=pond]
+[19:26:51] [Server thread/INFO] [BOOTTEST/]: BT t=190 [pond gate] after pond 59.40 131.000 -19933.50 in minecraft:overworld hub=true feet=Block{minecraft:air} below=Block{minecraft:deepslate_tiles} respawn=BlockPos{x=0, y=131, z=-19890} home= null
+[19:26:51] [Server thread/INFO] [BOOTTEST/]: BT t=200 [sealed gates] start at 59.40 131.000 -19933.50 in minecraft:overworld hub=true
+[19:26:51] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] chat This gate is sealed. Nothing is known of what lies behind it.
+[19:26:51] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] click BlockPos{x=38, y=133, z=-19922} Block{alekseysprestige:sealed_gate}[facing=north,part=16] -> SUCCESS
+[19:26:51] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] chat This gate is sealed. Behind it: What the Fire Left. The key shop sells the way in after a prestige.
+[19:26:51] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] click BlockPos{x=46, y=133, z=-19920} Block{alekseysprestige:sealed_gate}[facing=north,part=16] -> SUCCESS
+[19:26:51] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] chat This gate is sealed. Nothing is known of what lies behind it.
+[19:26:51] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] click BlockPos{x=38, y=133, z=-19946} Block{alekseysprestige:sealed_gate}[facing=south,part=16] -> SUCCESS
+[19:26:51] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] chat This gate is sealed. Behind it: Nine Small Flames. The key shop sells the way in after a prestige.
+[19:26:51] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] click BlockPos{x=46, y=133, z=-19948} Block{alekseysprestige:sealed_gate}[facing=south,part=16] -> SUCCESS
+[19:26:51] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] click BlockPos{x=54, y=133, z=-19946} Block{minecraft:air} -> PASS
+[19:26:52] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] start at 46.50 131.000 -19933.50 in minecraft:overworld hub=true
+[19:26:53] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] now 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[19:26:53] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] QUESTS at once 146B4114DA4D762C quest=true done=false canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[prestige_island_sapling] gameTime=279
+[19:26:53] [Server thread/INFO] [BOOTTEST/]: BT t=221 [choose sapling] chat +500 Quintessence
+[19:26:54] [Server thread/INFO] [BOOTTEST/]: BT t=245 [choose sapling] on the island 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[19:26:54] [Server thread/INFO] [BOOTTEST/]: BT t=245 [choose sapling] QUESTS later 146B4114DA4D762C quest=true done=true canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[prestige_island_sapling] gameTime=304
+[19:26:58] [Server thread/INFO] [BOOTTEST/]: BT t=330 [choose sapling] on the island 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[19:26:58] [Server thread/INFO] [BOOTTEST/]: BT t=330 [choose sapling] QUESTS later 146B4114DA4D762C quest=true done=true canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[prestige_island_sapling] gameTime=389
+[19:26:58] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] start at 5001.50 65.000 4000.50 in minecraft:overworld hub=false
+[19:26:58] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] chat BootTester60 was killed
+[19:26:58] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] dead=true
+[19:26:58] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] respawned from the island 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[19:26:59] [Server thread/INFO] [BOOTTEST/]: BT t=350 [die on the island] ten ticks later 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[19:26:59] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] start at 5001.50 65.000 4000.50 in minecraft:overworld hub=false
+[19:26:59] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] run testkit 8
+[19:26:59] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] chat BootTester60 has completed the challenge [Cover Me in Debris]
+[19:27:00] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] chat Tier VIII: Catacombs
+[19:27:00] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] in the dungeon -66062.50 -15.000 505.50 in alekseysprestige:depths hub=false feet=Block{minecraft:air} below=Block{minecraft:stone_bricks} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[19:27:00] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] ARMOR [1 minecraft:netherite_boots, 1 minecraft:netherite_leggings, 1 minecraft:netherite_chestplate, 1 minecraft:netherite_helmet] [1 minecraft:netherite_sword, 1 minecraft:bow, 8 minecraft:golden_apple, 64 minecraft:arrow, 32 minecraft:cooked_beef]
+[19:27:02] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] chat BootTester60 has made the advancement [Dungeon Delving]
+[19:27:04] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] start at -66062.50 -15.000 505.50 in alekseysprestige:depths hub=false
+[19:27:04] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] dead=false
+[19:27:04] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] respawned from the dungeon 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[19:27:05] [Server thread/INFO] [BOOTTEST/]: BT t=410 [die in the dungeon] ten ticks later 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[19:27:05] [Server thread/INFO] [BOOTTEST/]: BT t=420 [bed] start at 5001.50 65.000 4000.50 in minecraft:overworld hub=false
+[19:27:05] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] chat BootTester60 was killed
+[19:27:05] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] dead=true
+[19:27:05] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] respawned at a bed 5001.50 69.563 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:red_bed}[facing=north,occupied=false,part=foot] below=Block{minecraft:stone} respawn=BlockPos{x=5001, y=69, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[19:27:05] [Server thread/INFO] [BOOTTEST/]: BT t=428 [broken bed] start at 5001.50 69.563 4000.50 in minecraft:overworld hub=false
+[19:27:06] [Server thread/INFO] [BOOTTEST/]: BT t=430 [broken bed] chat BootTester60 was killed
+[19:27:06] [Server thread/INFO] [BOOTTEST/]: BT t=430 [broken bed] dead=true
+[19:27:06] [Server thread/INFO] [BOOTTEST/]: BT t=430 [broken bed] respawned with a broken bed 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[19:27:06] [Server thread/INFO] [BOOTTEST/]: BT t=434 [skyblock builder's point] start at 5001.50 65.000 4000.50 in minecraft:overworld hub=false
+[19:27:06] [Server thread/INFO] [BOOTTEST/]: BT t=436 [skyblock builder's point] chat BootTester60 was killed
+[19:27:06] [Server thread/INFO] [BOOTTEST/]: BT t=436 [skyblock builder's point] dead=true
+[19:27:06] [Server thread/INFO] [BOOTTEST/]: BT t=436 [skyblock builder's point] respawned with a forced point elsewhere 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[19:27:06] [Server thread/INFO] [BOOTTEST/]: BT t=440 [hub] start at 5001.50 65.000 4000.50 in minecraft:overworld hub=false
+[19:27:08] [Server thread/INFO] [BOOTTEST/]: BT t=480 [hub] QUESTS back in the hub 146B4114DA4D762C quest=true done=true canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[prestige_island_sapling] gameTime=539
+[19:27:08] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] start at 0.50 131.000 -19889.50 in minecraft:overworld hub=true
+[19:27:08] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] run prestige award 10 test
+[19:27:08] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] chat +10 prestige points for the team
+[19:27:08] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] chat Paid 10 prestige points to the team.
+[19:27:10] [Server thread/INFO] [BOOTTEST/]: BT t=521 [prestige] chat +500 Quintessence
+[19:27:12] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] after 0.50 131.063 -19975.50 in minecraft:overworld hub=true feet=Block{alekseysprestige:tribunal_seal}[part=53] below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=0, y=132, z=-19976} home= null
+[19:27:12] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] QUESTS after the prestige 146B4114DA4D762C quest=true done=true canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[prestige_island_sapling] gameTime=619
+[19:27:12] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] chat BootTester60 was killed
+[19:27:12] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] dead=true
+[19:27:12] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] respawned without an island 0.50 131.000 -19889.50 in minecraft:overworld hub=true feet=Block{minecraft:air} below=Block{minecraft:magenta_stained_glass} respawn=BlockPos{x=0, y=132, z=-19976} home= null
+[19:27:14] [Server thread/INFO] [BOOTTEST/]: BT t=600 [buy] start at 0.50 131.000 -19889.50 in minecraft:overworld hub=true
+[19:27:14] [Server thread/INFO] [BOOTTEST/]: BT t=600 [buy] chat The offer is withdrawn. The gate hall is open: pick your next island there.
+[19:27:17] [Server thread/INFO] [BOOTTEST/]: BT t=660 [buy] GATE after buying z=-19948 {Block{alekseysprestige:sealed_gate}=134, Block{minecraft:air}=74, Block{minecraft:polished_blackstone_bricks}=2} {"text":"Sealed Gate","extra":[{"text":"\nNot yet unlocked","color":"#E0DCE6","bold":false}],"color":"#E6C65C","bold":true}
+[19:27:17] [Server thread/INFO] [BOOTTEST/]: BT t=660 [buy] GATE after buying z=-19920 {Block{alekseysprestige:island_gate}=123, Block{minecraft:air}=85, Block{minecraft:polished_blackstone_bricks}=2} {"text":"","extra":[{"text":"Cold Athanor","color":"#E6C65C","bold":true},{"text":"\nIsland gate","color":"#E0DCE6"}]}
+[19:27:18] [Server thread/INFO] [BOOTTEST/]: BT t=670 [walk into the bought gate] start at 46.50 131.000 -19933.50 in minecraft:overworld hub=true
+[19:27:20] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] after 46.50 131.125 -19919.90 in minecraft:overworld hub=true feet=Block{alekseysprestige:island_gate}[facing=north,part=3] below=Block{minecraft:obsidian} respawn=BlockPos{x=0, y=132, z=-19976} home= null
+[19:27:20] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] SCREEN OpenScreenPayload[screen=2, focus=cold_athanor]
+[19:27:20] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] click BlockPos{x=43, y=133, z=-19920} Block{alekseysprestige:island_gate}[facing=north,part=14] -> SUCCESS
+[19:27:20] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] chat This gate is sealed. Nothing is known of what lies behind it.
+[19:27:20] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] click BlockPos{x=38, y=133, z=-19922} Block{alekseysprestige:sealed_gate}[facing=north,part=16] -> SUCCESS
+[19:27:20] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] chat This gate is sealed. Behind it: Nine Small Flames. The key shop sells the way in after a prestige.
+[19:27:20] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] click BlockPos{x=46, y=133, z=-19948} Block{alekseysprestige:sealed_gate}[facing=south,part=16] -> SUCCESS
+[19:27:20] [Server thread/INFO] [BOOTTEST/]: BT t=720 [choose cold athanor] start at 46.50 131.125 -19919.90 in minecraft:overworld hub=true
+[19:27:20] [Server thread/INFO] [BOOTTEST/]: BT t=720 [choose cold athanor] now 10009.50 79.000 4014.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=10009, y=79, z=4014} home=cold_athanor BlockPos{x=10009, y=79, z=4014}
+[19:27:20] [Server thread/INFO] [BOOTTEST/]: BT t=721 [choose cold athanor] chat +4,000 Quintessence
+[19:27:26] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] later 10009.50 79.000 4014.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=10009, y=79, z=4014} home=cold_athanor BlockPos{x=10009, y=79, z=4014}
+[19:27:26] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] QUESTS later 146B4114DA4D762C quest=true done=true canStart=true; 1156971D2B229C43 quest=true done=true canStart=true; locked=false stages=[prestige_island_cold_athanor, prestige_island_sapling] gameTime=889
+[19:27:26] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] chat BootTester60 was killed
+[19:27:26] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] dead=true
+[19:27:26] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] respawned from cold athanor 10009.50 79.000 4014.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=10009, y=79, z=4014} home=cold_athanor BlockPos{x=10009, y=79, z=4014}
+[19:27:27] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] start at 10009.50 79.000 4014.50 in minecraft:overworld hub=false
+[19:27:27] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] chat BootTester60 left the game
+[19:27:27] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] chat BootTester910 has made the advancement [Don't Look Down...]
+[19:27:31] [Server thread/INFO] [BOOTTEST/]: BT t=930 [second player] joined 0.50 131.000 -19889.50 in minecraft:overworld hub=true feet=Block{minecraft:air} below=Block{minecraft:magenta_stained_glass} respawn=BlockPos{x=0, y=131, z=-19890} home= null
+[19:27:31] [Server thread/INFO] [BOOTTEST/]: BT t=930 [second player] SCREEN OpenScreenPayload[screen=2, focus=cold_athanor]
+[19:27:31] [Server thread/INFO] [BOOTTEST/]: BT t=930 [second player] chose without buying 15009.50 79.000 4014.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=15009, y=79, z=4014} home=cold_athanor BlockPos{x=15009, y=79, z=4014}
+[19:27:31] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] chat +4,000 Quintessence
+[19:27:36] [Server thread/INFO] [BOOTTEST/]: BT t=1040 [second player] QUESTS second player 146B4114DA4D762C quest=true done=false canStart=true; 1156971D2B229C43 quest=true done=true canStart=true; locked=false stages=[prestige_island_cold_athanor] gameTime=1099
+[19:27:36] [Server thread/INFO] [BOOTTEST/]: BT t=1040 [second player] DONE
