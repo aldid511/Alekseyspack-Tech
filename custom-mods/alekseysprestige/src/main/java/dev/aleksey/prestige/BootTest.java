@@ -65,6 +65,7 @@ public final class BootTest {
             if (custom.payload() instanceof OpenScreenPayload open) log("SCREEN " + open);
             else if (SEEN.add(custom.payload().type().id().toString())) log("payload " + custom.payload().type().id());
         } else if (packet instanceof ClientboundPlayerPositionPacket p) {
+            lastTeleport = p.getId();
             log(String.format("position packet %.2f %.3f %.2f", p.getX(), p.getY(), p.getZ()));
         } else if (packet instanceof ClientboundSystemChatPacket chat) {
             log("chat " + chat.content().getString());
@@ -144,12 +145,16 @@ public final class BootTest {
         }
     }
 
+    private static int lastTeleport;
+
     private static void die(MinecraftServer server, String what) {
         player.setGameMode(net.minecraft.world.level.GameType.SURVIVAL);
         player.kill();
         log("dead=" + player.isDeadOrDying());
         player = server.getPlayerList().respawn(player, false, net.minecraft.world.entity.Entity.RemovalReason.KILLED);
         player.connection.player = player;
+        // what the client answers to the last teleport
+        player.connection.handleAcceptTeleportPacket(new net.minecraft.network.protocol.game.ServerboundAcceptTeleportationPacket(lastTeleport));
         look("respawned " + what);
     }
 
@@ -263,7 +268,12 @@ public final class BootTest {
                 case 1710 -> { phase("sure"); PacketDistributor.sendToPlayer(player, new OpenScreenPayload(OpenScreenPayload.PRESTIGE, "")); }
                 case 1730 -> BootTestClient.press();
                 case 1760 -> log("SHOT window");
-                case 1800 -> log("DONE");
+                case 1780 -> { BootTestClient.close(); phase("real death"); player.setRespawnPosition(player.level().dimension(), new BlockPos(2, 68, 4), 0, true, false); player.setGameMode(net.minecraft.world.level.GameType.SURVIVAL); player.kill(); }
+                case 1810 -> { log("dead=" + player.isDeadOrDying()); BootTestClient.respawn(); }
+                case 1870 -> { look("respawned"); player.setRespawnPosition(player.level().dimension(), player.blockPosition().above(3), 0, false, false); run(server, "testkit 8"); }
+                case 1930 -> { look("in the dungeon, with a bed that isn't there"); player.kill(); }
+                case 1960 -> BootTestClient.respawn();
+                case 2040 -> { look("respawned"); log("DONE"); }
                 default -> { }
             }
         } catch (Throwable e) {

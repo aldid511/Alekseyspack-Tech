@@ -35,3 +35,4 @@ grep -E "ERROR|Exception|Can't keep up|^\s+at dev\.aleksey" "$OUT/logs/fresh.log
 tail -40 "$OUT/logs/fresh.log" | cut -c1-300 > /tmp/tail.txt
 # run 2
 # run 3
+# run 4
