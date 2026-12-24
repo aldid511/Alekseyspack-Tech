@@ -229,9 +229,9 @@ public final class PrestigeActions {
         Teams.Mine mine = Teams.of(player).orElse(null);
         if (mine == null) return;
         List<Catalogue.Island> islands = Catalogue.load(player.server).islands();
-        Optional<Catalogue.Island> bought = islands.stream().filter(i -> i.price() > 0 && mine.data().islands.contains(i.id())).findFirst();
-        if (mine.data().home == null && bought.isPresent()) {
-            useGate(player, bought.get().id());
+        List<Catalogue.Island> bought = islands.stream().filter(i -> i.price() > 0 && mine.data().islands.contains(i.id())).toList();
+        if (mine.data().home == null && !bought.isEmpty()) {
+            useGate(player, bought.size() == 1 ? bought.getFirst().id() : "");      // the gate asks about one island, or lists them
             return;
         }
         String names = islands.stream()
