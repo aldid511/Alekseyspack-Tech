@@ -4,7 +4,6 @@ import dev.aleksey.prestige.PrestigeActions;
 import dev.aleksey.prestige.PrestigeEvents;
 import java.util.List;
 import net.minecraft.ChatFormatting;
-import net.minecraft.core.particles.DustParticleOptions;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.MinecraftServer;
@@ -19,13 +18,11 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.level.Level;
-import org.joml.Vector3f;
 
 /** Takes its user to the hub, three seconds after they use it. It isn't used up. */
 public class RecallItem extends Item {
     static final int DELAY = 60;
     private static final int STEP = 2;
-    private static final DustParticleOptions BLUE = new DustParticleOptions(new Vector3f(0.25f, 0.6f, 1f), 1.2f);
 
     public RecallItem(Properties properties) {
         super(properties);
@@ -63,7 +60,7 @@ public class RecallItem extends Item {
             for (int trail = 0; trail < 3; trail++) {
                 double angle = strand * Math.PI * 2 / 3 + (tick - trail * 0.6) * 0.32;
                 double height = (tick * 0.055 + strand * 0.75) % 2.3;
-                level.sendParticles(BLUE, player.getX() + Math.cos(angle) * radius, player.getY() + height,
+                level.sendParticles(ParticleTypes.SOUL_FIRE_FLAME, player.getX() + Math.cos(angle) * radius, player.getY() + height,
                         player.getZ() + Math.sin(angle) * radius, 1, 0, 0, 0, 0);
             }
         }
@@ -87,8 +84,7 @@ public class RecallItem extends Item {
 
     private static void burst(ServerPlayer player) {
         ServerLevel level = player.serverLevel();
-        level.sendParticles(BLUE, player.getX(), player.getY() + 1, player.getZ(), 60, 0.4, 0.9, 0.4, 0);
-        level.sendParticles(ParticleTypes.SOUL_FIRE_FLAME, player.getX(), player.getY() + 1, player.getZ(), 40, 0.1, 0.4, 0.1, 0.12);
+        level.sendParticles(ParticleTypes.SOUL_FIRE_FLAME, player.getX(), player.getY() + 1, player.getZ(), 80, 0.3, 0.8, 0.3, 0.1);
         level.sendParticles(ParticleTypes.ELECTRIC_SPARK, player.getX(), player.getY() + 1, player.getZ(), 30, 0.2, 0.8, 0.2, 0.4);
         sound(player, SoundEvents.ILLUSIONER_MIRROR_MOVE, 1.2f);
     }

@@ -602,9 +602,9 @@ c += [
     Q("gate_fort", "V. The Evoker Fort", [kill(f"{ISS}:archevoker")], ["gate_pyre"], rewards=[gate(6)]),
     Q("gate_den", "VI. The Ice Spider Den", [kill(f"{ISS}:ice_spider")], ["gate_fort"], rewards=[gate(7)]),
     Q("gate_field", "VII. The Ancient Battleground", [kill(f"{ISS}:citadel_keeper", 5)], ["gate_den"], rewards=[gate(8)]),
-    Q("gate_king", "VIII. The Catacombs", [kill(f"{ISS}:dead_king")], ["gate_field"], shape="diamond", size=1.5,
+    Q("gate_king", "VIII. The Catacombs", [kill(f"{ISS}:dead_king")], ["gate_field"], icon="alekseysprestige:dungeon_worldgate_8", shape="diamond", size=1.5,
       rewards=[gate(9), give(f"{ISS}:cinderous_soulcaller")]),
-    Q("gate_tyros", "IX. The Citadel", [kill(f"{ISS}:fire_boss")], ["gate_king"], shape="gear", size=2.5, rewards=[xp(50)]),
+    Q("gate_tyros", "IX. The Citadel", [kill(f"{ISS}:fire_boss")], ["gate_king"], icon=f"{ISS}:cinderous_soulcaller", shape="gear", size=2.5, rewards=[xp(50)]),
     Q("gate_mithril", "Mithril", [item(f"{ISS}:mithril_ingot")], ["gate_hut"], optional=True),
 ]
 POINTS.update({"gate_king": 2, "gate_tyros": 4})

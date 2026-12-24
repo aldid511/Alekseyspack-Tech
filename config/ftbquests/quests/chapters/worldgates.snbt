@@ -347,6 +347,9 @@
 			dependencies: [
 				"3D1E9E197D7854AB"
 			]
+			icon: {
+				id: "alekseysprestige:dungeon_worldgate_8"
+			}
 			id: "477B84EDB249D814"
 			rewards: [
 				{
@@ -406,6 +409,9 @@
 			dependencies: [
 				"477B84EDB249D814"
 			]
+			icon: {
+				id: "irons_spellbooks:cinderous_soulcaller"
+			}
 			id: "40F42E79867B0CAF"
 			rewards: [
 				{
