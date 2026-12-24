@@ -5,13 +5,19 @@ import java.util.List;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
+import net.minecraft.util.FormattedCharSequence;
 
-/** A window with a paged list of keys or islands, each with one button. Shared by the shop and the gates. */
+/**
+ * A window with a paged list of keys or islands, each with one button. It grows with the screen, and descriptions wrap
+ * over two lines. Shared by the shop and the gates.
+ */
 abstract class ListScreen extends Screen {
-    protected static final int PW = 280;
-    private static final int ROW = 26;
-    private static final int TOP = 40;
+    private static final int ROW = 38;
+    private static final int DESC_LINES = 2;
+    private static final int MAX_ROWS = 8;
+    private static final int TOP = 44;
     private static final int BOTTOM = 34;
+    private static final int BUTTON = 64;
 
     private int page;
     private PrestigeSyncPayload shown;
@@ -35,7 +41,11 @@ abstract class ListScreen extends Screen {
     protected abstract Component emptyText();
 
     protected int rows() {
-        return Math.max(2, Math.min(6, (height - 20 - TOP - BOTTOM) / ROW));
+        return Math.max(2, Math.min(MAX_ROWS, (height - 20 - TOP - BOTTOM) / ROW));
+    }
+
+    protected int panelWidth() {
+        return Math.min(width - 16, Math.max(280, Math.min(460, width * 3 / 5)));
     }
 
     protected int panelHeight() {
@@ -43,7 +53,7 @@ abstract class ListScreen extends Screen {
     }
 
     protected int left() {
-        return (width - PW) / 2;
+        return (width - panelWidth()) / 2;
     }
 
     protected int top() {
@@ -69,7 +79,7 @@ abstract class ListScreen extends Screen {
         for (PrestigeSyncPayload.Entry entry : visible()) {
             Component label = buttonLabel(entry);
             if (label != null) {
-                var button = addRenderableWidget(new PrestigeUi.GoldButton(font, left() + PW - 72, y + 4, 58, 16, label, b -> press(entry)));
+                var button = addRenderableWidget(new PrestigeUi.GoldButton(font, left() + panelWidth() - BUTTON - 16, y + (ROW - 2 - 18) / 2, BUTTON, 18, label, b -> press(entry)));
                 button.active = buttonActive(entry);
             }
             y += ROW;
@@ -102,20 +112,25 @@ abstract class ListScreen extends Screen {
     @Override
     public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         super.renderBackground(g, mouseX, mouseY, partialTick);
-        PrestigeUi.drawWindow(g, font, left(), top(), PW, panelHeight(), title);
+        int pw = panelWidth();
+        PrestigeUi.drawWindow(g, font, left(), top(), pw, panelHeight(), title);
         int y = top() + TOP;
-        if (entries().isEmpty()) g.drawCenteredString(font, emptyText(), left() + PW / 2, y + 20, PrestigeUi.MUTED);
+        int x = left() + 16;
+        if (entries().isEmpty()) g.drawCenteredString(font, emptyText(), left() + pw / 2, y + 20, PrestigeUi.MUTED);
         for (PrestigeSyncPayload.Entry entry : visible()) {
             boolean button = buttonLabel(entry) != null;
-            PrestigeUi.drawPanel(g, left() + 8, y, PW - 16, ROW - 2, entry.owned());
-            boolean desc = !entry.desc().isEmpty();
-            g.drawString(font, entry.name(), left() + 14, y + (desc ? 3 : 8), entry.owned() ? PrestigeUi.GLOW_HOT : PrestigeUi.TEXT, true);
-            int room = PW - 34 - (button ? 62 : 0);
-            if (desc) g.drawString(font, font.plainSubstrByWidth(entry.desc(), room), left() + 14, y + 13, PrestigeUi.MUTED, true);
-            if (!button) {
-                Component note = note(entry);
-                g.drawString(font, note, left() + PW - 14 - font.width(note), y + (desc ? 3 : 8), PrestigeUi.GOLD, true);
+            PrestigeUi.drawPanel(g, left() + 8, y, pw - 16, ROW - 2, entry.owned());
+            Component note = button ? null : note(entry);
+            int room = pw - 32 - (button ? BUTTON : font.width(note)) - 10;
+            List<FormattedCharSequence> desc = entry.desc().isEmpty() ? List.of() : font.split(Component.literal(entry.desc()), room);
+            desc = desc.subList(0, Math.min(DESC_LINES, desc.size()));
+            int ty = y + (ROW - 2 - 9 - 11 * desc.size()) / 2 + 1;
+            g.drawString(font, entry.name(), x, ty, entry.owned() ? PrestigeUi.GLOW_HOT : PrestigeUi.TEXT, true);
+            for (FormattedCharSequence line : desc) {
+                ty += 11;
+                g.drawString(font, line, x, ty, PrestigeUi.MUTED, true);
             }
+            if (!button) g.drawString(font, note, left() + pw - 16 - font.width(note), y + (ROW - 2 - 8) / 2, PrestigeUi.GOLD, true);
             y += ROW;
         }
     }

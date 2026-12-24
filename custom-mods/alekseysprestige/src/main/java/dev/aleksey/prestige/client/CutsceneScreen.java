@@ -25,14 +25,17 @@ import net.minecraft.util.Mth;
 /**
  * The prestige moment and the endings: fade to black, lines typed out one by one, fade back in. The server moves
  * the player to the hub while the screen is black. Time runs on the clock, not on this screen, because changing
- * dimension replaces the screen; ClientSetup puts it back. Space or Enter skips to the next line.
+ * dimension replaces the screen; ClientSetup puts it back. Space, Enter or a click first
+ * finishes a line and then goes on. Without one, a line stays long enough to read before it goes on by itself.
  */
 public class CutsceneScreen extends Screen {
     private static final long FADE_OUT = PrestigeActions.FADE_TICKS * 50L;
     /** Black before the first line, so the server has ended the run by the time anyone can skip. */
     private static final long PAUSE = 1500;
     private static final long PER_LETTER = 38;
-    private static final long HOLD = 2200;
+    private static final long HOLD = 12000;
+    /** A press this soon after a line starts or is finished was meant for what came before it. */
+    private static final long GRACE = 350;
     private static final long FADE_IN = 1800;
 
     private static List<CutscenePayload.Line> lines = List.of();
@@ -41,6 +44,8 @@ public class CutsceneScreen extends Screen {
     private static long since;
     private static boolean running;
     private static Drone drone;
+    /** The key that is still held from the last press, so that holding it doesn't run through the lines. */
+    private static int held = -1;
     private int ticks;
 
     public CutsceneScreen() {
@@ -50,6 +55,7 @@ public class CutsceneScreen extends Screen {
     public static void start(List<CutscenePayload.Line> text) {
         lines = text;
         line = -1;
+        held = -1;
         since = Util.getMillis();
         running = !text.isEmpty();
         play(PrestigeSounds.FALL.get());
@@ -130,16 +136,36 @@ public class CutsceneScreen extends Screen {
 
     @Override
     public boolean keyPressed(int key, int scan, int modifiers) {
-        if ((key == InputConstants.KEY_SPACE || key == InputConstants.KEY_RETURN) && line >= 0 && line < lines.size()) {
-            // First finish the line, then go on.
-            long typed = typing(line);
-            if (Util.getMillis() - since < typed) {
-                since = Util.getMillis() - typed;
-            } else {
-                next();
-            }
+        if ((key == InputConstants.KEY_SPACE || key == InputConstants.KEY_RETURN) && held != key) {
+            held = key;
+            press();
         }
         return true;
+    }
+
+    @Override
+    public boolean keyReleased(int key, int scan, int modifiers) {
+        if (held == key) held = -1;
+        return true;
+    }
+
+    @Override
+    public boolean mouseClicked(double mouseX, double mouseY, int button) {
+        press();
+        return true;
+    }
+
+    /** First finishes the line, then goes on. */
+    private static void press() {
+        if (line < 0 || line >= lines.size()) return;
+        long age = Util.getMillis() - since;
+        long typed = typing(line);
+        if (age < GRACE) return;
+        if (age < typed) {
+            since = Util.getMillis() - typed;
+        } else if (age >= typed + GRACE) {
+            next();
+        }
     }
 
     @Override
@@ -191,7 +217,7 @@ public class CutsceneScreen extends Screen {
             letters -= row.length() + 1;
             y += 12;
         }
-        if (age > typing(line)) {
+        if (age >= typing(line) + GRACE) {
             g.drawCenteredString(font, Component.translatable("gui.alekseysprestige.skip"), width / 2, height - 20, 0xFF5A4F6B);
         }
     }
