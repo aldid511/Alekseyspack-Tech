@@ -1013,7 +1013,7 @@ metafile = true
 
 [[files]]
 file = "mods/aleksey-s-prestige.pw.toml"
-hash = "600e802f292ba9b59684a132cd3624c7a69f0446b634d52940ccdd7ab34ad769"
+hash = "16d435eb1fd5aaead88d56cf36de6068ccb3cb332641343df48cf1d01b149994"
 metafile = true
 
 [[files]]
