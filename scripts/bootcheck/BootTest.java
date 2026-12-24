@@ -96,6 +96,14 @@ public final class BootTest {
         server.getPlayerList().placeNewPlayer(connection, player, cookie);
     }
 
+    private static void look(String what) {
+        BlockPos feet = player.blockPosition();
+        var level = player.serverLevel();
+        log(what + " " + pos() + " tickCount=" + player.tickCount + " chunk=" + level.hasChunkAt(feet) + " feet=" + level.getBlockState(feet)
+                + " empty=" + level.getBlockState(feet).getCollisionShape(level, feet).isEmpty() + " above=" + level.getBlockState(feet.above())
+                + " below=" + level.getBlockState(feet.below()) + " home=" + Teams.of(player).map(m -> String.valueOf(m.data().home)).orElse("no team"));
+    }
+
     private static void use(BlockPos pos) {
         var hit = new net.minecraft.world.phys.BlockHitResult(Vec3.atCenterOf(pos), net.minecraft.core.Direction.UP, pos, false);
         log("use " + player.gameMode.useItemOn(player, player.serverLevel(), net.minecraft.world.item.ItemStack.EMPTY, InteractionHand.MAIN_HAND, hit));
