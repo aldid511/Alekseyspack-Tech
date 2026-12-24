@@ -8,6 +8,7 @@ import java.util.Optional;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.Tooltip;
+import net.minecraft.client.gui.screens.ConfirmScreen;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.network.chat.Component;
@@ -87,10 +88,20 @@ public final class LabScreen extends Screen {
         return b.owned() && b.worksFrom().isEmpty();
     }
 
+    /** Grey bundles only: each is waiting on a quest or a chapter. */
+    private boolean locked(String tabId) {
+        return state.bundles().stream().filter(b -> b.tab().equals(tabId))
+                .allMatch(b -> b.owned() ? !b.worksFrom().isEmpty() : !b.opensWith().isEmpty());
+    }
+
     // ---- layout ----
 
     @Override
     protected void init() {
+        // The server opens the book over this window, so closing the book comes back here.
+        addRenderableWidget(new PrestigeUi.GoldButton(font, left() + 6, top() + 4, 44, 14,
+                Component.translatable("gui.alekseysprestige.lab.quests"),
+                b -> minecraft.player.connection.sendCommand("ftbquests open_book")));
         if (state.tabs().isEmpty()) return;
         if (state.tabs().stream().noneMatch(t -> t.id().equals(tab))) tab = state.tabs().getFirst().id();
         List<LabPayload.Bundle> here = bundles();
@@ -127,16 +138,20 @@ public final class LabScreen extends Screen {
         } else if (now.opensWith().isEmpty()) {
             if (now.points() > 0) {
                 right -= 72;
-                Button b = button(right, y, 70, Component.translatable("gui.alekseysprestige.lab.points", now.points()),
+                Button b = buyButton(right, y, Component.translatable("gui.alekseysprestige.lab.points", now.points()),
                         state.canDecide() && state.points() >= now.points(),
-                        new LabActionPayload(LabActionPayload.Action.BUY_WITH_POINTS, now.id(), 0, 0));
+                        new LabActionPayload(LabActionPayload.Action.BUY_WITH_POINTS, now.id(), 0, 0),
+                        Component.translatable("gui.alekseysprestige.lab.confirm_points", now.points()),
+                        Component.translatable("gui.alekseysprestige.lab.confirm_points_text", now.name(), state.points()));
                 b.setTooltip(Tooltip.create(Component.translatable(state.canDecide() ? "gui.alekseysprestige.lab.points_hint"
                         : "msg.alekseysprestige.officers_only", state.points())));
             }
             if (now.emc() > 0) {
                 right -= 72;
-                Button b = button(right, y, 70, Component.literal(brief(now.emc()) + " EMC"), state.balance() >= now.emc(),
-                        new LabActionPayload(LabActionPayload.Action.BUY_WITH_EMC, now.id(), 0, 0));
+                Button b = buyButton(right, y, Component.literal(brief(now.emc()) + " EMC"), state.balance() >= now.emc(),
+                        new LabActionPayload(LabActionPayload.Action.BUY_WITH_EMC, now.id(), 0, 0),
+                        Component.translatable("gui.alekseysprestige.lab.confirm_emc", full(now.emc()), state.currency()),
+                        Component.translatable("gui.alekseysprestige.lab.confirm_emc_text", now.name(), state.currency()));
                 b.setTooltip(Tooltip.create(Component.literal(full(now.emc()) + " " + state.currency())));
             }
         }
@@ -147,6 +162,17 @@ public final class LabScreen extends Screen {
             self.active = false;        // until the server answers
             PacketDistributor.sendToServer(action);
         }));
+        b.active = active;
+        return b;
+    }
+
+    /** A button that spends something for good, so it asks first. */
+    private Button buyButton(int x, int y, Component label, boolean active, LabActionPayload action, Component question, Component detail) {
+        Button b = addRenderableWidget(new PrestigeUi.GoldButton(font, x, y, 70, 18, label,
+                self -> minecraft.setScreen(new ConfirmScreen(yes -> {
+                    minecraft.setScreen(this);
+                    if (yes) PacketDistributor.sendToServer(action);
+                }, question, detail))));
         b.active = active;
         return b;
     }
@@ -280,7 +306,9 @@ public final class LabScreen extends Screen {
                 LabScreen.this.rebuildWidgets();
             }, DEFAULT_NARRATION);
             this.shown = shown;
-            setTooltip(Tooltip.create(Component.literal(shown.name())));
+            setTooltip(Tooltip.create(locked(shown.id())
+                    ? Component.translatable("gui.alekseysprestige.lab.tab_locked", shown.name())
+                    : Component.literal(shown.name())));
         }
 
         @Override
@@ -289,6 +317,12 @@ public final class LabScreen extends Screen {
             PrestigeUi.drawPanel(g, getX(), getY(), width, height, current || isHoveredOrFocused());
             if (current) g.fill(getX() + 1, getY() + height - 3, getX() + width - 1, getY() + height - 1, PrestigeUi.GOLD);
             g.renderItem(shown.icon(), getX() + 4, getY() + 3);
+            if (locked(shown.id())) {
+                g.pose().pushPose();
+                g.pose().translate(0, 0, 200);      // over the icon
+                g.fill(getX() + 1, getY() + 1, getX() + width - 1, getY() + height - 1, 0x66FF4A5A);
+                g.pose().popPose();
+            }
         }
     }
 

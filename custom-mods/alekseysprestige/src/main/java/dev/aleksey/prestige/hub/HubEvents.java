@@ -1,5 +1,6 @@
 package dev.aleksey.prestige.hub;
 
+import dev.aleksey.prestige.lab.Lab;
 import dev.aleksey.prestige.AlekseysPrestige;
 import dev.aleksey.prestige.PrestigeActions;
 import java.io.IOException;
@@ -77,7 +78,7 @@ public final class HubEvents {
         switch (name) {
             case "sealed_gate" -> PrestigeActions.useSealedGate(player);
             case "tribunal_seal" -> PrestigeActions.useSeal(player);
-            case "coin_counter" -> player.displayClientMessage(Component.translatable("msg.alekseysprestige.ask_quartermaster"), true);
+            case "coin_counter" -> Lab.open(player);        // the bench is big and in the way, so it opens the lab too
             default -> PrestigeActions.useGate(player, Hub.gateIsland(pos));
         }
     }
