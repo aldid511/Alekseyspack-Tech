@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/ProjectE/custom_emc.json"
-hash = "6f37ebbe9c87d92fc6878d7b61b618c512cc2026a4b0dea1e398a3425d2dc142"
+hash = "95a6337aad0f26ddbc9dc87281465ef30f7202a3fa6962ff7fbec082812f8e5b"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -14,7 +14,7 @@ hash = "d726bd2809b0d6f9f0d21246d3f2e6540145c10976ef0172dc1c29e0b3876f3f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_wither.snbt"
-hash = "3e98c088d37d8ff51472b55fcef8fe4fec58ce44bf3e236a42816ed71e5970f3"
+hash = "bff89d71bb2455a1e75d9e3194d2fc4d00f4b5327862f433424f2c501df37eb5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
@@ -90,7 +90,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4e80d20e1ea5f802de07da2a417c2ec53d57be82d0a6f3f2486c58fcd1d6ba6d"
+hash = "df4f4283743771f1036a300127b0994917e1fc3b2476b3ce79871ce7d855dd02"
 
 [[files]]
 file = "config/iris.properties"
@@ -799,7 +799,7 @@ hash = "60e0c580185ecd5579622261f3da72bd7d2b68f8d14b440cea953474b2abcdc3"
 
 [[files]]
 file = "kubejs/server_scripts/magic.js"
-hash = "590a977a32e50e9656eb5d4cc00194f81108acac55680ac127e335661090951b"
+hash = "3c268016bb7efe677b768060419f7426e3c98a540cb11f7557ca3396b7be1704"
 
 [[files]]
 file = "kubejs/server_scripts/progression.js"
