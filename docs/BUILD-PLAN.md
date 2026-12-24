@@ -27,6 +27,7 @@ All merged.
 | Shaders, ambience and the night sky | [34](https://github.com/aldid511/Alekseyspack-Tech/pull/34), [39](https://github.com/aldid511/Alekseyspack-Tech/pull/39) |
 | The Terms, which explains prestige to players | [37](https://github.com/aldid511/Alekseyspack-Tech/pull/37), [42](https://github.com/aldid511/Alekseyspack-Tech/pull/42) |
 | The Transmutation Lab, which replaced coins and the coin shop. Guide: [LAB.md](LAB.md) | [44](https://github.com/aldid511/Alekseyspack-Tech/pull/44) |
+| Theurgy and Iron's Spells. Guide: [MAGIC.md](MAGIC.md) | [46](https://github.com/aldid511/Alekseyspack-Tech/pull/46) |
 
 Aleksey has played the hub, a prestige, the judgement, the key shop and an ending (2026-12-24). The lab, EMC sharing, the two sold islands and the late game have not been reported as played yet.
 

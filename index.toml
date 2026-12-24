@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/ProjectE/custom_emc.json"
-hash = "d9386f45a5e42803113ddf65544dcf97c041c2a66cfc019a3a38a1c2ac2a9442"
+hash = "95a6337aad0f26ddbc9dc87281465ef30f7202a3fa6962ff7fbec082812f8e5b"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -798,6 +798,10 @@ file = "kubejs/server_scripts/end_teleport.js"
 hash = "60e0c580185ecd5579622261f3da72bd7d2b68f8d14b440cea953474b2abcdc3"
 
 [[files]]
+file = "kubejs/server_scripts/magic.js"
+hash = "3c268016bb7efe677b768060419f7426e3c98a540cb11f7557ca3396b7be1704"
+
+[[files]]
 file = "kubejs/server_scripts/progression.js"
 hash = "552a66ab10e09bb01a3fda182ec8b20a96543d072b8730f0be089928dcd7b92d"
 
@@ -899,7 +903,7 @@ metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
+hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
@@ -983,6 +987,11 @@ hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
 metafile = true
 
 [[files]]
+file = "mods/geckolib.pw.toml"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
+metafile = true
+
+[[files]]
 file = "mods/guideme.pw.toml"
 hash = "afbf995d300c4337cc36704087731f5c9a3d7bc49f9110bcfe72b9c345f24bd7"
 metafile = true
@@ -1010,6 +1019,16 @@ metafile = true
 [[files]]
 file = "mods/iron-jetpacks.pw.toml"
 hash = "58cddb3182d3d893550c75d9fb43864177d3a57ddd851f6f19f805e76c46b02a"
+metafile = true
+
+[[files]]
+file = "mods/irons-lib.pw.toml"
+hash = "df73c75604891c191a3ff94525f6aac9d99e306b12c318eaa1bf38cd74c7ed5d"
+metafile = true
+
+[[files]]
+file = "mods/irons-spells-n-spellbooks.pw.toml"
+hash = "052f7557de9ed75f093304c3798ff333f6b4af9fb6811740f9f3ca80394c6b24"
 metafile = true
 
 [[files]]
@@ -1068,6 +1087,11 @@ hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
 metafile = true
 
 [[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "12040990e5ee7698cebfc33cd6caf17937711534dc888031c730b4d09eda4d0a"
+metafile = true
+
+[[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
 metafile = true
@@ -1085,6 +1109,11 @@ metafile = true
 [[files]]
 file = "mods/pipez.pw.toml"
 hash = "03c2188c7c5aa4407964fd3bb20074b52eb2adf8897c3a22897cc037446450ce"
+metafile = true
+
+[[files]]
+file = "mods/playeranimator.pw.toml"
+hash = "93284ca7f2f23f0bb76d42b797cabf2aea1914ee9825bec82bf6ffe4c60dda0d"
 metafile = true
 
 [[files]]
@@ -1190,6 +1219,11 @@ metafile = true
 [[files]]
 file = "mods/teamprojecte-reborn.pw.toml"
 hash = "f014fdd47546f68fd43319f774a8efe2e244ff5b9f7e651d5bb37dd3714fe7f5"
+metafile = true
+
+[[files]]
+file = "mods/theurgy.pw.toml"
+hash = "8202c50a65e4b2ba83cefc187b6be986a504d1bce6799d2b243dead18b61949d"
 metafile = true
 
 [[files]]
