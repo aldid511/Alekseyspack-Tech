@@ -34,7 +34,7 @@ import org.slf4j.*;
 public final class BootTest {
     static final Logger LOG = LoggerFactory.getLogger("BOOTTEST");
     static final int[] TRIPS = {1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 8, 9, 9};
-    static final int EACH = 140;
+    static final int EACH = 180;
     static ServerPlayer player; static int tick; static MinecraftServer server;
     static final BlockPos GATE = new BlockPos(3, 180, -400);
 
@@ -134,7 +134,7 @@ public final class BootTest {
         try {
             if (t == 0) join();
             if (t <= 0) return;
-            int trip = (t - 100) / EACH, at = (t - 100) % EACH; var data = dev.aleksey.prestige.Teams.of(player).map(Teams.Mine::data).orElse(null);
+            int trip = (t - 140) / EACH, at = (t - 140) % EACH; var data = dev.aleksey.prestige.Teams.of(player).map(Teams.Mine::data).orElse(null);
             ServerLevel over = server.overworld();
             if (t == 40) {
                 log("start " + pos());
@@ -146,6 +146,8 @@ public final class BootTest {
                 var hit = new BlockHitResult(Vec3.atCenterOf(GATE.below()).add(0, .5, 0), Direction.UP, GATE.below(), false);
                 log("place " + player.gameMode.useItemOn(player, over, player.getMainHandItem(), InteractionHand.MAIN_HAND, hit) + " -> " + over.getBlockState(GATE) + " / " + over.getBlockState(GATE.above()) + " / " + over.getBlockState(GATE.above(2)));
                 over.setBlockAndUpdate(GATE.above(2), Blocks.AIR.defaultBlockState());
+            }
+            if (t == 55) {
                 log("after the top is knocked out: " + over.getBlockState(GATE.above()).getBlock() + " / " + over.getBlockState(GATE.above(2)).getBlock());
                 over.setBlockAndUpdate(GATE.above(3), Blocks.WATER.defaultBlockState());
             }
@@ -155,7 +157,7 @@ public final class BootTest {
                 Depths.touch(player, 3, GATE, Direction.SOUTH); // locked, survival
             }
             if (t == 90) { log("locked gate left the player at " + pos() + " visits " + data.dungeons.keySet()); player.gameMode.changeGameModeForPlayer(GameType.CREATIVE); }
-            if (t >= 100 && trip < TRIPS.length) {
+            if (t >= 140 && trip < TRIPS.length) {
                 Dungeon d = Dungeon.ofTier(TRIPS[trip]).orElseThrow();
                 if (at == 0) data.dungeons.remove(d.tier());
                 if (at == 1) {
@@ -165,16 +167,16 @@ public final class BootTest {
                     PrestigeEvents.later(0, () -> log("TRIP " + d + " took " + (System.nanoTime() - began) / 1000000 + " ms, now " + pos() + " yaw " + player.getYRot()));
                 }
                 if (at == 3) force(d, true);
-                if (at == EACH - 30) { survey(d); force(d, false); }
-                if (at == EACH - 25 && trip == 0) {
+                if (at == EACH - 70) { survey(d); force(d, false); }
+                if (at == EACH - 65 && trip == 0) {
                     ServerLevel l = player.serverLevel();
                     for (Entity e : l.getEntities((Entity) null, player.getBoundingBox().inflate(60), e -> BuiltInRegistries.ENTITY_TYPE.getKey(e.getType()).equals(d.guardian))) ((LivingEntity) e).hurt(l.damageSources().playerAttack(player), 9999);
                     log("guardian down, done=" + data.dungeons.get(1).done);
                 }
-                if (at == EACH - 20) Depths.touch(player, 0, BlockPos.ZERO, Direction.SOUTH);
-                if (at == EACH - 15) log("back at " + pos());
+                if (at == EACH - 60) Depths.touch(player, 0, BlockPos.ZERO, Direction.SOUTH);
+                if (at == EACH - 55) log("back at " + pos());
             }
-            int end = 100 + TRIPS.length * EACH;
+            int end = 140 + TRIPS.length * EACH;
             if (t == end) { log("visits " + data.dungeons.keySet()); Depths.RECALL.get().use(player.level(), player, InteractionHand.MAIN_HAND); log("recall used at " + pos()); }
             if (t == end + 50) log("recall +50 " + pos());
             if (t == end + 66) log("recall +66 " + pos());
@@ -185,6 +187,6 @@ public final class BootTest {
             }
             if (t == end + 130) { log("after a prestige runs=" + data.runs + " visits=" + data.dungeons); log("DONE"); }
             if (t < end + 140) { player.serverLevel().getChunkSource().move(player); player.doTick(); }
-        } catch (Throwable e) { LOG.error("BT FAILED at " + t, e); if (t > 100) tick += 200; }
+        } catch (Throwable e) { LOG.error("BT FAILED at " + t, e); }
     }
 }

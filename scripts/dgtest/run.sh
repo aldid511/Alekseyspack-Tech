@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 set -uo pipefail
 mkdir -p /tmp/out
-git show origin/claude/project-thread-l48lxq --stat > /dev/null && git checkout -q origin/claude/project-thread-l48lxq -- mods kubejs/server_scripts/magic.js
 git checkout -q origin/claude/project-thread-n567bo -- scripts/gametest
 cp scripts/dgtest/server.sh scripts/gametest/server.sh
 cp scripts/dgtest/BootTest.java custom-mods/alekseysprestige/src/main/java/dev/aleksey/prestige/depths/
