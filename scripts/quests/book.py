@@ -99,7 +99,7 @@ SHAPE_BONUS = {"diamond": 3, "gear": 4}
 
 
 def coin_reward(chapter_index, q):
-    if q.key.startswith("start_") or q.key == "welcome" or q.repeat:
+    if q.key.startswith(("start_", "intro_")) or q.key == "welcome" or q.repeat:
         return 0
     if any(r["type"] == "coins" for r in q.rewards):
         return None  # set by hand
@@ -590,7 +590,7 @@ POINTS.update({"condenser": 1, "dark_matter": 2})
 # ---------------------------------------------------------------- book order
 # The main story in play order, then The Sacrifice, then the folders. (CHAPTERS keeps its old order so the
 # automatic coin rewards don't move.)
-MAIN = ["island_life", "ores_from_dust", "mystical_breeding", "create", "immersive_engineering", "mekanism",
+MAIN = ["prologue", "island_life", "ores_from_dust", "mystical_breeding", "create", "immersive_engineering", "mekanism",
         "storage", "beyond_the_wither", "new_worlds", "magnum_opus", "sacrifice"]
 GROUPS = [("side", "Side Works", ["resource_animals", "transmutation", "gear", "atelier", "verdict"]),
           ("isles", "Island Chronicles", ["island_cold_athanor", "island_broken_ring"])]
@@ -601,6 +601,31 @@ NEXT = {
     "arc_furnace": "The Refinery", "five_x": "The Lattice", "me_network": "The Descent",
     "wyvern_core": "Rifts", "first_dim": "Magnum Opus, once the Chaos Guardian falls",
 }
+
+# ---------------------------------------------------------------- introduction
+# First in the book (MAIN), last in this list so coin amounts don't move. It explains prestige and pays nothing.
+c = chapter("prologue", "The Terms", "minecraft:writable_book")
+
+
+def page(key, title, deps, icon, **kw):
+    return Q(key, title, [check()], deps, icon=icon, **kw)
+
+
+c += [
+    page("intro_terms", "The Terms", [], "minecraft:writable_book", shape="hexagon", size=2.0),
+    page("intro_points", "Earn Points", ["intro_terms"], "minecraft:amethyst_shard", shape="diamond", size=1.5),
+    page("intro_sources", "Which Quests Pay", ["intro_points"], "minecraft:soul_lantern"),
+    page("intro_names", "Tithes, Offerings, Dispensations", ["intro_points"], "minecraft:name_tag"),
+    page("intro_prestige", "Prestige", ["intro_points"], "minecraft:nether_star", shape="diamond", size=1.5),
+    page("intro_lost", "What You Lose", ["intro_prestige"], "minecraft:lava_bucket"),
+    page("intro_kept", "What You Keep", ["intro_prestige"], "minecraft:ender_chest"),
+    page("intro_spend", "The Offer", ["intro_prestige"], "minecraft:gold_ingot", shape="diamond", size=1.5),
+    page("intro_keys", "Chapter Keys", ["intro_spend"], "minecraft:tripwire_hook"),
+    page("intro_islands", "New Islands", ["intro_spend"], "minecraft:grass_block"),
+    page("intro_again", "Begin Again", ["intro_spend"], "minecraft:oak_sapling", shape="diamond", size=1.5),
+    page("intro_coins", "Coins Are Not Points", ["intro_again"], "minecraft:gold_nugget"),
+    page("intro_ending", "How It Ends", ["intro_again"], "minecraft:ender_eye"),
+]
 
 # ---------------------------------------------------------------- descriptions
 from text import DESC, STORY  # noqa: E402

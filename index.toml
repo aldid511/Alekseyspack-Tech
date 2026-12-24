@@ -14,11 +14,11 @@ hash = "37261faf8757fdfe5d2b4ffe0be5120f2e5de234c215bcf1c0f133ff481baa3a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_wither.snbt"
-hash = "9e3217e10c02ed1e7d0b06a75799b8171e92d6c2d61bb8520121f7d732c4f9a7"
+hash = "e971240e3d7ea52eabc47178764a6005f03446130f359342c9e90003a427e675"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "2f0b800a9dc4d5beb5e009e50bb0221063c5cb7a6d2855067283eaf44f276d4a"
+hash = "80dae851196a46277b1ef23affb51a0a4f1578733beb20ab3a5047d8c8920cb1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gear.snbt"
@@ -26,7 +26,7 @@ hash = "011af6f4ea2af7ff7911207c26f6273ff9146664d08b8dcff4372ed8a5e00070"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"
-hash = "00471bd59a5ce7dba7d20a9716ac26b5d1562acb732751791f70f4e4bd553cec"
+hash = "493d3dfeb485de85915948c1d02552ff26d0a7498877ed539b8acd9c89886538"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_broken_ring.snbt"
@@ -38,27 +38,31 @@ hash = "7554b756f9d00aec381140ad0de1f21ecc985b15f0819837fa698408bde10e75"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_life.snbt"
-hash = "b0b8d5f7d43b2b57b0fdbc4ca3621bd4bf68129eecf6e8ceb1d8e8f6ce2c0e25"
+hash = "71194176ac81342421a3512c5298ed5a54db7fa8160d0be9ab198c5e2457891d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magnum_opus.snbt"
-hash = "c932bc70f524129e27212869f47a71d9936dcd7f8cbb8edd9b8b21eccb8a53de"
+hash = "53f26a9228724338b320b0c26ced8e37d30f1bbdf67254f02b85a05f107ce768"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "b8447cb56dbc94ce9667630527d705eb2a13532d716873ac6bb8b043fe4262a4"
+hash = "e454e5c4c02bc72118f8dbb3c9ae486092f482fb47ead7add10076484cd83f42"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mystical_breeding.snbt"
-hash = "2bae6ea318bed86219ff92c0ce315763342a83807b1720ffae5c2ab9e0b6b8c2"
+hash = "887c6c7ea0b1ef6000338b293c1845f13051e2fc098560b262328f2385328334"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/new_worlds.snbt"
-hash = "f2397a315e2532c803186b4766526e059f58fe2a1957f2a53323de830c5bdb62"
+hash = "3e765f8f5d8066d2687e24a6a184b34de03f0c0a3ecd2c413fb12ffbe55dfdad"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ores_from_dust.snbt"
-hash = "c584c884ba5764974988b2928055b91537362bbd81385b6c26e0770ba04db490"
+hash = "c18a2cd236927056400377364f06c8041279048c25bbd1fd53925155a53f5ec7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/prologue.snbt"
+hash = "ce5296f8249a2b70dd83b67670fa2688773d0ab128c792046b967c591290d8f2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/resource_animals.snbt"
@@ -66,11 +70,11 @@ hash = "189567aac06a00d4097a42c393af34fad370cb809182a78a3c056e9865840628"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sacrifice.snbt"
-hash = "6cb4c61d04d71efce296340350a05c6e582f2365c8049da1b2579299822319ff"
+hash = "16d0beaa2e3cb045986e2803670a84af5c83e9ff1693cf4183b9cefb7a36fac3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
-hash = "1ea71f443e0128e0227c3d328467bd08c12cfd5bc69ccb8c16c67c201a331f38"
+hash = "4bbb328cbb1104503510c5a1f49039fd73b901f6490d2ce35bea97325fc0b21b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/transmutation.snbt"
@@ -86,7 +90,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "bf7400336c4a02d28ef348eed8c883ced6f4491052e61ebbd9a54217dfaac38f"
+hash = "fc9146bf07f873665a79c896a62b5cbc69f12b5960e94d561616fd8df90cae61"
 
 [[files]]
 file = "config/iris.properties"
@@ -300,6 +304,30 @@ hash = "67125f763f260d01f6bab352f3738588dbca0a279bbfd656520ed2fdb9facddf"
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/ores_from_dust_label0.png"
 hash = "37fe1afc1d95d2d8ad6888ff0c4a209e9c91e2a11fd6c2b434374284baa25275"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/prologue_banner.png"
+hash = "81d72ebbd7ce05e1702a81d7c9a3558703fa7c855249df5378d90daa08090ef6"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/prologue_bg.png"
+hash = "f80ae05116c190c74f01bcb3d08ba7065ab30e295f88fa6a122735c1a4acb86c"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/prologue_label0.png"
+hash = "ce30fcea5764ca75f87b176690b34bb9ffa349f84e983f35dcfc0a59114090b8"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/prologue_label1.png"
+hash = "7f1374edee29c9a5a5669cc011ad811fd53bf8a1fb95bd055afde762a55a9888"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/prologue_label2.png"
+hash = "e9f812b25f90ecc63f5647aaf2725195583af04bd12e023f713ecbfa61bc9601"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/prologue_label3.png"
+hash = "76d8151ade6d2641bf81394245b76ebb496528470dbfc170ea6fa0054e516557"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/resource_animals_banner.png"

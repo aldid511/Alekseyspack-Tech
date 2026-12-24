@@ -1,0 +1,298 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "prologue"
+	group: ""
+	icon: {
+		id: "minecraft:writable_book"
+	}
+	id: "196FFD5A84A1E07E"
+	images: [
+		{
+			height: 18.08d
+			image: "alekseyspack:textures/quests/prologue_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 24.22d
+			x: 0.10568181818181799d
+			y: -1.05d
+		}
+		{
+			height: 2.4d
+			image: "alekseyspack:textures/quests/prologue_banner.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.8d
+			x: 0.0d
+			y: -6.1d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/prologue_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.39d
+			x: 2.4d
+			y: -3.8d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/prologue_label1.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.02d
+			x: 4.6d
+			y: -2.4d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/prologue_label2.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.93d
+			x: 2.4d
+			y: 3.4d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/prologue_label3.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.8d
+			x: -4.2d
+			y: 1.8d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "127304FC211AF178"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "4D22C43101E872F1"
+					type: "checkmark"
+				}
+			]
+			x: -3.6d
+			y: -3.4d
+		}
+		{
+			dependencies: [
+				"127304FC211AF178"
+			]
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "59FCEE608EE0F189"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6800C4A44B3C1DF1"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -3.4d
+		}
+		{
+			dependencies: [
+				"59FCEE608EE0F189"
+			]
+			icon: {
+				id: "minecraft:soul_lantern"
+			}
+			id: "0E8A578A4A2907E9"
+			tasks: [
+				{
+					id: "3FD39CCBFD8906B4"
+					type: "checkmark"
+				}
+			]
+			x: -1.2d
+			y: -1.6d
+		}
+		{
+			dependencies: [
+				"59FCEE608EE0F189"
+			]
+			icon: {
+				id: "minecraft:name_tag"
+			}
+			id: "08731904A0A55B01"
+			tasks: [
+				{
+					id: "165F8B9B2EF2A23D"
+					type: "checkmark"
+				}
+			]
+			x: 1.2d
+			y: -1.6d
+		}
+		{
+			dependencies: [
+				"59FCEE608EE0F189"
+			]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "3ABD025CFD1FA1EA"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "41CA2623DBF44470"
+					type: "checkmark"
+				}
+			]
+			x: 4.2d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3ABD025CFD1FA1EA"
+			]
+			icon: {
+				id: "minecraft:lava_bucket"
+			}
+			id: "0B467A6F829CBBE6"
+			tasks: [
+				{
+					id: "2BB561CB5B1B5BA9"
+					type: "checkmark"
+				}
+			]
+			x: 6.4d
+			y: -1.2d
+		}
+		{
+			dependencies: [
+				"3ABD025CFD1FA1EA"
+			]
+			icon: {
+				id: "minecraft:ender_chest"
+			}
+			id: "3A8B3647A52FB2F6"
+			tasks: [
+				{
+					id: "105D8CC40D84A5A4"
+					type: "checkmark"
+				}
+			]
+			x: 6.4d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"3ABD025CFD1FA1EA"
+			]
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "62458473079F779C"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6463D9EEA2DC8CE3"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"62458473079F779C"
+			]
+			icon: {
+				id: "minecraft:tripwire_hook"
+			}
+			id: "2C91470C4B3643F8"
+			tasks: [
+				{
+					id: "66BEB0D843F5A2D9"
+					type: "checkmark"
+				}
+			]
+			x: 1.4d
+			y: 5.2d
+		}
+		{
+			dependencies: [
+				"62458473079F779C"
+			]
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "3E16E32ABE197F8C"
+			tasks: [
+				{
+					id: "7A6C26A6F90E64FA"
+					type: "checkmark"
+				}
+			]
+			x: -1.4d
+			y: 5.2d
+		}
+		{
+			dependencies: [
+				"62458473079F779C"
+			]
+			icon: {
+				id: "minecraft:oak_sapling"
+			}
+			id: "64D46A7C37F8CE98"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5E1AFB50DBE5A7C7"
+					type: "checkmark"
+				}
+			]
+			x: -4.2d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"64D46A7C37F8CE98"
+			]
+			icon: {
+				id: "minecraft:gold_nugget"
+			}
+			id: "7D9A6BF556CCBE6B"
+			tasks: [
+				{
+					id: "2AD2AC3A12548FE0"
+					type: "checkmark"
+				}
+			]
+			x: -6.4d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"64D46A7C37F8CE98"
+			]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "0A04D75F627861EE"
+			tasks: [
+				{
+					id: "3B71EC98CDF22103"
+					type: "checkmark"
+				}
+			]
+			x: -6.4d
+			y: -1.2d
+		}
+	]
+}

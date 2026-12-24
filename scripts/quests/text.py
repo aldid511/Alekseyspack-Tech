@@ -610,3 +610,18 @@ DESC.update({
 
 # The Sacrifice
 DESC["altar"] = "Everything handed over here is kept. A Tithe pays prestige points for goods. Automate first."
+
+# The introduction chapter
+DESC['intro_terms'] = 'The Triumvirate deals with you in one loop: earn prestige points, prestige, spend the points, then start a stronger run.\n\nRead clockwise from here. These pages only explain, so tick them and move on. Your work starts in chapter 1, Exile.'
+DESC['intro_points'] = 'Points come only from quests. A quest that pays shows "Prestige points" and a number among its rewards.\n\nThe points are paid the moment the quest is done, into one pool your whole team shares.'
+DESC['intro_sources'] = 'Milestones in the main chapters, the last quest of many side clusters, the Tithes in The Sacrifice and the island chapters pay points.\n\nYour first ones come in chapter 3, Crop Sticks. Lone Tree and Sapling islands can earn some sooner.'
+DESC['intro_names'] = "Tithes: goods you hand over in The Sacrifice. They are taken for good.\n\nOfferings: side quests in a corner of the early chapters, open to anyone.\n\nDispensations: corner quests you can only do after buying that chapter's key."
+DESC['intro_prestige'] = "A prestige ends your run. You need at least 1 point earned during this run.\n\nThe team's leader or an officer presses P. You all return to the hub, where the Triumvirate judges the run. More points earns a kinder verdict."
+DESC['intro_lost'] = 'A prestige takes your inventory, ender chest, worn gear, XP, EMC, everything you learned for transmutation and all quest progress.\n\nYou also leave your island and start on a new one. Anything you built stays behind.'
+DESC['intro_kept'] = 'You keep your unspent points, the chapter keys and islands you bought, and your coins.'
+DESC['intro_spend'] = "The Triumvirate's Offer opens right after a prestige. It is the only time you can spend points, and once it is closed it stays closed until the next prestige.\n\nWhatever you don't spend carries over."
+DESC['intro_keys'] = "A key opens one chapter's Dispensation for every later run. Keys cost 2 to 8 points."
+DESC['intro_islands'] = "The starting islands are free. Harder islands with their own quest chapters cost points. You only learn a chapter's name until you buy its island."
+DESC['intro_again'] = 'Pick your next island at a gate in the hub. Quests are fresh, so their points can be earned again, and your keys are already open.'
+DESC['intro_coins'] = 'Coins are ordinary pay from most quests. They buy goods, never keys or islands.\n\nOpen the coin shop with its sidebar button, or talk to the Quartermaster in the hub.'
+DESC['intro_ending'] = 'The last quest of Magnum Opus calls the envoy. The ending you get depends on how many prestige quests you have finished across all your runs.\n\nEither ending opens endless mode.'

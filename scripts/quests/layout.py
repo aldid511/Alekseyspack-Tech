@@ -9,6 +9,18 @@ Quests missing from POS fall back to the automatic column layout.
 NAMES = {"keyed": "Dispensation", "open": "Offering", "sacrifice": "Tithes"}
 
 CHAPTERS = {
+    "prologue": {
+        # the loop, clockwise: earn, prestige, spend, begin again
+        "subtitle": "how prestige works",
+        "pos": {
+            "intro_terms": (-3.6, -3.4),
+            "intro_points": (0, -3.4), "intro_sources": (-1.2, -1.6), "intro_names": (1.2, -1.6),
+            "intro_prestige": (4.2, 0), "intro_lost": (6.4, -1.2), "intro_kept": (6.4, 1.2),
+            "intro_spend": (0, 3.4), "intro_keys": (1.4, 5.2), "intro_islands": (-1.4, 5.2),
+            "intro_again": (-4.2, 0), "intro_coins": (-6.4, 1.2), "intro_ending": (-6.4, -1.2),
+        },
+        "labels": [("1. Earn", 2.4, -3.8), ("2. Prestige", 4.6, -2.4), ("3. Spend", 2.4, 3.4), ("4. Again", -4.2, 1.8)],
+    },
     "island_life": {
         # a broken Roman arch over the island choices
         "subtitle": "don't drop the sapling",
