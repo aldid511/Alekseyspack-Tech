@@ -14,12 +14,17 @@ repositories {
         url = 'https://maven.ftb.dev/releases'
         content { includeGroupAndSubgroups 'dev.ftb.mods' }
     }
+    maven {
+        url = 'https://cursemaven.com'
+        content { includeGroup 'curse.maven' }
+    }
 }
 
 // Only the API is used, and the pack ships these mods. Same versions as mods/*.pw.toml.
 dependencies {
     compileOnly('dev.ftb.mods:ftb-teams-neoforge:2101.1.12') { transitive = false }
     compileOnly('dev.ftb.mods:ftb-library-neoforge:2101.1.41') { transitive = false }
+    compileOnly('curse.maven:quest-shop-1338320:10406483') { transitive = false }      // project and file id, 1.6.0
 }
 
 neoForge {

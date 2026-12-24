@@ -57,7 +57,7 @@ If you move a quest, check it still comes after the tier its recipe needs.
 
 Every quest pays QuestShop coins automatically: a base per chapter (`CHAPTER_COINS` in `scripts/quests/book.py`) times a shape bonus (diamond x3, gear x4, +1 for size 2+). Start quests and the welcome quest pay nothing. Give a quest `coins(n)` in its rewards to set the amount by hand.
 
-Shop shelves live in `kubejs/data/alekseyspack/questshop/` (`shop_categories/*.json`, `shop_entries/*.json`). Only "Survival Basics" is open from the start. The others open via `unlock("<category>")` quest rewards:
+Shop shelves live in `kubejs/data/alekseyspack/questshop/` (`shop_categories/*.json`, `shop_entries/*.json`). "Garden and Orchard", "Survival Basics", "Builder's Yard" and "Alchemist's Counter" are open from the start. The others open via `unlock("<category>")` quest rewards:
 
 | Shelf | Opened by |
 |---|---|
@@ -71,7 +71,7 @@ Two more shelves are open from the start: "Builder's Yard" (building and storage
 
 **Price rule:** one coin buys at most 140 EMC of goods (ProjectE's default values), so no shelf is a cheaper way into EMC than another. Check new entries against it.
 
-Players open the shop with the sidebar button or `/hqs shop`. Mob coin drops are off (`config/questshop-common.toml`).
+Players open the shop at the Quartermaster in the hub, with the sidebar button or with `/hqs shop`. The window is ours (`client/CoinShopScreen.java` in the prestige mod): one tab per category, sorted by `order`, with the first item as its icon and the goods in the order of the file. About 24 goods fit in a tab on small screens and 32 on others; more get a second page. Mob coin drops are off (`config/questshop-common.toml`).
 
 ## Prestige points, Tithes and Dispensations
 

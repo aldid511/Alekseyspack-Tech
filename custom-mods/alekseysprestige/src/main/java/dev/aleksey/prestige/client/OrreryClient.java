@@ -1,6 +1,7 @@
 package dev.aleksey.prestige.client;
 
 import com.mojang.blaze3d.vertex.PoseStack;
+import com.mojang.blaze3d.vertex.VertexConsumer;
 import com.mojang.math.Axis;
 import dev.aleksey.prestige.AlekseysPrestige;
 import dev.aleksey.prestige.hub.Sculptures;
@@ -29,6 +30,7 @@ import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.client.model.data.ModelData;
 import net.neoforged.neoforge.network.PacketDistributor;
+import org.joml.Matrix4f;
 
 /** The Orrery on the client: the spheres and trophies of the viewer's own team, and the list of worlds. */
 public final class OrreryClient {
@@ -151,9 +153,16 @@ public final class OrreryClient {
             pose.translate(0.5, size + 0.3, 0.5);
             pose.mulPose(camera.rotation());
             pose.scale(0.02F, -0.02F, 0.02F);
-            // NORMAL text is hidden behind walls, like the hub's other labels
-            font.drawInBatch(name, -font.width(name) / 2F, 0, lit ? 0xFFE6C65C : 0xFFB8B0C8, false, pose.last().pose(), buffers,
-                    Font.DisplayMode.NORMAL, 0x70110819, LightTexture.FULL_BRIGHT);
+            // The background is drawn on its own, as text displays do. Given to drawInBatch it is sorted in with the
+            // letters and hides some of them. Both are hidden behind walls, like the hub's other labels.
+            Matrix4f at = pose.last().pose();
+            float half = font.width(name) / 2F;
+            VertexConsumer back = buffers.getBuffer(RenderType.textBackground());
+            for (float[] corner : new float[][]{{-half - 1, -1}, {-half - 1, 9}, {half + 1, 9}, {half + 1, -1}}) {
+                back.addVertex(at, corner[0], corner[1], 0).setColor(0x70110819).setLight(LightTexture.FULL_BRIGHT);
+            }
+            font.drawInBatch(name, -half, 0, lit ? 0xFFE6C65C : 0xFFB8B0C8, false, at, buffers,
+                    Font.DisplayMode.POLYGON_OFFSET, 0, LightTexture.FULL_BRIGHT);
             pose.popPose();
         }
     }

@@ -750,6 +750,10 @@ file = "kubejs/data/alekseyspack/questshop/shop_categories/boss_drops.json"
 hash = "5d3c4eed474f48657f1ee7fc643f654125509743a07702da724750234ec0fe46"
 
 [[files]]
+file = "kubejs/data/alekseyspack/questshop/shop_categories/garden.json"
+hash = "f1e867f9c62a0c14601ae45813d9f780f8a72e85ba1d41a3763bf8bd0cf3263e"
+
+[[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_categories/metals.json"
 hash = "d294349687664ba7f0156a1f0809e2640feb6a65c6c4b0ca8cc6905f7f31d790"
 
@@ -782,6 +786,10 @@ file = "kubejs/data/alekseyspack/questshop/shop_entries/boss_drops.json"
 hash = "2c47ff4d3ef755ac42006434b5c1351e53d696b768fa6809013e6a15b98d44d8"
 
 [[files]]
+file = "kubejs/data/alekseyspack/questshop/shop_entries/garden.json"
+hash = "310c8d8e0bf73cdcc7d354fee99f48660127c289102e9d4d41a9901bccbef06c"
+
+[[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/metals.json"
 hash = "56035e9a0dbbbf0ea29fff9286d23cd6b7fab9a35f70f5544c1a2f4d3c7da737"
 
@@ -795,7 +803,7 @@ hash = "0a160b2a36da5cf4d043b233db3271f26a00f537d575fecd5105b3f6836e207b"
 
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/survival.json"
-hash = "f58001a42c13bf8881dbe50bd1e8bb5b0dc7f8b56f175bf982c3ad6f2a4ea2c1"
+hash = "10ede31fd411def5f45ba6425d8032a058b65c96f3f8754d32fcf900052a9879"
 
 [[files]]
 file = "kubejs/data/alekseyspack/questshop/shop_entries/the_end.json"
