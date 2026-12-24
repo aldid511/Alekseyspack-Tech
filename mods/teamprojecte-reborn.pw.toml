@@ -1,0 +1,13 @@
+name = "TeamProjectE-Reborn"
+filename = "TeamProjectE-Reborn-neoforge-1.21.1-v1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/s8yzno9t/versions/5Oubeti2/TeamProjectE-Reborn-neoforge-1.21.1-v1.1.0.jar"
+hash-format = "sha512"
+hash = "33d1c55b3607ceb13a8ac201070e39fc4052170e2c474793a9dceb64a1c6c9a8fbb30eb00abef4a2fbd6b41d3d690c447df8399c1ccccd1e7a09348a4e70dd32"
+
+[update]
+[update.modrinth]
+mod-id = "s8yzno9t"
+version = "5Oubeti2"

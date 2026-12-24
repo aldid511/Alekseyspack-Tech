@@ -1261,6 +1261,11 @@ hash = "82f1baf56347ea529f44fecc494d7814be75673e2fe140e27b9bbde7a8181a16"
 metafile = true
 
 [[files]]
+file = "mods/teamprojecte-reborn.pw.toml"
+hash = "f014fdd47546f68fd43319f774a8efe2e244ff5b9f7e651d5bb37dd3714fe7f5"
+metafile = true
+
+[[files]]
 file = "mods/titanium.pw.toml"
 hash = "fdf9bff65f31ef5756146b0043bddca021e62fa973e1db1d4e2b722d2e8c4b68"
 metafile = true

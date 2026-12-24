@@ -22,9 +22,19 @@ ProjectE 1.1.0 adds EMC: burn items into it, buy learned items back with it.
 
 The file ships with the pack, so an update replaces values set in game with `/projecte setemc`.
 
+## Sharing with teammates
+
+Each player has their own EMC and learned items until they join an EMC team. TeamProjectE Reborn provides these teams. They are separate from the FTB team.
+
+1. One teammate runs `/teamper invite <their friend's name>`.
+2. The friend clicks Accept in chat. Their EMC and learned items are replaced by the team's while they are in it.
+3. `/teamper members` lists the team, and `/teamper leave` leaves it. The owner can also `kick`, `transfer_ownership`, and turn `settings share_emc` or `share_knowledge` off (both start on).
+
+Leaving gives back what you had before joining, unless a prestige has happened since. A lone player needs none of this.
+
 ## Prestige
 
-A prestige sets each member's EMC to zero and forgets what they learned (Aleksey, 2026-12-23).
+A prestige sets EMC to zero and forgets learned items for every member of the FTB team, online or not (Aleksey, 2026-12-23), and drops the saved copies from before they joined an EMC team. It empties the whole EMC team's pool, so keep EMC teams within one FTB team: anyone outside it loses the shared EMC too.
 
 ## Known limits
 
