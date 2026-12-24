@@ -12,7 +12,10 @@ import java.util.Set;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.MinecraftServer;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.phys.Vec3;
+import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.CommandEvent;
@@ -127,8 +130,23 @@ public final class PrestigeEvents {
         });
     }
 
-    @SubscribeEvent
+    /** Where the game put a player who respawns, before other mods move them. Both listeners run in the same call. */
+    private record Spot(ServerLevel level, Vec3 pos, float yaw) {}
+
+    private static Spot respawnSpot;
+
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    public static void beforeRespawn(PlayerEvent.PlayerRespawnEvent event) {
+        if (event.getEntity() instanceof ServerPlayer player) respawnSpot = new Spot(player.serverLevel(), player.position(), player.getYRot());
+    }
+
+    /** Last, to have the final say over Skyblock Builder. */
+    @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void onRespawn(PlayerEvent.PlayerRespawnEvent event) {
+        if (event.getEntity() instanceof ServerPlayer player) {
+            PrestigeActions.respawn(player, respawnSpot.level(), respawnSpot.pos(), respawnSpot.yaw());
+            respawnSpot = null;
+        }
         if (event.getEntity() instanceof ServerPlayer player) later(1, () -> {
             if (!player.hasDisconnected()) refresh(player);
         });

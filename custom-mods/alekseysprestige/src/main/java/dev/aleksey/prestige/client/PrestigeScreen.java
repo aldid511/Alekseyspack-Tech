@@ -11,7 +11,7 @@ import net.neoforged.neoforge.network.PacketDistributor;
 /** The prestige window: the team's points, how the run is going, and the Prestige button, which asks twice. */
 public class PrestigeScreen extends Screen {
     private static final int PW = 230;
-    private static final int PH = 186;
+    private static final int PH = 206;
 
     private Button button;
     private boolean sure;
