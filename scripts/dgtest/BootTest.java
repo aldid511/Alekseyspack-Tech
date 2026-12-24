@@ -33,7 +33,7 @@ import org.slf4j.*;
 @EventBusSubscriber(modid = AlekseysPrestige.MODID)
 public final class BootTest {
     static final Logger LOG = LoggerFactory.getLogger("BOOTTEST");
-    static final int[] TRIPS = {1, 2, 3, 4, 5, 6, 6, 7, 7, 8, 8, 8, 9, 9, 9};
+    static final int[] TRIPS = {1, 8, 9, 9, 9};
     static final int EACH = 180;
     static ServerPlayer player; static int tick; static MinecraftServer server;
     static final BlockPos GATE = new BlockPos(3, 180, -400);
@@ -103,7 +103,7 @@ public final class BootTest {
         for (int cx = b.minX() >> 4; cx <= b.maxX() >> 4; cx++) for (int cz = b.minZ() >> 4; cz <= b.maxZ() >> 4; cz++) {
             var c = l.getChunk(cx, cz);
             for (BlockPos q : c.getBlockEntitiesPos()) if (c.getBlockEntity(q) instanceof RandomizableContainerBlockEntity r && r.getLootTable() != null) tables.merge(r.getLootTable().location().getPath(), 1, Integer::sum);
-            for (BlockPos q : c.getBlockEntitiesPos()) { var be = c.getBlockEntity(q); String id = BuiltInRegistries.BLOCK.getKey(c.getBlockState(q).getBlock()).getPath(); if (id.contains("chest") || id.contains("barrel")) { if (boxes++ < 3) log("  box " + id + " " + be.getClass() + " " + be.saveWithFullMetadata(l.registryAccess())); } }
+            for (BlockPos q : c.getBlockEntitiesPos()) { var be = c.getBlockEntity(q); String id = BuiltInRegistries.BLOCK.getKey(c.getBlockState(q).getBlock()).getPath(); if (id.contains("chest") || id.contains("barrel")) { if (boxes++ < 0 || be.saveWithFullMetadata(l.registryAccess()).toString().contains("mithril")) log("  box " + id + " "); } }
             for (int x = 0; x < 16; x++) for (int z = 0; z < 16; z++) for (int y = -60; y < 160; y++) {
                 BlockState st = c.getBlockState(p.set((cx << 4) + x, y, (cz << 4) + z)); if (st.isAir()) continue;
                 String id = BuiltInRegistries.BLOCK.getKey(st.getBlock()).getPath();
@@ -173,6 +173,16 @@ public final class BootTest {
                     ServerLevel l = player.serverLevel();
                     for (Entity e : l.getEntities((Entity) null, player.getBoundingBox().inflate(60), e -> BuiltInRegistries.ENTITY_TYPE.getKey(e.getType()).equals(d.guardian))) ((LivingEntity) e).hurt(l.damageSources().playerAttack(player), 9999);
                     log("guardian down, done=" + data.dungeons.get(1).done);
+                }
+                if (at == EACH - 66 && d == Dungeon.CITADEL) {
+                    player.gameMode.changeGameModeForPlayer(GameType.SURVIVAL);
+                    player.setItemInHand(InteractionHand.MAIN_HAND, new net.minecraft.world.item.ItemStack(BuiltInRegistries.ITEM.get(net.minecraft.resources.ResourceLocation.parse("irons_spellbooks:cinderous_soulcaller"))));
+                    player.getMainHandItem().use(player.level(), player, InteractionHand.MAIN_HAND);
+                    player.gameMode.changeGameModeForPlayer(GameType.CREATIVE);
+                }
+                if (at == EACH - 62 && d == Dungeon.CITADEL) {
+                    ServerLevel l = player.serverLevel();
+                    for (Entity e : l.getEntities((Entity) null, player.getBoundingBox().inflate(60), e -> BuiltInRegistries.ENTITY_TYPE.getKey(e.getType()).equals(d.guardian))) { log("boss at " + e.blockPosition().toShortString()); ((LivingEntity) e).kill(); }
                 }
                 if (at == EACH - 60) Depths.touch(player, 0, BlockPos.ZERO, Direction.SOUTH);
                 if (at == EACH - 55) log("back at " + pos());
