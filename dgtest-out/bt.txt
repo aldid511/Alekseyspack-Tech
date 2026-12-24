@@ -1,216 +1,211 @@
-[16:15:27] [Server thread/INFO] [BOOTTEST/]: BT chat: BootTester has made the advancement [Don't Look Down...]
-[16:15:29] [Server thread/INFO] [BOOTTEST/]: BT start 0, 131, -19890 in minecraft:overworld hub=true
-[16:15:30] [Server thread/INFO] [BOOTTEST/]: BT place CONSUME -> Block{alekseysprestige:dungeon_worldgate_1}[facing=south] / Block{alekseysprestige:worldgate_portal}[facing=south,half=lower,tier=1] / Block{alekseysprestige:worldgate_portal}[facing=south,half=upper,tier=1]
-[16:15:30] [Server thread/INFO] [BOOTTEST/]: BT after the top is knocked out: Block{minecraft:air} / Block{minecraft:air}
-[16:15:31] [Server thread/INFO] [BOOTTEST/]: BT under water: Block{alekseysprestige:worldgate_portal} / Block{alekseysprestige:worldgate_portal}
-[16:15:31] [Server thread/INFO] [BOOTTEST/]: BT chat: The portal pushes you back. First defeat the guardian of the Impaled Icebreaker in this run.
-[16:15:31] [Server thread/INFO] [BOOTTEST/]: BT locked gate left the player at 3, 180, -398 in minecraft:overworld hub=false visits []
-[16:15:35] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier I: Mangrove Hut
-[16:15:35] [Server thread/INFO] [BOOTTEST/]: BT TRIP MANGROVE_HUT took 1109 ms, now -9215501, 74, 504 in alekseysprestige:depths hub=false yaw -7.6293945E-6
-[16:15:39] [Server thread/INFO] [BOOTTEST/]: BT SURVEY MANGROVE_HUT box y 59..109 size 51x40 pieces 1 first BoundingBox{minX=-9215514, minY=71, minZ=512, maxX=-9215488, maxY=97, maxZ=527} biome drowned_mire ground 73
-[16:15:39] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:15:39] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:apothecarist=1, minecraft:spider=1, minecraft:witch=1, minecraft:zombie=14} ores {} goals {irons_spellbooks:apothecarist=1}
-[16:15:39] [Server thread/INFO] [BOOTTEST/]: BT   goal -9215498, 76, 517 closest walk 4.0 blocks away reach 5960
-[16:15:39] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 28 light 10
-[16:15:39] [Server thread/INFO] [BOOTTEST/]: BT guardian down, done=true
-[16:15:41] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:15:43] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier I: Mangrove Hut
-[16:15:43] [Server thread/INFO] [BOOTTEST/]: BT TRIP MANGROVE_HUT took 205 ms, now -9206259, 68, 489 in alekseysprestige:depths hub=false yaw -7.6293945E-6
-[16:15:48] [Server thread/INFO] [BOOTTEST/]: BT SURVEY MANGROVE_HUT box y 53..103 size 51x40 pieces 1 first BoundingBox{minX=-9206272, minY=65, minZ=497, maxX=-9206246, maxY=91, maxZ=512} biome drowned_mire ground 69
-[16:15:48] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:15:48] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:apothecarist=1, minecraft:skeleton=3, minecraft:spider=2, minecraft:zombie=1} ores {} goals {irons_spellbooks:apothecarist=1}
-[16:15:48] [Server thread/INFO] [BOOTTEST/]: BT   goal -9206262, 70, 507 closest walk 4.0 blocks away reach 5960
-[16:15:48] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 11 light 10
-[16:15:49] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:15:52] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier II: Impaled Icebreaker
-[16:15:52] [Server thread/INFO] [BOOTTEST/]: BT TRIP IMPALED_ICEBREAKER took 187 ms, now -9196022, 72, 504 in alekseysprestige:depths hub=false yaw -7.6293945E-6
-[16:15:57] [Server thread/INFO] [BOOTTEST/]: BT SURVEY IMPALED_ICEBREAKER box y 70..94 size 21x29 pieces 1 first BoundingBox{minX=-9196032, minY=70, minZ=512, maxX=-9196012, maxY=94, maxZ=540} biome wreckers_shelf ground 73
-[16:15:57] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:15:57] [Server thread/INFO] [BOOTTEST/]: BT   mobs {minecraft:skeleton=1, minecraft:stray=2} ores {} goals {minecraft:stray=2}
-[16:15:57] [Server thread/INFO] [BOOTTEST/]: BT   goal -9196027, 72, 535 closest walk 0.0 blocks away reach 3252
-[16:15:57] [Server thread/INFO] [BOOTTEST/]: BT   goal -9196030, 72, 540 closest walk 0.0 blocks away reach 3252
-[16:15:57] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 15 light 10
-[16:15:58] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:16:01] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier II: Impaled Icebreaker
-[16:16:01] [Server thread/INFO] [BOOTTEST/]: BT TRIP IMPALED_ICEBREAKER took 181 ms, now -9186802, 69, 484 in alekseysprestige:depths hub=false yaw -7.6293945E-6
-[16:16:06] [Server thread/INFO] [BOOTTEST/]: BT SURVEY IMPALED_ICEBREAKER box y 67..91 size 29x21 pieces 1 first BoundingBox{minX=-9186816, minY=67, minZ=492, maxX=-9186788, maxY=91, maxZ=512} biome wreckers_shelf ground 72
-[16:16:06] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:16:06] [Server thread/INFO] [BOOTTEST/]: BT   mobs {minecraft:stray=1} ores {} goals {minecraft:stray=1}
-[16:16:06] [Server thread/INFO] [BOOTTEST/]: BT   goal -9186820, 69, 518 closest walk 0.0 blocks away reach 3252
-[16:16:06] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 9 light 10
-[16:16:07] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:16:10] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier III: Mountain Tower
-[16:16:10] [Server thread/INFO] [BOOTTEST/]: BT TRIP MOUNTAIN_TOWER took 332 ms, now -9176562, 71, 504 in alekseysprestige:depths hub=false yaw -7.6293945E-6
-[16:16:15] [Server thread/INFO] [BOOTTEST/]: BT SURVEY MOUNTAIN_TOWER box y 58..133 size 52x41 pieces 1 first BoundingBox{minX=-9176576, minY=70, minZ=512, maxX=-9176549, maxY=121, maxZ=528} biome rime_heights ground 73
-[16:16:15] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:16:15] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cryomancer=1, minecraft:skeleton=4} ores {emerald_ore=2} goals {irons_spellbooks:cryomancer=1}
-[16:16:15] [Server thread/INFO] [BOOTTEST/]: BT   goal -9176566, 79, 519 closest walk 3.7 blocks away reach 6163
-[16:16:15] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 16 light 10
-[16:16:16] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:16:19] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier III: Mountain Tower
-[16:16:19] [Server thread/INFO] [BOOTTEST/]: BT TRIP MOUNTAIN_TOWER took 177 ms, now -9167368, 71, 504 in alekseysprestige:depths hub=false yaw -7.6293945E-6
-[16:16:24] [Server thread/INFO] [BOOTTEST/]: BT SURVEY MOUNTAIN_TOWER box y 58..133 size 41x52 pieces 1 first BoundingBox{minX=-9167376, minY=70, minZ=512, maxX=-9167360, maxY=121, maxZ=539} biome rime_heights ground 73
-[16:16:24] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:16:24] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cryomancer=1, minecraft:skeleton=5, minecraft:stray=6} ores {emerald_ore=2} goals {irons_spellbooks:cryomancer=1}
-[16:16:24] [Server thread/INFO] [BOOTTEST/]: BT   goal -9167371, 79, 517 closest walk 3.2 blocks away reach 6163
-[16:16:24] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 12 light 10
-[16:16:26] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:16:28] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier IV: Pyromancer Tower
-[16:16:28] [Server thread/INFO] [BOOTTEST/]: BT TRIP PYROMANCER_TOWER took 307 ms, now -9157103, 71, 504 in alekseysprestige:depths hub=false yaw -7.6293945E-6
-[16:16:33] [Server thread/INFO] [BOOTTEST/]: BT SURVEY PYROMANCER_TOWER box y 39..109 size 62x55 pieces 8 first BoundingBox{minX=-9157120, minY=70, minZ=512, maxX=-9157087, maxY=97, maxZ=533} biome cinder_flats ground 73
-[16:16:33] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:16:33] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:pyromancer=1, minecraft:skeleton=7, minecraft:zombie=15} ores {} goals {irons_spellbooks:pyromancer=1}
-[16:16:33] [Server thread/INFO] [BOOTTEST/]: BT   goal -9157104, 59, 514 closest walk 0.0 blocks away reach 8711
-[16:16:33] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 16 light 10
-[16:16:34] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:16:37] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier IV: Pyromancer Tower
-[16:16:37] [Server thread/INFO] [BOOTTEST/]: BT TRIP PYROMANCER_TOWER took 242 ms, now -9147920, 70, 483 in alekseysprestige:depths hub=false yaw -7.6293945E-6
-[16:16:42] [Server thread/INFO] [BOOTTEST/]: BT SURVEY PYROMANCER_TOWER box y 38..108 size 62x61 pieces 11 first BoundingBox{minX=-9147937, minY=69, minZ=491, maxX=-9147904, maxY=96, maxZ=512} biome cinder_flats ground 71
-[16:16:42] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:16:42] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:pyromancer=1, minecraft:skeleton=7, minecraft:spider=2, minecraft:zombie=9} ores {} goals {irons_spellbooks:pyromancer=1}
-[16:16:42] [Server thread/INFO] [BOOTTEST/]: BT   goal -9147920, 58, 510 closest walk 0.0 blocks away reach 9336
-[16:16:42] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 16 light 10
-[16:16:43] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:16:46] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier V: Evoker Fort
-[16:16:46] [Server thread/INFO] [BOOTTEST/]: BT TRIP EVOKER_FORT took 436 ms, now -9137694, 66, 521 in alekseysprestige:depths hub=false yaw -90.0
-[16:16:51] [Server thread/INFO] [BOOTTEST/]: BT SURVEY EVOKER_FORT box y 53..110 size 66x81 pieces 11 first BoundingBox{minX=-9137682, minY=65, minZ=512, maxX=-9137664, maxY=98, maxZ=530} biome ashen_barrens ground 67
-[16:16:51] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:16:51] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:archevoker=1, minecraft:evoker=1, minecraft:pillager=3, minecraft:ravager=2, minecraft:skeleton=2, minecraft:spider=4, minecraft:vindicator=5, minecraft:zombie=9} ores {} goals {irons_spellbooks:archevoker=1}
-[16:16:51] [Server thread/INFO] [BOOTTEST/]: BT   goal -9137676, 97, 516 closest walk 11.0 blocks away reach 10927
-[16:16:51] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 20 light 10
-[16:16:52] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:16:55] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier V: Evoker Fort
-[16:16:55] [Server thread/INFO] [BOOTTEST/]: BT TRIP EVOKER_FORT took 219 ms, now -9128418, 71, 503 in alekseysprestige:depths hub=false yaw 89.999985
-[16:17:00] [Server thread/INFO] [BOOTTEST/]: BT SURVEY EVOKER_FORT box y 58..115 size 66x70 pieces 10 first BoundingBox{minX=-9128448, minY=70, minZ=494, maxX=-9128430, maxY=103, maxZ=512} biome ashen_barrens ground 71
-[16:17:00] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:17:00] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:archevoker=1, minecraft:pillager=1, minecraft:skeleton=7, minecraft:vindicator=1, minecraft:zombie=1} ores {} goals {irons_spellbooks:archevoker=1}
-[16:17:00] [Server thread/INFO] [BOOTTEST/]: BT   goal -9128437, 102, 508 closest walk 10.6 blocks away reach 9897
-[16:17:00] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 20 light 10
-[16:17:01] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:17:04] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier VI: Ice Spider Den
-[16:17:04] [Server thread/INFO] [BOOTTEST/]: BT TRIP ICE_SPIDER_DEN took 411 ms, now -9118215, 67, 504 in alekseysprestige:depths hub=false yaw -7.6293945E-6
-[16:17:09] [Server thread/INFO] [BOOTTEST/]: BT SURVEY ICE_SPIDER_DEN box y 6..129 size 149x150 pieces 97 first BoundingBox{minX=-9118223, minY=66, minZ=512, maxX=-9118208, maxY=117, maxZ=538} biome webbed_glacier ground 66
-[16:17:09] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:17:09] [Server thread/INFO] [BOOTTEST/]: BT   mobs {minecraft:skeleton=15, minecraft:stray=37} ores {} goals {ice_spider_egg=18, trial_spawner=4}
-[16:17:09] [Server thread/INFO] [BOOTTEST/]: BT   goal -9118253, 27, 540 closest walk 1.4 blocks away reach 36699
-[16:17:09] [Server thread/INFO] [BOOTTEST/]: BT   goal -9118231, 26, 499 closest walk 1.0 blocks away reach 36699
-[16:17:09] [Server thread/INFO] [BOOTTEST/]: BT   goal -9118230, 26, 505 closest walk 1.0 blocks away reach 36699
-[16:17:09] [Server thread/INFO] [BOOTTEST/]: BT   goal -9118229, 26, 498 closest walk 1.0 blocks away reach 36699
-[16:17:09] [Server thread/INFO] [BOOTTEST/]: BT   goal -9118229, 26, 508 closest walk 1.0 blocks away reach 36699
-[16:17:09] [Server thread/INFO] [BOOTTEST/]: BT   goal -9118228, 24, 502 closest walk 1.0 blocks away reach 36699
-[16:17:09] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 69 light 10
-[16:17:10] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:17:13] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier VI: Ice Spider Den
-[16:17:13] [Server thread/INFO] [BOOTTEST/]: BT TRIP ICE_SPIDER_DEN took 365 ms, now -9108984, 69, 478 in alekseysprestige:depths hub=false yaw -7.6293945E-6
-[16:17:18] [Server thread/INFO] [BOOTTEST/]: BT SURVEY ICE_SPIDER_DEN box y 8..131 size 116x127 pieces 100 first BoundingBox{minX=-9108992, minY=68, minZ=486, maxX=-9108977, maxY=119, maxZ=512} biome webbed_glacier ground 71
-[16:17:18] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:17:18] [Server thread/INFO] [BOOTTEST/]: BT   mobs {minecraft:skeleton=12, minecraft:stray=28} ores {} goals {ice_spider_egg=14, trial_spawner=6}
-[16:17:18] [Server thread/INFO] [BOOTTEST/]: BT   goal -9108983, 88, 500 closest walk 1.0 blocks away reach 26660
-[16:17:18] [Server thread/INFO] [BOOTTEST/]: BT   goal -9108984, 28, 521 closest walk 1.0 blocks away reach 26660
-[16:17:18] [Server thread/INFO] [BOOTTEST/]: BT   goal -9108983, 28, 519 closest walk 1.0 blocks away reach 26660
-[16:17:18] [Server thread/INFO] [BOOTTEST/]: BT   goal -9108981, 27, 519 closest walk 1.0 blocks away reach 26660
-[16:17:18] [Server thread/INFO] [BOOTTEST/]: BT   goal -9108981, 28, 527 closest walk 1.0 blocks away reach 26660
-[16:17:18] [Server thread/INFO] [BOOTTEST/]: BT   goal -9108979, 27, 526 closest walk 1.0 blocks away reach 26660
-[16:17:18] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 55 light 10
-[16:17:19] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:17:22] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier VII: Ancient Battleground
-[16:17:22] [Server thread/INFO] [BOOTTEST/]: BT TRIP ANCIENT_BATTLEGROUND took 414 ms, now -9098764, 73, 521 in alekseysprestige:depths hub=false yaw -180.0
-[16:17:28] [Server thread/INFO] [BOOTTEST/]: BT SURVEY ANCIENT_BATTLEGROUND box y 55..99 size 121x97 pieces 49 first BoundingBox{minX=-9098777, minY=71, minZ=487, maxX=-9098752, maxY=87, maxZ=512} biome field_of_the_fallen ground 70
-[16:17:28] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:17:28] [Server thread/INFO] [BOOTTEST/]: BT   mobs {minecraft:piglin=8} ores {ancient_debris=10} goals {trial_spawner=1}
-[16:17:28] [Server thread/INFO] [BOOTTEST/]: BT   goal -9098762, 75, 498 closest walk 1.4 blocks away reach 19608
-[16:17:28] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 49 light 10
-[16:17:28] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:17:31] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier VII: Ancient Battleground
-[16:17:31] [Server thread/INFO] [BOOTTEST/]: BT TRIP ANCIENT_BATTLEGROUND took 329 ms, now -9089502, 72, 525 in alekseysprestige:depths hub=false yaw 89.999985
-[16:17:36] [Server thread/INFO] [BOOTTEST/]: BT SURVEY ANCIENT_BATTLEGROUND box y 55..98 size 56x93 pieces 29 first BoundingBox{minX=-9089536, minY=70, minZ=512, maxX=-9089511, maxY=86, maxZ=537} biome field_of_the_fallen ground 72
-[16:17:36] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:17:36] [Server thread/INFO] [BOOTTEST/]: BT   mobs {} ores {ancient_debris=9} goals {trial_spawner=1}
-[16:17:36] [Server thread/INFO] [BOOTTEST/]: BT   goal -9089526, 74, 526 closest walk 1.4 blocks away reach 10912
-[16:17:36] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 20 light 10
-[16:17:37] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:17:40] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier VIII: Catacombs
-[16:17:40] [Server thread/INFO] [BOOTTEST/]: BT TRIP CATACOMBS took 361 ms, now -9079289, -16, 498 in alekseysprestige:depths hub=false yaw 89.999985
-[16:17:42] [Server thread/INFO] [BOOTTEST/]: BT chat: BootTester has made the advancement [Dungeon Delving]
-[16:17:45] [Server thread/INFO] [BOOTTEST/]: BT SURVEY CATACOMBS box y -50..16 size 193x173 pieces 83 first BoundingBox{minX=-9079357, minY=-17, minZ=484, maxX=-9079296, maxY=2, maxZ=512} biome hollow_reach ground 72
-[16:17:45] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:17:45] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cursed_armor_stand=8, irons_spellbooks:dead_king_corpse=1, minecraft:chicken=1, minecraft:skeleton=2, minecraft:zombie=33} ores {} goals {irons_spellbooks:dead_king_corpse=1, trial_spawner=16}
-[16:17:45] [Server thread/INFO] [BOOTTEST/]: BT   goal -9079395, -15, 473 closest walk 1.4 blocks away reach 7545
-[16:17:45] [Server thread/INFO] [BOOTTEST/]: BT   goal -9079380, -15, 473 closest walk 1.4 blocks away reach 7545
-[16:17:45] [Server thread/INFO] [BOOTTEST/]: BT   goal -9079350, -15, 473 closest walk 1.4 blocks away reach 7545
-[16:17:45] [Server thread/INFO] [BOOTTEST/]: BT   goal -9079343, -14, 444 closest walk 2.0 blocks away reach 7545
-[16:17:45] [Server thread/INFO] [BOOTTEST/]: BT   goal -9079315, -2, 454 closest walk 1.4 blocks away reach 7545
-[16:17:45] [Server thread/INFO] [BOOTTEST/]: BT   goal -9079315, -2, 461 closest walk 1.4 blocks away reach 7545
-[16:17:45] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 14 light 10
-[16:17:46] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:17:49] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier VIII: Catacombs
-[16:17:49] [Server thread/INFO] [BOOTTEST/]: BT TRIP CATACOMBS took 297 ms, now -9070116, -3, 516 in alekseysprestige:depths hub=false yaw -39.17366
-[16:17:54] [Server thread/INFO] [BOOTTEST/]: BT SURVEY CATACOMBS box y -43..21 size 208x161 pieces 90 first BoundingBox{minX=-9070108, minY=-17, minZ=512, maxX=-9070080, maxY=2, maxZ=573} biome hollow_reach ground 71
-[16:17:54] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:17:54] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cursed_armor_stand=8, irons_spellbooks:dead_king_corpse=1, irons_spellbooks:necromancer=1, minecraft:chicken=1, minecraft:skeleton=2, minecraft:zombie=33} ores {deepslate_coal_ore=6} goals {irons_spellbooks:dead_king_corpse=1, trial_spawner=2}
-[16:17:54] [Server thread/INFO] [BOOTTEST/]: BT   goal -9070178, -14, 524 closest walk 2.0 blocks away reach 6133
-[16:17:54] [Server thread/INFO] [BOOTTEST/]: BT   goal -9070129, -1, 524 closest walk 2.0 blocks away reach 6133
-[16:17:54] [Server thread/INFO] [BOOTTEST/]: BT   goal -9070094, -12, 570 closest walk 1.0 blocks away reach 6133
-[16:17:54] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 11 light 10
-[16:17:55] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:17:58] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier VIII: Catacombs
-[16:17:58] [Server thread/INFO] [BOOTTEST/]: BT TRIP CATACOMBS took 366 ms, now -9060847, -23, 547 in alekseysprestige:depths hub=false yaw -146.30994
-[16:18:03] [Server thread/INFO] [BOOTTEST/]: BT SURVEY CATACOMBS box y -58..21 size 160x212 pieces 85 first BoundingBox{minX=-9060864, minY=-24, minZ=512, maxX=-9060803, maxY=-5, maxZ=540} biome hollow_reach ground 70
-[16:18:03] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:18:03] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cursed_armor_stand=8, irons_spellbooks:dead_king_corpse=1, minecraft:chicken=4, minecraft:skeleton=4, minecraft:zombie=30} ores {deepslate_coal_ore=2} goals {irons_spellbooks:dead_king_corpse=1, trial_spawner=11}
-[16:18:03] [Server thread/INFO] [BOOTTEST/]: BT   goal -9060897, -30, 512 closest walk 1.0 blocks away reach 7453
-[16:18:03] [Server thread/INFO] [BOOTTEST/]: BT   goal -9060901, -21, 556 closest walk 2.0 blocks away reach 7453
-[16:18:03] [Server thread/INFO] [BOOTTEST/]: BT   goal -9060895, -22, 543 closest walk 1.4 blocks away reach 7453
-[16:18:03] [Server thread/INFO] [BOOTTEST/]: BT   goal -9060893, -21, 578 closest walk 2.0 blocks away reach 7453
-[16:18:03] [Server thread/INFO] [BOOTTEST/]: BT   goal -9060875, -22, 544 closest walk 1.4 blocks away reach 7453
-[16:18:03] [Server thread/INFO] [BOOTTEST/]: BT   goal -9060875, -22, 559 closest walk 1.4 blocks away reach 7453
-[16:18:03] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 15 light 10
-[16:18:04] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:18:07] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier VIII: Catacombs
-[16:18:07] [Server thread/INFO] [BOOTTEST/]: BT TRIP CATACOMBS took 185 ms, now -9051543, -28, 515 in alekseysprestige:depths hub=false yaw -250.06754
-[16:18:12] [Server thread/INFO] [BOOTTEST/]: BT SURVEY CATACOMBS box y -43..17 size 168x153 pieces 63 first BoundingBox{minX=-9051648, minY=-16, minZ=451, maxX=-9051620, maxY=3, maxZ=512} biome hollow_reach ground 71
-[16:18:12] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:18:12] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cursed_armor_stand=8, irons_spellbooks:dead_king_corpse=1, minecraft:chicken=1, minecraft:skeleton=3, minecraft:zombie=26} ores {deepslate_coal_ore=2} goals {irons_spellbooks:dead_king_corpse=1, trial_spawner=6}
-[16:18:12] [Server thread/INFO] [BOOTTEST/]: BT   goal -9051665, -13, 510 closest walk 2.0 blocks away reach 5753
-[16:18:12] [Server thread/INFO] [BOOTTEST/]: BT   goal -9051635, -1, 549 closest walk 1.4 blocks away reach 5753
-[16:18:12] [Server thread/INFO] [BOOTTEST/]: BT   goal -9051599, -2, 485 closest walk 1.0 blocks away reach 5753
-[16:18:12] [Server thread/INFO] [BOOTTEST/]: BT   goal -9051590, -27, 524 closest walk 1.4 blocks away reach 5753
-[16:18:12] [Server thread/INFO] [BOOTTEST/]: BT   goal -9051594, -27, 541 closest walk 1.4 blocks away reach 5753
-[16:18:12] [Server thread/INFO] [BOOTTEST/]: BT   goal -9051587, -27, 541 closest walk 1.4 blocks away reach 5753
-[16:18:12] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 11 light 10
-[16:18:13] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:18:16] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier IX: Citadel of Tyros
-[16:18:16] [Server thread/INFO] [BOOTTEST/]: BT TRIP CITADEL took 307 ms, now -9041433, 71, 579 in alekseysprestige:depths hub=false yaw -180.0
-[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT SURVEY CITADEL box y 56..149 size 227x213 pieces 90 first BoundingBox{minX=-9041458, minY=68, minZ=462, maxX=-9041408, maxY=137, maxZ=512} biome throne_of_embers ground 66
-[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cursed_armor_stand=8} ores {ancient_debris=10} goals {trial_spawner=6}
-[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   goal -9041433, 74, 487 closest walk 25.8 blocks away reach 58043
-[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   goal -9041409, 89, 430 closest walk 19.2 blocks away reach 58043
-[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   goal -9041421, 89, 544 closest walk 14.8 blocks away reach 58043
-[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   goal -9041389, 89, 489 closest walk 17.7 blocks away reach 58043
-[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   goal -9041376, 89, 499 closest walk 15.6 blocks away reach 58043
-[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   goal -9041360, 89, 489 closest walk 19.2 blocks away reach 58043
-[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 109 light 10
-[16:18:25] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:18:28] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier IX: Citadel of Tyros
-[16:18:28] [Server thread/INFO] [BOOTTEST/]: BT TRIP CITADEL took 244 ms, now -9032143, 70, 487 in alekseysprestige:depths hub=false yaw 89.999985
-[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT SURVEY CITADEL box y 57..150 size 161x233 pieces 91 first BoundingBox{minX=-9032242, minY=69, minZ=462, maxX=-9032192, maxY=138, maxZ=512} biome throne_of_embers ground 70
-[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
-[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cursed_armor_stand=8} ores {ancient_debris=7} goals {trial_spawner=8}
-[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   goal -9032258, 90, 542 closest walk 19.6 blocks away reach 45822
-[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   goal -9032241, 90, 544 closest walk 19.2 blocks away reach 45822
-[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   goal -9032229, 90, 434 closest walk 15.6 blocks away reach 45822
-[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   goal -9032215, 90, 408 closest walk 14.8 blocks away reach 45822
-[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   goal -9032215, 90, 443 closest walk 19.2 blocks away reach 45822
-[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   goal -9032217, 75, 487 closest walk 25.8 blocks away reach 45822
-[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 83 light 10
-[16:18:34] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
-[16:18:37] [Server thread/INFO] [BOOTTEST/]: BT visits [1, 2, 3, 4, 5, 6, 7, 8, 9]
-[16:18:37] [Server thread/INFO] [BOOTTEST/]: BT chat: The hub is calling you back...
-[16:18:37] [Server thread/INFO] [BOOTTEST/]: BT recall used at 3, 180, -399 in minecraft:overworld hub=false
-[16:18:39] [Server thread/INFO] [BOOTTEST/]: BT recall +50 3, 180, -399 in minecraft:overworld hub=false
-[16:18:40] [Server thread/INFO] [BOOTTEST/]: BT recall +66 0, 131, -19890 in minecraft:overworld hub=true
-[16:18:40] [Server thread/INFO] [BOOTTEST/]: BT broken: Block{minecraft:air} drops [1 alekseysprestige:dungeon_worldgate_1]
-[16:18:40] [Server thread/INFO] [BOOTTEST/]: BT chat: +5 prestige points for the team
-[16:18:43] [Server thread/INFO] [BOOTTEST/]: BT after a prestige runs=1 visits={}
-[16:18:43] [Server thread/INFO] [BOOTTEST/]: BT DONE
+[16:23:49] [Server thread/INFO] [BOOTTEST/]: BT chat: BootTester has made the advancement [Don't Look Down...]
+[16:23:53] [Server thread/INFO] [BOOTTEST/]: BT start 0, 131, -19890 in minecraft:overworld hub=true
+[16:23:54] [Server thread/INFO] [BOOTTEST/]: BT place CONSUME -> Block{alekseysprestige:dungeon_worldgate_1}[facing=south] / Block{alekseysprestige:worldgate_portal}[facing=south,half=lower,tier=1] / Block{alekseysprestige:worldgate_portal}[facing=south,half=upper,tier=1]
+[16:23:54] [Server thread/INFO] [BOOTTEST/]: BT after the top is knocked out: Block{minecraft:air} / Block{minecraft:air}
+[16:23:55] [Server thread/INFO] [BOOTTEST/]: BT under water: Block{alekseysprestige:worldgate_portal} / Block{alekseysprestige:worldgate_portal}
+[16:23:55] [Server thread/INFO] [BOOTTEST/]: BT chat: The portal pushes you back. First defeat the guardian of the Impaled Icebreaker in this run.
+[16:23:55] [Server thread/INFO] [BOOTTEST/]: BT locked gate left the player at 3, 180, -398 in minecraft:overworld hub=false visits []
+[16:23:59] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier I: Mangrove Hut
+[16:23:59] [Server thread/INFO] [BOOTTEST/]: BT TRIP MANGROVE_HUT took 1029 ms, now -73229, 76, 504 in alekseysprestige:depths hub=false yaw -7.6293945E-6
+[16:24:03] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:0b,count:1,id:"irons_spellbooks:common_ink"},{Slot:1b,count:1,id:"irons_spellbooks:uncommon_ink"},{Slot:2b,components:{"irons_spellbooks:spell_container":{data:[{id:"irons_spellbooks:heat_surge",index:0,level:2,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}},count:1,id:"irons_spellbooks:scroll"},{Slot:5b,count:1,id:"minecraft:ender_pearl"},{Slot:7b,count:3,id:"irons_spellbooks:arcane_essence"},{Slot:8b,count:1,id:"minecraft:iron_ingot"},{Slot:9b,count:1,id:"minecraft:iron_ingot"},{Slot:10b,count:1,id:"minecraft:iron_ingot"},{Slot:11b,count:1,id:"minecraft:iron_ingot"},{Slot:12b,count:4,id:"irons_spellbooks:arcane_essence"},{Slot:13b,count:1,id:"minecraft:emerald"},{Slot:15b,count:1,id:"minecraft:copper_ingot"},{Slot:17b,count:1,id:"minecraft:coppe
+[16:24:03] [Server thread/INFO] [BOOTTEST/]: BT   box chest class net.minecraft.world.level.block.entity.ChestBlockEntity {Items:[{Slot:1b,count:1,id:"minecraft:glass_bottle"},{Slot:3b,count:1,id:"minecraft:glass_bottle"},{Slot:10b,components:{"minecraft:potion_contents":{potion:"minecraft:water"}},count:1,id:"minecraft:potion"},{Slot:14b,count:1,id:"minecraft:glass_bottle"},{Slot:16b,components:{"minecraft:potion_contents":{potion:"minecraft:leaping"}},count:1,id:"minecraft:potion"},{Slot:17b,count:1,id:"minecraft:glass_bottle"},{Slot:22b,count:1,id:"minecraft:glass_bottle"},{Slot:23b,count:1,id:"minecraft:glass_bottle"},{Slot:24b,count:1,id:"minecraft:glass_bottle"},{Slot:25b,components:{"minecraft:potion_contents":{potion:"minecraft:water"}},count:1,id:"minecraft:potion"},{Slot:26b,count:1,id:"minecraft:glass_bottle"}],id:"minecraft:chest",x:-73236,y:82,z:515}
+[16:24:03] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:1b,count:1,id:"minecraft:gold_ingot"},{Slot:2b,count:8,id:"irons_spellbooks:arcane_essence"},{Slot:3b,count:1,id:"minecraft:iron_ingot"},{Slot:5b,count:1,id:"irons_spellbooks:common_ink"},{Slot:7b,count:1,id:"minecraft:poisonous_potato"},{Slot:8b,count:2,id:"minecraft:gold_ingot"},{Slot:9b,count:1,id:"irons_spellbooks:blank_rune"},{Slot:10b,components:{"irons_spellbooks:spell_container":{data:[{id:"irons_spellbooks:spider_aspect",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}},count:1,id:"irons_spellbooks:scroll"},{Slot:11b,count:1,id:"minecraft:iron_ingot"},{Slot:12b,count:2,id:"minecraft:iron_ingot"},{Slot:13b,count:1,id:"minecraft:copper_ingot"},{Slot:15b,count:1,id:"minecraft:poisonous_potato"},{Slot:16b,count:1,id:"minecraft:i
+[16:24:03] [Server thread/INFO] [BOOTTEST/]: BT SURVEY MANGROVE_HUT box y 62..112 size 51x40 pieces 1 first BoundingBox{minX=-73242, minY=74, minZ=512, maxX=-73216, maxY=100, maxZ=527} biome drowned_mire ground 74
+[16:24:03] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:24:03] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:apothecarist=1, minecraft:skeleton=3, minecraft:zombie=1} ores {} boxes 8 goals {irons_spellbooks:apothecarist=1}
+[16:24:03] [Server thread/INFO] [BOOTTEST/]: BT   goal -73224, 79, 520 closest walk 4.0 blocks away reach 5960
+[16:24:03] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 45 light 10
+[16:24:03] [Server thread/INFO] [BOOTTEST/]: BT guardian down, done=true
+[16:24:05] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:24:07] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier II: Impaled Icebreaker
+[16:24:07] [Server thread/INFO] [BOOTTEST/]: BT TRIP IMPALED_ICEBREAKER took 402 ms, now -62990, 72, 504 in alekseysprestige:depths hub=false yaw -7.6293945E-6
+[16:24:12] [Server thread/INFO] [BOOTTEST/]: BT   box chest class net.minecraft.world.level.block.entity.ChestBlockEntity {Items:[{Slot:0b,count:3,id:"minecraft:paper"},{Slot:4b,count:1,id:"irons_spellbooks:permafrost_shard"},{Slot:6b,count:1,id:"irons_spellbooks:poisonward_ring"},{Slot:10b,components:{"minecraft:bundle_contents":[{count:52,id:"minecraft:emerald"}]},count:1,id:"minecraft:bundle"},{Slot:11b,count:31,id:"minecraft:paper"},{Slot:17b,count:1,id:"irons_spellbooks:epic_ink"},{Slot:19b,count:1,id:"minecraft:spyglass"},{Slot:24b,components:{"minecraft:instrument":"minecraft:yearn_goat_horn"},count:1,id:"minecraft:goat_horn"}],id:"minecraft:chest",x:-63001,y:76,z:519}
+[16:24:12] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:1b,count:1,id:"minecraft:ice"},{Slot:2b,count:1,id:"minecraft:snowball"},{Slot:3b,count:1,id:"minecraft:snowball"},{Slot:4b,components:{"irons_spellbooks:spell_container":{data:[{id:"irons_spellbooks:ice_spikes",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}},count:1,id:"irons_spellbooks:scroll"},{Slot:5b,count:2,id:"minecraft:ice"},{Slot:6b,count:1,id:"minecraft:ice"},{Slot:8b,count:1,id:"minecraft:snowball"},{Slot:9b,count:1,id:"minecraft:ice"},{Slot:10b,count:1,id:"minecraft:snowball"},{Slot:11b,count:1,id:"minecraft:snowball"},{Slot:12b,count:1,id:"minecraft:ice"},{Slot:13b,count:1,id:"minecraft:snowball"},{Slot:14b,count:1,id:"irons_spellbooks:frostward_ring"},{Slot:15b,components:{"irons_spellbooks:spell_container":{data:[{id
+[16:24:12] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:0b,count:3,id:"minecraft:bread"},{Slot:1b,count:1,id:"minecraft:fishing_rod"},{Slot:2b,count:1,id:"minecraft:bread"},{Slot:3b,components:{"minecraft:suspicious_stew_effects":[{duration:600,id:"irons_spellbooks:chilled"}]},count:1,id:"minecraft:suspicious_stew"},{Slot:4b,count:1,id:"minecraft:bucket"},{Slot:8b,count:1,id:"minecraft:rabbit_stew"},{Slot:13b,count:3,id:"minecraft:bread"},{Slot:21b,components:{"minecraft:suspicious_stew_effects":[{duration:600,id:"irons_spellbooks:chilled"}]},count:1,id:"minecraft:suspicious_stew"},{Slot:22b,count:2,id:"minecraft:cod"},{Slot:23b,count:1,id:"minecraft:pufferfish"},{Slot:24b,count:1,id:"minecraft:beetroot_soup"},{Slot:26b,count:2,id:"minecraft:cod"}],id:"minecraft:barrel",x:-62986,y:77,z:520}
+[16:24:12] [Server thread/INFO] [BOOTTEST/]: BT SURVEY IMPALED_ICEBREAKER box y 69..93 size 29x21 pieces 1 first BoundingBox{minX=-63004, minY=69, minZ=512, maxX=-62976, maxY=93, maxZ=532} biome wreckers_shelf ground 72
+[16:24:12] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:24:12] [Server thread/INFO] [BOOTTEST/]: BT   mobs {minecraft:stray=2} ores {} boxes 4 goals {minecraft:stray=2}
+[16:24:12] [Server thread/INFO] [BOOTTEST/]: BT   goal -62982, 71, 528 closest walk 0.0 blocks away reach 3252
+[16:24:12] [Server thread/INFO] [BOOTTEST/]: BT   goal -62980, 71, 529 closest walk 0.0 blocks away reach 3252
+[16:24:12] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 33 light 10
+[16:24:13] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:24:16] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier III: Mountain Tower
+[16:24:16] [Server thread/INFO] [BOOTTEST/]: BT TRIP MOUNTAIN_TOWER took 568 ms, now -52722, 72, 504 in alekseysprestige:depths hub=false yaw -7.6293945E-6
+[16:24:21] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:0b,count:1,id:"minecraft:ice"},{Slot:1b,count:1,id:"minecraft:ice"},{Slot:2b,count:1,id:"minecraft:ice"},{Slot:3b,count:1,id:"minecraft:snowball"},{Slot:4b,count:1,id:"minecraft:ice"},{Slot:5b,count:1,id:"minecraft:ice"},{Slot:6b,count:2,id:"minecraft:ice"},{Slot:7b,count:2,id:"minecraft:ice"},{Slot:9b,count:1,id:"minecraft:ice"},{Slot:10b,count:1,id:"minecraft:ice"},{Slot:11b,count:1,id:"minecraft:ice"},{Slot:13b,count:1,id:"minecraft:snowball"},{Slot:14b,count:1,id:"minecraft:ice"},{Slot:15b,count:1,id:"minecraft:ice"},{Slot:16b,count:1,id:"minecraft:snowball"},{Slot:17b,count:1,id:"minecraft:ice"},{Slot:18b,count:1,id:"minecraft:ice"},{Slot:19b,components:{"irons_spellbooks:spell_container":{data:[{id:"irons_spellbooks:icicle",index:0,level:5,locked
+[16:24:21] [Server thread/INFO] [BOOTTEST/]: BT   box chest class net.minecraft.world.level.block.entity.ChestBlockEntity {Items:[{Slot:1b,count:1,id:"irons_spellbooks:common_ink"},{Slot:2b,count:1,id:"minecraft:iron_ingot"},{Slot:3b,count:1,id:"irons_spellbooks:lightning_bottle"},{Slot:4b,count:1,id:"irons_spellbooks:uncommon_ink"},{Slot:5b,components:{"irons_spellbooks:spell_container":{data:[{id:"irons_spellbooks:frost_step",index:0,level:3,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}},count:1,id:"irons_spellbooks:scroll"},{Slot:6b,count:7,id:"irons_spellbooks:arcane_essence"},{Slot:7b,count:1,id:"minecraft:gold_ingot"},{Slot:8b,count:1,id:"minecraft:iron_ingot"},{Slot:9b,count:1,id:"irons_spellbooks:lightning_bottle"},{Slot:10b,count:1,id:"minecraft:diamond"},{Slot:11b,count:1,id:"minecraft:iron_ingot"},{Slot:13b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:14b,count:1,
+[16:24:21] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:5b,count:1,id:"minecraft:ender_pearl"},{Slot:10b,count:1,id:"minecraft:ender_pearl"},{Slot:14b,count:1,id:"minecraft:ender_pearl"},{Slot:19b,count:1,id:"irons_spellbooks:shriving_stone"}],id:"minecraft:barrel",x:-52726,y:80,z:526}
+[16:24:21] [Server thread/INFO] [BOOTTEST/]: BT SURVEY MOUNTAIN_TOWER box y 58..133 size 52x41 pieces 1 first BoundingBox{minX=-52736, minY=70, minZ=512, maxX=-52709, maxY=121, maxZ=528} biome rime_heights ground 73
+[16:24:21] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:24:21] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cryomancer=1, minecraft:stray=3} ores {} boxes 10 goals {irons_spellbooks:cryomancer=1}
+[16:24:21] [Server thread/INFO] [BOOTTEST/]: BT   goal -52727, 79, 520 closest walk 5.1 blocks away reach 6163
+[16:24:21] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 30 light 10
+[16:24:22] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:24:25] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier IV: Pyromancer Tower
+[16:24:25] [Server thread/INFO] [BOOTTEST/]: BT TRIP PYROMANCER_TOWER took 526 ms, now -42512, 68, 483 in alekseysprestige:depths hub=false yaw -7.6293945E-6
+[16:24:30] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:1b,count:1,id:"irons_spellbooks:lightning_bottle"},{Slot:2b,count:1,id:"minecraft:iron_ingot"},{Slot:3b,count:1,id:"minecraft:copper_ingot"},{Slot:4b,count:1,id:"minecraft:iron_ingot"},{Slot:7b,count:1,id:"minecraft:emerald"},{Slot:9b,count:1,id:"minecraft:iron_ingot"},{Slot:10b,count:1,id:"minecraft:iron_ingot"},{Slot:11b,count:3,id:"minecraft:iron_ingot"},{Slot:13b,count:1,id:"irons_spellbooks:uncommon_ink"},{Slot:15b,count:1,id:"minecraft:copper_ingot"},{Slot:17b,count:2,id:"minecraft:iron_ingot"},{Slot:18b,count:1,id:"minecraft:iron_ingot"},{Slot:19b,count:6,id:"irons_spellbooks:arcane_essence"},{Slot:20b,components:{"irons_spellbooks:spell_container":{data:[{id:"irons_spellbooks:slow",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel
+[16:24:30] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:2b,count:1,id:"minecraft:rotten_flesh"},{Slot:11b,count:1,id:"minecraft:cobweb"},{Slot:13b,count:1,id:"minecraft:cobweb"},{Slot:18b,count:1,id:"minecraft:cobweb"}],id:"minecraft:barrel",x:-42515,y:49,z:500}
+[16:24:30] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:1b,count:1,id:"minecraft:candle"},{Slot:15b,count:2,id:"minecraft:candle"}],id:"minecraft:barrel",x:-42514,y:49,z:499}
+[16:24:30] [Server thread/INFO] [BOOTTEST/]: BT SURVEY PYROMANCER_TOWER box y 36..106 size 62x55 pieces 9 first BoundingBox{minX=-42529, minY=67, minZ=491, maxX=-42496, maxY=94, maxZ=512} biome cinder_flats ground 70
+[16:24:30] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:24:30] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:pyromancer=1, minecraft:skeleton=3, minecraft:spider=4, minecraft:zombie=1} ores {} boxes 29 goals {irons_spellbooks:pyromancer=1}
+[16:24:30] [Server thread/INFO] [BOOTTEST/]: BT   goal -42512, 56, 513 closest walk 0.0 blocks away reach 8742
+[16:24:30] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 35 light 10
+[16:24:31] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:24:34] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier V: Evoker Fort
+[16:24:34] [Server thread/INFO] [BOOTTEST/]: BT TRIP EVOKER_FORT took 689 ms, now -32247, 70, 542 in alekseysprestige:depths hub=false yaw -180.0
+[16:24:39] [Server thread/INFO] [BOOTTEST/]: BT   box chest class net.minecraft.world.level.block.entity.ChestBlockEntity {Items:[{Slot:0b,count:1,id:"irons_spellbooks:silver_ring"},{Slot:1b,count:1,id:"irons_spellbooks:common_ink"},{Slot:2b,count:1,id:"minecraft:experience_bottle"},{Slot:3b,count:1,id:"minecraft:arrow"},{Slot:4b,count:1,id:"minecraft:experience_bottle"},{Slot:5b,count:1,id:"minecraft:emerald"},{Slot:6b,count:1,id:"irons_spellbooks:common_ink"},{Slot:7b,count:1,id:"minecraft:arrow"},{Slot:9b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:10b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:11b,count:1,id:"minecraft:emerald"},{Slot:12b,count:1,id:"minecraft:emerald"},{Slot:13b,components:{"irons_spellbooks:spell_container":{data:[{id:"irons_spellbooks:firecracker",index:0,level:2,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}},count:1,id:"irons_spellbooks:scr
+[16:24:39] [Server thread/INFO] [BOOTTEST/]: BT   box chest class net.minecraft.world.level.block.entity.ChestBlockEntity {Items:[{Slot:0b,count:4,id:"irons_spellbooks:arcane_essence"},{Slot:1b,count:1,id:"irons_spellbooks:uncommon_ink"},{Slot:2b,count:1,id:"irons_spellbooks:uncommon_ink"},{Slot:3b,components:{"minecraft:damage":229,"minecraft:enchantments":{levels:{"minecraft:protection":1}}},count:1,id:"minecraft:diamond_chestplate"},{Slot:4b,count:1,id:"minecraft:iron_ingot"},{Slot:5b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:6b,count:1,id:"irons_spellbooks:frozen_bone"},{Slot:7b,count:1,id:"irons_spellbooks:uncommon_ink"},{Slot:10b,components:{"irons_spellbooks:spell_container":{data:[{id:"irons_spellbooks:ray_of_frost",index:0,level:2,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}},count:1,id:"irons_spellbooks:scroll"},{Slot:11b,count:1,id:"minecraft:emerald"},{Slot:1
+[16:24:39] [Server thread/INFO] [BOOTTEST/]: BT   box chest class net.minecraft.world.level.block.entity.ChestBlockEntity {Items:[{Slot:0b,count:1,id:"irons_spellbooks:uncommon_ink"},{Slot:1b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:2b,count:2,id:"minecraft:gold_ingot"},{Slot:4b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:5b,count:1,id:"minecraft:copper_ingot"},{Slot:6b,count:1,id:"irons_spellbooks:uncommon_ink"},{Slot:7b,count:1,id:"minecraft:iron_ingot"},{Slot:8b,count:1,id:"minecraft:copper_ingot"},{Slot:9b,count:3,id:"irons_spellbooks:arcane_essence"},{Slot:11b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:14b,count:1,id:"minecraft:iron_ingot"},{Slot:16b,count:1,id:"minecraft:iron_ingot"},{Slot:17b,count:1,id:"irons_spellbooks:lightning_bottle"},{Slot:18b,components:{"irons_spellbooks:spell_container":{data:[{id:"irons_spellbooks:raise_dead",index:0,level:2,l
+[16:24:39] [Server thread/INFO] [BOOTTEST/]: BT SURVEY EVOKER_FORT box y 56..113 size 67x66 pieces 8 first BoundingBox{minX=-32256, minY=68, minZ=512, maxX=-32238, maxY=101, maxZ=530} biome ashen_barrens ground 69
+[16:24:39] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:24:39] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:archevoker=1, minecraft:evoker=1, minecraft:pillager=2, minecraft:ravager=1, minecraft:skeleton=5, minecraft:villager=1, minecraft:vindicator=2, minecraft:zombie=3} ores {} boxes 18 goals {irons_spellbooks:archevoker=1}
+[16:24:39] [Server thread/INFO] [BOOTTEST/]: BT   goal -32252, 100, 523 closest walk 10.6 blocks away reach 9608
+[16:24:39] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 33 light 10
+[16:24:40] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:24:43] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier VI: Ice Spider Den
+[16:24:43] [Server thread/INFO] [BOOTTEST/]: BT TRIP ICE_SPIDER_DEN took 817 ms, now -22029, 74, 489 in alekseysprestige:depths hub=false yaw -7.6293945E-6
+[16:24:51] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:1b,count:1,id:"minecraft:glass_bottle"},{Slot:2b,count:1,id:"minecraft:sweet_berries"},{Slot:3b,count:14,id:"minecraft:ice"},{Slot:4b,count:1,id:"minecraft:glass_bottle"},{Slot:5b,count:1,id:"minecraft:sweet_berries"},{Slot:6b,count:1,id:"minecraft:honey_bottle"},{Slot:7b,count:1,id:"minecraft:glass_bottle"},{Slot:8b,count:1,id:"minecraft:sweet_berries"},{Slot:9b,count:1,id:"minecraft:honey_bottle"},{Slot:10b,count:1,id:"minecraft:ice"},{Slot:11b,count:1,id:"minecraft:glass_bottle"},{Slot:12b,count:2,id:"minecraft:sweet_berries"},{Slot:14b,count:1,id:"minecraft:sweet_berries"},{Slot:16b,count:1,id:"minecraft:glass_bottle"},{Slot:17b,count:5,id:"minecraft:ice"},{Slot:18b,count:2,id:"minecraft:sweet_berries"},{Slot:19b,count:1,id:"minecraft:sweet_berries
+[16:24:51] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:2b,count:1,id:"minecraft:glass_bottle"},{Slot:3b,count:2,id:"minecraft:glass_bottle"},{Slot:4b,count:1,id:"minecraft:glass_bottle"},{Slot:6b,count:1,id:"minecraft:honey_bottle"},{Slot:7b,count:12,id:"minecraft:sweet_berries"},{Slot:9b,count:1,id:"minecraft:glass_bottle"},{Slot:11b,count:9,id:"minecraft:ice"},{Slot:15b,count:1,id:"minecraft:honey_bottle"},{Slot:17b,count:11,id:"minecraft:ice"},{Slot:21b,count:4,id:"minecraft:ice"},{Slot:22b,count:1,id:"minecraft:glass_bottle"},{Slot:23b,count:1,id:"minecraft:sweet_berries"},{Slot:24b,count:1,id:"minecraft:glass_bottle"}],id:"minecraft:barrel",x:-22088,y:33,z:511}
+[16:24:51] [Server thread/INFO] [BOOTTEST/]: BT   box chest class net.minecraft.world.level.block.entity.ChestBlockEntity {Items:[{Slot:0b,count:1,id:"irons_spellbooks:invisibility_elixir"},{Slot:1b,count:1,id:"minecraft:ice"},{Slot:2b,count:1,id:"minecraft:emerald"},{Slot:3b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:4b,count:3,id:"irons_spellbooks:arcane_essence"},{Slot:5b,count:1,id:"minecraft:cobweb"},{Slot:6b,count:1,id:"minecraft:cobweb"},{Slot:7b,count:1,id:"minecraft:iron_ingot"},{Slot:8b,count:1,id:"minecraft:ice"},{Slot:9b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:10b,count:1,id:"irons_spellbooks:frozen_bone"},{Slot:11b,count:1,id:"minecraft:snowball"},{Slot:13b,count:1,id:"minecraft:iron_ingot"},{Slot:14b,count:3,id:"irons_spellbooks:arcane_essence"},{Slot:15b,count:1,id:"minecraft:ice"},{Slot:16b,count:1,id:"minecraft:cobweb"},{Slot:17b,count:1,id:"minecraf
+[16:24:51] [Server thread/INFO] [BOOTTEST/]: BT SURVEY ICE_SPIDER_DEN box y 12..135 size 140x115 pieces 97 first BoundingBox{minX=-22042, minY=72, minZ=497, maxX=-22016, maxY=123, maxZ=512} biome webbed_glacier ground 74
+[16:24:51] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:24:51] [Server thread/INFO] [BOOTTEST/]: BT   mobs {minecraft:skeleton=19, minecraft:stray=38} ores {} boxes 29 goals {ice_spider_egg=16, trial_spawner=4}
+[16:24:51] [Server thread/INFO] [BOOTTEST/]: BT   goal -22001, 32, 501 closest walk 1.0 blocks away reach 28919
+[16:24:51] [Server thread/INFO] [BOOTTEST/]: BT   goal -22001, 32, 498 closest walk 1.0 blocks away reach 28919
+[16:24:51] [Server thread/INFO] [BOOTTEST/]: BT   goal -22002, 31, 499 closest walk 1.0 blocks away reach 28919
+[16:24:51] [Server thread/INFO] [BOOTTEST/]: BT   goal -22007, 32, 504 closest walk 1.0 blocks away reach 28919
+[16:24:51] [Server thread/INFO] [BOOTTEST/]: BT   goal -22009, 32, 503 closest walk 1.0 blocks away reach 28919
+[16:24:51] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 88 light 10
+[16:24:52] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:24:55] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier VI: Ice Spider Den
+[16:24:55] [Server thread/INFO] [BOOTTEST/]: BT TRIP ICE_SPIDER_DEN took 652 ms, now -12787, 71, 504 in alekseysprestige:depths hub=false yaw -7.6293945E-6
+[16:25:00] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:0b,count:1,id:"minecraft:cobweb"},{Slot:13b,count:1,id:"minecraft:cobweb"},{Slot:19b,count:1,id:"minecraft:cobweb"},{Slot:26b,count:1,id:"minecraft:cobweb"}],id:"minecraft:barrel",x:-12802,y:30,z:558}
+[16:25:00] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:16b,count:1,id:"minecraft:cobweb"},{Slot:17b,count:1,id:"irons_spellbooks:common_ink"},{Slot:26b,count:1,id:"minecraft:cobweb"}],id:"minecraft:barrel",x:-12801,y:30,z:557}
+[16:25:00] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:3b,count:14,id:"minecraft:ice"},{Slot:4b,count:1,id:"minecraft:ice"},{Slot:5b,count:1,id:"minecraft:sweet_berries"},{Slot:7b,count:1,id:"minecraft:sweet_berries"},{Slot:8b,count:5,id:"minecraft:glass_bottle"},{Slot:10b,count:1,id:"minecraft:ice"},{Slot:12b,count:4,id:"minecraft:ice"},{Slot:17b,count:3,id:"minecraft:sweet_berries"},{Slot:18b,count:3,id:"minecraft:glass_bottle"},{Slot:22b,count:1,id:"minecraft:ice"},{Slot:24b,count:1,id:"minecraft:honey_bottle"},{Slot:25b,count:1,id:"minecraft:ice"}],id:"minecraft:barrel",x:-12802,y:31,z:566}
+[16:25:00] [Server thread/INFO] [BOOTTEST/]: BT SURVEY ICE_SPIDER_DEN box y 10..133 size 126x150 pieces 157 first BoundingBox{minX=-12800, minY=70, minZ=512, maxX=-12774, maxY=121, maxZ=527} biome webbed_glacier ground 70
+[16:25:00] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:25:00] [Server thread/INFO] [BOOTTEST/]: BT   mobs {minecraft:skeleton=24, minecraft:stray=40} ores {} boxes 44 goals {ice_spider_egg=19, trial_spawner=5}
+[16:25:00] [Server thread/INFO] [BOOTTEST/]: BT   goal -12736, 30, 578 closest walk 12.0 blocks away reach 33282
+[16:25:00] [Server thread/INFO] [BOOTTEST/]: BT   goal -12737, 30, 579 closest walk 13.0 blocks away reach 33282
+[16:25:00] [Server thread/INFO] [BOOTTEST/]: BT   goal -12764, 30, 571 closest walk 1.0 blocks away reach 33282
+[16:25:00] [Server thread/INFO] [BOOTTEST/]: BT   goal -12765, 30, 572 closest walk 1.0 blocks away reach 33282
+[16:25:00] [Server thread/INFO] [BOOTTEST/]: BT   goal -12807, 30, 565 closest walk 1.0 blocks away reach 33282
+[16:25:00] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 115 light 10
+[16:25:02] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:25:04] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier VII: Ancient Battleground
+[16:25:04] [Server thread/INFO] [BOOTTEST/]: BT TRIP ANCIENT_BATTLEGROUND took 634 ms, now -2551, 72, 500 in alekseysprestige:depths hub=false yaw 89.999985
+[16:25:09] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:0b,count:2,id:"minecraft:porkchop"},{Slot:2b,count:1,id:"minecraft:flint"},{Slot:4b,count:2,id:"minecraft:iron_nugget"},{Slot:6b,count:1,id:"minecraft:iron_nugget"},{Slot:10b,count:1,id:"minecraft:flint"},{Slot:11b,count:2,id:"minecraft:iron_nugget"},{Slot:12b,count:1,id:"minecraft:porkchop"},{Slot:13b,count:2,id:"minecraft:porkchop"},{Slot:14b,count:2,id:"minecraft:iron_nugget"},{Slot:15b,count:1,id:"minecraft:golden_shovel"},{Slot:16b,count:1,id:"minecraft:crimson_fungus"},{Slot:19b,count:1,id:"minecraft:porkchop"},{Slot:20b,count:1,id:"minecraft:crimson_fungus"},{Slot:21b,count:3,id:"minecraft:iron_nugget"},{Slot:23b,count:1,id:"minecraft:iron_nugget"},{Slot:25b,count:1,id:"minecraft:iron_nugget"}],id:"minecraft:barrel",x:-2605,y:70,z:467}
+[16:25:09] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:0b,count:1,id:"minecraft:golden_pickaxe"},{Slot:1b,count:1,id:"minecraft:flint"},{Slot:3b,count:3,id:"minecraft:nether_brick"},{Slot:4b,count:2,id:"minecraft:gold_nugget"},{Slot:7b,count:1,id:"minecraft:flint"},{Slot:8b,count:3,id:"minecraft:nether_brick"},{Slot:13b,count:1,id:"minecraft:gold_nugget"},{Slot:14b,count:8,id:"minecraft:porkchop"},{Slot:19b,count:3,id:"minecraft:iron_nugget"},{Slot:20b,count:1,id:"minecraft:porkchop"},{Slot:21b,count:2,id:"minecraft:gold_nugget"},{Slot:22b,count:2,id:"minecraft:gold_nugget"},{Slot:23b,count:1,id:"minecraft:iron_nugget"},{Slot:24b,count:4,id:"minecraft:iron_nugget"}],id:"minecraft:barrel",x:-2604,y:70,z:466}
+[16:25:09] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:0b,count:1,id:"minecraft:nether_brick"},{Slot:1b,count:1,id:"minecraft:nether_brick"},{Slot:2b,count:1,id:"minecraft:iron_nugget"},{Slot:3b,count:3,id:"minecraft:soul_soil"},{Slot:4b,count:1,id:"minecraft:nether_brick"},{Slot:5b,count:1,id:"minecraft:golden_shovel"},{Slot:6b,count:1,id:"minecraft:flint"},{Slot:7b,count:1,id:"minecraft:soul_soil"},{Slot:8b,count:1,id:"minecraft:iron_nugget"},{Slot:9b,count:1,id:"minecraft:iron_nugget"},{Slot:10b,count:1,id:"minecraft:golden_pickaxe"},{Slot:11b,count:1,id:"minecraft:flint"},{Slot:12b,count:2,id:"minecraft:nether_brick"},{Slot:13b,count:1,id:"minecraft:iron_nugget"},{Slot:14b,count:1,id:"minecraft:soul_soil"},{Slot:15b,count:2,id:"minecraft:soul_soil"},{Slot:16b,count:3,id:"minecraft:iron_nugget"},{Slot:1
+[16:25:09] [Server thread/INFO] [BOOTTEST/]: BT SURVEY ANCIENT_BATTLEGROUND box y 53..97 size 114x95 pieces 42 first BoundingBox{minX=-2585, minY=69, minZ=487, maxX=-2560, maxY=85, maxZ=512} biome field_of_the_fallen ground 70
+[16:25:09] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:25:09] [Server thread/INFO] [BOOTTEST/]: BT   mobs {minecraft:piglin=8} ores {} boxes 10 goals {trial_spawner=1}
+[16:25:09] [Server thread/INFO] [BOOTTEST/]: BT   goal -2570, 73, 498 closest walk 1.4 blocks away reach 18455
+[16:25:09] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 51 light 10
+[16:25:11] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:25:13] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier VII: Ancient Battleground
+[16:25:13] [Server thread/INFO] [BOOTTEST/]: BT TRIP ANCIENT_BATTLEGROUND took 474 ms, now 6644, 73, 504 in alekseysprestige:depths hub=false yaw -7.6293945E-6
+[16:25:18] [Server thread/INFO] [BOOTTEST/]: BT   box chest class net.minecraft.world.level.block.entity.ChestBlockEntity {Items:[{Slot:0b,count:1,id:"minecraft:flint"},{Slot:1b,count:1,id:"minecraft:flint"},{Slot:4b,count:1,id:"minecraft:copper_ingot"},{Slot:9b,count:2,id:"minecraft:copper_ingot"},{Slot:12b,count:1,id:"minecraft:wither_rose"},{Slot:15b,count:1,id:"minecraft:flint"},{Slot:17b,components:{"irons_spellbooks:spell_container":{data:[{id:"irons_spellbooks:firebolt",index:0,level:6,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:1b},"minecraft:enchantments":{levels:{"draconicevolution:reaper":4}}},count:1,id:"minecraft:diamond_sword"},{Slot:19b,count:1,id:"minecraft:copper_ingot"},{Slot:23b,count:1,id:"irons_spellbooks:cinder_essence"}],id:"minecraft:chest",x:6615,y:68,z:521}
+[16:25:18] [Server thread/INFO] [BOOTTEST/]: BT   box chest class net.minecraft.world.level.block.entity.ChestBlockEntity {Items:[{Slot:6b,count:1,id:"minecraft:diamond"},{Slot:9b,count:1,id:"irons_spellbooks:cinder_essence"},{Slot:15b,count:1,id:"minecraft:flint"},{Slot:22b,count:2,id:"minecraft:flint"},{Slot:23b,count:1,id:"minecraft:flint"},{Slot:24b,count:1,id:"minecraft:flint"}],id:"minecraft:chest",x:6614,y:68,z:521}
+[16:25:18] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:0b,count:4,id:"minecraft:gunpowder"},{Slot:2b,count:2,id:"minecraft:soul_soil"},{Slot:3b,count:7,id:"minecraft:soul_soil"},{Slot:4b,count:1,id:"minecraft:soul_soil"},{Slot:6b,count:1,id:"minecraft:gold_nugget"},{Slot:7b,count:5,id:"minecraft:gold_nugget"},{Slot:9b,count:1,id:"minecraft:gold_nugget"},{Slot:10b,count:1,id:"minecraft:nether_brick"},{Slot:12b,count:1,id:"minecraft:nether_brick"},{Slot:15b,count:2,id:"minecraft:nether_brick"},{Slot:16b,count:1,id:"minecraft:golden_pickaxe"},{Slot:18b,count:1,id:"minecraft:golden_pickaxe"},{Slot:19b,count:1,id:"minecraft:gunpowder"},{Slot:22b,count:4,id:"minecraft:gold_nugget"},{Slot:23b,count:1,id:"minecraft:gold_nugget"},{Slot:24b,count:3,id:"minecraft:gold_nugget"},{Slot:25b,count:1,id:"minecraft:golden_p
+[16:25:18] [Server thread/INFO] [BOOTTEST/]: BT SURVEY ANCIENT_BATTLEGROUND box y 54..98 size 108x96 pieces 48 first BoundingBox{minX=6631, minY=70, minZ=512, maxX=6656, maxY=86, maxZ=537} biome field_of_the_fallen ground 70
+[16:25:18] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:25:18] [Server thread/INFO] [BOOTTEST/]: BT   mobs {minecraft:piglin=4} ores {} boxes 5 goals {trial_spawner=1}
+[16:25:18] [Server thread/INFO] [BOOTTEST/]: BT   goal 6642, 74, 522 closest walk 1.4 blocks away reach 17797
+[16:25:18] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 69 light 10
+[16:25:19] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:25:22] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier VIII: Catacombs
+[16:25:22] [Server thread/INFO] [BOOTTEST/]: BT TRIP CATACOMBS took 593 ms, now 16903, -11, 497 in alekseysprestige:depths hub=false yaw 88.45183
+[16:25:25] [Server thread/INFO] [BOOTTEST/]: BT chat: BootTester has made the advancement [Dungeon Delving]
+[16:25:30] [Server thread/INFO] [BOOTTEST/]: BT   box chest class net.minecraft.world.level.block.entity.ChestBlockEntity {Items:[{Slot:0b,count:2,id:"irons_spellbooks:arcane_essence"},{Slot:1b,count:2,id:"minecraft:paper"},{Slot:3b,count:1,id:"irons_spellbooks:common_ink"},{Slot:5b,count:1,id:"minecraft:paper"},{Slot:6b,count:3,id:"minecraft:paper"},{Slot:8b,count:1,id:"irons_spellbooks:common_ink"},{Slot:13b,count:4,id:"minecraft:paper"},{Slot:14b,count:1,id:"irons_spellbooks:uncommon_ink"},{Slot:16b,count:1,id:"minecraft:paper"},{Slot:17b,count:1,id:"minecraft:paper"},{Slot:18b,count:1,id:"irons_spellbooks:uncommon_ink"},{Slot:19b,count:2,id:"irons_spellbooks:arcane_essence"},{Slot:23b,count:1,id:"minecraft:paper"},{Slot:26b,count:2,id:"minecraft:paper"}],id:"minecraft:chest",x:16795,y:-11,z:473}
+[16:25:30] [Server thread/INFO] [BOOTTEST/]: BT   box chest class net.minecraft.world.level.block.entity.ChestBlockEntity {Items:[{Slot:2b,count:1,id:"irons_spellbooks:common_ink"},{Slot:3b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:4b,count:1,id:"minecraft:book"},{Slot:5b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:7b,count:4,id:"minecraft:paper"},{Slot:9b,components:{"irons_spellbooks:spell_container":{data:[{id:"irons_spellbooks:shield",index:0,level:6,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}},count:1,id:"irons_spellbooks:scroll"},{Slot:10b,count:3,id:"minecraft:paper"},{Slot:11b,count:1,id:"minecraft:book"},{Slot:12b,count:4,id:"irons_spellbooks:arcane_essence"},{Slot:13b,count:1,id:"minecraft:paper"},{Slot:14b,count:1,id:"minecraft:paper"},{Slot:18b,count:1,id:"minecraft:paper"},{Slot:23b,components:{"minecraft:stored_enchantments":{levels:{"minecraft:ban
+[16:25:30] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:0b,count:1,id:"minecraft:paper"},{Slot:4b,count:3,id:"minecraft:paper"},{Slot:7b,count:1,id:"minecraft:paper"},{Slot:8b,components:{"minecraft:stored_enchantments":{levels:{"minecraft:bane_of_arthropods":4,"minecraft:efficiency":4,"minecraft:power":4}}},count:1,id:"minecraft:enchanted_book"},{Slot:9b,count:1,id:"minecraft:paper"},{Slot:10b,count:1,id:"minecraft:paper"},{Slot:14b,count:1,id:"minecraft:paper"},{Slot:17b,count:1,id:"minecraft:paper"},{Slot:18b,count:1,id:"minecraft:paper"},{Slot:23b,count:1,id:"minecraft:paper"}],id:"minecraft:barrel",x:16807,y:-9,z:487}
+[16:25:30] [Server thread/INFO] [BOOTTEST/]: BT SURVEY CATACOMBS box y -38..32 size 191x217 pieces 82 first BoundingBox{minX=16835, minY=-12, minZ=484, maxX=16896, maxY=7, maxZ=512} biome hollow_reach ground 74
+[16:25:30] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:25:30] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cursed_armor_stand=8, irons_spellbooks:dead_king_corpse=1, irons_spellbooks:necromancer=1, minecraft:chicken=1, minecraft:skeleton=4, minecraft:zombie=20} ores {} boxes 120 goals {irons_spellbooks:dead_king_corpse=1, trial_spawner=11}
+[16:25:30] [Server thread/INFO] [BOOTTEST/]: BT   goal 16838, -7, 498 closest walk 1.0 blocks away reach 7094
+[16:25:30] [Server thread/INFO] [BOOTTEST/]: BT   goal 16830, -10, 473 closest walk 1.4 blocks away reach 7094
+[16:25:30] [Server thread/INFO] [BOOTTEST/]: BT   goal 16845, -10, 473 closest walk 1.4 blocks away reach 7094
+[16:25:30] [Server thread/INFO] [BOOTTEST/]: BT   goal 16860, -10, 473 closest walk 1.4 blocks away reach 7094
+[16:25:30] [Server thread/INFO] [BOOTTEST/]: BT   goal 16863, -10, 534 closest walk 1.4 blocks away reach 7094
+[16:25:30] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 33 light 10
+[16:25:30] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:25:33] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier VIII: Catacombs
+[16:25:33] [Server thread/INFO] [BOOTTEST/]: BT TRIP CATACOMBS took 366 ms, now 26125, -15, 519 in alekseysprestige:depths hub=false yaw -178.45183
+[16:25:39] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:16b,count:1,id:"minecraft:apple"},{Slot:18b,count:1,id:"minecraft:rotten_flesh"},{Slot:22b,count:1,id:"minecraft:book"}],id:"minecraft:barrel",x:26033,y:-15,z:518}
+[16:25:39] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:0b,count:1,id:"minecraft:hay_block"},{Slot:1b,count:1,id:"minecraft:wheat"},{Slot:2b,count:1,id:"minecraft:wheat"},{Slot:3b,count:1,id:"minecraft:emerald"},{Slot:4b,count:1,id:"minecraft:wheat"},{Slot:5b,count:1,id:"minecraft:wheat"},{Slot:6b,count:1,id:"minecraft:wheat"},{Slot:7b,count:1,id:"minecraft:wheat"},{Slot:8b,count:1,id:"minecraft:wheat"},{Slot:9b,count:1,id:"minecraft:hay_block"},{Slot:10b,count:1,id:"minecraft:wheat"},{Slot:11b,count:1,id:"minecraft:diamond"},{Slot:12b,count:1,id:"irons_spellbooks:blank_rune"},{Slot:13b,count:1,id:"minecraft:wheat"},{Slot:14b,count:1,id:"minecraft:emerald"},{Slot:15b,count:1,id:"minecraft:emerald"},{Slot:16b,count:1,id:"minecraft:wheat"},{Slot:17b,count:1,id:"minecraft:wheat"},{Slot:18b,count:1,id:"minecraf
+[16:25:39] [Server thread/INFO] [BOOTTEST/]: BT   box chest class net.minecraft.world.level.block.entity.ChestBlockEntity {Items:[{Slot:0b,count:1,id:"minecraft:cobweb"},{Slot:3b,count:1,id:"minecraft:skeleton_skull"},{Slot:7b,count:1,id:"minecraft:chain"},{Slot:12b,count:1,id:"irons_spellbooks:ancient_knowledge_fragment"},{Slot:23b,components:{"minecraft:enchantments":{levels:{"minecraft:projectile_protection":3,"minecraft:unbreaking":2}}},count:1,id:"minecraft:chainmail_chestplate"}],id:"minecraft:chest",x:26052,y:-14,z:500}
+[16:25:39] [Server thread/INFO] [BOOTTEST/]: BT SURVEY CATACOMBS box y -42..31 size 169x141 pieces 60 first BoundingBox{minX=26112, minY=-16, minZ=451, maxX=26140, maxY=3, maxZ=512} biome hollow_reach ground 72
+[16:25:39] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:25:39] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cursed_armor_stand=8, irons_spellbooks:dead_king_corpse=1, irons_spellbooks:necromancer=2, minecraft:chicken=1, minecraft:skeleton=2, minecraft:zombie=29} ores {} boxes 100 goals {irons_spellbooks:dead_king_corpse=1, trial_spawner=3}
+[16:25:39] [Server thread/INFO] [BOOTTEST/]: BT   goal 26126, -11, 454 closest walk 1.0 blocks away reach 5301
+[16:25:39] [Server thread/INFO] [BOOTTEST/]: BT   goal 26083, -14, 494 closest walk 1.4 blocks away reach 5301
+[16:25:39] [Server thread/INFO] [BOOTTEST/]: BT   goal 26159, 0, 475 closest walk 2.0 blocks away reach 5301
+[16:25:39] [Server thread/INFO] [BOOTTEST/]: BT   goal 26151, -1, 490 closest walk 1.4 blocks away reach 5301
+[16:25:39] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 18 light 10
+[16:25:40] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:25:42] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier VIII: Catacombs
+[16:25:42] [Server thread/INFO] [BOOTTEST/]: BT TRIP CATACOMBS took 339 ms, now 35314, -24, 505 in alekseysprestige:depths hub=false yaw -7.6293945E-6
+[16:25:48] [Server thread/INFO] [BOOTTEST/]: BT   box chest class net.minecraft.world.level.block.entity.ChestBlockEntity {Items:[{Slot:0b,count:1,id:"minecraft:diamond"},{Slot:1b,count:1,id:"irons_spellbooks:conjurers_talisman"},{Slot:10b,count:2,id:"minecraft:chain"},{Slot:13b,count:1,id:"minecraft:chain"}],id:"minecraft:chest",x:35261,y:-17,z:534}
+[16:25:48] [Server thread/INFO] [BOOTTEST/]: BT   box chest class net.minecraft.world.level.block.entity.ChestBlockEntity {Items:[{Slot:0b,count:2,id:"irons_spellbooks:arcane_essence"},{Slot:1b,components:{"irons_spellbooks:spell_container":{data:[{id:"irons_spellbooks:fang_strike",index:0,level:3,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}},count:1,id:"irons_spellbooks:scroll"},{Slot:2b,count:1,id:"minecraft:emerald"},{Slot:3b,count:2,id:"minecraft:bone"},{Slot:6b,count:1,id:"minecraft:bone"},{Slot:8b,count:1,id:"minecraft:cobweb"},{Slot:9b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:11b,count:1,id:"minecraft:cobweb"},{Slot:13b,count:2,id:"minecraft:bone"},{Slot:16b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:17b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:19b,components:{"minecraft:enchantments":{levels:{"minecraft:protection":2}}},count:1,id:"minecraft:
+[16:25:48] [Server thread/INFO] [BOOTTEST/]: BT   box trapped_chest class net.minecraft.world.level.block.entity.TrappedChestBlockEntity {Items:[{Slot:1b,count:3,id:"minecraft:cobweb"},{Slot:2b,count:1,id:"minecraft:cobweb"},{Slot:3b,count:1,id:"irons_spellbooks:blank_rune"},{Slot:10b,count:1,id:"minecraft:cobweb"},{Slot:19b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:21b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:23b,count:2,id:"irons_spellbooks:arcane_essence"}],id:"minecraft:trapped_chest",x:35265,y:-21,z:543}
+[16:25:48] [Server thread/INFO] [BOOTTEST/]: BT SURVEY CATACOMBS box y -44..13 size 180x133 pieces 50 first BoundingBox{minX=35300, minY=-25, minZ=512, maxX=35328, maxY=-6, maxZ=573} biome hollow_reach ground 73
+[16:25:48] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:25:48] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cursed_armor_stand=8, irons_spellbooks:dead_king_corpse=1, minecraft:zombie=27} ores {} boxes 55 goals {irons_spellbooks:dead_king_corpse=1}
+[16:25:48] [Server thread/INFO] [BOOTTEST/]: BT   goal 35314, -20, 570 closest walk 1.0 blocks away reach 4384
+[16:25:48] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 16 light 10
+[16:25:49] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:25:52] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier IX: Citadel of Tyros
+[16:25:52] [Server thread/INFO] [BOOTTEST/]: BT TRIP CITADEL took 507 ms, now 45667, 68, 487 in alekseysprestige:depths hub=false yaw 89.999985
+[16:26:00] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:2b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:3b,count:2,id:"irons_spellbooks:arcane_essence"},{Slot:5b,components:{"minecraft:damage":392},count:1,id:"minecraft:crossbow"},{Slot:6b,count:2,id:"irons_spellbooks:arcane_essence"},{Slot:9b,count:3,id:"minecraft:lantern"},{Slot:12b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:13b,count:1,id:"minecraft:arrow"},{Slot:16b,count:2,id:"irons_spellbooks:arcane_essence"},{Slot:17b,count:1,id:"minecraft:lantern"},{Slot:20b,count:5,id:"minecraft:flint"},{Slot:21b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:22b,count:6,id:"minecraft:arrow"},{Slot:24b,count:3,id:"minecraft:flint"},{Slot:26b,components:{"minecraft:damage":340},count:1,id:"minecraft:crossbow"}],id:"minecraft:barrel",x:45535,y:71
+[16:26:00] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:2b,count:1,id:"minecraft:flint"},{Slot:3b,count:2,id:"minecraft:bone"},{Slot:6b,count:1,id:"minecraft:lantern"},{Slot:7b,count:2,id:"minecraft:lantern"},{Slot:8b,components:{"minecraft:damage":366},count:1,id:"minecraft:crossbow"},{Slot:9b,count:1,id:"minecraft:soul_sand"},{Slot:12b,count:1,id:"minecraft:arrow"},{Slot:13b,count:3,id:"minecraft:bone"},{Slot:15b,count:1,id:"minecraft:flint"},{Slot:16b,count:1,id:"minecraft:flint"},{Slot:17b,count:1,id:"minecraft:lantern"},{Slot:20b,count:1,id:"minecraft:flint"},{Slot:21b,count:1,id:"minecraft:lantern"},{Slot:22b,count:1,id:"minecraft:flint"},{Slot:24b,count:5,id:"minecraft:soul_sand"},{Slot:26b,count:2,id:"minecraft:flint"}],id:"minecraft:barrel",x:45535,y:70,z:505}
+[16:26:00] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:1b,count:1,id:"minecraft:arrow"},{Slot:2b,count:1,id:"minecraft:lantern"},{Slot:3b,count:8,id:"minecraft:arrow"},{Slot:4b,count:1,id:"minecraft:flint"},{Slot:6b,components:{"minecraft:damage":317},count:1,id:"minecraft:crossbow"},{Slot:8b,count:1,id:"minecraft:arrow"},{Slot:12b,count:1,id:"minecraft:arrow"},{Slot:14b,count:1,id:"minecraft:arrow"},{Slot:15b,count:1,id:"minecraft:bone"},{Slot:16b,count:6,id:"minecraft:flint"},{Slot:18b,components:{"minecraft:damage":378},count:1,id:"minecraft:crossbow"},{Slot:20b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:21b,count:2,id:"irons_spellbooks:arcane_essence"},{Slot:24b,count:4,id:"minecraft:bone"},{Slot:25b,count:1,id:"minecraft:arrow"},{Slot:26b,count:2,id:"minecraft:bone"}],id:"minecraft:barrel",x:
+[16:26:01] [Server thread/INFO] [BOOTTEST/]: BT SURVEY CITADEL box y 38..131 size 161x179 pieces 77 first BoundingBox{minX=45568, minY=50, minZ=462, maxX=45618, maxY=119, maxZ=512} biome throne_of_embers ground 70
+[16:26:01] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:26:01] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cursed_armor_stand=8} ores {} boxes 42 goals {cinderous_soul_rune=1, trial_spawner=7}
+[16:26:01] [Server thread/INFO] [BOOTTEST/]: BT   goal 45593, 84, 487 closest walk 36.8 blocks away reach 35755
+[16:26:01] [Server thread/INFO] [BOOTTEST/]: BT   goal 45538, 71, 487 closest walk 15.1 blocks away reach 35755
+[16:26:01] [Server thread/INFO] [BOOTTEST/]: BT   goal 45536, 71, 511 closest walk 9.5 blocks away reach 35755
+[16:26:01] [Server thread/INFO] [BOOTTEST/]: BT   goal 45569, 71, 540 closest walk 9.2 blocks away reach 35755
+[16:26:01] [Server thread/INFO] [BOOTTEST/]: BT   goal 45595, 71, 420 closest walk 11.2 blocks away reach 35755
+[16:26:01] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 114 light 10
+[16:26:02] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:26:04] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier IX: Citadel of Tyros
+[16:26:04] [Server thread/INFO] [BOOTTEST/]: BT TRIP CITADEL took 312 ms, now 54759, 67, 653 in alekseysprestige:depths hub=false yaw -180.0
+[16:26:09] [Server thread/INFO] [BOOTTEST/]: BT   box chest class net.minecraft.world.level.block.entity.ChestBlockEntity {Items:[{Slot:1b,count:1,id:"irons_spellbooks:blank_rune"},{Slot:2b,count:1,id:"minecraft:copper_ingot"},{Slot:3b,count:1,id:"minecraft:gold_ingot"},{Slot:4b,count:1,id:"irons_spellbooks:uncommon_ink"},{Slot:5b,count:1,id:"minecraft:iron_ingot"},{Slot:6b,count:1,id:"minecraft:iron_ingot"},{Slot:7b,count:1,id:"minecraft:gold_ingot"},{Slot:8b,count:1,id:"irons_spellbooks:uncommon_ink"},{Slot:9b,count:1,id:"minecraft:gold_ingot"},{Slot:10b,count:1,id:"irons_spellbooks:uncommon_ink"},{Slot:11b,count:3,id:"irons_spellbooks:arcane_essence"},{Slot:12b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:13b,count:1,id:"minecraft:gold_ingot"},{Slot:14b,count:1,id:"irons_spellbooks:common_ink"},{Slot:15b,count:1,id:"minecraft:iron_ingot"},{Slot:16b,count:1,id:"irons_spellbooks:
+[16:26:10] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:7b,components:{"irons_spellbooks:spell_container":{data:[{id:"irons_spellbooks:blood_step",index:0,level:4,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}},count:1,id:"irons_spellbooks:scroll"},{Slot:9b,count:1,id:"irons_spellbooks:disc_fragment_flame_still_burns"},{Slot:11b,count:1,id:"minecraft:book"},{Slot:16b,count:11,id:"minecraft:paper"},{Slot:17b,count:2,id:"minecraft:paper"},{Slot:23b,count:1,id:"irons_spellbooks:ancient_knowledge_fragment"},{Slot:24b,components:{"minecraft:custom_name":'{"italic":false,"translate":"lore.citadel_book.title"}',"minecraft:written_book_content":{author:"",pages:[{raw:'{"color":"dark_gray","italic":true,"translate":"lore.citadel_book.quarry"}'}],title:{raw:""}}},count:1,id:"minecraft:written_book"}],id:"minecra
+[16:26:10] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:3b,count:1,id:"minecraft:book"},{Slot:7b,count:1,id:"minecraft:book"},{Slot:13b,count:3,id:"minecraft:paper"},{Slot:15b,count:1,id:"irons_spellbooks:ancient_knowledge_fragment"},{Slot:17b,components:{"irons_spellbooks:spell_container":{data:[{id:"irons_spellbooks:fireball",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}},count:1,id:"irons_spellbooks:scroll"},{Slot:24b,count:5,id:"minecraft:paper"},{Slot:25b,count:1,id:"minecraft:book"}],id:"minecraft:barrel",x:54742,y:53,z:522}
+[16:26:10] [Server thread/INFO] [BOOTTEST/]: BT SURVEY CITADEL box y 38..131 size 249x251 pieces 103 first BoundingBox{minX=54734, minY=50, minZ=512, maxX=54784, maxY=119, maxZ=562} biome throne_of_embers ground 68
+[16:26:10] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:26:10] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cursed_armor_stand=8} ores {} boxes 43 goals {cinderous_soul_rune=1, trial_spawner=8}
+[16:26:10] [Server thread/INFO] [BOOTTEST/]: BT   goal 54759, 84, 537 closest walk 1.0 blocks away reach 84101
+[16:26:10] [Server thread/INFO] [BOOTTEST/]: BT   goal 54692, 71, 535 closest walk 1.4 blocks away reach 84101
+[16:26:10] [Server thread/INFO] [BOOTTEST/]: BT   goal 54704, 71, 537 closest walk 1.0 blocks away reach 84101
+[16:26:10] [Server thread/INFO] [BOOTTEST/]: BT   goal 54747, 71, 590 closest walk 1.4 blocks away reach 84101
+[16:26:10] [Server thread/INFO] [BOOTTEST/]: BT   goal 54757, 71, 458 closest walk 1.4 blocks away reach 84101
+[16:26:10] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 418 light 10
+[16:26:11] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:26:13] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier IX: Citadel of Tyros
+[16:26:13] [Server thread/INFO] [BOOTTEST/]: BT TRIP CITADEL took 350 ms, now 64049, 67, 537 in alekseysprestige:depths hub=false yaw 89.999985
+[16:26:23] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:2b,count:4,id:"irons_spellbooks:arcane_essence"},{Slot:3b,count:1,id:"minecraft:lantern"},{Slot:4b,count:2,id:"minecraft:soul_sand"},{Slot:5b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:9b,count:1,id:"minecraft:soul_sand"},{Slot:10b,count:1,id:"minecraft:lantern"},{Slot:11b,count:3,id:"minecraft:soul_sand"},{Slot:13b,components:{"minecraft:damage":309},count:1,id:"minecraft:crossbow"},{Slot:16b,count:6,id:"minecraft:soul_sand"},{Slot:17b,count:1,id:"minecraft:soul_sand"},{Slot:18b,count:1,id:"minecraft:arrow"},{Slot:20b,count:2,id:"minecraft:soul_sand"},{Slot:22b,components:{"minecraft:damage":369},count:1,id:"minecraft:crossbow"},{Slot:23b,count:9,id:"minecraft:arrow"},{Slot:26b,count:1,id:"minecraft:lantern"}],id:"minecraft:barrel",x:63917,y:
+[16:26:23] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:0b,count:1,id:"minecraft:arrow"},{Slot:2b,count:1,id:"minecraft:soul_sand"},{Slot:4b,count:3,id:"minecraft:soul_sand"},{Slot:6b,count:1,id:"minecraft:lantern"},{Slot:7b,count:2,id:"minecraft:arrow"},{Slot:8b,components:{"minecraft:damage":386},count:1,id:"minecraft:crossbow"},{Slot:10b,count:2,id:"minecraft:soul_sand"},{Slot:12b,count:5,id:"minecraft:soul_sand"},{Slot:15b,count:1,id:"minecraft:lantern"},{Slot:17b,count:1,id:"minecraft:bone"},{Slot:18b,count:3,id:"minecraft:lantern"},{Slot:19b,count:7,id:"minecraft:bone"},{Slot:20b,count:2,id:"minecraft:soul_sand"},{Slot:21b,count:1,id:"minecraft:arrow"},{Slot:25b,components:{"minecraft:damage":303},count:1,id:"minecraft:crossbow"}],id:"minecraft:barrel",x:63917,y:70,z:525}
+[16:26:23] [Server thread/INFO] [BOOTTEST/]: BT   box barrel class net.minecraft.world.level.block.entity.BarrelBlockEntity {Items:[{Slot:2b,count:4,id:"minecraft:flint"},{Slot:4b,components:{"minecraft:damage":370},count:1,id:"minecraft:crossbow"},{Slot:5b,count:1,id:"minecraft:flint"},{Slot:8b,count:1,id:"minecraft:lantern"},{Slot:9b,count:1,id:"minecraft:lantern"},{Slot:15b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:16b,count:2,id:"irons_spellbooks:arcane_essence"},{Slot:18b,count:6,id:"minecraft:soul_sand"},{Slot:19b,count:1,id:"minecraft:lantern"},{Slot:22b,count:1,id:"irons_spellbooks:arcane_essence"},{Slot:23b,count:1,id:"minecraft:flint"},{Slot:26b,count:1,id:"minecraft:soul_sand"}],id:"minecraft:barrel",x:63917,y:70,z:526}
+[16:26:23] [Server thread/INFO] [BOOTTEST/]: BT SURVEY CITADEL box y 38..131 size 189x227 pieces 106 first BoundingBox{minX=63950, minY=50, minZ=512, maxX=64000, maxY=119, maxZ=562} biome throne_of_embers ground 69
+[16:26:23] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:26:23] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cursed_armor_stand=8} ores {} boxes 35 goals {cinderous_soul_rune=1, trial_spawner=8}
+[16:26:23] [Server thread/INFO] [BOOTTEST/]: BT   goal 63975, 84, 537 closest walk 37.7 blocks away reach 49285
+[16:26:24] [Server thread/INFO] [BOOTTEST/]: BT   goal 63918, 71, 549 closest walk 9.7 blocks away reach 49285
+[16:26:24] [Server thread/INFO] [BOOTTEST/]: BT   goal 63920, 71, 537 closest walk 15.1 blocks away reach 49285
+[16:26:24] [Server thread/INFO] [BOOTTEST/]: BT   goal 63934, 71, 614 closest walk 20.6 blocks away reach 49285
+[16:26:24] [Server thread/INFO] [BOOTTEST/]: BT   goal 63956, 71, 614 closest walk 20.6 blocks away reach 49285
+[16:26:24] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 172 light 10
+[16:26:24] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:26:27] [Server thread/INFO] [BOOTTEST/]: BT visits [1, 2, 3, 4, 5, 6, 7, 8, 9]
+[16:26:27] [Server thread/INFO] [BOOTTEST/]: BT chat: The hub is calling you back...
+[16:26:27] [Server thread/INFO] [BOOTTEST/]: BT recall used at 3, 180, -399 in minecraft:overworld hub=false
+[16:26:29] [Server thread/INFO] [BOOTTEST/]: BT recall +50 3, 180, -399 in minecraft:overworld hub=false
+[16:26:30] [Server thread/INFO] [BOOTTEST/]: BT recall +66 0, 131, -19890 in minecraft:overworld hub=true
+[16:26:30] [Server thread/INFO] [BOOTTEST/]: BT broken: Block{minecraft:air} drops [1 alekseysprestige:dungeon_worldgate_1]
+[16:26:30] [Server thread/INFO] [BOOTTEST/]: BT chat: +5 prestige points for the team
+[16:26:33] [Server thread/INFO] [BOOTTEST/]: BT after a prestige runs=1 visits={}
+[16:26:33] [Server thread/INFO] [BOOTTEST/]: BT DONE
