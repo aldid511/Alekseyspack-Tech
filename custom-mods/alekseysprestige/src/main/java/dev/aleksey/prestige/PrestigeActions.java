@@ -8,8 +8,11 @@ import dev.aleksey.prestige.net.CutscenePayload;
 import dev.aleksey.prestige.net.OpenScreenPayload;
 import dev.aleksey.prestige.net.PrestigeSync;
 import java.io.IOException;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Optional;
+import java.util.Set;
+import java.util.UUID;
 import java.util.stream.Collectors;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
@@ -17,6 +20,7 @@ import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundSource;
+import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.network.PacketDistributor;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -26,6 +30,7 @@ import org.slf4j.LoggerFactory;
  * pick an island at the gates. All checks happen here, on the server.
  */
 public final class PrestigeActions {
+    private static final String TEAM_EMC = "teamprojecte_reborn";
     private static final Logger LOGGER = LoggerFactory.getLogger(AlekseysPrestige.MODID);
 
     /** The screen is black after this many ticks; CutsceneScreen fades in the same time. */
@@ -116,6 +121,14 @@ public final class PrestigeActions {
         team.home = null;
         PrestigeData.get(starter.server).setDirty();
 
+        // With TeamProjectE, EMC is pooled, so it is wiped here, once, for everyone on the team, online or not.
+        // Doing it as each player catches up would empty the pool again after teammates had refilled it.
+        if (ModList.get().isLoaded(TEAM_EMC)) {
+            Set<UUID> everyone = new HashSet<>(mine.team().getMembers());
+            for (ServerPlayer member : mine.online()) everyone.add(member.getUUID());
+            TeamEmc.wipe(everyone);
+        }
+
         // Belongings first, then the quests, so held items can't complete a quest again.
         for (ServerPlayer member : mine.online()) catchUp(member, mine);
         run(starter.server, "ftbquests change_progress " + starter.getGameProfile().getName() + " reset-all");
@@ -139,8 +152,9 @@ public final class PrestigeActions {
         if (player.server.getCommands().getDispatcher().getRoot().getChild("curios") != null) {
             run(player.server, "curios clear " + player.getGameProfile().getName());
         }
-        // ProjectE keeps stored EMC and learned items on the player, not in an item.
-        if (player.server.getCommands().getDispatcher().getRoot().getChild("projecte") != null) {
+        // ProjectE keeps stored EMC and learned items on the player, not in an item. TeamEmc has done it if EMC is pooled.
+        if (!ModList.get().isLoaded(TEAM_EMC)
+                && player.server.getCommands().getDispatcher().getRoot().getChild("projecte") != null) {
             run(player.server, "projecte knowledge clear " + player.getGameProfile().getName());
             run(player.server, "projecte emc set " + player.getGameProfile().getName() + " 0");
         }

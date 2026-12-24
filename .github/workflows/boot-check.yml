@@ -1,0 +1,29 @@
+name: Temporary boot check
+on:
+  push:
+    branches: [claude/project-thread-6c1inb]
+jobs:
+  boot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: 21}
+      - uses: actions/setup-go@v5
+        with: {go-version: stable}
+      - run: |
+          go install github.com/packwiz/packwiz@latest
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+          pip install nbtlib
+      - uses: gradle/actions/setup-gradle@v4
+      - run: cd custom-mods/alekseysprestige && ./gradlew build
+      - name: Boot the pack with this jar
+        run: |
+          sed -i '/^echo "eula=true"/i rm mods/alekseysprestige-*.jar; cp "$ROOT"/custom-mods/alekseysprestige/build/libs/alekseysprestige-0.1.15.jar mods/' scripts/test-worlds/gen.sh
+          sed -i '/^send "save-all flush"/i send "help teamper"; send "help projecte"' scripts/test-worlds/gen.sh
+          bash scripts/test-worlds/gen.sh out
+      - name: Show what the log says
+        if: always()
+        run: |
+          log=$(ls out/*-server.log "$RUNNER_TEMP"/testworld-tech/server.log 2>/dev/null | head -1)
+          grep -niE 'mixin|teamprojecte|teamper|projecte|alekseysprestige|ERROR|Exception|Done \(' "$log" | head -200
