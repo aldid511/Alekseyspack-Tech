@@ -636,38 +636,42 @@ DESC.update({
     "gate_hut": "A nice little cottage. Something is boiling.\n\n"
                 "The apothecarist doesn't mind visitors until you start a fight. Start a fight.\n\n"
                 "There are no ores out here, so leave the pickaxe at home. What's worth having is in the chests. A gold gate where you land leads back.",
-    "gate_wreck": "Parking was always going to be a problem.\n\n"
-                  "The crew never left. Put twelve strays to rest and search the captain's quarters.",
-    "gate_tower": "Heating not included.\n\n"
-                  "The cryomancer lives in the tower and answers rudeness with ice. Keep moving.",
     "gate_pyre": "The tower burned down. Its owner is fine with that.\n\n"
                  "The ruin is the easy part. Look for the stairs, because the pyromancer is in the cellar.",
     "gate_fort": "They have a flag, a wall and very poor manners.\n\n"
                  "Pillagers and vindicators hold the yard. The archevoker is at the top of the tower, and will not come down for you.",
     "gate_den": "You know that feeling of something on your neck?\n\n"
                 "The fort leads down into the ice. The spiders sleep in frosted eggs, and breaking one wakes it.",
-    "gate_field": "Nobody won.\n\n"
-                  "The knights rise once you walk to the middle of the field. Bring them down five times.",
     "gate_king": "He's only resting.\n\n"
                  "You land in the far halls. Find the throne room, and touch the skeleton on the throne when you're ready. "
                  "Not before. He gets up again when you think it's over.",
+    "gate_factory": "Everyone left. The machines were not told.\n\n"
+                    "Bring a nether star: the Harbinger stands asleep in the far hall until you right-click it with one. "
+                    "Watch the floor for shock plates on the way.\n\n"
+                    "The walls don't break in here, so keep the Hub Recall at hand.",
+    "gate_prison": "A whole mountain, for one inmate.\n\n"
+                   "His cell is at the bottom, behind the Door of Seal. The Aptrgangr, the big ones, carry strange keys that open it. "
+                   "Touch the tombstone behind the door when you're ready.",
+    "gate_acropolis": "Somebody dropped anchor from the sky.\n\n"
+                      "You land halfway up. Ride the bubble columns and take the stairs. Scylla waits in the round hall near the top. "
+                      "Mind the edges, because it's a long way down.",
     "gate_tyros": "All those gates, and it ends with a bell.\n\n"
                   "The gate opens at the edge of the arena, high up in the citadel. Walk to the middle and ring the Cinderous Soulcaller. Tyros answers. "
                   "Halfway through he takes to the air: hurt him quickly then, or take cover.\n\n"
                   "The bell breaks when it works. If he wins, make another from cinder essence, netherite scrap and mithril.",
     "gate_mithril": "Lighter than steel, and harder to find than an honest alchemist.\n\n"
-                    "Only the dungeons have it, as scrap: in some of the chests, and always on the last two bosses.",
+                    "Only the dungeons have it, as scrap: in some of the chests, and always on the last five bosses.",
 })
 STORY.update({
     "gate_begin": "The Athanor's scouts mapped nine ruins before the sentence, and folded a door to each into a brass dish. The Concordance never learned what the dishes were.",
     "gate_hut": "The first name on the scouts' map. The note beside it says only: do not drink anything.",
-    "gate_wreck": "A Concordance ship, sent to find the same ruins. The report says it was never launched.",
-    "gate_tower": "Two students left the colleges in one winter. One loved the cold.",
-    "gate_pyre": "The other did not. They haven't spoken since.",
+    "gate_pyre": "Two students left the colleges in one winter. One loved the cold. This is the other one.",
     "gate_fort": "The Concordance hires them when it would rather not be seen. The invoices are all here.",
     "gate_den": "The scouts drew this one very small, and very far from their camp.",
-    "gate_field": "Two armies, one oath. The armour still keeps it.",
     "gate_king": "He asked the Founder for a way not to die. The Founder refused. Someone else said yes.",
+    "gate_factory": "It made one thing, over and over, for a war that ended. The order was never cancelled.",
+    "gate_prison": "The Concordance did not invent exile. It only made it cheaper.",
+    "gate_acropolis": "The first alchemists built as high as they could, and the storm moved in. The Triumvirate still copies the columns.",
     "gate_tyros": "The First Flamebearer. Nine flames on the Athanor's seal, and the first was lit from his.",
     "gate_mithril": "The Concordance's crowns are made of it. So was the lock on your cell.",
 })

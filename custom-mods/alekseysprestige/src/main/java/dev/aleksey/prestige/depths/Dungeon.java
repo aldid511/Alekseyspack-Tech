@@ -12,26 +12,28 @@ import net.minecraft.world.level.levelgen.structure.Structure;
  * which lays out the world, and in scripts/depths_art.py, which colours the gates.
  */
 public enum Dungeon {
-    MANGROVE_HUT("apothecarist", 0x6FE3FF),
-    IMPALED_ICEBREAKER("minecraft:stray", 0x6FA8FF),
-    MOUNTAIN_TOWER("cryomancer", 0x8488FF),
-    PYROMANCER_TOWER("pyromancer", 0xA873FF),
-    EVOKER_FORT("archevoker", 0xD06BFF),
-    ICE_SPIDER_DEN("ice_spider", 0xFF6BE1),
-    ANCIENT_BATTLEGROUND("citadel_keeper", 0xFF6B9E),
-    CATACOMBS("dead_king", 0xFF7A55),
-    CITADEL("fire_boss", 0xFF4040);
+    MANGROVE_HUT("irons_spellbooks", "apothecarist", 0x6FE3FF),
+    PYROMANCER_TOWER("irons_spellbooks", "pyromancer", 0x6FA8FF),
+    EVOKER_FORT("irons_spellbooks", "archevoker", 0x8488FF),
+    ICE_SPIDER_DEN("irons_spellbooks", "ice_spider", 0xA873FF),
+    CATACOMBS("irons_spellbooks", "dead_king", 0xD06BFF),
+    ANCIENT_FACTORY("cataclysm", "the_harbinger", 0xFF6BE1),
+    FROSTED_PRISON("cataclysm", "maledictus", 0xFF6B9E),
+    ACROPOLIS("cataclysm", "scylla", 0xFF7A55),
+    CITADEL("irons_spellbooks", "fire_boss", 0xFF4040);
 
-    private static final String MOD = "irons_spellbooks";
     /** Colour of the gates that lead back. */
     public static final int GOLD = 0xFFD166;
 
+    /** The mod that builds the dungeon and has its guardian. */
+    private final String mod;
     /** Whoever has to fall for the dungeon to count as finished. */
     public final ResourceLocation guardian;
     public final int colour;
 
-    Dungeon(String guardian, int colour) {
-        this.guardian = guardian.contains(":") ? ResourceLocation.parse(guardian) : ResourceLocation.fromNamespaceAndPath(MOD, guardian);
+    Dungeon(String mod, String guardian, int colour) {
+        this.mod = mod;
+        this.guardian = ResourceLocation.fromNamespaceAndPath(mod, guardian);
         this.colour = colour;
     }
 
@@ -48,12 +50,17 @@ public enum Dungeon {
     }
 
     ResourceKey<Structure> structure() {
-        return ResourceKey.create(Registries.STRUCTURE, ResourceLocation.fromNamespaceAndPath(MOD, id()));
+        return ResourceKey.create(Registries.STRUCTURE, ResourceLocation.fromNamespaceAndPath(mod, id()));
     }
 
     /** Tier 0 is the way back, which has no dungeon. */
     public static Optional<Dungeon> ofTier(int tier) {
         return Arrays.stream(values()).filter(d -> d.tier() == tier).findFirst();
+    }
+
+    /** By its id, which saves use: tiers shift when a dungeon is added or taken out. */
+    public static Optional<Dungeon> byId(String id) {
+        return Arrays.stream(values()).filter(d -> d.id().equals(id)).findFirst();
     }
 
     public static int colour(int tier) {

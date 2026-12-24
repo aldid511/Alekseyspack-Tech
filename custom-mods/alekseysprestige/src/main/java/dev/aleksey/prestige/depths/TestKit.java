@@ -28,9 +28,9 @@ public final class TestKit {
 
     private static Kit kitFor(Dungeon dungeon) {
         return switch (dungeon) {
-            case MANGROVE_HUT, IMPALED_ICEBREAKER, MOUNTAIN_TOWER, PYROMANCER_TOWER -> Kit.IRON;    // 60 health, 3 damage and spells
-            case EVOKER_FORT, ICE_SPIDER_DEN, ANCIENT_BATTLEGROUND -> Kit.DIAMOND;      // 50 to 60 health, up to 10 damage, several at once
-            case CATACOMBS, CITADEL -> Kit.NETHERITE;                                   // 500 and 1000 health
+            case MANGROVE_HUT, PYROMANCER_TOWER -> Kit.IRON;            // 60 health, 3 damage and spells
+            case EVOKER_FORT, ICE_SPIDER_DEN -> Kit.DIAMOND;            // 50 to 60 health, up to 10 damage, several at once
+            case CATACOMBS, ANCIENT_FACTORY, FROSTED_PRISON, ACROPOLIS, CITADEL -> Kit.NETHERITE;  // 390 to 1000 health
         };
     }
 
@@ -65,10 +65,17 @@ public final class TestKit {
         kit.add(new ItemStack(Items.SHIELD));
         kit.add(new ItemStack(Items.ARROW, 64));
         kit.add(new ItemStack(Items.COOKED_BEEF, 32));
-        if (dungeon == Dungeon.CITADEL) {       // calls the guardian
-            kit.add(new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.fromNamespaceAndPath("irons_spellbooks", "cinderous_soulcaller"))));
+        switch (dungeon) {      // what it takes to get to the guardian, or to wake it
+            case ANCIENT_FACTORY -> kit.add(new ItemStack(Items.NETHER_STAR));
+            case FROSTED_PRISON -> kit.add(modded("cataclysm", "strange_key"));
+            case CITADEL -> kit.add(modded("irons_spellbooks", "cinderous_soulcaller"));
+            default -> {}
         }
         return kit;
+    }
+
+    private static ItemStack modded(String mod, String item) {
+        return new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.fromNamespaceAndPath(mod, item)));
     }
 
     private static void armor(ServerPlayer player, List<ItemStack> kit, int protection, Item... pieces) {

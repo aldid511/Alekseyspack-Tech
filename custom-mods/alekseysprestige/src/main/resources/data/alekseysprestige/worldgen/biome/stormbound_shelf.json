@@ -1,23 +1,9 @@
 {
- "has_precipitation": true,
- "temperature": 0.0,
+ "has_precipitation": false,
+ "temperature": 0.8,
  "downfall": 0.3,
  "carvers": {},
- "features": [
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [
-   "minecraft:freeze_top_layer"
-  ]
- ],
+ "features": [],
  "spawners": {
   "ambient": [],
   "axolotls": [],
@@ -28,14 +14,20 @@
   "water_creature": [],
   "monster": [
    {
-    "type": "minecraft:stray",
-    "weight": 100,
+    "type": "minecraft:zombie",
+    "weight": 90,
     "minCount": 1,
     "maxCount": 3
    },
    {
     "type": "minecraft:skeleton",
-    "weight": 40,
+    "weight": 90,
+    "minCount": 1,
+    "maxCount": 3
+   },
+   {
+    "type": "minecraft:spider",
+    "weight": 50,
     "minCount": 1,
     "maxCount": 2
    }
@@ -43,8 +35,8 @@
  },
  "spawn_costs": {},
  "effects": {
-  "sky_color": 2764643,
-  "fog_color": 7635128,
+  "sky_color": 1780562,
+  "fog_color": 3821176,
   "water_color": 4008550,
   "water_fog_color": 1116186,
   "grass_color": 6969982,

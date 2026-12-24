@@ -1,0 +1,12 @@
+{
+ "placement": {
+  "type": "alekseysprestige:dungeon",
+  "tier": 7
+ },
+ "structures": [
+  {
+   "structure": "cataclysm:frosted_prison",
+   "weight": 1
+  }
+ ]
+}

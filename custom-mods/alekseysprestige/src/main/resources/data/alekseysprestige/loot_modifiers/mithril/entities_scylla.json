@@ -1,0 +1,10 @@
+{
+ "type": "irons_spellbooks:append_loot",
+ "key": "alekseysprestige:mithril/entities_scylla",
+ "conditions": [
+  {
+   "condition": "neoforge:loot_table_id",
+   "loot_table_id": "cataclysm:entities/scylla"
+  }
+ ]
+}

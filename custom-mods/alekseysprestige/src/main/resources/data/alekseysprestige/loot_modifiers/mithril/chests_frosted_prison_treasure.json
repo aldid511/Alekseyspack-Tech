@@ -1,0 +1,10 @@
+{
+ "type": "irons_spellbooks:append_loot",
+ "key": "alekseysprestige:mithril/chests_frosted_prison_treasure",
+ "conditions": [
+  {
+   "condition": "neoforge:loot_table_id",
+   "loot_table_id": "cataclysm:chests/frosted_prison_treasure"
+  }
+ ]
+}

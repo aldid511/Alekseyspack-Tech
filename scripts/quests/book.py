@@ -604,8 +604,9 @@ c += [
 POINTS.update({"condenser": 1, "dark_matter": 2})
 
 # ---------------------------------------------------------------- 17
-# The dungeons of Iron's Spells, one worldgate each. The tiers are in the mod: depths/Dungeon.java. docs/WORLDGATES.md.
+# Dungeons of Iron's Spells and Cataclysm, one worldgate each. The tiers are in the mod: depths/Dungeon.java. docs/WORLDGATES.md.
 ISS = "irons_spellbooks"
+CATA = "cataclysm"
 
 
 def gate(tier):
@@ -617,18 +618,19 @@ c += [
     Q("gate_begin", "A Door in a Box", [check()], ["nether"], shape="hexagon", size=1.5,
       rewards=[gate(1), give("alekseysprestige:hub_recall")]),
     Q("gate_hut", "I. The Mangrove Hut", [kill(f"{ISS}:apothecarist")], ["gate_begin"], rewards=[gate(2)]),
-    Q("gate_wreck", "II. The Impaled Icebreaker", [kill("minecraft:stray", 12)], ["gate_hut"], rewards=[gate(3)]),
-    Q("gate_tower", "III. The Mountain Tower", [kill(f"{ISS}:cryomancer")], ["gate_wreck"], rewards=[gate(4)]),
-    Q("gate_pyre", "IV. The Pyromancer Tower", [kill(f"{ISS}:pyromancer")], ["gate_tower"], rewards=[gate(5)]),
-    Q("gate_fort", "V. The Evoker Fort", [kill(f"{ISS}:archevoker")], ["gate_pyre"], rewards=[gate(6)]),
-    Q("gate_den", "VI. The Ice Spider Den", [kill(f"{ISS}:ice_spider")], ["gate_fort"], rewards=[gate(7)]),
-    Q("gate_field", "VII. The Ancient Battleground", [kill(f"{ISS}:citadel_keeper", 5)], ["gate_den"], rewards=[gate(8)]),
-    Q("gate_king", "VIII. The Catacombs", [kill(f"{ISS}:dead_king")], ["gate_field"], icon="alekseysprestige:dungeon_worldgate_8", shape="diamond", size=1.5,
+    Q("gate_pyre", "II. The Pyromancer Tower", [kill(f"{ISS}:pyromancer")], ["gate_hut"], rewards=[gate(3)]),
+    Q("gate_fort", "III. The Evoker Fort", [kill(f"{ISS}:archevoker")], ["gate_pyre"], rewards=[gate(4)]),
+    Q("gate_den", "IV. The Ice Spider Den", [kill(f"{ISS}:ice_spider")], ["gate_fort"], rewards=[gate(5)]),
+    Q("gate_king", "V. The Catacombs", [kill(f"{ISS}:dead_king")], ["gate_den"], icon="alekseysprestige:dungeon_worldgate_5", shape="diamond", size=1.5,
+      rewards=[gate(6)]),
+    Q("gate_factory", "VI. The Ancient Factory", [kill(f"{CATA}:the_harbinger")], ["gate_king"], rewards=[gate(7)]),
+    Q("gate_prison", "VII. The Frosted Prison", [kill(f"{CATA}:maledictus")], ["gate_factory"], rewards=[gate(8)]),
+    Q("gate_acropolis", "VIII. The Acropolis", [kill(f"{CATA}:scylla")], ["gate_prison"],
       rewards=[gate(9), give(f"{ISS}:cinderous_soulcaller")]),
-    Q("gate_tyros", "IX. The Citadel", [kill(f"{ISS}:fire_boss")], ["gate_king"], icon=f"{ISS}:cinderous_soulcaller", shape="gear", size=2.5, rewards=[xp(50)]),
+    Q("gate_tyros", "IX. The Citadel", [kill(f"{ISS}:fire_boss")], ["gate_acropolis"], icon=f"{ISS}:cinderous_soulcaller", shape="gear", size=2.5, rewards=[xp(50)]),
     Q("gate_mithril", "Mithril", [item(f"{ISS}:mithril_ingot")], ["gate_hut"], optional=True),
 ]
-POINTS.update({"gate_king": 2, "gate_tyros": 4})
+POINTS.update({"gate_king": 2, "gate_factory": 2, "gate_prison": 2, "gate_acropolis": 2, "gate_tyros": 4})
 
 # ---------------------------------------------------------------- 18
 # Theurgy: the chapter follows the order things are built in. Gates and yields: docs/MAGIC.md.

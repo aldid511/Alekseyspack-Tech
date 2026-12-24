@@ -186,98 +186,6 @@
     "if_true": {
      "type": "minecraft:biome",
      "biome_is": [
-      "alekseysprestige:wreckers_shelf"
-     ]
-    },
-    "then_run": {
-     "type": "minecraft:sequence",
-     "sequence": [
-      {
-       "type": "minecraft:condition",
-       "if_true": {
-        "type": "minecraft:stone_depth",
-        "offset": 0,
-        "surface_type": "floor",
-        "add_surface_depth": false,
-        "secondary_depth_range": 0
-       },
-       "then_run": {
-        "type": "minecraft:block",
-        "result_state": {
-         "Name": "minecraft:snow_block"
-        }
-       }
-      },
-      {
-       "type": "minecraft:condition",
-       "if_true": {
-        "type": "minecraft:stone_depth",
-        "offset": 0,
-        "surface_type": "floor",
-        "add_surface_depth": true,
-        "secondary_depth_range": 0
-       },
-       "then_run": {
-        "type": "minecraft:block",
-        "result_state": {
-         "Name": "minecraft:packed_ice"
-        }
-       }
-      }
-     ]
-    }
-   },
-   {
-    "type": "minecraft:condition",
-    "if_true": {
-     "type": "minecraft:biome",
-     "biome_is": [
-      "alekseysprestige:rime_heights"
-     ]
-    },
-    "then_run": {
-     "type": "minecraft:sequence",
-     "sequence": [
-      {
-       "type": "minecraft:condition",
-       "if_true": {
-        "type": "minecraft:stone_depth",
-        "offset": 0,
-        "surface_type": "floor",
-        "add_surface_depth": false,
-        "secondary_depth_range": 0
-       },
-       "then_run": {
-        "type": "minecraft:block",
-        "result_state": {
-         "Name": "minecraft:snow_block"
-        }
-       }
-      },
-      {
-       "type": "minecraft:condition",
-       "if_true": {
-        "type": "minecraft:stone_depth",
-        "offset": 0,
-        "surface_type": "floor",
-        "add_surface_depth": true,
-        "secondary_depth_range": 0
-       },
-       "then_run": {
-        "type": "minecraft:block",
-        "result_state": {
-         "Name": "minecraft:stone"
-        }
-       }
-      }
-     ]
-    }
-   },
-   {
-    "type": "minecraft:condition",
-    "if_true": {
-     "type": "minecraft:biome",
-     "biome_is": [
       "alekseysprestige:cinder_flats"
      ]
     },
@@ -419,52 +327,6 @@
     "if_true": {
      "type": "minecraft:biome",
      "biome_is": [
-      "alekseysprestige:field_of_the_fallen"
-     ]
-    },
-    "then_run": {
-     "type": "minecraft:sequence",
-     "sequence": [
-      {
-       "type": "minecraft:condition",
-       "if_true": {
-        "type": "minecraft:stone_depth",
-        "offset": 0,
-        "surface_type": "floor",
-        "add_surface_depth": false,
-        "secondary_depth_range": 0
-       },
-       "then_run": {
-        "type": "minecraft:block",
-        "result_state": {
-         "Name": "minecraft:soul_soil"
-        }
-       }
-      },
-      {
-       "type": "minecraft:condition",
-       "if_true": {
-        "type": "minecraft:stone_depth",
-        "offset": 0,
-        "surface_type": "floor",
-        "add_surface_depth": true,
-        "secondary_depth_range": 0
-       },
-       "then_run": {
-        "type": "minecraft:block",
-        "result_state": {
-         "Name": "minecraft:blackstone"
-        }
-       }
-      }
-     ]
-    }
-   },
-   {
-    "type": "minecraft:condition",
-    "if_true": {
-     "type": "minecraft:biome",
-     "biome_is": [
       "alekseysprestige:hollow_reach"
      ]
     },
@@ -484,6 +346,144 @@
         "type": "minecraft:block",
         "result_state": {
          "Name": "minecraft:tuff"
+        }
+       }
+      },
+      {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "surface_type": "floor",
+        "add_surface_depth": true,
+        "secondary_depth_range": 0
+       },
+       "then_run": {
+        "type": "minecraft:block",
+        "result_state": {
+         "Name": "minecraft:tuff"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "minecraft:condition",
+    "if_true": {
+     "type": "minecraft:biome",
+     "biome_is": [
+      "alekseysprestige:silent_works"
+     ]
+    },
+    "then_run": {
+     "type": "minecraft:sequence",
+     "sequence": [
+      {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "surface_type": "floor",
+        "add_surface_depth": false,
+        "secondary_depth_range": 0
+       },
+       "then_run": {
+        "type": "minecraft:block",
+        "result_state": {
+         "Name": "minecraft:gravel"
+        }
+       }
+      },
+      {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "surface_type": "floor",
+        "add_surface_depth": true,
+        "secondary_depth_range": 0
+       },
+       "then_run": {
+        "type": "minecraft:block",
+        "result_state": {
+         "Name": "minecraft:tuff"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "minecraft:condition",
+    "if_true": {
+     "type": "minecraft:biome",
+     "biome_is": [
+      "alekseysprestige:frozen_sentence"
+     ]
+    },
+    "then_run": {
+     "type": "minecraft:sequence",
+     "sequence": [
+      {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "surface_type": "floor",
+        "add_surface_depth": false,
+        "secondary_depth_range": 0
+       },
+       "then_run": {
+        "type": "minecraft:block",
+        "result_state": {
+         "Name": "minecraft:snow_block"
+        }
+       }
+      },
+      {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "surface_type": "floor",
+        "add_surface_depth": true,
+        "secondary_depth_range": 0
+       },
+       "then_run": {
+        "type": "minecraft:block",
+        "result_state": {
+         "Name": "minecraft:packed_ice"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "minecraft:condition",
+    "if_true": {
+     "type": "minecraft:biome",
+     "biome_is": [
+      "alekseysprestige:stormbound_shelf"
+     ]
+    },
+    "then_run": {
+     "type": "minecraft:sequence",
+     "sequence": [
+      {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "surface_type": "floor",
+        "add_surface_depth": false,
+        "secondary_depth_range": 0
+       },
+       "then_run": {
+        "type": "minecraft:block",
+        "result_state": {
+         "Name": "minecraft:calcite"
         }
        }
       },
