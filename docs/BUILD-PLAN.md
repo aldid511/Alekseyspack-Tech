@@ -77,5 +77,5 @@ The numbers are guesses: point rewards, key prices, judgement grades, EMC values
 - **Mod before quests.** Merging publishes the prestige mod. Quests that use a new command or stage merge only after that release is in the pack.
 - **Merge `main` first.** Almost every PR changes `index.toml` and `pack.toml`. Merge `main` in, then run `packwiz refresh`, rather than resolving those files by hand. The second of two mod PRs takes the next `mod_version`.
 - **EMC ships with its locks**, never before them.
-- **Compile on Aleksey's computer.** The cloud can't reach the Maven hosts. Don't control the computer to test; tell Aleksey when to boot.
+- **Compile on GitHub.** The cloud can't reach the Maven hosts, so push to a work branch and read the "Build custom mods" run. "Game tests" must pass before a merge. Don't control Aleksey's computer to test; tell Aleksey when to boot.
 - **Gemini has a $10 limit in total.** Log each spend in project memory before the next batch. The key is the `GEMINI_API_KEY` variable on Aleksey's computer: never print, copy or commit it.

@@ -12,6 +12,14 @@ Canonical engineering & orchestration guide for AI coding agents (Antigravity, O
 ### Direction
 The pack is moving to a new story, prestige and EMC design. Read [`docs/VISION.md`](docs/VISION.md) before changing quests, prestige, recipes, islands or art, and don't extend what it lists under "What this replaces". The work is split up in [`docs/BUILD-PLAN.md`](docs/BUILD-PLAN.md) by lane; work in one lane shares files, so check nobody else is in it before you start.
 
+### Working agreement
+Set by Aleksey on 2026-12-23.
+1. **Plan before big builds.** For a new system, a pivot, or anything that touches more than one lane, first send a short plan: everything it changes, and your questions. Build after Aleksey says yes. Small fixes go straight in.
+2. **Record decisions right away.** When Aleksey decides something, put it in [`docs/VISION.md`](docs/VISION.md) in the next commit, and take out what it replaces. Before a merge, check the PR against that file. After a pivot, check the quests, shop text, docs, version notes and website too.
+3. **Fewer, bigger releases.** Collect finished feedback into one release with one numbered playtest list: what to do, what should happen, and what nobody has seen in the game yet. Bump `mod_version` once for the batch. Anything that blocks Aleksey's testing ships right away.
+4. **The game must start before a merge.** See "Game tests" in section 4.
+5. **The mod compiles on GitHub**, not on Aleksey's PC.
+
 ## 2. Generated Files — NEVER Edit by Hand
 The following paths are **overwritten by generators**. Always edit the generator scripts and re-run them:
 
@@ -45,7 +53,7 @@ When splitting tasks across parallel workers (`/swarm`, `/teamwork`, or backgrou
 | `@verifier` | Runs builds, executes generators, runs `packwiz refresh`, bumps `mod_version` once at integration time | Feature logic unless fixing a reported build/index failure |
 
 ### Conflict-Free Versioning Rules
-1. **Always compile locally before committing/PRing:** Never push uncompiled Java changes. Run `(cd custom-mods/alekseysprestige && ./gradlew build)` locally to verify compilation.
+1. **Compile on GitHub:** Push Java changes to a work branch. `custom-mods.yml` compiles every push that touches `custom-mods/`; read the result before going on. Never merge or build on a commit that didn't compile. Compiling locally is fine where the Maven hosts can be reached, but never needed.
 2. **Defer `packwiz refresh` and `mod_version` bumps to the final integration/verifier step:** Parallel workers touching `index.toml`, `pack.toml`, or `mod_version` will collide. Let `@verifier` (or the final commit before PR) run generators + `packwiz refresh` once.
 3. **Preserve test-world flags:** If `saves/TechTest/` is touched, run:
    ```bash
@@ -61,9 +69,18 @@ When splitting tasks across parallel workers (`/swarm`, `/teamwork`, or backgrou
 - Inside it, each small tweak gets a numbered chapter (`## 0.1.1: <title>`, `## 0.1.2: <title>`, ...). Add the chapter in the same PR as the change.
 
 ## 4. Verification Checklist Before Opening/Merging a PR
+
+### Game tests
+`.github/workflows/game-tests.yml` runs on every pull request. If `custom-mods/`, `mods/`, `kubejs/` or the loader version changed, it compiles the mod, starts the pack on a new server, and starts the real game, opens the test world and goes to the hub. Otherwise it passes right away.
+- **Never merge while the "Game tests" check is failing or running.** The reason for a failure is at the end of the failed job's log.
+- A new `mod_version` on `main` is published only after the same tests pass there.
+- They catch crashes, a game that hangs, errors from our mod, and KubeJS scripts or recipes that don't load. They don't judge how anything looks or plays, so that still goes on the playtest list.
+- If a change moves the hub or renames `/hub`, update `scripts/gametest/client.sh` in the same PR.
+- Run "Sync mods" and "Generate test worlds" on a work branch, never on `main`.
+
+### Before the PR
 ```bash
-# 1. Compile custom mod (if custom-mods/ changed)
-(cd custom-mods/alekseysprestige && ./gradlew build)
+# 1. Push, and check that "Build custom mods" passes (if custom-mods/ changed)
 
 # 2. Re-run any modified generators
 python3 scripts/gen-quests.py

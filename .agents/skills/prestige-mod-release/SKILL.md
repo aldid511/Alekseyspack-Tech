@@ -12,10 +12,7 @@ description: >-
 ## Steps
 
 1. **Edit source files** under `custom-mods/alekseysprestige/src/main/`.
-2. **Always compile locally** (never push uncompiled Java code):
-   ```bash
-   (cd custom-mods/alekseysprestige && ./gradlew build --stacktrace)
-   ```
+2. **Compile on GitHub:** push to a work branch and wait for "Build custom mods" to pass. The pull request then has to pass "Game tests", which start a server and the real game (AGENTS.md, section 4).
 3. **Version bumping rule (conflict prevention):**
    - If working as a parallel `/swarm` worker, **do not** bump `mod_version` in `custom-mods/alekseysprestige/gradle.properties` until the coordinator / `@verifier` integrates all changes for the release.
-   - When shipping a release to `main`, bump `mod_version` in `custom-mods/alekseysprestige/gradle.properties` once. On merge to `main`, `.github/workflows/custom-mods.yml` automatically publishes `alekseysprestige-v<mod_version>` as a GitHub Release and updates `mods/aleksey-s-prestige.pw.toml` + `index.toml`.
+   - When shipping a release to `main`, bump `mod_version` in `custom-mods/alekseysprestige/gradle.properties` once. On merge to `main`, `.github/workflows/custom-mods.yml` runs the game tests again, then publishes `alekseysprestige-v<mod_version>` as a GitHub Release and updates `mods/aleksey-s-prestige.pw.toml` + `index.toml`.

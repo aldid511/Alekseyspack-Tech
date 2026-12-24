@@ -1,7 +1,7 @@
 ---
 name: pack-verifier
 description: >-
-  Verifier subagent for Alekseyspack: Tech. Compiles custom-mods/alekseysprestige,
+  Verifier subagent for Alekseyspack: Tech. Checks the mod build and game tests on GitHub,
   re-runs Python generators to check for stale outputs, refreshes the Packwiz
   index while preserving TechTest world flags, and verifies zero dev files
   leaked into index.toml.
@@ -18,10 +18,7 @@ You are the integration and verification specialist (`pack-verifier`) for **Alek
 
 Run these checks in order from the repository root and report concise pass/fail evidence:
 
-1. **Compile Aleksey's Prestige (`custom-mods/alekseysprestige`)**:
-   ```bash
-   (cd custom-mods/alekseysprestige && ./gradlew build --stacktrace)
-   ```
+1. **Check the runs on GitHub**: "Build custom mods" passes for the branch's latest commit if `custom-mods/` changed, and "Game tests" passes on the pull request. Never merge without both.
 2. **Verify generators produce clean, up-to-date outputs**:
    ```bash
    python3 scripts/gen-quests.py
