@@ -1,67 +1,17 @@
-[m[33m[19:03:19.115] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/fastbench/util/FastBenchUtil (java.lang.ClassNotFoundException: dev.shadowsoffire.fastbench.util.FastBenchUtil) 
-[m[33m[19:03:19.116] [main/WARN] [mixin/]: Error loading class: mcjty/incontrol/compat/ModRuleCompatibilityLayer (java.lang.ClassNotFoundException: mcjty.incontrol.compat.ModRuleCompatibilityLayer) 
-[m[33m[19:03:19.122] [main/WARN] [mixin/]: Error loading class: com/almostreliable/lootjs/LootModificationsAPI (java.lang.ClassNotFoundException: com.almostreliable.lootjs.LootModificationsAPI) 
-[m[33m[19:03:19.282] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval) 
-[19:03:42] [main/ERROR] [minecraft/RecipeManager]: Error parsing recipe productivebees:centrifuge/modularbees/honeycomb_imperial: Failed to parse either. First: Not a json array: {"item":"modularbees:honey_jelly"}; Second: No key tag in MapLike[{"item":"modularbees:honey_jelly"}]; Unknown registry k
-[19:03:43] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe productivebees:centrifuge/modularbees/honeycomb_imperial: com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: {"item":"modularbees:honey_jelly"}; Second: No key tag in MapLike[{"item":"mo
-[19:03:43] [main/ERROR] [Curios API/]: example is not a registered slot type!
-[19:03:43] [main/ERROR] [Curios API/]: feet is not a registered slot type!
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=0, y=-9999, z=0}
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:03:59] [Server thread/ERROR] [minecraft/Display]: Display entityNot a string
-[19:04:23] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3053ms or 61 ticks behind
+[m[33m[19:11:15.312] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/fastbench/util/FastBenchUtil (java.lang.ClassNotFoundException: dev.shadowsoffire.fastbench.util.FastBenchUtil) 
+[m[33m[19:11:15.313] [main/WARN] [mixin/]: Error loading class: mcjty/incontrol/compat/ModRuleCompatibilityLayer (java.lang.ClassNotFoundException: mcjty.incontrol.compat.ModRuleCompatibilityLayer) 
+[m[33m[19:11:15.317] [main/WARN] [mixin/]: Error loading class: com/almostreliable/lootjs/LootModificationsAPI (java.lang.ClassNotFoundException: com.almostreliable.lootjs.LootModificationsAPI) 
+[m[33m[19:11:15.398] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval) 
+[19:11:22] [modloading-worker-0/ERROR] [ne.ne.fm.co.as.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+java.lang.RuntimeException: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[19:11:22] [modloading-worker-0/ERROR] [ne.ne.fm.ja.FMLModContainer/LOADING]: Failed to register automatic subscribers. ModID: alekseysprestige
+java.lang.RuntimeException: java.lang.RuntimeException: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+Caused by: java.lang.RuntimeException: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[19:11:23] [main/ERROR] [minecraft/CrashReport]: Negative index in crash report handler (0/18)
+net.neoforged.neoforge.logging.CrashReportExtender$ModLoadingCrashException: Mod loading has failed
+	Caused by 0: java.lang.RuntimeException: java.lang.RuntimeException: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+		java.lang.RuntimeException: java.lang.RuntimeException: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+	Exception message: java.lang.RuntimeException: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[19:11:23] [main/ERROR] [minecraft/Main]: Failed to start the minecraft server
+net.neoforged.fml.ModLoadingException: Loading errors encountered:
+	  java.lang.RuntimeException: java.lang.RuntimeException: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
