@@ -235,11 +235,6 @@ public final class BootTest {
 
     private static int seen;
 
-    private static void close() {
-        var mc = net.minecraft.client.Minecraft.getInstance();
-        mc.execute(() -> { dev.aleksey.prestige.client.CutsceneScreen.stop(); mc.setScreen(null); });
-    }
-
     private static void client(MinecraftServer server) {
         if (server.getPlayerList().getPlayers().isEmpty()) return;
         player = server.getPlayerList().getPlayers().getFirst();
@@ -257,18 +252,16 @@ public final class BootTest {
                 case 560, 700 -> { look("island"); both("sapling"); }
                 case 710 -> PrestigeActions.visitHub(player);
                 case 760 -> { both("in the hub"); phase("prestige"); run(server, "prestige award 10 test"); PrestigeActions.prestige(player); }
-                case 900 -> { look("after the prestige"); both("after the prestige"); PrestigeActions.buy(player, true, "cold_athanor"); PrestigeActions.closeShop(player); close(); }
+                case 900 -> { look("after the prestige"); both("after the prestige"); PrestigeActions.buy(player, true, "cold_athanor"); PrestigeActions.closeShop(player); BootTestClient.close(); }
                 case 1000 -> { phase("gate"); player.connection.teleport(49, 131, -19931, 20, -10); }
                 case 1300 -> { gates("bought"); log("SHOT gate"); }
                 case 1360 -> { player.connection.teleport(46.5, 131.2, -19918.5, 0, 0); }
                 case 1420 -> { look("in front of the gate"); log("SHOT question"); }
                 case 1480 -> { phase("choose cold athanor"); PrestigeActions.chooseIsland(player, "cold_athanor"); }
                 case 1540, 1700 -> { look("island"); both("cold athanor"); }
-                case 1700 + 5 -> { close(); run(server, "prestige award 1 test2"); }
+                case 1700 + 5 -> { BootTestClient.close(); run(server, "prestige award 1 test2"); }
                 case 1710 -> { phase("sure"); PacketDistributor.sendToPlayer(player, new OpenScreenPayload(OpenScreenPayload.PRESTIGE, "")); }
-                case 1730 -> net.minecraft.client.Minecraft.getInstance().execute(() -> {
-                    for (var c : net.minecraft.client.Minecraft.getInstance().screen.children()) if (c instanceof net.minecraft.client.gui.components.Button b) b.onPress();
-                });
+                case 1730 -> BootTestClient.press();
                 case 1760 -> log("SHOT window");
                 case 1800 -> log("DONE");
                 default -> { }

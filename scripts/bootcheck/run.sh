@@ -34,3 +34,4 @@ grep -E "BOOTTEST|CHECK>" "$OUT/logs/fresh.log" | grep -v "payload\|position pac
 grep -E "ERROR|Exception|Can't keep up|^\s+at dev\.aleksey" "$OUT/logs/fresh.log" | cut -c1-300 | tail -150 > /tmp/errors.txt
 tail -40 "$OUT/logs/fresh.log" | cut -c1-300 > /tmp/tail.txt
 # run 2
+# run 3
