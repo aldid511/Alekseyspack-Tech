@@ -78,21 +78,21 @@ python tools/theme/gemini_art.py hub "<area of the hub>" out.jpeg        # build
 `GEMINI_API_KEY` on Aleksey's computer: never print or commit it. Look at every image before using it:
 the model adds buildings and ornament to anything meant to show an exact shape.
 
-Subjects that fit, one per current chapter:
+Subjects that fit the chapters that were painted first:
 
 | Chapter | Subject to prompt |
 |---|---|
-| Stranded | a lone broken island with a sieve and a cold crucible, the refuge far behind |
+| Exile | a lone broken island with a sieve and a cold crucible, the refuge far behind |
 | Sifting | great sieves over the void, ore dust falling like starlight |
 | Crop Sticks | a domed alchemical greenhouse with crystal crops in rows |
-| Create | a Roman aqueduct turning great arcane cogwheels and water wheels |
-| Chickens and Bees | a colonnaded menagerie with hives and roosts |
-| Immersive Engineering | a foundry hall with coke ovens, steel beams and hanging wires |
-| Mekanism | a clean sealed laboratory of pipes and violet reaction vessels |
-| Storage | a vaulted archive of stacked chests and floating crystals |
-| Getting Around | a sky harbour of arches with winged devices |
-| After the Wither | a dark arena under a shattered dome, a dragon's shadow |
-| Making Worlds | a ring gate opening onto many small worlds |
+| The Athanor | a Roman aqueduct turning great arcane cogwheels and water wheels |
+| Living Stock | a colonnaded menagerie with hives and roosts |
+| The Foundry | a foundry hall with coke ovens, steel beams and hanging wires |
+| The Refinery | a clean sealed laboratory of pipes and violet reaction vessels |
+| The Lattice | a vaulted archive of stacked chests and floating crystals |
+| Movement | a sky harbour of arches with winged devices |
+| The Descent | a dark arena under a shattered dome, a dragon's shadow |
+| Rifts | a ring gate opening onto many small worlds |
 
 References (`docs/theme/reference/`): `hero`, `tribunal`, `sigil` and the five islands, as used on the
 website. The island pictures show the starting shapes, not the theme's architecture.

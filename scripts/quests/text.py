@@ -9,12 +9,12 @@ Use \\n for a line break and \\n\\n for a new paragraph.
 """
 
 DESC = {
-    # ------------------------------------------------------------ 1. Stranded
+    # ------------------------------------------------------------ 1. Exile
     "welcome": "One tree. A bit of dirt. Population: you. Good luck.\n\n"
                "Whatever you do, don't lose that tree without saplings to replace it.\n\n"
                "Grab your bread, then the book already knows which island you picked.\n\n"
                "Quests pay in Quintessence. Spend it at the Transmutation Lab in the hub (/hub, then ask the Quartermaster). "
-               "Big milestones open new shelves.",
+               "Big milestones open new sets of recipes there.",
     "crook": "Your fist is not a gardening tool.\n\n"
              "Leaves are hiding more saplings than they let on, and maybe something that wriggles.",
     "barrel": "A barrel full of garbage. The humble start of every empire.\n\n"
@@ -210,11 +210,11 @@ DESC = {
     "autocraft": "Teach it once, never craft it by hand again.\n\n"
                  "Patterns tell it how, crafting units give it room to think. The Guide has a whole section on this.",
 
-    # ------------------------------------------------------------ 9. Getting Around
+    # ------------------------------------------------------------ Movement
     "jetpack": "Falling into the void gets old.\n\n"
                "It's made of parts. EMI has them. Charge it before you jump.",
     "angel_ring": "You can fly now. Do not abuse this.\n\n"
-                  "It runs on XP while you fly. A mob farm suddenly sounds like a good idea.",
+                  "It costs nothing to use. Wear it, jump, and jump again.",
     "building_gadget": "Walls, floors and pillars in one click. Your island just got a lot bigger.\n\n"
                        "It builds from blocks in your inventory and runs on power.",
     "exchanger": "Swap a whole wall of cobble for something pretty.\n\n"
@@ -223,10 +223,10 @@ DESC = {
                   "Copy something you built. Paste it somewhere else.",
     "wands": "Simpler than gadgets. Still magic.\n\n"
              "Click a wall, it gets longer. Click the checkmark when you have one.",
-    "meka": "Fly on power instead of XP. Classy.\n\n"
+    "meka": "Armour that runs on power. Classy.\n\n"
             "The suit is just the start. Some of its upgrades let you leave the ground.",
 
-    # ------------------------------------------------------------ 10. After the Wither
+    # ------------------------------------------------------------ 8. The Descent
     "nether": "Bring a bucket of water. Oh wait.\n\n"
               "You know how portals work. Obsidian isn't as hard to get as it used to be.\n\n"
               "The Nether here is mostly empty space, but fortresses still float out there somewhere.",
@@ -270,7 +270,7 @@ DESC = {
     "reactor": "Absurd power. It can also delete a good chunk of your base.\n\n"
                "Read the Information Tablet twice. Build it far away. Then read it again.",
 
-    # ------------------------------------------------------------ 11. Making Worlds
+    # ------------------------------------------------------------ 9. Rifts
     "shards": "Shiny rocks from other worlds.\n\n"
               "There's no ore for these out here. Crushed rocks from other dimensions on your best mesh might have some.",
     "machine_frame": "The base of every RFTools machine.\n\n"
@@ -614,7 +614,7 @@ DESC["altar"] = "Everything handed over here is kept. A Tithe pays prestige poin
 # The introduction chapter
 DESC['intro_terms'] = 'The Triumvirate deals with you in one loop: earn prestige points, prestige, spend the points, then start a stronger run.\n\nRead clockwise from here. These pages only explain, so tick them and move on. Your work starts in chapter 1, Exile.'
 DESC['intro_points'] = 'Points come only from quests. A quest that pays shows "Prestige points" and a number among its rewards.\n\nThe points are paid the moment the quest is done, into one pool your whole team shares.'
-DESC['intro_sources'] = 'Milestones in the main chapters, the last quest of many side clusters, the Tithes in The Sacrifice and the island chapters pay points.\n\nYour first ones come in chapter 3, Crop Sticks. Lone Tree and Sapling islands can earn some sooner.'
+DESC['intro_sources'] = 'Milestones in the main chapters, the last quest of many side clusters, the Tithes in The Sacrifice and the island chapters pay points.\n\nThe first one open to everyone is Stone in The Sacrifice, once you have a cobble generator. The main chapters start paying in chapter 3, Crop Sticks.'
 DESC['intro_names'] = "Tithes: goods you hand over in The Sacrifice. They are taken for good.\n\nOfferings: side quests in a corner of the early chapters, open to anyone.\n\nDispensations: corner quests you can only do after buying that chapter's key."
 DESC['intro_prestige'] = "A prestige ends your run. You need at least 1 point earned during this run.\n\nThe team's leader or an officer presses P. You all return to the hub, where the Triumvirate judges the run. More points earns a kinder verdict."
 DESC['intro_lost'] = 'A prestige takes your inventory, ender chest, worn gear, XP, EMC, everything you learned for transmutation and all quest progress.\n\nYou also leave your island and start on a new one. Anything you built stays behind.'
