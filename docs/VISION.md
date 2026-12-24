@@ -15,16 +15,17 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 
 **Prestige**
 - Every prestige point comes from quest chains. Nothing else pays them.
-- There are two parallel quest lines. In the first few chapters both are open inside the chapter. In later chapters, a line has to be unlocked with a chapter key.
+- There are two parallel quest lines. In the first few chapters both are open inside the chapter. In later chapters, the second line has to be unlocked with a chapter key, and needs nothing else. It sits as its own cluster in a corner of the painting.
 - The whole team shares one pool of prestige points.
 - New worlds start in the hub, and players pick their island at its gates.
 - Prestige points buy chapter keys, islands and lab recipes. Keys and islands are sold only at the moment of prestige; recipes are sold in the hub at any time.
-- A prestige wipes the player's items and all quest progress. Keys and unspent points are kept, and so are unlocked islands, hub EMC and lab recipes.
+- A prestige wipes the player's items, XP, island EMC, learned EMC items and all quest progress. Keys and unspent points are kept, and so are unlocked islands, hub EMC and lab recipes.
 - There are no coins (2026-12-24). The hub has its own EMC, which is personal, starts at zero and never wipes, and a Transmutation Lab where the shop was. Quests make sets of recipes available, and players buy them with prestige points or a lot of hub EMC. The island's Transmutation Table refuses what the lab makes. Early recipes work from day one, late ones once the run reaches their chapter, and finale ingredients are never sold. See [LAB.md](LAB.md).
-- The prestige moment, in order: the screen fades out, with sound and story text; the Triumvirate judges the run, harshly and dismissively, based on how well it went; the team is returned to the hub; the key shop opens. Once the shop is closed, it stays closed until the next prestige.
+- The prestige moment, in order: the screen fades out, with sound and story text; the Triumvirate judges the run, harshly and dismissively, based on how well it went, and each line waits for a press; the team is returned to the hub; the key shop opens. Once the shop is closed, it stays closed until the next prestige.
 
 **EMC and the late game**
 - The pack adds an EMC mod, and EMC is available early on: the Transmutation Table arrives with Create.
+- Teammates can share island EMC and learned items by inviting each other (`/teamper invite`). See [EMC.md](EMC.md).
 - Anything that gives free EMC is locked until endless mode, which opens after the finale. Condensers and other items that don't generate free EMC are not locked.
 - The best items are gated behind a lot of time spent in created worlds.
 - A whole "sacrifice" chapter pays prestige points.
@@ -40,6 +41,8 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 **Quest book and art**
 - Every chapter has its own layout and a full pixel-art scene behind it.
 - The style is Roman and alchemical, but futuristic and arcane, in purple.
+- The first chapter, The Terms, explains prestige to players. Update it whenever a prestige rule changes.
+- Players never see raw commands, category ids or stage ids.
 - There are extra chapters, including quality-of-life ones (storage, movement, building) with mods to match.
 
 ## Not decided yet
@@ -49,7 +52,8 @@ Build the suggestion until Aleksey says otherwise, and say so in the PR. The sug
 | Question | Suggestion | Holds up |
 |---|---|---|
 | What is the faction's goal? | Finish the Magnum Opus, which the Concordance declared impossible | Last chapter |
-| How many quests does the better ending need? | 45 over all runs; one full run has about 26. Built, and set in `prestige_shop.json` | Endings |
+| How many quests does the better ending need? | 45 over all runs; one full run has 21 without any keys and 29 with all of them, plus one on an island with its own turn-ins. Built, and set in `prestige_shop.json` | Endings |
+| What are the side clusters called? | Offerings (open), Dispensations (need a key), and Tithes for the turn-ins in The Sacrifice. Set in `layout.py` | Nothing |
 | What is hub EMC called? | Quintessence. Set in `lab.json` | Nothing |
 | Can island EMC become hub EMC? | No, or farms would make it unlimited | Nothing |
 | Who gets a recipe bought with the team's points? | Only the buyer | Nothing |
@@ -58,6 +62,7 @@ Build the suggestion until Aleksey says otherwise, and say so in the PR. The sug
 
 - Prestige XP, the bar that fills with it, and points paid per filled bar.
 - The perk shop, and its perks.
+- Coins, the coin shop and its shelves. The Transmutation Lab took their place.
 - Landing on a new Classic island straight after a prestige, with no hub in between.
 - The earlier plan for how prestige works on a server. An official server running the pack is still planned.
 
