@@ -8,7 +8,9 @@ Quests pay prestige points into one pool per FTB team. A prestige ends the run a
 2. Every member online sees the fade and the Triumvirate's verdict, which depends on the points earned in this run (`Judgement.java`; the lines are in `en_us.json`).
 3. Items, ender chest, Curios, XP, stored EMC, learned EMC items and all quest progress are wiped. Members who are offline are wiped when they next log in. Points, keys, unlocked islands, Quintessence and lab recipes ([LAB.md](LAB.md)) stay.
 4. The team stands in the tribunal and the key shop opens for the leader and the officers. It survives a crash or a disconnect. Once one of them closes it, it stays closed until the next prestige.
-5. One of them picks an island at a gate; a named gate lists its own island first, and a sealed gate leads to a bought one. After that every gate leads the whole team there.
+5. One of them picks an island at a gate; each gate asks about its own island. The gate of a sold island opens once any team has bought it, and then anyone can pick that island (`isOpen` in `PrestigeActions.java` is the place to change that to gates per team). After that every gate leads the whole team there.
+
+Dying takes a player to their bed, or to the island's starting spot without one, or to the hub between runs. Skyblock Builder would send them to an island of its own; `respawn` in `PrestigeActions.java` undoes that.
 
 The old island is not deleted. It is thousands of blocks away.
 
@@ -23,7 +25,7 @@ To let everyone decide, make every member an officer in FTB Teams.
 | Pay hub EMC, once per player per run | Command reward `/prestige essence <amount> <quest_id>`, permission level 2, silent |
 | Tell the lab a quest is done | `/prestige reach <quest key>`, team reward. `gen-quests.py` adds it for every quest in `lab.json` |
 | Lock a line behind a key | A `gamestage` task with stage `prestige_key_<key id>` and `team_stage: true` |
-| Follow the island of this run | The same with stage `prestige_island_<island id>` |
+| Know if the team has started on an island, in this run or an earlier one | The same with stage `prestige_island_<island id>` |
 
 Quest ids are one word: letters, digits, `_`, `.`, `-`, `+`. `/prestige addxp` is left over from the old XP bar and does nothing.
 
@@ -54,4 +56,4 @@ Either ending opens endless mode for good:
 
 ## Operator commands
 
-`/prestige award <points> [quest_id]`, `/prestige finale`, `/prestige closeshop`, `/prestige reset` (points, keys, islands and count of your team), `/prestige rebuildhub`. For the lab, see [LAB.md](LAB.md).
+`/prestige award <points> [quest_id]`, `/prestige finale`, `/prestige closeshop`, `/prestige reset` (points, keys, islands and count of your team), `/prestige rebuildhub`, `/testkit <tier>` ([WORLDGATES.md](WORLDGATES.md)). For the lab, see [LAB.md](LAB.md).

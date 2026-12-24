@@ -35,6 +35,8 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The five current islands are open on a first run. Custom islands added later are locked behind the prestige point shop.
 - Each locked island has its own quest chapter and quest line.
 - Before unlocking an island, the player is told only the name of its chapter.
+- For now, an island one team unlocks is open to everyone, and so is its gate. Later, on servers, gates should open per team or per player (2026-12-24).
+- An island's quests stay unlocked for good once the team has started on it, also in the hub and after a prestige (2026-12-24).
 - Some quests give island-specific rewards.
 - Harder islands get extra turn-in quests for mass-produced items, at the normal point rate. No island has a prestige multiplier.
 

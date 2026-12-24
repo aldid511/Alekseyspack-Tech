@@ -13,6 +13,7 @@ import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
+import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.CommandEvent;
@@ -127,8 +128,21 @@ public final class PrestigeEvents {
         });
     }
 
-    @SubscribeEvent
+    /** From before other mods move a player who respawns. Both listeners run in the same call. */
+    private static PrestigeActions.Respawn respawn;
+
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    public static void beforeRespawn(PlayerEvent.PlayerRespawnEvent event) {
+        if (event.getEntity() instanceof ServerPlayer player) respawn = PrestigeActions.Respawn.of(player);
+    }
+
+    /** Last, to have the final say over Skyblock Builder. */
+    @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void onRespawn(PlayerEvent.PlayerRespawnEvent event) {
+        if (event.getEntity() instanceof ServerPlayer player) {
+            PrestigeActions.respawn(player, respawn);
+            respawn = null;
+        }
         if (event.getEntity() instanceof ServerPlayer player) later(1, () -> {
             if (!player.hasDisconnected()) refresh(player);
         });

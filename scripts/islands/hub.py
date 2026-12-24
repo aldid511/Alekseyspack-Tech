@@ -674,7 +674,9 @@ def judge(b, tx, tz, h):
 
 
 def gates(b):
-    """Nine gates in a horseshoe wall, three to a side. The five at the far end are open, the other four sealed."""
+    """Nine gates in a horseshoe wall, three to a side. The five at the far end are open, the other four sealed.
+
+    The mod opens the middle one on each side wall when its island is bought: BOUGHT_GATES in hub/Hub.java."""
     cx, cz = 46, 0
     for x, z, d, a in cells(cx, cz, 18.7):
         a = (a + 90) % 360 - 90                                 # -90 at the way in, 90 at the far end

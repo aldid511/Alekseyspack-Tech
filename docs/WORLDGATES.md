@@ -30,6 +30,10 @@ Aleksey took out the Impaled Icebreaker, the Mountain Tower and the Ancient Batt
 
 The code is CC BY-NC-ND 4.0 and the art is all rights reserved. The pack only links to the mod's download and copies nothing from it. Its license is non-commercial, so **ask the author (L_Ender) for written permission before the server sells anything**, or take gates VI to VIII out first.
 
+## For testing
+
+`/testkit <tier>` (needs cheats) gives the gear that should just beat a dungeon's guardian and takes you there, also if the tiers below aren't done. Used again after the guardian fell, it leads to a fresh dungeon. The kits are in `TestKit.java` and are guesses from the guardians' health and damage. Switch to survival to fight.
+
 ## How it works
 
 - The dimension is `alekseysprestige:depths`. The ground has no ores. Mithril comes only from dungeon chests and the last five bosses.

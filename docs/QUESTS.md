@@ -73,4 +73,4 @@ What the Transmutation Lab sells, and which quests open it, is in `kubejs/data/a
 - `reward_title` in `gen-quests.py` names every command reward, so no raw command is shown.
 - "The Terms" (`prologue`) is first: it explains prestige in checkmark quests. Keep it true to `docs/PRESTIGE.md`.
 - Book order: `MAIN` is the story in play order with The Sacrifice after it; `GROUPS` are the folders.
-- Island lines are in the first chapter and open on the `prestige_island_<id>` stage.
+- Island lines are in the first chapter and open on the `prestige_island_<id>` stage. The team keeps that stage for good once it has started on the island.

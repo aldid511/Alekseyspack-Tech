@@ -21,6 +21,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.Vec3;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.common.util.TriState;
@@ -37,9 +38,11 @@ import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 /** What the hub's blocks do, found by block name, and the protection around them. Creative players can still build. */
 @EventBusSubscriber(modid = AlekseysPrestige.MODID)
 public final class HubEvents {
-    /** Ticks before the same player can set off another gate. */
-    private static final int COOLDOWN = 60;
-    private static final Map<UUID, Integer> LAST_USE = new HashMap<>();
+    /** A player sets off a gate again once they have been out of it for this many ticks. */
+    private static final int OUT = 10;
+    private static final int SHOW_GATES_EVERY = 20;
+    /** The server tick each player was last seen inside a gate. */
+    private static final Map<UUID, Integer> IN_GATE = new HashMap<>();
 
     private HubEvents() {}
 
@@ -75,7 +78,7 @@ public final class HubEvents {
 
     private static void use(ServerPlayer player, String name, BlockPos pos) {
         switch (name) {
-            case "sealed_gate" -> PrestigeActions.useSealedGate(player);
+            case "sealed_gate" -> PrestigeActions.useSealedGate(player, Hub.gateIsland(pos));
             case "tribunal_seal" -> PrestigeActions.useSeal(player);
             case "coin_counter" -> player.displayClientMessage(Component.translatable("msg.alekseysprestige.ask_quartermaster"), true);
             default -> PrestigeActions.useGate(player, Hub.gateIsland(pos));
@@ -93,16 +96,29 @@ public final class HubEvents {
             }
             return;
         }
+        if (player.tickCount % SHOW_GATES_EVERY == 0) Hub.showGates(player.serverLevel());
         // The gates have a raised sill, so the feet can be in a solid part while the body stands in the swirl.
         BlockPos feet = player.blockPosition();
-        if (!isSwirl(player.level(), feet) && !isSwirl(player.level(), feet.above())) return;
-        Integer last = LAST_USE.get(player.getUUID());
-        if (last != null && player.tickCount >= last && player.tickCount - last < COOLDOWN) {
-            LAST_USE.put(player.getUUID(), player.tickCount);       // still standing in it
-            return;
-        }
-        LAST_USE.put(player.getUUID(), player.tickCount);
+        if (!inGate(player)) return;
+        int now = player.server.getTickCount();
+        Integer last = IN_GATE.put(player.getUUID(), now);
+        if (last != null && now - last < OUT) return;       // still in it
         PrestigeActions.useGate(player, Hub.gateIsland(feet));
+        if (inGate(player)) stepOut(player);
+    }
+
+    private static boolean inGate(ServerPlayer player) {
+        BlockPos feet = player.blockPosition();
+        return Hub.contains(player) && (isSwirl(player.level(), feet) || isSwirl(player.level(), feet.above()));
+    }
+
+    /** Back in front of a gate that didn't take them anywhere, so walking in again always works. */
+    private static void stepOut(ServerPlayer player) {
+        BlockPos feet = player.blockPosition();
+        BlockState gate = player.level().getBlockState(isSwirl(player.level(), feet) ? feet : feet.above());
+        if (!gate.hasProperty(SculptureBlock.FACING)) return;
+        Vec3 out = player.position().relative(gate.getValue(SculptureBlock.FACING), 2);
+        player.teleportTo(player.serverLevel(), out.x, out.y, out.z, player.getYRot(), player.getXRot());
     }
 
     /** The part of a gate one can walk into. Its other parts are solid. */
@@ -114,7 +130,7 @@ public final class HubEvents {
 
     @SubscribeEvent
     public static void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
-        LAST_USE.remove(event.getEntity().getUUID());
+        IN_GATE.remove(event.getEntity().getUUID());
     }
 
     // ---- protection ----

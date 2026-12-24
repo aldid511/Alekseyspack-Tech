@@ -94,7 +94,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d61128ac25f5e716380da29d6c14e31402b72c7e1c91d206941a67dec65a3c83"
+hash = "5335b9947dbcd22a5ac1360a234a4360ce3472ed693c70c2a3601027daf0ed08"
 
 [[files]]
 file = "config/iris.properties"

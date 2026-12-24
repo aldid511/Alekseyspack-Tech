@@ -291,7 +291,7 @@
 	]
 	quest.1112BAA784608BBE.title: "Coils for the Company"
 	quest.1156971D2B229C43.quest_desc: [
-		"Buy the island in the prestige shop and start a run on it to open this."
+		"Buy the island in the prestige shop and start a run on it to open this. It stays open in every later run."
 	]
 	quest.1156971D2B229C43.title: "Under Seal"
 	quest.12563A5F7F1F052E.quest_desc: [
@@ -657,7 +657,7 @@
 	]
 	quest.2AED3FB9C4DAE8A5.title: "Enrichment Chamber"
 	quest.2B264995D8DA71A1.quest_desc: [
-		"Buy the island in the prestige shop and start a run on it to open this."
+		"Buy the island in the prestige shop and start a run on it to open this. It stays open in every later run."
 	]
 	quest.2B264995D8DA71A1.title: "Under Seal"
 	quest.2B785F08124567C3.quest_desc: [
