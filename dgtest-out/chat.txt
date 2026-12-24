@@ -1,0 +1,31 @@
+[17:07:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgkey F1
+[17:08:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot gates-day
+[17:08:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot gates-night
+[17:08:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot gate-close
+[17:08:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot quests
+[17:08:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgkey Escape
+[17:08:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dg tier 1 at alekseysprestige:depths -73228 71 505
+[17:08:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot dungeon-1
+[17:09:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dg tier 2 at alekseysprestige:depths -62985 72 477
+[17:09:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot dungeon-2
+[17:09:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dg tier 3 at alekseysprestige:depths -52721 70 505
+[17:09:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot dungeon-3
+[17:09:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dg tier 4 at alekseysprestige:depths -42484 75 472
+[17:09:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot dungeon-4
+[17:10:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dg tier 5 at alekseysprestige:depths -32246 72 543
+[17:10:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot dungeon-5
+[17:10:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dg tier 6 at alekseysprestige:depths -22028 72 490
+[17:10:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot dungeon-6
+[17:10:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dg tier 7 at alekseysprestige:depths -11762 73 547
+[17:10:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot dungeon-7
+[17:10:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dg tier 8 at alekseysprestige:depths -1472 -21 540
+[17:11:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot dungeon-8
+[17:11:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dg tier 9 at alekseysprestige:depths 8730 88 517
+[17:11:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot dungeon-9
+[17:11:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgkey F5
+[17:11:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgkey F5
+[17:11:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot recall-1
+[17:11:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot recall-2
+[17:11:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot recall-3
+[17:11:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dgshot recall-hub
+[17:11:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] dg end

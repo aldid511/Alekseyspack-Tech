@@ -1,0 +1,2 @@
+OK: the player is in the test world
+PASS: the game started, opened the test world and drew the hub.
