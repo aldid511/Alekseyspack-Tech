@@ -6,6 +6,7 @@ import com.mojang.brigadier.arguments.StringArgumentType;
 import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import dev.aleksey.prestige.data.PrestigeData;
+import dev.aleksey.prestige.depths.Dungeon;
 import dev.aleksey.prestige.depths.TestKit;
 import dev.aleksey.prestige.data.TeamPrestige;
 import dev.aleksey.prestige.hub.Hub;
@@ -42,7 +43,7 @@ public final class PrestigeCommands {
             return 1;
         }));
         event.getDispatcher().register(Commands.literal("testkit").requires(s -> s.hasPermission(2))
-                .then(Commands.argument("tier", IntegerArgumentType.integer(1, 9)).executes(ctx -> {
+                .then(Commands.argument("tier", IntegerArgumentType.integer(1, Dungeon.values().length)).executes(ctx -> {
                     TestKit.use(ctx.getSource().getPlayerOrException(), IntegerArgumentType.getInteger(ctx, "tier"));
                     return 1;
                 })));

@@ -26,6 +26,10 @@ Nine gates lead to nine dungeons from Iron's Spells 'n Spellbooks. The last one 
 
 The tiers are Claude's reading of the mod's mobs and loot, not a fight-tested order.
 
+## For testing
+
+`/testkit <tier>` (needs cheats) gives the gear that should just beat a dungeon's guardian and takes you there, also if the tiers below aren't done. Used again after the guardian fell, it leads to a fresh dungeon. The kits are in `TestKit.java` and are guesses from the guardians' health and damage. Switch to survival to fight.
+
 ## How it works
 
 - The dimension is `alekseysprestige:depths`. The ground has no ores. Mithril comes only from dungeon chests and the last two bosses.

@@ -18,7 +18,7 @@ The prestige mod places the hub in the overworld at -64 100 -20000 the first tim
 - Nobody outside creative can break, place or use blocks there, take damage, or fall off. Hostile mobs don't spawn.
 - Operators can run `/prestige rebuildhub`.
 
-What the mod's blocks do goes by block name (`hub/HubEvents.java`): `island_gate`, `sealed_gate`, `return_portal`, `tribunal_seal`, `coin_counter`. `coin_counter` is the bench of the Transmutation Lab and keeps its old id. The lab opens by talking to the Quartermaster (`hub/HubNpc.java`). See [PRESTIGE.md](PRESTIGE.md).
+What the mod's blocks do goes by block name (`hub/HubEvents.java`): `island_gate`, `sealed_gate`, `return_portal`, `tribunal_seal`, `coin_counter`. Two sealed gates open when their island is bought (`BOUGHT_GATES` in `hub/Hub.java`). `coin_counter` is the bench of the Transmutation Lab and keeps its old id. The lab opens by talking to the Quartermaster (`hub/HubNpc.java`). See [PRESTIGE.md](PRESTIGE.md).
 
 ## People, paintings and labels
 

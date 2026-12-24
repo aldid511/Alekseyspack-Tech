@@ -474,7 +474,7 @@ second_line("magnum_opus", "opus_begin", True, 4, [
     ("echo_cubes", "Eight Cubes", [item(f"{MEK}:ultimate_energy_cube", 8)]),
 ])
 
-# Which island this run is on: the mod sets the stage.
+# Which islands the team has started on, in this run or an earlier one: the mod sets the stage.
 c = next(x[3] for x in CHAPTERS if x[0] == "island_life")
 # one gift for whichever of the first five islands this run is on; the harder ones have turn-ins too
 for _isle, _name, _gift in (

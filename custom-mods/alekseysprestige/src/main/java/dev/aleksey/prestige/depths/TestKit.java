@@ -22,11 +22,21 @@ import net.neoforged.neoforge.items.ItemHandlerHelper;
  * the guardians' health and damage. Nothing the player has is replaced.
  */
 public final class TestKit {
+    private enum Kit { IRON, DIAMOND, NETHERITE }
+
     private TestKit() {}
+
+    private static Kit kitFor(Dungeon dungeon) {
+        return switch (dungeon) {
+            case MANGROVE_HUT, IMPALED_ICEBREAKER, MOUNTAIN_TOWER, PYROMANCER_TOWER -> Kit.IRON;    // 60 health, 3 damage and spells
+            case EVOKER_FORT, ICE_SPIDER_DEN, ANCIENT_BATTLEGROUND -> Kit.DIAMOND;      // 50 to 60 health, up to 10 damage, several at once
+            case CATACOMBS, CITADEL -> Kit.NETHERITE;                                   // 500 and 1000 health
+        };
+    }
 
     public static void use(ServerPlayer player, int tier) {
         Dungeon dungeon = Dungeon.ofTier(tier).orElseThrow();
-        for (ItemStack stack : kit(player, tier)) {
+        for (ItemStack stack : kit(player, dungeon)) {
             EquipmentSlot slot = player.getEquipmentSlotForItem(stack);
             if (slot != EquipmentSlot.MAINHAND && player.getItemBySlot(slot).isEmpty()) player.setItemSlot(slot, stack);
             else ItemHandlerHelper.giveItemToPlayer(player, stack);
@@ -34,18 +44,19 @@ public final class TestKit {
         Depths.visitForTest(player, dungeon);
     }
 
-    private static List<ItemStack> kit(ServerPlayer player, int tier) {
+    private static List<ItemStack> kit(ServerPlayer player, Dungeon dungeon) {
         List<ItemStack> kit = new ArrayList<>();
-        if (tier <= 4) {            // 60 health, 3 damage and spells
+        Kit level = kitFor(dungeon);
+        if (level == Kit.IRON) {
             armor(player, kit, 0, Items.IRON_HELMET, Items.IRON_CHESTPLATE, Items.IRON_LEGGINGS, Items.IRON_BOOTS);
             kit.add(with(player, Items.IRON_SWORD, Map.of()));
             kit.add(with(player, Items.BOW, Map.of()));
-        } else if (tier <= 7) {     // 50 to 60 health, up to 10 damage, several at once
+        } else if (level == Kit.DIAMOND) {
             armor(player, kit, 2, Items.DIAMOND_HELMET, Items.DIAMOND_CHESTPLATE, Items.DIAMOND_LEGGINGS, Items.DIAMOND_BOOTS);
             kit.add(with(player, Items.DIAMOND_SWORD, Map.of(Enchantments.SHARPNESS, 3)));
             kit.add(with(player, Items.BOW, Map.of(Enchantments.POWER, 3)));
             kit.add(new ItemStack(Items.GOLDEN_APPLE, 2));
-        } else {                    // 500 and 1000 health
+        } else {
             armor(player, kit, 4, Items.NETHERITE_HELMET, Items.NETHERITE_CHESTPLATE, Items.NETHERITE_LEGGINGS, Items.NETHERITE_BOOTS);
             kit.add(with(player, Items.NETHERITE_SWORD, Map.of(Enchantments.SHARPNESS, 5)));
             kit.add(with(player, Items.BOW, Map.of(Enchantments.POWER, 5)));
@@ -54,7 +65,7 @@ public final class TestKit {
         kit.add(new ItemStack(Items.SHIELD));
         kit.add(new ItemStack(Items.ARROW, 64));
         kit.add(new ItemStack(Items.COOKED_BEEF, 32));
-        if (tier == 9) {            // calls the guardian
+        if (dungeon == Dungeon.CITADEL) {       // calls the guardian
             kit.add(new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.fromNamespaceAndPath("irons_spellbooks", "cinderous_soulcaller"))));
         }
         return kit;
