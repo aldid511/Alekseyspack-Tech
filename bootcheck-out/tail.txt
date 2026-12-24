@@ -1,40 +1,40 @@
-[19:04:52] [Server thread/INFO] [BOOTTEST/]: BT t=930 [second player] position packet 15009.50 79.000 4014.50
-[19:04:52] [Server thread/INFO] [BOOTTEST/]: BT t=930 [second player] chose without buying 15009.50 79.000 4014.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=15009, y=79, z=4014} home=cold_athanor BlockPos{x=15009, y=79, z
-[19:04:52] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] payload ftbquests:update_task_progress_message
-[19:04:52] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] payload ftbquests:object_started_message
-[19:04:52] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] payload ftbquests:object_completed_message
-[19:04:52] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] payload ftbquests:notify_completion_message
-[19:04:52] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] chat +4,000 Quintessence
-[19:04:52] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] payload ftbquests:notify_reward_message
-[19:04:52] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] payload ftbquests:claim_reward_response_message
-[19:04:52] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] payload ftbquests:toggle_pinned_response_message
-[19:04:57] [Server thread/INFO] [BOOTTEST/]: BT t=1040 [second player] QUESTS second player 146B4114DA4D762C quest=true done=false canStart=true; 1156971D2B229C43 quest=true done=true canStart=true; locked=false stages=[prestige_island_cold_athanor] gameTime=1099
-[19:04:57] [Server thread/INFO] [BOOTTEST/]: BT t=1040 [second player] DONE
-[19:05:32] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
-[19:05:32] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world_new): All chunks are saved
-[19:05:32] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[19:05:32] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (depths): All chunks are saved
-[19:05:32] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (pocket_dimension): All chunks are saved
-[19:05:32] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[19:05:32] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (spatial_storage): All chunks are saved
-[19:05:32] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
-[19:05:32] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping the server
-[19:05:42] [Server thread/INFO] [co.al.as.AStages/]: [AStagesPlugin] Called method `onReload` for phase SERVER_STOPPING
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world_new]'/minecraft:overworld
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world_new]'/minecraft:the_nether
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world_new]'/alekseysprestige:depths
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world_new]'/irons_spellbooks:pocket_dimension
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world_new]'/minecraft:the_end
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world_new]'/ae2:spatial_storage
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world_new): All chunks are saved
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (depths): All chunks are saved
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (pocket_dimension): All chunks are saved
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (spatial_storage): All chunks are saved
-[19:05:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
-[19:05:42] [Server thread/INFO] [co.al.as.AStages/]: [AStagesPlugin] Called method `onReload` for phase SERVER_STOPPED
+		supermartijn642corelib-1.1.28-neoforge-mc1.21.jar |SuperMartijn642's Core Lib    |supermartijn642corelib        |1.1.28              |Manifest: NOSIGNATURE
+		TeamProjectE-Reborn-neoforge-1.21.1-v1.1.0.jar    |Team ProjectE Reborn          |teamprojecte_reborn           |1.21.1-v1.1.0       |Manifest: NOSIGNATURE
+		theurgy-1.21.1-neoforge-1.80.1.jar                |Theurgy                       |theurgy                       |1.80.1              |Manifest: NOSIGNATURE
+		titanium-1.21-4.0.57.jar                          |Titanium                      |titanium                      |4.0.57              |Manifest: NOSIGNATURE
+		toms_storage-1.21-2.4.2.jar                       |Tom's Simple Storage Mod      |toms_storage                  |2.4.2               |Manifest: NOSIGNATURE
+		xaerominimap-neoforge-1.21.1-26.6.0.jar           |Xaero's Minimap               |xaerominimap                  |26.6.0              |Manifest: NOSIGNATURE
+		xaeroworldmap-neoforge-1.21.1-1.47.0.jar          |Xaero's World Map             |xaeroworldmap                 |1.47.0              |Manifest: NOSIGNATURE
+		xaerolib-neoforge-1.21.1-1.7.3.jar                |XaeroLib                      |xaerolib                      |1.7.3               |Manifest: NOSIGNATURE
+	Crash Report UUID: cbd374c4-f597-45a2-aa32-11c8de8131ea
+	FML: 4.0.45
+	NeoForge: 21.1.268
+[19:11:23] [main/ERROR] [minecraft/Main]: Failed to start the minecraft server
+net.neoforged.fml.ModLoadingException: Loading errors encountered:
+	- Aleksey's Prestige (alekseysprestige) has failed to load correctly
+	  java.lang.RuntimeException: java.lang.RuntimeException: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.waitForFuture(ModLoader.java:281) ~[loader-4.0.45.jar%2359!/:4.0] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.dispatchParallelTask(ModLoader.java:244) ~[loader-4.0.45.jar%2359!/:4.0] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.constructMods(ModLoader.java:152) ~[loader-4.0.45.jar%2359!/:4.0] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModLoader.gatherAndInitializeMods(ModLoader.java:142) ~[loader-4.0.45.jar%2359!/:4.0] {}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.internal.CommonModLoader.begin(CommonModLoader.java:49) ~[neoforge-21.1.268-universal.jar%23197!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.server.loading.ServerModLoader.load(ServerModLoader.java:34) ~[neoforge-21.1.268-universal.jar%23197!/:?] {re:classloading}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.Main.main(Main.java:124) ~[server-1.21.1-20240808.144430-srg.jar%23196!/:?] {re:mixin,re:classloading,pl:mixin:A}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:136) ~[loader-4.0.45.jar%2359!/:4.0] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.serverService(CommonLaunchHandler.java:128) ~[loader-4.0.45.jar%2359!/:4.0] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonServerLaunchHandler.runService(CommonServerLaunchHandler.java:32) ~[loader-4.0.45.jar%2359!/:4.0] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) ~[loader-4.0.45.jar%2359!/:4.0] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.5.jar%2364!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.5.jar%2364!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.5.jar%2364!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.5.jar%2364!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%2364!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%2364!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%2364!/:?] {}
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?] {}
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?] {}
+CHECK> save-all flush
+CHECK> stop
