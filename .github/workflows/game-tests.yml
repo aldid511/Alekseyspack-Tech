@@ -70,6 +70,7 @@ jobs:
       fail-fast: false
       matrix:
         side: [server, client]
+        again: [1, 2, 3, 4]
     env:
       GAME: /tmp/pack/game
     steps:
