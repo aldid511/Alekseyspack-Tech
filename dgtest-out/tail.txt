@@ -1,60 +1,60 @@
-	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:267) ~[server-1.21.1-20240808.144430-srg.jar%23196!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_wai
-	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {}
-[16:11:07] [Server thread/ERROR] [BOOTTEST/]: BT FAILED at 2170
-java.lang.NullPointerException: Cannot invoke "net.minecraft.world.level.levelgen.structure.StructureStart.getBoundingBox()" because "s" is null
-	at TRANSFORMER/alekseysprestige@0.1.17/dev.aleksey.prestige.depths.BootTest.survey(BootTest.java:100) ~[alekseysprestige-0.1.17.jar%23199!/:?] {re:classloading}
-	at TRANSFORMER/alekseysprestige@0.1.17/dev.aleksey.prestige.depths.BootTest.onTick(BootTest.java:168) ~[alekseysprestige-0.1.17.jar%23199!/:?] {re:classloading}
-	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%2362!/:?] {}
-	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328) ~[bus-8.0.5.jar%2362!/:?] {}
-	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.event.EventHooks.fireServerTickPre(EventHooks.java:1023) ~[neoforge-21.1.268-universal.jar%23197!/:?] {re:classloading}
-	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:915) ~[server-1.21.1-20240808.144430-srg.jar%23196!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waitin
-	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:707) ~[server-1.21.1-20240808.144430-srg.jar%23196!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waiting
-	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:267) ~[server-1.21.1-20240808.144430-srg.jar%23196!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_wai
-	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {}
-[16:11:11] [Server thread/ERROR] [BOOTTEST/]: BT FAILED at 2450
-java.lang.NullPointerException: Cannot invoke "net.minecraft.world.level.levelgen.structure.StructureStart.getBoundingBox()" because "s" is null
-	at TRANSFORMER/alekseysprestige@0.1.17/dev.aleksey.prestige.depths.BootTest.survey(BootTest.java:100) ~[alekseysprestige-0.1.17.jar%23199!/:?] {re:classloading}
-	at TRANSFORMER/alekseysprestige@0.1.17/dev.aleksey.prestige.depths.BootTest.onTick(BootTest.java:168) ~[alekseysprestige-0.1.17.jar%23199!/:?] {re:classloading}
-	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%2362!/:?] {}
-	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328) ~[bus-8.0.5.jar%2362!/:?] {}
-	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.event.EventHooks.fireServerTickPre(EventHooks.java:1023) ~[neoforge-21.1.268-universal.jar%23197!/:?] {re:classloading}
-	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:915) ~[server-1.21.1-20240808.144430-srg.jar%23196!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waitin
-	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:707) ~[server-1.21.1-20240808.144430-srg.jar%23196!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waiting
-	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:267) ~[server-1.21.1-20240808.144430-srg.jar%23196!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_wai
-	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {}
-[16:11:15] [Server thread/ERROR] [BOOTTEST/]: BT FAILED at 2730
-java.lang.NullPointerException: Cannot invoke "net.minecraft.world.level.levelgen.structure.StructureStart.getBoundingBox()" because "s" is null
-	at TRANSFORMER/alekseysprestige@0.1.17/dev.aleksey.prestige.depths.BootTest.survey(BootTest.java:100) ~[alekseysprestige-0.1.17.jar%23199!/:?] {re:classloading}
-	at TRANSFORMER/alekseysprestige@0.1.17/dev.aleksey.prestige.depths.BootTest.onTick(BootTest.java:168) ~[alekseysprestige-0.1.17.jar%23199!/:?] {re:classloading}
-	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%2362!/:?] {}
-	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328) ~[bus-8.0.5.jar%2362!/:?] {}
-	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.event.EventHooks.fireServerTickPre(EventHooks.java:1023) ~[neoforge-21.1.268-universal.jar%23197!/:?] {re:classloading}
-	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:915) ~[server-1.21.1-20240808.144430-srg.jar%23196!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waitin
-	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:707) ~[server-1.21.1-20240808.144430-srg.jar%23196!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_waiting
-	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:267) ~[server-1.21.1-20240808.144430-srg.jar%23196!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.fix_loop_spin_wai
-	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {}
-[16:11:16] [Server thread/INFO] [BOOTTEST/]: BT recall +50 3, 180, -400 in minecraft:overworld hub=false
-[16:11:17] [Server thread/INFO] [BOOTTEST/]: BT recall +66 3, 180, -400 in minecraft:overworld hub=false
-[16:11:17] [Server thread/INFO] [BOOTTEST/]: BT broken: Block{minecraft:air} drops [1 alekseysprestige:dungeon_worldgate_1]
-[16:11:17] [Server thread/INFO] [BOOTTEST/]: BT chat: +5 prestige points for the team
-[16:11:20] [Server thread/INFO] [BOOTTEST/]: BT after a prestige runs=1 visits={}
-[16:11:20] [Server thread/INFO] [BOOTTEST/]: BT DONE
-[16:11:20] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping the server
-[16:11:20] [Server thread/INFO] [co.al.as.AStages/]: [AStagesPlugin] Called method `onReload` for phase SERVER_STOPPING
-[16:11:20] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
-[16:11:20] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
-[16:11:20] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
-[16:11:21] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[16:11:23] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/alekseysprestige:depths
-[16:11:23] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[16:11:23] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[16:11:23] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/irons_spellbooks:pocket_dimension
-[16:11:23] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/ae2:spatial_storage
-[16:11:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[16:11:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (depths): All chunks are saved
-[16:11:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[16:11:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[16:11:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (pocket_dimension): All chunks are saved
-[16:11:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (spatial_storage): All chunks are saved
-[16:11:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
-[16:11:23] [Server thread/INFO] [co.al.as.AStages/]: [AStagesPlugin] Called method `onReload` for phase SERVER_STOPPED
+[16:18:12] [Server thread/INFO] [BOOTTEST/]: BT   goal -9051590, -27, 524 closest walk 1.4 blocks away reach 5753
+[16:18:12] [Server thread/INFO] [BOOTTEST/]: BT   goal -9051594, -27, 541 closest walk 1.4 blocks away reach 5753
+[16:18:12] [Server thread/INFO] [BOOTTEST/]: BT   goal -9051587, -27, 541 closest walk 1.4 blocks away reach 5753
+[16:18:12] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 11 light 10
+[16:18:13] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:18:16] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier IX: Citadel of Tyros
+[16:18:16] [Server thread/INFO] [BOOTTEST/]: BT TRIP CITADEL took 307 ms, now -9041433, 71, 579 in alekseysprestige:depths hub=false yaw -180.0
+[16:18:19] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2836ms or 56 ticks behind
+[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT SURVEY CITADEL box y 56..149 size 227x213 pieces 90 first BoundingBox{minX=-9041458, minY=68, minZ=462, maxX=-9041408, maxY=137, maxZ=512} biome throne_of_embers ground 66
+[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cursed_armor_stand=8} ores {ancient_debris=10} goals {trial_spawner=6}
+[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   goal -9041433, 74, 487 closest walk 25.8 blocks away reach 58043
+[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   goal -9041409, 89, 430 closest walk 19.2 blocks away reach 58043
+[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   goal -9041421, 89, 544 closest walk 14.8 blocks away reach 58043
+[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   goal -9041389, 89, 489 closest walk 17.7 blocks away reach 58043
+[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   goal -9041376, 89, 499 closest walk 15.6 blocks away reach 58043
+[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   goal -9041360, 89, 489 closest walk 19.2 blocks away reach 58043
+[16:18:24] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 109 light 10
+[16:18:25] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:18:28] [Server thread/INFO] [BOOTTEST/]: BT chat: Tier IX: Citadel of Tyros
+[16:18:28] [Server thread/INFO] [BOOTTEST/]: BT TRIP CITADEL took 244 ms, now -9032143, 70, 487 in alekseysprestige:depths hub=false yaw 89.999985
+[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT SURVEY CITADEL box y 57..150 size 161x233 pieces 91 first BoundingBox{minX=-9032242, minY=69, minZ=462, maxX=-9032192, maxY=138, maxZ=512} biome throne_of_embers ground 70
+[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   chests {}
+[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   mobs {irons_spellbooks:cursed_armor_stand=8} ores {ancient_debris=7} goals {trial_spawner=8}
+[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   goal -9032258, 90, 542 closest walk 19.6 blocks away reach 45822
+[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   goal -9032241, 90, 544 closest walk 19.2 blocks away reach 45822
+[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   goal -9032229, 90, 434 closest walk 15.6 blocks away reach 45822
+[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   goal -9032215, 90, 408 closest walk 14.8 blocks away reach 45822
+[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   goal -9032215, 90, 443 closest walk 19.2 blocks away reach 45822
+[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   goal -9032217, 75, 487 closest walk 25.8 blocks away reach 45822
+[16:18:33] [Server thread/INFO] [BOOTTEST/]: BT   walkMs 83 light 10
+[16:18:34] [Server thread/INFO] [BOOTTEST/]: BT back at 3, 180, -399 in minecraft:overworld hub=false
+[16:18:37] [Server thread/INFO] [BOOTTEST/]: BT visits [1, 2, 3, 4, 5, 6, 7, 8, 9]
+[16:18:37] [Server thread/INFO] [BOOTTEST/]: BT chat: The hub is calling you back...
+[16:18:37] [Server thread/INFO] [BOOTTEST/]: BT recall used at 3, 180, -399 in minecraft:overworld hub=false
+[16:18:39] [Server thread/INFO] [BOOTTEST/]: BT recall +50 3, 180, -399 in minecraft:overworld hub=false
+[16:18:40] [Server thread/INFO] [BOOTTEST/]: BT recall +66 0, 131, -19890 in minecraft:overworld hub=true
+[16:18:40] [Server thread/INFO] [BOOTTEST/]: BT broken: Block{minecraft:air} drops [1 alekseysprestige:dungeon_worldgate_1]
+[16:18:40] [Server thread/INFO] [BOOTTEST/]: BT chat: +5 prestige points for the team
+[16:18:43] [Server thread/INFO] [BOOTTEST/]: BT after a prestige runs=1 visits={}
+[16:18:43] [Server thread/INFO] [BOOTTEST/]: BT DONE
+[16:18:45] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping the server
+[16:18:45] [Server thread/INFO] [co.al.as.AStages/]: [AStagesPlugin] Called method `onReload` for phase SERVER_STOPPING
+[16:18:45] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[16:18:45] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[16:18:45] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[16:18:45] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[16:18:46] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/alekseysprestige:depths
+[16:18:46] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[16:18:46] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/irons_spellbooks:pocket_dimension
+[16:18:46] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[16:18:46] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/ae2:spatial_storage
+[16:18:46] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[16:18:46] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (depths): All chunks are saved
+[16:18:46] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:18:46] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (pocket_dimension): All chunks are saved
+[16:18:46] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:18:46] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (spatial_storage): All chunks are saved
+[16:18:46] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[16:18:46] [Server thread/INFO] [co.al.as.AStages/]: [AStagesPlugin] Called method `onReload` for phase SERVER_STOPPED
