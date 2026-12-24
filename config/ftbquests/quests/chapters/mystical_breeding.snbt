@@ -46,9 +46,15 @@
 			id: "646ECEEB0B7B8EBC"
 			rewards: [
 				{
-					amount: 10
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.inferium_essence"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "06DC8706FE9D4BD6"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -74,9 +80,15 @@
 			id: "626BCEE867A9BFB4"
 			rewards: [
 				{
-					amount: 10
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.inferium_seeds"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "2BDA7778E0137007"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -100,9 +112,15 @@
 			id: "04CABDCDF8372ACF"
 			rewards: [
 				{
-					amount: 10
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.crop_sticks"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "60CDE8124766330C"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -126,9 +144,15 @@
 			id: "58FEDA376A383F68"
 			rewards: [
 				{
-					amount: 10
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.analyzer"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "32F93D7E4D021CCD"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -165,9 +189,15 @@
 					xp_levels: 5
 				}
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 mystical_breeding.first_cross"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7E70C365062F8BE2"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -216,9 +246,15 @@
 			id: "661E313AF13F27D0"
 			rewards: [
 				{
-					amount: 10
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.farmland"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "53870C6C546CBCD9"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -242,9 +278,15 @@
 			id: "57D3D121543C3EB3"
 			rewards: [
 				{
-					amount: 10
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.tier1"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7A52A6D77BCAD237"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -285,9 +327,15 @@
 			id: "6EFC1F8B234A8281"
 			rewards: [
 				{
-					amount: 10
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.infusion_crystal"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6ACDCA6552B3A2BF"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -311,9 +359,27 @@
 			id: "600BCFCF026C422D"
 			rewards: [
 				{
-					amount: 10
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.prudentium"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0DD91556B7A95229"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach prudentium"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "577E37F0DA7D7D3C"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -346,9 +412,15 @@
 			id: "6CBD453C3486F3D1"
 			rewards: [
 				{
-					amount: 10
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.tier2"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6346077A0ACDA1F7"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -384,9 +456,15 @@
 					xp_levels: 10
 				}
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 mystical_breeding.iron_crop"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3DF9936B486B0217"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -414,9 +492,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 10
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.stats"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "41E110FA2DCEB42A"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -435,9 +519,15 @@
 			id: "2D7F67DFEBEDFFE4"
 			rewards: [
 				{
-					amount: 10
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.gold_crop"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "72600DEABEA179D1"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -466,9 +556,15 @@
 					xp_levels: 20
 				}
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 mystical_breeding.diamond_crop"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "47718AD5672C8949"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -477,6 +573,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "79FB2E9363B771A6"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach diamond_crop"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "15CDC78F53CDF81C"
 					permission_level: 2
 					silent: true
 					team_reward: true
@@ -507,9 +615,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 10
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.harvester"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7DE3AE09745BCEE9"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -530,9 +644,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 10
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.tithe_inferium"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "65E696D43AE056A1"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -554,9 +674,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 10
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.tithe_prudentium"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0AF16A214E689A75"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -582,9 +708,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 mystical_breeding.tithe_iron"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "41DF2FE677D9F9A2"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -593,6 +725,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "5CA4FD16D58D9F4F"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach tithe_iron"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "43B78A6CD0DCA12B"
 					permission_level: 2
 					silent: true
 					team_reward: true

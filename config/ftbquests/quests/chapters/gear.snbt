@@ -64,9 +64,15 @@
 			id: "3BED08094D020C6F"
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 gear.jetpack"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3279FC5435AE261F"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -103,9 +109,15 @@
 					xp_levels: 10
 				}
 				{
-					amount: 75
+					auto: "enabled"
+					command: "/prestige essence 7500 gear.angel_ring"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "231F82AF40E702F7"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -142,9 +154,15 @@
 			id: "156CDB4BC3C6BA80"
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 gear.building_gadget"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "381C610566624222"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -168,9 +186,15 @@
 			id: "4C63A7C2F89BCCB7"
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 gear.exchanger"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0ADB4C92D8DCB46E"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -193,9 +217,15 @@
 			id: "5C83CFB66FBDC49E"
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 gear.copy_paste"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "10269FCF6F51AFBE"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -219,9 +249,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 gear.wands"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "43DC5B0AAD7C30D7"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -241,9 +277,15 @@
 			id: "7F0309598260C9A1"
 			rewards: [
 				{
-					amount: 100
+					auto: "enabled"
+					command: "/prestige essence 10000 gear.meka"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "036A0F82B93AD32B"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "gear"
@@ -268,9 +310,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 gear.key_gear"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6F7FB23E230560CC"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -296,9 +344,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 gear.outfit_coils"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "11E76231E5EB40A9"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -332,9 +386,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 gear.outfit_helmet"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0179D0DAD75B722F"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -359,9 +419,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 75
+					auto: "enabled"
+					command: "/prestige essence 7500 gear.outfit_legs"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "1D1A09CC3040ECE3"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"

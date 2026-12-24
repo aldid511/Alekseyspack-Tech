@@ -10,79 +10,79 @@ hash = "9d172b7b6ce5e3b90553cb801af88f016889977960539b73d2beb45e3f23a14e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/atelier.snbt"
-hash = "37261faf8757fdfe5d2b4ffe0be5120f2e5de234c215bcf1c0f133ff481baa3a"
+hash = "d726bd2809b0d6f9f0d21246d3f2e6540145c10976ef0172dc1c29e0b3876f3f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_wither.snbt"
-hash = "e971240e3d7ea52eabc47178764a6005f03446130f359342c9e90003a427e675"
+hash = "bff89d71bb2455a1e75d9e3194d2fc4d00f4b5327862f433424f2c501df37eb5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "80dae851196a46277b1ef23affb51a0a4f1578733beb20ab3a5047d8c8920cb1"
+hash = "3bd95cfb986a8c494a0d02c9660677035ac3b455a7ea71718edca5d4f354ca9e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gear.snbt"
-hash = "011af6f4ea2af7ff7911207c26f6273ff9146664d08b8dcff4372ed8a5e00070"
+hash = "d3668d2b3f906ec056f44776e52e101b1fbd8671dcc96b3e764f4b872a66454e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"
-hash = "493d3dfeb485de85915948c1d02552ff26d0a7498877ed539b8acd9c89886538"
+hash = "354f3aa3d16a5eb1b760ed401169a974cefd409eff7c4b97966c6f3aeb17c95f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_broken_ring.snbt"
-hash = "0a9144357f94f1110b9fdd832a8454be53dedec05952a0e10808c60169e1bdc6"
+hash = "407342b40bcbb0bfb3e306c18329e4fc2a67092345e470924491ad8b2bf8fc90"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_cold_athanor.snbt"
-hash = "7554b756f9d00aec381140ad0de1f21ecc985b15f0819837fa698408bde10e75"
+hash = "7323f7164817e5eec6b71deef78f9fdb204cb8e4a86ba00d8f5d4037ac808b79"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_life.snbt"
-hash = "71194176ac81342421a3512c5298ed5a54db7fa8160d0be9ab198c5e2457891d"
+hash = "8fb0991860444f9a2c93b352c2cb84eb4466712f483ac8e1e10973e9491bd62a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magnum_opus.snbt"
-hash = "53f26a9228724338b320b0c26ced8e37d30f1bbdf67254f02b85a05f107ce768"
+hash = "5492d526d07201aad1b69fe770aae8cb91cd63c645a627dd65218f1ba89bbc0e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "e454e5c4c02bc72118f8dbb3c9ae486092f482fb47ead7add10076484cd83f42"
+hash = "8df33740f7f1d25fa9cf67dd983b8d5269dd60d586defd1e2f7edf84de029e58"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mystical_breeding.snbt"
-hash = "887c6c7ea0b1ef6000338b293c1845f13051e2fc098560b262328f2385328334"
+hash = "26e18772009a308685d9a31c6346325214c022454af516a0a174732c5f69c761"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/new_worlds.snbt"
-hash = "3e765f8f5d8066d2687e24a6a184b34de03f0c0a3ecd2c413fb12ffbe55dfdad"
+hash = "52bd71b9974b375033e9ad9e243c9a93630148739cdd987b4b569961349d1aa3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ores_from_dust.snbt"
-hash = "c18a2cd236927056400377364f06c8041279048c25bbd1fd53925155a53f5ec7"
+hash = "e381ef6a8a8ca512891e338c98ab5e1379d480e15e31e020115df102c910e46b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/prologue.snbt"
-hash = "9418f374db081c0f6586be6941822f28e4e5df00f84c98b4dfac71505f2db54d"
+hash = "ee1bec9809e03c0a7fd5f6ba6ee1244cb767a746341a90cb9f0e134da578238d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/resource_animals.snbt"
-hash = "189567aac06a00d4097a42c393af34fad370cb809182a78a3c056e9865840628"
+hash = "6e7dadc5e67e45d87262449ce4af0b1b95d19240fb08a9bc726defdbcf3c20f1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sacrifice.snbt"
-hash = "16d0beaa2e3cb045986e2803670a84af5c83e9ff1693cf4183b9cefb7a36fac3"
+hash = "8418aec6c0a6cb44db3ec0f245eef6b93226e0cae5262126eb81ad4f8dc033bc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
-hash = "4bbb328cbb1104503510c5a1f49039fd73b901f6490d2ce35bea97325fc0b21b"
+hash = "6a6f7933630375e4aebdf0d136bf3638aa1ec68c0f99d8989247a72396b4bd50"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/transmutation.snbt"
-hash = "f0bd30e9d1a90c77696df303b72010d26c436857e52733cf9a3d7338ad4e92b1"
+hash = "1c59b7853dc97f7a6d81c84b8bf1fbe63da07b0cbb7f8a68a1e165bb0f5dc110"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/verdict.snbt"
-hash = "a87bbac964594093419add8704fbaed43bf5cd653e887cae7da1f8a44d048ae2"
+hash = "e19ccf5497675cdef6ee19935c30bd6820a64fa5bba6f4f87befafad73579a1b"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -90,16 +90,12 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "747d283f3628e67f0773d032e185cc2c2a29fe160b83289c3919d230da95ea0b"
+hash = "df4f4283743771f1036a300127b0994917e1fc3b2476b3ce79871ce7d855dd02"
 
 [[files]]
 file = "config/iris.properties"
 hash = "7966686d72372b327f9d0a3b217d293f0c414200112889a5259402cec3a62478"
 preserve = true
-
-[[files]]
-file = "config/questshop-common.toml"
-hash = "e3242e6488644ee3eca1b4d205a6596a527a166b858e3aff925de6caaa686765"
 
 [[files]]
 file = "config/skyblockbuilder/structures.json5"
@@ -742,78 +738,6 @@ file = "kubejs/data/alekseyspack/agricraft/mutations/zombie.json"
 hash = "45b1b97d7a98cac00abbde9cc8daecf1967a26c49e1421a66cba43aef3a3769a"
 
 [[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_categories/alchemy.json"
-hash = "2725649df618a49c018aaea975984ac4c801e381073d7d779d99efec7233a033"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_categories/boss_drops.json"
-hash = "5d3c4eed474f48657f1ee7fc643f654125509743a07702da724750234ec0fe46"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_categories/garden.json"
-hash = "f1e867f9c62a0c14601ae45813d9f780f8a72e85ba1d41a3763bf8bd0cf3263e"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_categories/metals.json"
-hash = "d294349687664ba7f0156a1f0809e2640feb6a65c6c4b0ca8cc6905f7f31d790"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_categories/mob_drops.json"
-hash = "be676dc7d4665b0bce26ec1d170dfed827f66e397b1ec659efd6e2bad1582f32"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_categories/nether.json"
-hash = "f5c43b55ba5635d93dd897f9785a439f906c39a9b497d6d19be72cd30f15d699"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_categories/survival.json"
-hash = "daf0de8cc1b36d0310a9df6d1e2bca38e709972372dd61dd528b4504e87c9f59"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_categories/the_end.json"
-hash = "0f1aafdee579a6dc2fb50940cf573595c1c2f2a09979bbd2ce6015efd7519da7"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_categories/workshop.json"
-hash = "f83328db076389b103615853ad178904dbf3a9c01b4981110b5a8580eaf658ef"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_entries/alchemy.json"
-hash = "cecef4779d30eaddf88c575e552d2901d92eb22f191af8742246b060c7652443"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_entries/boss_drops.json"
-hash = "2c47ff4d3ef755ac42006434b5c1351e53d696b768fa6809013e6a15b98d44d8"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_entries/garden.json"
-hash = "310c8d8e0bf73cdcc7d354fee99f48660127c289102e9d4d41a9901bccbef06c"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_entries/metals.json"
-hash = "56035e9a0dbbbf0ea29fff9286d23cd6b7fab9a35f70f5544c1a2f4d3c7da737"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_entries/mob_drops.json"
-hash = "9d10cabc33ee1866061bbc775563c79ec693e34558ac762110b67231bca7ffc1"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_entries/nether.json"
-hash = "0a160b2a36da5cf4d043b233db3271f26a00f537d575fecd5105b3f6836e207b"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_entries/survival.json"
-hash = "10ede31fd411def5f45ba6425d8032a058b65c96f3f8754d32fcf900052a9879"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_entries/the_end.json"
-hash = "f78b42a95bd4d956f45d94fe8db68756aad62f7bcd92b84cdfca6dc60613df89"
-
-[[files]]
-file = "kubejs/data/alekseyspack/questshop/shop_entries/workshop.json"
-hash = "ae18b605917bc0ebcb42b343f58b49b38c747a12945d25fdf7ac6ab77cdcfd07"
-
-[[files]]
 file = "kubejs/data/alekseyspack/recipe/sieve/crushed_end_stone_diamond_dimensional_shard.json"
 hash = "428c7737fa1ed953c8bf9e70f4eee80f98d9b570fee6eb1859e48bbc173be533"
 
@@ -852,6 +776,14 @@ hash = "8138b8a421f34137d63cf4a02c1dfa229585ce0f8580de0d7ae6fe901c401787"
 [[files]]
 file = "kubejs/data/alekseyspack/structure/islands/cold_athanor.nbt"
 hash = "228113d7d7d0b5ef9573fe30c74f6139172e2dfcaff2b4f9e5d0dd97db584af6"
+
+[[files]]
+file = "kubejs/data/alekseysprestige/lab.json"
+hash = "0529e1da00d13708d457298054ec1cbea44bc65247177b7c1d0a331c625df18e"
+
+[[files]]
+file = "kubejs/data/alekseysprestige/lab_quests.json"
+hash = "2969dcffea7c6ecde5e5ecf4cf6cc9f30d5f14a2d5b507789084605af3ba5652"
 
 [[files]]
 file = "kubejs/data/alekseysprestige/prestige_shop.json"
@@ -897,7 +829,7 @@ metafile = true
 
 [[files]]
 file = "mods/aleksey-s-prestige.pw.toml"
-hash = "5aead977f0d0df5dae348d50c3edf9f667df7b5b6d8dc468a0aa8a8f5655e6cf"
+hash = "4e307b7395c8d24bac95decedfa94d4ca96b29652a28374a387e14ce491d6993"
 metafile = true
 
 [[files]]
@@ -1168,11 +1100,6 @@ metafile = true
 [[files]]
 file = "mods/projecte.pw.toml"
 hash = "bdca798ffe4124bf43ea13f1fa5f0593a7539762240edb56c47b1976b413ebc4"
-metafile = true
-
-[[files]]
-file = "mods/quest-shop.pw.toml"
-hash = "10f44dddfb88bd1701b46787e8ea2b73bab40897b6fc80d68cb0ec6a7f3e0ea6"
 metafile = true
 
 [[files]]

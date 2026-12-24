@@ -2,7 +2,7 @@
 """Generates the FTB Quests book for the tech pack from scripts/quests/book.py.
 
 Usage: python3 scripts/gen-quests.py [--ids path/to/index.json]
-Writes config/ftbquests/quests/ (old files there are replaced).
+Writes config/ftbquests/quests/ (old files there are replaced), and checks the Transmutation Lab's lab.json against the book.
 
 Quest ids are derived from chapter + quest key, so they stay stable when you edit text or move quests.
 Never rename a quest key after players have started, or their progress on it is lost.
@@ -190,14 +190,81 @@ STAGE_TITLES = {
     "prestige_endless": "Finish the Great Work",
 }
 DIMENSION_TITLES = {"minecraft:the_nether": "Enter the Nether", "minecraft:the_end": "Enter the End"}
-SHELVES = {"mob_drops": "Mob Drops", "metals": "Metals", "nether": "Nether", "the_end": "End", "boss_drops": "Boss Drops"}
+LAB = json.loads((ROOT / "kubejs/data/alekseysprestige/lab.json").read_text())
+LAB_QUESTS = ROOT / "kubejs/data/alekseysprestige/lab_quests.json"  # written here: the names of the quests lab.json uses
+
+
+def lab_quests():
+    """Every quest the lab goes by, each to the bundles it makes available."""
+    out = {}
+    for b in LAB["bundles"]:
+        for key in b.get("opens_with", []):
+            out.setdefault(key, []).append(b["name"])
+        if "works_from" in b:
+            out.setdefault(b["works_from"], [])
+    return out
+
+
+def check_lab():
+    """The rules for lab.json: real quests, a window that fits, no finale goods, nothing a paying quest wants too early."""
+    quests = {q.key: (order, c[1], q) for order, c in enumerate(book.CHAPTERS) for q in c[3]}
+    main = {f: n for n, f in enumerate(book.MAIN + [f for g in book.GROUPS for f in g[2]])}
+    problems = [f"unknown quest {k}" for k in lab_quests() if k not in quests]
+    never = {e["id"] for e in json.loads((ROOT / "config/ProjectE/custom_emc.json").read_text())["entries"]}
+    never |= {t["id"] for q in ("creative", "ultimate") for t in quests[q][2].tasks if t["type"] == "item"}
+    never |= {t["id"] for f, _, _, qs in book.CHAPTERS if f == "magnum_opus" for q in qs for t in q.tasks if t["type"] == "item"}
+
+    # What the paying quests ask for: their own tasks, and those of the steps before them in the same side line or chapter.
+    asked = {}
+    for f, _, _, qs in book.CHAPTERS:
+        mine = {q.key: q for q in qs}
+        for q in qs:
+            if q.key not in book.POINTS and q.key not in book.REPEAT_POINTS:
+                continue
+            steps = [q] + [mine[d] for d in q.deps if d in mine and (q.line == 2 or f == "sacrifice" or f.startswith("island_"))]
+            for t in (t for step in steps for t in step.tasks if t["type"] == "item"):
+                asked.setdefault(t["id"], set()).add(f)
+    # The chapter an item belongs to is the first one that asks for it at all. Island chapters have no place in that order.
+    home = {}
+    for f, _, _, qs in book.CHAPTERS:
+        for t in (t for q in qs for t in q.tasks if t["type"] == "item"):
+            home[t["id"]] = min(home.get(t["id"], 99), 0 if f.startswith("island_") else main[f])
+    chapter_of = {q.key: main[f] for f, _, _, qs in book.CHAPTERS for q in qs}
+
+    tabs = [t["id"] for t in LAB["tabs"]]
+    seen = set()
+    for b in LAB["bundles"]:
+        name = b["id"]
+        if name in seen:
+            problems.append(f"two bundles called {name}")
+        seen.add(name)
+        if b["tab"] not in tabs:
+            problems.append(f"{name}: unknown tab {b['tab']}")
+        if len(b["items"]) > 27:
+            problems.append(f"{name}: more than 27 items don't fit the window")
+        for g in b["items"]:
+            i = g["item"]
+            if i in never:
+                problems.append(f"{name}: {i} is a finale ingredient or has no EMC on purpose, so it is never sold")
+            elif i in asked and i not in LAB["open_on_purpose"]:
+                if "works_from" not in b or chapter_of.get(b["works_from"], -1) < home[i]:
+                    problems.append(f"{name}: {i} is asked for by a quest that pays points ({', '.join(sorted(asked[i]))}), so works_from must be in that chapter or later")
+    for t in tabs:
+        if not 1 <= sum(b["tab"] == t for b in LAB["bundles"]) <= 4:
+            problems.append(f"tab {t}: needs 1 to 4 bundles")
+    if problems:
+        raise SystemExit("lab.json:\n  " + "\n  ".join(problems))
+    LAB_QUESTS.write_text(json.dumps({k: quests[k][2].title for k in sorted(lab_quests())}, indent=2, ensure_ascii=False) + "\n")
 
 
 def reward_title(r):
     """A name for a reward whose tooltip would otherwise show a raw command or category id."""
-    if r["type"] == "shop_unlock":
-        return f"Opens the {SHELVES[r['category']]} shelf in the coin shop"
     words = r["command"].split()
+    if words[:2] == ["/prestige", "essence"]:
+        return f"{int(words[2]):,} {LAB['currency']}"
+    if words[:2] == ["/prestige", "reach"]:
+        names = lab_quests()[words[2]]
+        return f"The Transmutation Lab can teach: {', '.join(names)}" if names else "Lab recipes from this chapter work"
     if words[:2] == ["/prestige", "award"]:
         return f"Prestige points: {words[2]}"
     if words[:2] == ["/prestige", "finale"]:
@@ -208,6 +275,8 @@ def reward_title(r):
 
 
 def build(known_ids):
+    check_lab()
+    lab = lab_quests()
     unknown = set()
     all_keys = {}
     for filename, _, _, quests in book.CHAPTERS:
@@ -279,12 +348,15 @@ def build(known_ids):
                     lang[f"task.{task['id']}.title"] = DIMENSION_TITLES[t["dimension"]]
                 tasks.append(task)
             rewards = []
-            auto = book.coin_reward(order, q)
+            auto = book.essence_reward(order, q)
             points = book.POINTS.get(q.key)
-            extra = ([{"type": "coins", "amount": auto}] if auto else []) + (
+            extra = ([{"type": "essence", "amount": auto}] if auto else []) + (
                 [{"type": "command", "command": "/prestige award %d %s.%s" % (points, filename, q.key), "shared": True}] if points else []) + (
-                [{"type": "command", "command": "/prestige award %d" % book.REPEAT_POINTS[q.key], "shared": True}] if q.key in book.REPEAT_POINTS else [])
+                [{"type": "command", "command": "/prestige award %d" % book.REPEAT_POINTS[q.key], "shared": True}] if q.key in book.REPEAT_POINTS else []) + (
+                [{"type": "command", "command": "/prestige reach %s" % q.key, "shared": True, "icon": "minecraft:enchanted_book"}] if q.key in lab else [])
             for n, r in enumerate(q.rewards + extra):
+                if r["type"] == "essence":  # each player's own, once per run
+                    r = {"type": "command", "command": "/prestige essence %d %s.%s" % (r["amount"], filename, q.key), "icon": "minecraft:experience_bottle"}
                 rew = {"id": qid(filename, q.key, "reward", str(n)), "type": r["type"]}
                 if r["type"] == "item":
                     rew["item"] = item_stack(check_id(r["id"]))
@@ -299,17 +371,8 @@ def build(known_ids):
                     if r.get("shared"):  # once per team
                         rew["team_reward"] = True
                     rew["auto"] = "enabled"  # claimed at once so a prestige can't lose it
-                elif r["type"] == "coins":
-                    rew["type"] = "questshop:coins"
-                    rew["amount"] = r["amount"]
-                elif r["type"] == "shop_unlock":
-                    rew["type"] = "questshop:category"
-                    rew["category"] = "alekseyspack:" + r["category"]
-                    rew["auto"] = "enabled"
-                if r["type"] in ("command", "shop_unlock"):
+                    rew["icon"] = {"id": r.get("icon", "minecraft:amethyst_shard")}
                     lang[f"reward.{rew['id']}.title"] = reward_title(r)
-                    if r["type"] == "command":
-                        rew["icon"] = {"id": "minecraft:amethyst_shard"}
                 if q.key.startswith("isle_"):  # a gift left unclaimed is lost at the next prestige
                     rew.setdefault("auto", "enabled")
                 rewards.append(rew)

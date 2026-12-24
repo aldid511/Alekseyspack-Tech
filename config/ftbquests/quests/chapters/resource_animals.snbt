@@ -73,9 +73,27 @@
 					type: "item"
 				}
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.chickens"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "54BB9C00A08665C0"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach chickens"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "20061C93286DF085"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -99,9 +117,15 @@
 			id: "4C1665C837378868"
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.catcher"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "28AA7548A5108380"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -124,9 +148,15 @@
 			id: "1D519FA55521EA45"
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.chicken_breeder"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5DC6BC8E86FA30E7"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -149,9 +179,15 @@
 			id: "4C32DCC68D14AD7B"
 			rewards: [
 				{
-					amount: 36
+					auto: "enabled"
+					command: "/prestige essence 3600 resource_animals.iron_chicken"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6DBE5140BDDC069F"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -181,9 +217,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.gold_chicken"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "079D6A1DF0845226"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -211,9 +253,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.diamond_chicken"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "14D1160B730AB6EA"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -249,9 +297,27 @@
 					type: "item"
 				}
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.bees"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5D79C3DF4160530E"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach bees"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "4889079A295A80FD"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -275,9 +341,15 @@
 			id: "07E7411EA7166035"
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.bee_cage"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "131E3E6A09BC9B5C"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -301,9 +373,15 @@
 			id: "5A90FBFCE37A4D2D"
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.centrifuge"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "4E76FD055C2911FC"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -327,9 +405,15 @@
 			id: "032C7DF9A960F086"
 			rewards: [
 				{
-					amount: 36
+					auto: "enabled"
+					command: "/prestige essence 3600 resource_animals.bee_breeding"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "276DC40454833FB1"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -360,9 +444,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.redstone_bee"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "63B55D296AFF411A"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -391,9 +481,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.diamond_bee"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "2EC07630F8FB14BC"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -419,9 +515,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.tally_eggs"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "4FAE0154C58A4295"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -443,9 +545,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.tally_feathers"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "658008CBAF8AB0E1"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -467,9 +575,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.tally_honey"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3BFFC6BD2DB99FA3"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -496,9 +610,27 @@
 			optional: true
 			rewards: [
 				{
-					amount: 36
+					auto: "enabled"
+					command: "/prestige essence 3600 resource_animals.tally_treats"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "749B785B2817D39E"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach tally_treats"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "061A7EF0F4AFFD6F"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			shape: "diamond"

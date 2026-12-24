@@ -1,6 +1,6 @@
 # The cosmetics store
 
-**Rule:** nothing sold touches points, keys, islands, coins, items, XP or anything else in progression. Joining is free.
+**Rule:** nothing sold touches points, keys, islands, Quintessence, lab recipes, items, XP or anything else in progression. Joining is free.
 
 ## What there is to sell
 

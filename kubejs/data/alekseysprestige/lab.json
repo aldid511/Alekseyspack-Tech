@@ -1,0 +1,282 @@
+{
+  "currency": "Quintessence",
+  "open_on_purpose": ["minecraft:oak_sapling", "minecraft:dirt", "minecraft:clay_ball", "minecraft:sugar_cane", "minecraft:coal", "minecraft:cactus", "minecraft:lava_bucket", "minecraft:iron_ingot"],
+  "tabs": [
+    {"id": "refuge", "name": "The Refuge", "icon": "minecraft:bread"},
+    {"id": "dust", "name": "Ores and Essence", "icon": "minecraft:raw_iron"},
+    {"id": "stock", "name": "Living Stock", "icon": "minecraft:egg"},
+    {"id": "athanor", "name": "The Athanor", "icon": "create:cogwheel"},
+    {"id": "atelier", "name": "The Atelier", "icon": "rechiseled:chisel"},
+    {"id": "foundry", "name": "The Foundry", "icon": "immersiveengineering:hammer"},
+    {"id": "refinery", "name": "The Refinery", "icon": "mekanism:steel_casing"},
+    {"id": "lattice", "name": "The Lattice", "icon": "ae2:fluix_crystal"},
+    {"id": "descent", "name": "The Descent", "icon": "minecraft:nether_star"},
+    {"id": "rifts", "name": "Rifts", "icon": "rftoolsbase:dimensionalshard"},
+    {"id": "isles", "name": "Island Chronicles", "icon": "minecraft:grass_block"}
+  ],
+  "bundles": [
+    {"id": "garden", "tab": "refuge", "name": "Garden", "desc": "Saplings, seeds and crops.", "items": [
+      {"item": "minecraft:oak_sapling", "amount": 4, "cost": 500},
+      {"item": "minecraft:birch_sapling", "amount": 4, "cost": 500},
+      {"item": "minecraft:spruce_sapling", "amount": 4, "cost": 500},
+      {"item": "minecraft:jungle_sapling", "amount": 4, "cost": 500},
+      {"item": "minecraft:acacia_sapling", "amount": 4, "cost": 800},
+      {"item": "minecraft:dark_oak_sapling", "amount": 4, "cost": 800},
+      {"item": "minecraft:cherry_sapling", "amount": 4, "cost": 800},
+      {"item": "minecraft:wheat_seeds", "amount": 8, "cost": 300},
+      {"item": "minecraft:beetroot_seeds", "amount": 8, "cost": 300},
+      {"item": "minecraft:carrot", "amount": 4, "cost": 500},
+      {"item": "minecraft:potato", "amount": 4, "cost": 500},
+      {"item": "minecraft:melon_seeds", "amount": 4, "cost": 500},
+      {"item": "minecraft:pumpkin_seeds", "amount": 4, "cost": 500},
+      {"item": "minecraft:sugar_cane", "amount": 4, "cost": 500},
+      {"item": "minecraft:cactus", "amount": 2, "cost": 500},
+      {"item": "minecraft:cocoa_beans", "amount": 4, "cost": 600},
+      {"item": "minecraft:sweet_berries", "amount": 4, "cost": 500},
+      {"item": "minecraft:bone_meal", "amount": 16, "cost": 800}
+    ]},
+    {"id": "survival", "tab": "refuge", "name": "Survival", "desc": "What keeps an exile alive.", "items": [
+      {"item": "minecraft:bread", "amount": 8, "cost": 600},
+      {"item": "minecraft:dirt", "amount": 16, "cost": 500},
+      {"item": "minecraft:sand", "amount": 16, "cost": 600},
+      {"item": "minecraft:gravel", "amount": 16, "cost": 500},
+      {"item": "minecraft:clay_ball", "amount": 16, "cost": 600},
+      {"item": "minecraft:string", "amount": 8, "cost": 600},
+      {"item": "minecraft:leather", "amount": 4, "cost": 800},
+      {"item": "minecraft:torch", "amount": 16, "cost": 300},
+      {"item": "minecraft:water_bucket", "cost": 1500},
+      {"item": "minecraft:lava_bucket", "cost": 2500},
+      {"item": "minecraft:cow_spawn_egg", "cost": 4000},
+      {"item": "minecraft:sheep_spawn_egg", "cost": 4000}
+    ]},
+    {"id": "alchemy", "tab": "refuge", "name": "Alchemy", "desc": "Fuel and dust for the Stone.", "opens_with": ["phil_stone"], "points": 1, "emc": 5000, "items": [
+      {"item": "projecte:low_covalence_dust", "amount": 16, "cost": 400},
+      {"item": "projecte:medium_covalence_dust", "amount": 8, "cost": 1000},
+      {"item": "projecte:alchemical_coal", "amount": 4, "cost": 2100},
+      {"item": "projecte:mobius_fuel", "cost": 2500}
+    ]},
+    {"id": "metals", "tab": "dust", "name": "Metals", "desc": "Common ores, already smelted.", "opens_with": ["iron"], "points": 1, "emc": 4000, "items": [
+      {"item": "minecraft:coal", "amount": 16, "cost": 2400},
+      {"item": "minecraft:copper_ingot", "amount": 16, "cost": 2400},
+      {"item": "minecraft:iron_ingot", "amount": 8, "cost": 2400},
+      {"item": "minecraft:redstone", "amount": 16, "cost": 1500},
+      {"item": "minecraft:gold_ingot", "amount": 4, "cost": 8500}
+    ]},
+    {"id": "gems", "tab": "dust", "name": "Gems", "desc": "Everything that shines.", "opens_with": ["diamond"], "points": 2, "emc": 20000, "items": [
+      {"item": "minecraft:lapis_lazuli", "amount": 16, "cost": 14000},
+      {"item": "minecraft:quartz", "amount": 16, "cost": 4500},
+      {"item": "minecraft:amethyst_shard", "amount": 16, "cost": 2000},
+      {"item": "minecraft:diamond", "cost": 8500},
+      {"item": "minecraft:emerald", "cost": 17000},
+      {"item": "mysticalagriculture:prosperity_shard", "amount": 8, "cost": 1500}
+    ]},
+    {"id": "essence", "tab": "dust", "name": "Essence", "desc": "Crop sticks, and what grows on them.", "opens_with": ["tithe_iron", "diamond_crop"], "works_from": "prudentium", "points": 2, "emc": 25000, "items": [
+      {"item": "agricraft:wooden_crop_sticks", "amount": 16, "cost": 500},
+      {"item": "mysticalagriculture:inferium_essence", "amount": 16, "cost": 2500},
+      {"item": "mysticalagriculture:prudentium_essence", "amount": 4, "cost": 2500},
+      {"item": "mysticalagriculture:inferium_farmland", "amount": 4, "cost": 2000}
+    ]},
+    {"id": "mobs", "tab": "stock", "name": "Mob Drops", "desc": "Without the mobs.", "opens_with": ["cobblegen"], "points": 1, "emc": 5000, "items": [
+      {"item": "minecraft:bone", "amount": 8, "cost": 1200},
+      {"item": "minecraft:rotten_flesh", "amount": 8, "cost": 400},
+      {"item": "minecraft:gunpowder", "amount": 4, "cost": 1000},
+      {"item": "minecraft:spider_eye", "amount": 4, "cost": 800},
+      {"item": "minecraft:slime_ball", "amount": 4, "cost": 1200},
+      {"item": "minecraft:feather", "amount": 8, "cost": 600},
+      {"item": "minecraft:ink_sac", "amount": 4, "cost": 600},
+      {"item": "minecraft:ender_pearl", "cost": 1500}
+    ]},
+    {"id": "beasts", "tab": "stock", "name": "Beasts", "desc": "Life, made to order.", "opens_with": ["tally_treats", "chickens", "bees"], "points": 1, "emc": 8000, "items": [
+      {"item": "minecraft:chicken_spawn_egg", "cost": 4000},
+      {"item": "minecraft:pig_spawn_egg", "cost": 4000},
+      {"item": "minecraft:rabbit_spawn_egg", "cost": 4000},
+      {"item": "minecraft:goat_spawn_egg", "cost": 5000},
+      {"item": "minecraft:horse_spawn_egg", "cost": 6000},
+      {"item": "minecraft:bee_spawn_egg", "cost": 6000},
+      {"item": "chickens:catcher", "cost": 1500},
+      {"item": "productivebees:bee_cage", "amount": 4, "cost": 2000}
+    ]},
+    {"id": "motion", "tab": "athanor", "name": "Moving Parts", "desc": "Shafts, belts and what turns them.", "opens_with": ["andesite_alloy"], "points": 1, "emc": 6000, "items": [
+      {"item": "create:shaft", "amount": 16, "cost": 1000},
+      {"item": "create:large_cogwheel", "amount": 8, "cost": 2500},
+      {"item": "create:belt_connector", "amount": 2, "cost": 1000},
+      {"item": "create:gearbox", "amount": 2, "cost": 1500},
+      {"item": "create:andesite_casing", "amount": 8, "cost": 3000},
+      {"item": "create:chute", "amount": 4, "cost": 1500},
+      {"item": "create:depot", "amount": 2, "cost": 1000},
+      {"item": "create:water_wheel", "cost": 1500}
+    ]},
+    {"id": "machines", "tab": "athanor", "name": "Machines", "desc": "A workshop in a box.", "opens_with": ["auto_sieve"], "points": 2, "emc": 20000, "items": [
+      {"item": "create:millstone", "cost": 2000},
+      {"item": "create:mechanical_press", "cost": 3000},
+      {"item": "create:mechanical_mixer", "cost": 3500},
+      {"item": "create:basin", "cost": 1500},
+      {"item": "create:encased_fan", "cost": 2000},
+      {"item": "create:mechanical_drill", "cost": 2500},
+      {"item": "create:mechanical_saw", "cost": 2500},
+      {"item": "create:deployer", "cost": 4000}
+    ]},
+    {"id": "brass", "tab": "athanor", "name": "Brass", "desc": "The parts the Offering asks for.", "opens_with": ["shop_precision", "steam"], "works_from": "zinc", "points": 2, "emc": 30000, "items": [
+      {"item": "create:andesite_alloy", "amount": 16, "cost": 4000},
+      {"item": "create:cogwheel", "amount": 16, "cost": 2500},
+      {"item": "create:zinc_ingot", "amount": 8, "cost": 2500},
+      {"item": "create:brass_ingot", "amount": 8, "cost": 4000},
+      {"item": "create:brass_casing", "amount": 4, "cost": 4000},
+      {"item": "create:electron_tube", "amount": 4, "cost": 2500},
+      {"item": "create:precision_mechanism", "cost": 9000},
+      {"item": "create:blaze_burner", "cost": 8000}
+    ]},
+    {"id": "yard", "tab": "atelier", "name": "Builder's Yard", "desc": "Chisels, frames and lifts.", "points": 1, "emc": 3000, "items": [
+      {"item": "rechiseled:chisel", "cost": 1000},
+      {"item": "framedblocks:framed_cube", "amount": 32, "cost": 600},
+      {"item": "framedblocks:framed_hammer", "cost": 400},
+      {"item": "framedblocks:framing_saw", "cost": 800},
+      {"item": "elevatorid:elevator_white", "amount": 2, "cost": 4000}
+    ]},
+    {"id": "stone", "tab": "atelier", "name": "Fine Stone", "desc": "Blocks for halls and temples.", "opens_with": ["offer_stone", "hall_light"], "points": 1, "emc": 12000, "items": [
+      {"item": "minecraft:stone_bricks", "amount": 32, "cost": 600},
+      {"item": "minecraft:deepslate_bricks", "amount": 32, "cost": 800},
+      {"item": "minecraft:polished_blackstone_bricks", "amount": 32, "cost": 800},
+      {"item": "minecraft:calcite", "amount": 32, "cost": 1200},
+      {"item": "minecraft:quartz_block", "amount": 16, "cost": 17000},
+      {"item": "minecraft:purpur_block", "amount": 16, "cost": 3500},
+      {"item": "minecraft:prismarine_bricks", "amount": 4, "cost": 9500},
+      {"item": "minecraft:white_concrete", "amount": 32, "cost": 1500},
+      {"item": "minecraft:terracotta", "amount": 32, "cost": 2500},
+      {"item": "minecraft:amethyst_block", "amount": 8, "cost": 2500},
+      {"item": "minecraft:obsidian", "amount": 8, "cost": 1500},
+      {"item": "minecraft:glowstone", "amount": 4, "cost": 6500}
+    ]},
+    {"id": "tools", "tab": "atelier", "name": "Wands", "desc": "For those who place blocks by the hundred.", "opens_with": ["quarry_builder"], "points": 2, "emc": 30000, "items": [
+      {"item": "reconstructedwands:stone_wand", "cost": 1500},
+      {"item": "reconstructedwands:iron_wand", "cost": 4000},
+      {"item": "reconstructedwands:diamond_wand", "cost": 12000},
+      {"item": "buildinggadgets2:gadget_building", "cost": 40000},
+      {"item": "buildinggadgets2:gadget_exchanging", "cost": 60000}
+    ]},
+    {"id": "steelworks", "tab": "foundry", "name": "Steel", "desc": "The Foundry's own metal.", "opens_with": ["offer_steel", "levy_blocks"], "works_from": "steel", "points": 3, "emc": 50000, "items": [
+      {"item": "immersiveengineering:ingot_steel", "amount": 8, "cost": 6000},
+      {"item": "immersiveengineering:coal_coke", "amount": 16, "cost": 4000},
+      {"item": "immersiveengineering:component_iron", "amount": 4, "cost": 6000},
+      {"item": "immersiveengineering:component_steel", "amount": 2, "cost": 6000},
+      {"item": "immersiveengineering:treated_wood_horizontal", "amount": 32, "cost": 2500},
+      {"item": "immersiveengineering:light_engineering", "amount": 4, "cost": 14000},
+      {"item": "immersiveengineering:heavy_engineering", "amount": 2, "cost": 26000}
+    ]},
+    {"id": "wiring", "tab": "foundry", "name": "Power", "desc": "Dynamos, wires and bricks.", "opens_with": ["arc_furnace"], "works_from": "steel", "points": 2, "emc": 40000, "items": [
+      {"item": "immersiveengineering:cokebrick", "amount": 27, "cost": 9000},
+      {"item": "immersiveengineering:blastbrick", "amount": 27, "cost": 14000},
+      {"item": "immersiveengineering:dynamo", "cost": 8000},
+      {"item": "immersiveengineering:connector_lv", "amount": 4, "cost": 1500},
+      {"item": "immersiveengineering:wirecoil_copper", "amount": 4, "cost": 2500},
+      {"item": "immersiveengineering:capacitor_lv", "cost": 6000}
+    ]},
+    {"id": "circuits", "tab": "refinery", "name": "Circuits", "desc": "Metal that thinks.", "opens_with": ["offer_circuits", "vat_alloy"], "works_from": "casing", "points": 3, "emc": 75000, "items": [
+      {"item": "mekanism:ingot_osmium", "amount": 8, "cost": 5000},
+      {"item": "mekanism:alloy_infused", "amount": 8, "cost": 3500},
+      {"item": "mekanism:basic_control_circuit", "amount": 4, "cost": 5000},
+      {"item": "mekanism:advanced_control_circuit", "cost": 5000},
+      {"item": "mekanism:steel_casing", "cost": 22000}
+    ]},
+    {"id": "chambers", "tab": "refinery", "name": "Chambers", "desc": "Machines that double, then triple.", "opens_with": ["five_x"], "works_from": "casing", "points": 3, "emc": 100000, "items": [
+      {"item": "mekanism:metallurgic_infuser", "cost": 20000},
+      {"item": "mekanism:enrichment_chamber", "cost": 26000},
+      {"item": "mekanism:crusher", "cost": 26000},
+      {"item": "mekanism:energized_smelter", "cost": 26000},
+      {"item": "mekanism:basic_universal_cable", "amount": 16, "cost": 4000},
+      {"item": "mekanism:basic_energy_cube", "cost": 20000},
+      {"item": "powah:energizing_rod_basic", "cost": 8000}
+    ]},
+    {"id": "shelves", "tab": "lattice", "name": "Shelves", "desc": "Storage before the Lattice.", "opens_with": ["backpack"], "points": 1, "emc": 6000, "items": [
+      {"item": "functionalstorage:oak_1", "amount": 4, "cost": 2000},
+      {"item": "sophisticatedbackpacks:backpack", "cost": 4000},
+      {"item": "toms_storage:inventory_cable", "amount": 16, "cost": 800},
+      {"item": "toms_storage:storage_terminal", "cost": 2000},
+      {"item": "toms_storage:inventory_connector", "cost": 10000},
+      {"item": "pipez:item_pipe", "amount": 16, "cost": 4000}
+    ]},
+    {"id": "crystals", "tab": "lattice", "name": "Crystals", "desc": "Certus, fluix and thought.", "opens_with": ["archive_logic"], "works_from": "processors", "points": 3, "emc": 80000, "items": [
+      {"item": "ae2:certus_quartz_crystal", "amount": 16, "cost": 5000},
+      {"item": "ae2:fluix_crystal", "amount": 8, "cost": 4000},
+      {"item": "ae2:silicon", "amount": 16, "cost": 5000},
+      {"item": "ae2:sky_stone_block", "amount": 16, "cost": 5000},
+      {"item": "ae2:logic_processor", "amount": 2, "cost": 6000},
+      {"item": "ae2:calculation_processor", "amount": 2, "cost": 5000},
+      {"item": "ae2:engineering_processor", "amount": 2, "cost": 20000}
+    ]},
+    {"id": "network", "tab": "lattice", "name": "Network", "desc": "The parts of an ME system.", "opens_with": ["autocraft"], "works_from": "me_network", "points": 3, "emc": 90000, "items": [
+      {"item": "ae2:fluix_glass_cable", "amount": 16, "cost": 6000},
+      {"item": "ae2:drive", "cost": 20000},
+      {"item": "ae2:interface", "cost": 8000},
+      {"item": "ae2:import_bus", "cost": 6000},
+      {"item": "ae2:export_bus", "cost": 6000},
+      {"item": "ae2:storage_bus", "cost": 6000},
+      {"item": "ae2:item_storage_cell_1k", "cost": 6000}
+    ]},
+    {"id": "nether", "tab": "descent", "name": "Nether", "desc": "Heat, sand and old bones.", "opens_with": ["nether"], "works_from": "nether", "points": 2, "emc": 30000, "items": [
+      {"item": "minecraft:netherrack", "amount": 32, "cost": 800},
+      {"item": "minecraft:soul_sand", "amount": 16, "cost": 1600},
+      {"item": "minecraft:nether_wart", "amount": 4, "cost": 1500},
+      {"item": "minecraft:glowstone_dust", "amount": 16, "cost": 6500},
+      {"item": "minecraft:magma_cream", "amount": 4, "cost": 3500},
+      {"item": "minecraft:blaze_rod", "cost": 3000},
+      {"item": "minecraft:ghast_tear", "cost": 5000},
+      {"item": "minecraft:wither_skeleton_skull", "cost": 25000},
+      {"item": "minecraft:netherite_upgrade_smithing_template", "cost": 25000}
+    ]},
+    {"id": "end", "tab": "descent", "name": "The End", "desc": "The far side of the sky.", "opens_with": ["end"], "works_from": "end", "points": 2, "emc": 30000, "items": [
+      {"item": "minecraft:end_stone", "amount": 32, "cost": 1500},
+      {"item": "minecraft:chorus_fruit", "amount": 8, "cost": 2000},
+      {"item": "minecraft:ender_eye", "amount": 2, "cost": 6000},
+      {"item": "minecraft:dragon_breath", "cost": 8000},
+      {"item": "minecraft:shulker_shell", "cost": 15000},
+      {"item": "minecraft:elytra", "cost": 40000}
+    ]},
+    {"id": "trophies", "tab": "descent", "name": "Trophies", "desc": "What the great beasts leave behind.", "opens_with": ["dragon"], "works_from": "dragon", "points": 4, "emc": 120000, "items": [
+      {"item": "minecraft:totem_of_undying", "cost": 20000},
+      {"item": "minecraft:dragon_head", "cost": 30000},
+      {"item": "minecraft:nether_star", "cost": 150000}
+    ]},
+    {"id": "dragonmetal", "tab": "descent", "name": "Draconium", "desc": "Draconium, without the dragon.", "opens_with": ["offer_draconium", "war_cores"], "works_from": "draconium_core", "points": 5, "emc": 150000, "items": [
+      {"item": "draconicevolution:draconium_ingot", "amount": 4, "cost": 12000},
+      {"item": "draconicevolution:draconium_core", "cost": 60000}
+    ]},
+    {"id": "shards", "tab": "rifts", "name": "Rift Goods", "desc": "What it takes to open a sky.", "opens_with": ["offer_shards", "rift_crystaltine"], "works_from": "dimlets", "points": 5, "emc": 150000, "items": [
+      {"item": "rftoolsbase:dimensionalshard", "cost": 28000},
+      {"item": "rftoolsbase:machine_frame", "cost": 15000},
+      {"item": "rftoolsdim:empty_dimlet", "cost": 28000},
+      {"item": "extendedcrafting:black_iron_ingot", "amount": 8, "cost": 8000}
+    ]},
+    {"id": "hearth", "tab": "isles", "name": "The Hearth", "desc": "From the Cold Athanor.", "opens_with": ["cold_stores"], "points": 2, "emc": 10000, "items": [
+      {"item": "minecraft:crimson_stem", "amount": 16, "cost": 1500},
+      {"item": "minecraft:warped_stem", "amount": 16, "cost": 1500},
+      {"item": "minecraft:crimson_fungus", "amount": 4, "cost": 600},
+      {"item": "minecraft:warped_fungus", "amount": 4, "cost": 600},
+      {"item": "minecraft:crimson_nylium", "amount": 8, "cost": 600},
+      {"item": "minecraft:warped_nylium", "amount": 8, "cost": 600},
+      {"item": "minecraft:shroomlight", "amount": 4, "cost": 2000},
+      {"item": "minecraft:blackstone", "amount": 32, "cost": 600},
+      {"item": "minecraft:basalt", "amount": 32, "cost": 600}
+    ]},
+    {"id": "shore", "tab": "isles", "name": "The Shore", "desc": "From the Broken Ring.", "opens_with": ["ring_whole"], "points": 2, "emc": 10000, "items": [
+      {"item": "minecraft:kelp", "amount": 16, "cost": 500},
+      {"item": "minecraft:sea_pickle", "amount": 8, "cost": 800},
+      {"item": "minecraft:lily_pad", "amount": 8, "cost": 800},
+      {"item": "minecraft:bamboo", "amount": 16, "cost": 600},
+      {"item": "minecraft:moss_block", "amount": 16, "cost": 1000},
+      {"item": "minecraft:glow_berries", "amount": 8, "cost": 800},
+      {"item": "minecraft:honey_block", "amount": 4, "cost": 2000},
+      {"item": "minecraft:prismarine_crystals", "amount": 8, "cost": 5000}
+    ]},
+    {"id": "forest", "tab": "isles", "name": "The Forest", "desc": "From the Lone Tree and the Sapling.", "opens_with": ["lone_apples", "sapling_green"], "points": 1, "emc": 8000, "items": [
+      {"item": "minecraft:grass_block", "amount": 16, "cost": 1000},
+      {"item": "minecraft:podzol", "amount": 16, "cost": 1000},
+      {"item": "minecraft:mycelium", "amount": 8, "cost": 2000},
+      {"item": "minecraft:mangrove_propagule", "amount": 4, "cost": 800},
+      {"item": "minecraft:azalea", "amount": 4, "cost": 800},
+      {"item": "minecraft:oak_leaves", "amount": 32, "cost": 500},
+      {"item": "minecraft:vine", "amount": 8, "cost": 500},
+      {"item": "minecraft:bee_nest", "cost": 5000}
+    ]}
+  ]
+}

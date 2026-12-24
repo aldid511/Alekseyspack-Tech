@@ -53,25 +53,11 @@ FTB Quests 2101.1.x reads ids with `Long.parseLong(hex, 16)`, so an id starting 
 Create (andesite alloy, brass, precision mechanism) -> Immersive Engineering (hammer, engineering blocks) -> Mekanism / Powah (Metallurgic Infuser, Steel Casing, Energizing Orb, Extended Crafting Crafting Core) -> AE2 (Inscriber) -> Draconic (Fusion Crafting Core) -> RFTools Dimensions (Dimension Builder).
 If you move a quest, check it still comes after the tier its recipe needs.
 
-## Coins and the shop (QuestShop)
+## Quintessence and the lab
 
-Every quest pays QuestShop coins automatically: a base per chapter (`CHAPTER_COINS` in `scripts/quests/book.py`) times a shape bonus (diamond x3, gear x4, +1 for size 2+). Start quests and the welcome quest pay nothing. Give a quest `coins(n)` in its rewards to set the amount by hand.
+Every quest pays each player Quintessence, the hub's EMC: a base per chapter (`CHAPTER_ESSENCE` in `scripts/quests/book.py`) times a shape bonus (diamond x3, gear x4, +1 for size 2+). Start quests and the welcome quest pay nothing. Give a quest `essence(n)` in its rewards to set the amount by hand. A run with every quest pays about 909,000.
 
-Shop shelves live in `kubejs/data/alekseyspack/questshop/` (`shop_categories/*.json`, `shop_entries/*.json`). "Garden and Orchard", "Survival Basics", "Builder's Yard" and "Alchemist's Counter" are open from the start. The others open via `unlock("<category>")` quest rewards:
-
-| Shelf | Opened by |
-|---|---|
-| mob_drops | Infinite Rocks (cobblegen) |
-| metals | Steel |
-| nether | The Nether |
-| the_end | The End |
-| boss_drops | The Dragon |
-
-Two more shelves are open from the start: "Builder's Yard" (building and storage mods) and "Alchemist's Counter" (EMC supplies).
-
-**Price rule:** one coin buys at most 140 EMC of goods (ProjectE's default values), so no shelf is a cheaper way into EMC than another. Check new entries against it.
-
-Players open the shop at the Quartermaster in the hub, with the sidebar button or with `/hqs shop`. The window is ours (`client/CoinShopScreen.java` in the prestige mod): one tab per category, sorted by `order`, with the first item as its icon and the goods in the order of the file. About 24 goods fit in a tab on small screens and 32 on others; more get a second page. Mob coin drops are off (`config/questshop-common.toml`).
+What the Transmutation Lab sells, and which quests open it, is in `kubejs/data/alekseysprestige/lab.json`. `gen-quests.py` reads that file and adds the rewards to the quests it names. See [LAB.md](LAB.md).
 
 ## Prestige points, Tithes and Dispensations
 
@@ -80,7 +66,7 @@ Players open the shop at the Quartermaster in the hub, with the sidebar button o
 - Chapters have a side cluster in a corner (`second_line` in `book.py`, `CLUSTERS` in `layout.py`): an open "Offering"
   in the early chapters, a sealed "Dispensation" later, which needs only its key from the prestige shop. "Tithes" are
   the turn-ins in The Sacrifice. The words are in `NAMES` in `layout.py`.
-- `reward_title` in `gen-quests.py` names every command and shelf-unlock reward, so no raw command is shown.
+- `reward_title` in `gen-quests.py` names every command reward, so no raw command is shown.
 - "The Terms" (`prologue`) is first: it explains prestige in checkmark quests. Keep it true to `docs/PRESTIGE.md`.
 - Book order: `MAIN` is the story in play order with The Sacrifice after it; `GROUPS` are the folders.
 - Island lines are in the first chapter and open on the `prestige_island_<id>` stage.

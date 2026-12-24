@@ -13,7 +13,7 @@ DESC = {
     "welcome": "One tree. A bit of dirt. Population: you. Good luck.\n\n"
                "Whatever you do, don't lose that tree without saplings to replace it.\n\n"
                "Grab your bread, then the book already knows which island you picked.\n\n"
-               "Quests pay in coins. Spend them in the shop (the coin button on the sidebar, or /hqs shop). "
+               "Quests pay in Quintessence. Spend it at the Transmutation Lab in the hub (/hub, then ask the Quartermaster). "
                "Big milestones open new shelves.",
     "crook": "Your fist is not a gardening tool.\n\n"
              "Leaves are hiding more saplings than they let on, and maybe something that wriggles.",
@@ -618,11 +618,11 @@ DESC['intro_sources'] = 'Milestones in the main chapters, the last quest of many
 DESC['intro_names'] = "Tithes: goods you hand over in The Sacrifice. They are taken for good.\n\nOfferings: side quests in a corner of the early chapters, open to anyone.\n\nDispensations: corner quests you can only do after buying that chapter's key."
 DESC['intro_prestige'] = "A prestige ends your run. You need at least 1 point earned during this run.\n\nThe team's leader or an officer presses P. You all return to the hub, where the Triumvirate judges the run. More points earns a kinder verdict."
 DESC['intro_lost'] = 'A prestige takes your inventory, ender chest, worn gear, XP, EMC, everything you learned for transmutation and all quest progress.\n\nYou also leave your island and start on a new one. Anything you built stays behind.'
-DESC['intro_kept'] = 'You keep your unspent points, the chapter keys and islands you bought, and your coins.'
-DESC['intro_spend'] = "The Triumvirate's Offer opens right after a prestige. It is the only time you can spend points, and once it is closed it stays closed until the next prestige.\n\nWhatever you don't spend carries over."
+DESC['intro_kept'] = 'You keep your unspent points, the chapter keys and islands you bought, your Quintessence and your lab recipes.'
+DESC['intro_spend'] = "The Triumvirate's Offer opens right after a prestige. It is the only time keys and islands are for sale, and once it is closed it stays closed until the next prestige.\n\nWhatever you don't spend carries over."
 DESC['intro_keys'] = "A key opens one chapter's Dispensation for every later run. Keys cost 2 to 8 points."
 DESC['intro_islands'] = "The starting islands are free. Harder islands with their own quest chapters cost points. You only learn a chapter's name until you buy its island."
 DESC['intro_again'] = 'Pick your next island at a gate in the hub. Quests are fresh, so their points can be earned again, and your keys are already open.'
-DESC['intro_coins'] = 'Coins are ordinary pay from most quests. They buy goods, never keys or islands.\n\nOpen the coin shop with its sidebar button, or talk to the Quartermaster in the hub.'
+DESC['intro_coins'] = 'Most quests pay Quintessence, the EMC of the hub. It is yours alone, and a prestige never takes it. Island EMC can\'t become Quintessence.\n\nThe Quartermaster runs the Transmutation Lab in the hub. Quests open sets of recipes there. Learn a set with Quintessence or prestige points, then make its items with Quintessence.\n\nYou keep what you learned. Some sets only work once your current run reaches their chapter, and your island\'s Transmutation Table refuses what the lab makes.'
 DESC['intro_ending'] = 'The last quest of Magnum Opus calls the envoy. The ending you get depends on how many prestige quests you have finished across all your runs.\n\nEither ending opens endless mode.'
 DESC['intro_share'] = "Playing with friends? You can share your EMC and learned items. Skip this if you play alone.\n\n1. One teammate types /teamper invite and the friend's name.\n2. The friend clicks Accept in chat. They use the team's EMC and learned items while they stay in it.\n3. /teamper members lists the team. /teamper leave leaves it.\n\nThis team is separate from your FTB team, so keep it inside one FTB team: a prestige empties the whole shared pool. Invitations are lost if the server restarts."

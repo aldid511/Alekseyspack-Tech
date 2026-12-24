@@ -61,6 +61,7 @@ One chapter with its own quest line for each custom island, hidden except for it
 Add a material found only in created worlds and use it in the best items. Change the Creative Energy Cell recipe to need it, because the recipe uses nothing from RFTools now. Keep EMC off the new material and everything made from it. The Magnum Opus quests list the cell's ingredients, so tell the quest thread what changed.
 
 ### E. Coin shop refresh
+Done, then replaced by the Transmutation Lab ([LAB.md](LAB.md)).
 Add shelves for the new mods and the market in the hub. No item may be worth more EMC than it costs, or coins become free EMC.
 
 ### G. Quality-of-life mods

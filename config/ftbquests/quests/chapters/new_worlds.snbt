@@ -47,9 +47,15 @@
 			id: "0CB32B2444BD6B27"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.shards"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "690CCCD9A1C8E7B1"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -74,9 +80,15 @@
 			id: "2DD790E495D5A273"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.machine_frame"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "545BB619C89CEFED"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -99,9 +111,15 @@
 			id: "4CC4DD705132BF8A"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.researcher"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "43A6D4FDDEF36531"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -132,9 +150,27 @@
 			id: "4F3C75DD6E1D3124"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.dimlets"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "56567D3F9DB3F4ED"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach dimlets"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "616D97CEF44F23B5"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -159,9 +195,15 @@
 			id: "5FE477F1F1098F1D"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.builder"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6FB05FF1840E2EAE"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -184,9 +226,15 @@
 			id: "6366965A242C88A5"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.power"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5307C82868F1D964"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -214,9 +262,15 @@
 					xp_levels: 30
 				}
 				{
-					amount: 160
+					auto: "enabled"
+					command: "/prestige essence 16000 new_worlds.first_dim"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "29BA8429F4F64847"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -253,9 +307,15 @@
 			id: "7D042E0B7C9757A1"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.ec_tables"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "653A9C434DEEF4D3"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -280,9 +340,15 @@
 			id: "458B4CED9E8A57DB"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.ec_components"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "11BAC6F0E2C7273F"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -318,9 +384,15 @@
 			id: "554F44C18BDBF896"
 			rewards: [
 				{
-					amount: 160
+					auto: "enabled"
+					command: "/prestige essence 16000 new_worlds.ultimate"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "76AB65500F4A5781"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "gear"
@@ -346,9 +418,15 @@
 			id: "061EF93321298488"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.chaos_link"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7258FF4F7430085F"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -389,9 +467,15 @@
 					type: "command"
 				}
 				{
-					amount: 200
+					auto: "enabled"
+					command: "/prestige essence 20000 new_worlds.creative"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3F94FC908DD4E8C9"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "gear"
@@ -417,9 +501,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.key_new_worlds"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6118A9ECADF75180"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -445,9 +535,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.rift_shards"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "24779E950ACC183C"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -472,9 +568,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.rift_frames"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0B2F0AEDB19A4E1F"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -499,9 +601,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.rift_dimlets"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "58AE2158F46320A2"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -528,9 +636,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 120
+					auto: "enabled"
+					command: "/prestige essence 12000 new_worlds.rift_crystaltine"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "4DBC4DC958C7032B"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -539,6 +653,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "6CC6D12BC5840BCB"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach rift_crystaltine"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "1B71E87635A14C95"
 					permission_level: 2
 					silent: true
 					team_reward: true

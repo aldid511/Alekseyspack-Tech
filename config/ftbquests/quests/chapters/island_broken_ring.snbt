@@ -34,9 +34,15 @@
 			id: "2B264995D8DA71A1"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_broken_ring.ring_seal"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3DB185ECC3B48DC2"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -63,9 +69,15 @@
 			id: "1F8DA16BDDAF4F86"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_broken_ring.ring_one"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "656A9A7474BBAE78"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -99,9 +111,15 @@
 			id: "42B04E1073B0CD74"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_broken_ring.ring_two"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0EB6C369D8D179D0"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -126,9 +144,15 @@
 			id: "322C27C0B5218967"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_broken_ring.ring_three"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "009E82751E1185D9"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -153,9 +177,15 @@
 			id: "1F417BBF2253AA15"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_broken_ring.ring_eight"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5FFA4693AF50EBAE"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -180,9 +210,15 @@
 			id: "73C57459C195711E"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_broken_ring.ring_seven"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7EEE84839C4CA395"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -207,9 +243,15 @@
 			id: "1FD1B284D6BE92C5"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_broken_ring.ring_six"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "4445F395A2933A08"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -233,9 +275,15 @@
 			id: "046649C40020B348"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_broken_ring.ring_five"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "31B977A554E98B9F"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -262,9 +310,15 @@
 			id: "579F65F54F2215B3"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 island_broken_ring.ring_four"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "2C1F02463159CBC2"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -291,9 +345,15 @@
 			id: "071C3756E6A25B23"
 			rewards: [
 				{
-					amount: 200
+					auto: "enabled"
+					command: "/prestige essence 20000 island_broken_ring.ring_whole"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7552F9ACECEDD103"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -302,6 +362,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "76BAD90247E93322"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach ring_whole"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "0040506259215B1D"
 					permission_level: 2
 					silent: true
 					team_reward: true

@@ -79,9 +79,15 @@
 			id: "485846BE44FD5A44"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.crook"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "58828499B73F600C"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -104,9 +110,15 @@
 			id: "5589E42289DA6398"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.barrel"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5C0F7E0B808553A8"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -134,9 +146,15 @@
 					xp_levels: 2
 				}
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.dirt"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "74F6A7F34D4862A3"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -160,9 +178,15 @@
 			id: "3746D782BA97C332"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.silkworm"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "4F9EDBE02ABE090B"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -185,9 +209,15 @@
 			id: "436C40AF5061F071"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.string"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "59A98C5D50742F4E"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -213,9 +243,15 @@
 			id: "6C245B34B62AE586"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.cobble"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "176C66DC6B4DA0E6"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -239,9 +275,15 @@
 			id: "1E4113010C791CC5"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.water_crucible"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7FE64F4B4283E626"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -264,9 +306,15 @@
 			id: "2A2983E5EA06A014"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.hammer"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "2BB8E8D86D542D5C"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -294,9 +342,15 @@
 					xp_levels: 3
 				}
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.gravel"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "67CEC858A8DD24D4"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -339,9 +393,15 @@
 			id: "0A146985289B8F56"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.sieve"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0B339EE2D21FF746"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -375,9 +435,15 @@
 			id: "2CAC839704610473"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.porcelain"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "2444A9AF739B8445"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -401,9 +467,15 @@
 			id: "207368A731770CFB"
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.lava_crucible"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "72436AC10B9BB82D"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -433,14 +505,26 @@
 				}
 				{
 					auto: "enabled"
-					category: "alekseyspack:mob_drops"
+					command: "/prestige essence 1500 island_life.cobblegen"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5EA0E36D087EB6D7"
-					type: "questshop:category"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige reach cobblegen"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
 					id: "35C30FFDAB0805AF"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -458,9 +542,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.stock_cobble"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6187CD5B13031E3B"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -482,9 +572,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.stock_gravel"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6F01F9D5C7F9D4E2"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -510,9 +606,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 island_life.stock_logs"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0C73C9A58510ED48"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -558,10 +660,15 @@
 					type: "item"
 				}
 				{
-					amount: 5
 					auto: "enabled"
+					command: "/prestige essence 500 island_life.isle_classic"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7A8EFF39330CC0BF"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "square"
@@ -606,10 +713,15 @@
 					type: "item"
 				}
 				{
-					amount: 5
 					auto: "enabled"
+					command: "/prestige essence 500 island_life.isle_pond"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3E9DC453831AD8A8"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "square"
@@ -654,10 +766,15 @@
 					type: "item"
 				}
 				{
-					amount: 5
 					auto: "enabled"
+					command: "/prestige essence 500 island_life.isle_old_school"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "043838B060737EC3"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "square"
@@ -703,10 +820,15 @@
 					type: "item"
 				}
 				{
-					amount: 5
 					auto: "enabled"
+					command: "/prestige essence 500 island_life.isle_lone_tree"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "028D91F7407AC968"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "square"
@@ -752,10 +874,15 @@
 					type: "item"
 				}
 				{
-					amount: 5
 					auto: "enabled"
+					command: "/prestige essence 500 island_life.isle_sapling"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7AF9628250E6AEB5"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "square"
@@ -781,9 +908,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.lone_timber"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "2EB2D916553BE1A0"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -809,9 +942,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 island_life.lone_apples"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3563CB836A9FC534"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -820,6 +959,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "35DB505A1053221C"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach lone_apples"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "44407646E9E0AA0D"
 					permission_level: 2
 					silent: true
 					team_reward: true
@@ -850,9 +1001,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 5
+					auto: "enabled"
+					command: "/prestige essence 500 island_life.sapling_earth"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "4EECD4FD760BDFBA"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -878,9 +1035,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 island_life.sapling_green"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "2B4D9A6D3082936E"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -889,6 +1052,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "3496738A9FA9227F"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach sapling_green"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "041F81E0BEAD9E76"
 					permission_level: 2
 					silent: true
 					team_reward: true

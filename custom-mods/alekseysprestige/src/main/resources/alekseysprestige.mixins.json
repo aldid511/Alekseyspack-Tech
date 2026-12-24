@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.aleksey.prestige.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["AbstractCookingRecipeMixin", "ShapedRecipeMixin", "ShapelessRecipeMixin"],
+  "injectors": {"defaultRequire": 1}
+}

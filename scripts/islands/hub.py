@@ -782,14 +782,15 @@ def market(b):
     for x in (-51, -44, -37):
         for s in (-1, 1):
             stall(b, x, s, goods[n], n); n += 1
-    # the coin shop: a counter under a canopy, and a great coin on the wall behind
+    # the Transmutation Lab: a bench under a canopy, and a great seal on the wall behind
     b.sculpture("coin_counter", (-55, 1, 0), "east")
     for z in (-1, 0, 1):                                         # a step, so they can be seen and clicked over the counter
         b.put(-57, 1, z, "polished_blackstone_brick_slab", type="bottom", waterlogged=False)
     b.person("quartermaster", -56.75, 1.5, 0, "east", "Quartermaster")
-    b.label(-53.5, 5.4, .5, "Coin Shop", "Talk to the Quartermaster", 1.5)
+    b.label(-53.5, 5.4, .5, "Transmutation Lab", "Talk to the Quartermaster", 1.5)
     for z in (-3, 3):
         b.sculpture("shelf", (-60, 1, z), "east")
+        b.put(-57, 1, z, "enchanting_table"); b.put(-57, 1, z + z // 3, "water_cauldron", level=3)
     for z in (-5, 5):
         for x in (-59, -55):
             b.put(x, 1, z, "chiseled_polished_blackstone"); b.pillar(x, 2, 6, z, "polished_basalt")
@@ -820,7 +821,7 @@ def market(b):
         for z in (-1, 0, 1):
             for y in range(8 if x == x1 else 19, 15 if x == x1 else 19):
                 b.put(x, y, z, "polished_basalt" if z == 0 else "purpur_pillar", axis="y") if abs(z) == 0 or y < 12 else None
-    # the middle: a great coin turning over a basin of light
+    # the middle: the great seal turning over a basin of light
     cx = -47
     for x, z, d, a in cells(cx, 0, 2.6):
         b.put(x, 1, z, "polished_blackstone" if d > 1.9 else GLOW, **({} if d > 1.9 else {"axis": "y"}))

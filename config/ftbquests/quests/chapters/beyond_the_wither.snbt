@@ -47,14 +47,26 @@
 			rewards: [
 				{
 					auto: "enabled"
-					category: "alekseyspack:nether"
+					command: "/prestige essence 3000 beyond_the_wither.nether"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5E417CDBD80C410C"
-					type: "questshop:category"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige reach nether"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
 					id: "5224AB459E2E4281"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -75,9 +87,15 @@
 			id: "22CA0B1A6DFF3725"
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.blaze"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "00E16D5E3A1581ED"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -101,9 +119,15 @@
 			id: "4CDD192F34DCE968"
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.wither_skulls"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "03D99873E4248187"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -133,9 +157,15 @@
 					xp_levels: 30
 				}
 				{
-					amount: 120
+					auto: "enabled"
+					command: "/prestige essence 12000 beyond_the_wither.wither"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0981DD4DF349B6CB"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -158,9 +188,15 @@
 			id: "5FCAC87B81E8A18F"
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.star_crop"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "18E87876D0B32C16"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -194,9 +230,15 @@
 					type: "command"
 				}
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.end_eyes"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0683427E68BC2F85"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -223,14 +265,26 @@
 			rewards: [
 				{
 					auto: "enabled"
-					category: "alekseyspack:the_end"
+					command: "/prestige essence 3000 beyond_the_wither.end"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3706A1BC25A43E58"
-					type: "questshop:category"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige reach end"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
 					id: "78501475CC25213C"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -256,14 +310,26 @@
 				}
 				{
 					auto: "enabled"
-					category: "alekseyspack:boss_drops"
+					command: "/prestige essence 12000 beyond_the_wither.dragon"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "04076D56F7F161F2"
-					type: "questshop:category"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
-					amount: 120
+					auto: "enabled"
+					command: "/prestige reach dragon"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
 					id: "49CC22F937626581"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -286,9 +352,15 @@
 			id: "20A9985FCD542801"
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.draconium"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0299452DC9CD6DD3"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -312,9 +384,15 @@
 			id: "04AF2DEDCF10AD5B"
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.fusion"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "1B4D4F1D453A583F"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -337,9 +415,27 @@
 			id: "2F6D276D36B4BF4E"
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.draconium_core"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7BADFC4FD201C136"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach draconium_core"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "0ADF175352CEFCA5"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -364,9 +460,15 @@
 			id: "65F67254FB37FF12"
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.wyvern_core"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5F68C3C476EB000D"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -389,9 +491,15 @@
 			id: "5DDFADC84C2BCE64"
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.wyvern_chest"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0AFA63AB71C94718"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -414,9 +522,15 @@
 			id: "0BB0928736512CBE"
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.energy_core"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "704E1A500D552451"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -448,9 +562,15 @@
 			id: "3025E0161DCE44A1"
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.awakened"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "23B95ED88B3D387A"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -474,9 +594,15 @@
 			id: "78CFB78349AEA7B2"
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.draconic_core"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "77ED929665A9D061"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -499,9 +625,15 @@
 			id: "7C78618FDB6181BF"
 			rewards: [
 				{
-					amount: 120
+					auto: "enabled"
+					command: "/prestige essence 12000 beyond_the_wither.draconic_chest"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "70EAC3040C333135"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "gear"
@@ -531,9 +663,15 @@
 					xp_levels: 50
 				}
 				{
-					amount: 120
+					auto: "enabled"
+					command: "/prestige essence 12000 beyond_the_wither.chaos"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "1D69B934BFAB4605"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -572,9 +710,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.reactor"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "28B735368BA855F5"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -607,9 +751,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.key_beyond_the_wither"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "52663C6267ABDB37"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -635,9 +785,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.war_blaze"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "715CB1EBA96F3EE1"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -662,9 +818,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.war_stars"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6B77B1CF86BE16B0"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -689,9 +851,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 30
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.war_draconium"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3BBDE14894D61654"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -718,9 +886,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 90
+					auto: "enabled"
+					command: "/prestige essence 9000 beyond_the_wither.war_cores"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "45A0ECB021735BFB"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -729,6 +903,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "179B1AFD9B749969"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach war_cores"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "4281ED2E7EA417F4"
 					permission_level: 2
 					silent: true
 					team_reward: true

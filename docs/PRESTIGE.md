@@ -6,7 +6,7 @@ Quests pay prestige points into one pool per FTB team. A prestige ends the run a
 
 1. The team's leader or an officer presses Prestige (P, `/prestige`, or the tribunal seal). The team must have earned at least one point in this run.
 2. Every member online sees the fade and the Triumvirate's verdict, which depends on the points earned in this run (`Judgement.java`; the lines are in `en_us.json`).
-3. Items, ender chest, Curios, XP, stored EMC, learned EMC items and all quest progress are wiped. Members who are offline are wiped when they next log in. Points, keys, unlocked islands and coins stay.
+3. Items, ender chest, Curios, XP, stored EMC, learned EMC items and all quest progress are wiped. Members who are offline are wiped when they next log in. Points, keys, unlocked islands, Quintessence and lab recipes ([LAB.md](LAB.md)) stay.
 4. The team stands in the tribunal and the key shop opens for the leader and the officers. It survives a crash or a disconnect. Once one of them closes it, it stays closed until the next prestige.
 5. One of them picks an island at a gate; a named gate lists its own island first, and a sealed gate leads to a bought one. After that every gate leads the whole team there.
 
@@ -20,6 +20,8 @@ To let everyone decide, make every member an officer in FTB Teams.
 |---|---|
 | Pay points once per run | Command reward `/prestige award <points> <quest_id>`, permission level 2, silent, team reward |
 | Pay points every time (repeatable turn-in) | The same without the quest id. It doesn't count toward the ending |
+| Pay hub EMC, once per player per run | Command reward `/prestige essence <amount> <quest_id>`, permission level 2, silent |
+| Tell the lab a quest is done | `/prestige reach <quest key>`, team reward. `gen-quests.py` adds it for every quest in `lab.json` |
 | Lock a line behind a key | A `gamestage` task with stage `prestige_key_<key id>` and `team_stage: true` |
 | Follow the island of this run | The same with stage `prestige_island_<island id>` |
 
@@ -52,4 +54,4 @@ Either ending opens endless mode for good:
 
 ## Operator commands
 
-`/prestige award <points> [quest_id]`, `/prestige finale`, `/prestige closeshop`, `/prestige reset` (points, keys, islands and count of your team), `/prestige rebuildhub`.
+`/prestige award <points> [quest_id]`, `/prestige finale`, `/prestige closeshop`, `/prestige reset` (points, keys, islands and count of your team), `/prestige rebuildhub`. For the lab, see [LAB.md](LAB.md).
