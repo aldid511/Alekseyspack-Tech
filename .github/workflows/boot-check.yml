@@ -21,6 +21,7 @@ jobs:
         run: |
           sed -i '/^echo "eula=true"/i rm mods/alekseysprestige-*.jar; cp "$ROOT"/custom-mods/alekseysprestige/build/libs/alekseysprestige-0.1.15.jar mods/' scripts/test-worlds/gen.sh
           sed -i '/^send "save-all flush"/i send "help teamper"; send "help projecte"' scripts/test-worlds/gen.sh
+          sed -i 's/^SERVE_PID=.*/SERVE_PID=0/; s/kill $SERVE_PID/pkill -f "packwiz serve"/' scripts/test-worlds/gen.sh
           bash scripts/test-worlds/gen.sh out
       - name: Show what the log says
         if: always()
