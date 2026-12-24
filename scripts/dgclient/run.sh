@@ -9,7 +9,7 @@ cp scripts/dgclient/show.js scripts/gametest/visit_hub.js
 python3 - <<'P'
 p='scripts/gametest/client.sh'; s=open(p).read()
 a=s.index("# visit_hub.js does the rest"); b=s.index("alive \"standing in the hub\"")
-s=s[:a]+'''sleep 4; xdotool key F1
+s=s[:a]+'''
 seen=0; end=$((SECONDS+1500))
 while [ $SECONDS -lt $end ]; do
   kill -0 $PID 2>/dev/null || break

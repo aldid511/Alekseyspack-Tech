@@ -6,7 +6,7 @@ PlayerEvents.loggedIn(event => {
   const at = (wait, f) => { t += wait; server.scheduleInTicks(t, () => { try { f() } catch (e) { server.tell('dg error ' + e) } }) }
   const shot = name => at(60, () => server.tell('dgshot ' + name))
   const X = 2000, Y = 200, Z = 2000
-  at(0, () => { run('gamemode creative @a'); run('gamerule doDaylightCycle false'); run('gamerule doMobSpawning false'); run('time set 6000'); run(`tp @a ${X} ${Y} ${Z + 9} 180 8`) })
+  at(0, () => { server.tell('dgkey F1'); run('gamemode creative @a'); run('gamerule doDaylightCycle false'); run('gamerule doMobSpawning false'); run('time set 6000'); run(`tp @a ${X} ${Y} ${Z + 9} 180 8`) })
   at(100, () => {
     run(`fill ${X - 14} ${Y - 1} ${Z - 6} ${X + 14} ${Y - 1} ${Z + 12} minecraft:polished_blackstone_bricks`)
     run(`tp @a ${X} ${Y} ${Z + 9} 180 8`)
@@ -26,7 +26,7 @@ PlayerEvents.loggedIn(event => {
   at(40, () => { run('time set 18000'); run(`execute in minecraft:overworld run tp @a ${X} ${Y} ${Z + 7} 180 8`); server.tell('dgkey F5') })
   at(80, () => { run('item replace entity @a weapon.mainhand with alekseysprestige:hub_recall'); server.tell('dgkey F5') })
   at(40, () => player.mainHandItem.use(player.level, player, 'main_hand'))
-  at(25, () => server.tell('dgshot recall-1')); at(20, () => server.tell('dgshot recall-2')); at(20, () => server.tell('dgshot recall-3'))
+  at(12, () => server.tell('dgshot recall-1')); at(24, () => server.tell('dgshot recall-2')); at(25, () => server.tell('dgshot recall-3'))
   at(80, () => server.tell('dgshot recall-hub'))
   at(60, () => server.tell('dg end'))
 })
