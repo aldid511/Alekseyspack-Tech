@@ -33,7 +33,11 @@ final class Landing {
         var structure = level.registryAccess().registryOrThrow(Registries.STRUCTURE).getOrThrow(dungeon.structure());
         StructureStart start = level.getChunk(at.x, at.z, ChunkStatus.STRUCTURE_STARTS).getStartForStructure(structure);
         if (start == null || !start.isValid()) throw new IllegalStateException(dungeon.id() + " did not generate at chunk " + at);
-        BlockPos arrival = dungeon == Dungeon.CATACOMBS ? inside(level, start) : outside(level, start);
+        BlockPos arrival = switch (dungeon) {
+            case CATACOMBS -> inside(level, start);
+            case CITADEL -> arena(level, start);
+            default -> outside(level, start);
+        };
         BoundingBox heart = start.getPieces().getFirst().getBoundingBox();
         float yaw = (float) (Mth.atan2(heart.getCenter().getZ() - arrival.getZ(), heart.getCenter().getX() - arrival.getX()) * Mth.RAD_TO_DEG) - 90f;
         return new TeamPrestige.Visit(arrival, yaw, level.getServer().overworld().getGameTime());
@@ -64,6 +68,24 @@ final class Landing {
         }
         placeGate(level, feet.relative(side, 2), side.getOpposite());
         return feet;
+    }
+
+    // ---- the lair: at the edge of the arena on top of the citadel, as nothing inside leads up to it ----
+
+    private static final int ARENA_FLOOR = 35;
+    private static final int ARENA_EDGE = 21;
+
+    private static BlockPos arena(ServerLevel level, StructureStart start) {
+        BoundingBox keep = start.getPieces().getFirst().getBoundingBox();
+        BlockPos middle = keep.getCenter().atY(keep.minY() + ARENA_FLOOR);
+        for (Direction side : Direction.Plane.HORIZONTAL) {
+            BlockPos feet = middle.relative(side, ARENA_EDGE);
+            BlockPos gate = feet.relative(side, 2);
+            if (!canStand(level, feet) || !canStand(level, gate) || !isAir(level, gate.above(2))) continue;
+            placeGate(level, gate, side.getOpposite());
+            return feet;
+        }
+        throw new IllegalStateException("No room to land in the arena of " + keep);
     }
 
     private static BlockPos beyond(BoundingBox box, Direction side, int out) {

@@ -5,7 +5,7 @@ Nine gates lead to nine dungeons from Iron's Spells 'n Spellbooks. The last one 
 ## For players
 
 - The chapter The Worldgates opens after The Descent's first quest. Its first quest gives the tier I gate and the Hub Recall.
-- Place a gate anywhere with two free blocks above it. Walk into the portal and you stand in front of its dungeon. Break the gate to take it along.
+- Place a gate anywhere with two free blocks above it. Walk into the portal and you stand in front of its dungeon, or inside it for tiers VIII and IX. Break the gate to take it along.
 - A gold gate where you land leads back to the gate you came through.
 - Killing a dungeon's guardian finishes its quest, which gives the next gate. A gate won't let you in before the guardian of the tier below has fallen in this run.
 - Hub Recall: right-click, wait 3 seconds, and you are in the hub.

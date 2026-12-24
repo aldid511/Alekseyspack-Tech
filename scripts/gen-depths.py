@@ -30,7 +30,7 @@ DUNGEONS = [
 OWN_TAG = ["mangrove_hut", "impaled_icebreaker", "mountain_tower", "pyromancer_tower", "evoker_fort", "ice_spider_den", "catacombs"]
 # Changes to Iron's structures: these two stood in the Nether's caves and now stand on the ground, the catacombs
 # always stay well below it, and the wreck gets a crew, as it has no one in it.
-# The citadel is sunk so that the walk along its ramparts, the only way in, is level with the ground.
+# The citadel is sunk to the walk on its ramparts, so a fall from the arena on top is not so deep.
 GROUND = {"start_height": {"absolute": -1}, "project_start_to_heightmap": "WORLD_SURFACE_WG"}
 CHANGED = {
     "citadel": GROUND | {"start_height": {"absolute": -19}}, "ancient_battleground": GROUND,
