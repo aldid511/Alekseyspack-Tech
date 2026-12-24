@@ -4,7 +4,7 @@ import dev.aleksey.prestige.AlekseysPrestige;
 import dev.emi.emi.api.EmiApi;
 import dev.emi.emi.api.stack.EmiStack;
 import dev.ftb.mods.ftblibrary.ui.ScreenWrapper;
-import dev.ftb.mods.ftbquests.client.gui.ValidItemsScreen;
+import dev.ftb.mods.ftbquests.client.gui.quests.ValidItemsScreen;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.EffectRenderingInventoryScreen;
