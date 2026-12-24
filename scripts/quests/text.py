@@ -652,7 +652,7 @@ DESC.update({
                  "You land in the far halls. Find the throne room, and touch the skeleton on the throne when you're ready. "
                  "Not before. He gets up again when you think it's over.",
     "gate_tyros": "All those gates, and it ends with a bell.\n\n"
-                  "Cross the citadel to the arena in its middle and ring the Cinderous Soulcaller. Tyros answers. "
+                  "Follow the ramparts into the citadel, climb to the arena on its roof and ring the Cinderous Soulcaller. Tyros answers. "
                   "Halfway through he takes to the air: hurt him quickly then, or take cover.\n\n"
                   "The bell breaks when it works. If he wins, make another from cinder essence, netherite scrap and mithril.",
     "gate_mithril": "Lighter than steel, and harder to find than an honest alchemist.\n\n"
