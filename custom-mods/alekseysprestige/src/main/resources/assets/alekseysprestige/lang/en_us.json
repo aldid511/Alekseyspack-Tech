@@ -27,7 +27,7 @@
   "gui.alekseysprestige.islands": "Choose your exile",
   "gui.alekseysprestige.choose": "Go",
   "gui.alekseysprestige.sealed": "Sealed",
-  "gui.alekseysprestige.skip": "Space to continue",
+  "gui.alekseysprestige.skip": "Space or click to continue",
   "msg.alekseysprestige.earned": "+%s prestige points for the team",
   "msg.alekseysprestige.officers_only": "Only your team's leader and officers can do that.",
   "msg.alekseysprestige.shop_first": "Finish your last prestige first: the key shop is still open.",

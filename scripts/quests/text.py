@@ -12,22 +12,9 @@ DESC = {
     # ------------------------------------------------------------ 1. Stranded
     "welcome": "One tree. A bit of dirt. Population: you. Good luck.\n\n"
                "Whatever you do, don't lose that tree without saplings to replace it.\n\n"
-               "Grab your bread, then tell the book which island you picked.\n\n"
+               "Grab your bread, then the book already knows which island you picked.\n\n"
                "Quests pay in coins. Spend them in the shop (the coin button on the sidebar, or /hqs shop). "
                "Big milestones open new shelves.",
-    "start_pick": "Five rocks in the void, and you only get to be stuck on one.\n\n"
-                  "Tick the square for the island you actually started on. Choose carefully: the other four lock for good.",
-    "start_classic": "The comfy start. A whole lawn. Practically a mansion.\n\n"
-                     "Grass spreads. A second tree is cheap insurance against one bad swing.",
-    "start_lone_tree": "One block of grass and a tree, and you're standing in the leaves. Don't look down.\n\n"
-                       "Think about which leaf you're standing on before you break it.",
-    "start_sapling": "Two dirt blocks and a stick with leaves on it. Bold choice.\n\n"
-                     "Trees like light and patience. Here's a little bone meal for the impatient part. "
-                     "Also, try crouching next to it. Repeatedly. Nobody's watching.",
-    "start_pond": "A pond, some sand. Basically a resort.\n\n"
-                  "Two by two is a magic number for water. Maybe don't dig under it.",
-    "start_old_school": "A chest with a bucket of lava and some ice. What could possibly go wrong.\n\n"
-                        "Ice melts. Lava flows. Put them next to each other and you've got rocks. Just don't pour the lava off the edge.",
     "crook": "Your fist is not a gardening tool.\n\n"
              "Leaves are hiding more saplings than they let on, and maybe something that wriggles.",
     "barrel": "A barrel full of garbage. The humble start of every empire.\n\n"
@@ -336,7 +323,6 @@ DESC = {
 
 # What the Ninth Athanor tells you, shown above the hint on the quests that move the story along.
 STORY = {
-    "start_pick": "The Athanor dropped its people wherever there was rock to hold them. This is the record of where you landed.",
     "crook": "Your first tool as an exile. The Concordance kept the good ones.",
     "barrel": "Transmutation, the slow way: rubbish in, earth out. Every alchemist starts here.",
     "cobblegen": "Matter from nothing but patience and two liquids. The Athanor calls this a good first day.",
@@ -402,14 +388,14 @@ STORY = {
 
 # second lines
 DESC.update({
-    'key_immersive_engineering': 'A locked line. The key to The Foundry is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own.',
-    'key_mekanism': 'A locked line. The key to The Refinery is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own.',
-    'key_storage': 'A locked line. The key to The Lattice is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own.',
-    'key_gear': 'A locked line. The key to Movement is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own.',
-    'key_atelier': 'A locked line. The key to The Atelier is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own.',
-    'key_beyond_the_wither': 'A locked line. The key to The Descent is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own.',
-    'key_new_worlds': 'A locked line. The key to Rifts is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own.',
-    'key_magnum_opus': 'A locked line. The key to Magnum Opus is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own.',
+    'key_immersive_engineering': 'The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige.',
+    'key_mekanism': 'The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige.',
+    'key_storage': 'The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige.',
+    'key_gear': 'The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige.',
+    'key_atelier': 'The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige.',
+    'key_beyond_the_wither': 'The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige.',
+    'key_new_worlds': 'The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige.',
+    'key_magnum_opus': 'The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige.',
     'stock_cobble': 'You have a cobble generator. Use it. Hold 256 at once to finish.',
     'stock_gravel': 'Hammered cobble. Keep a heap of it for the sieve.',
     'stock_logs': 'Wood runs out faster than you think. Plant more than one tree.',
@@ -612,3 +598,30 @@ STORY.update({
     "opus_worldheart": "A star, packed in the dust of places that did not exist until you asked.",
 })
 DESC["first_dim"] += "\n\nStay a while: every 5 minutes in a created world gives each player there one Worldsalt, which the finale needs."
+
+# island lines in the first chapter
+DESC.update({
+    "isle_classic": "The comfy start. A whole lawn. A small gift to go with it.",
+    "isle_pond": "A pond, some sand. A small gift to go with it.",
+    "isle_old_school": "A chest with lava and ice. A small gift to go with it.",
+    "isle_lone_tree": "One block of grass and a tree. A small gift, and two turn-ins only this island can finish.",
+    "isle_sapling": "Two dirt and a stick with leaves on it. A small gift, and two turn-ins only this island can finish.",
+})
+
+# The Sacrifice
+DESC["altar"] = "Everything handed over here is kept. A Tithe pays prestige points for goods. Automate first."
+
+# The introduction chapter
+DESC['intro_terms'] = 'The Triumvirate deals with you in one loop: earn prestige points, prestige, spend the points, then start a stronger run.\n\nRead clockwise from here. These pages only explain, so tick them and move on. Your work starts in chapter 1, Exile.'
+DESC['intro_points'] = 'Points come only from quests. A quest that pays shows "Prestige points" and a number among its rewards.\n\nThe points are paid the moment the quest is done, into one pool your whole team shares.'
+DESC['intro_sources'] = 'Milestones in the main chapters, the last quest of many side clusters, the Tithes in The Sacrifice and the island chapters pay points.\n\nYour first ones come in chapter 3, Crop Sticks. Lone Tree and Sapling islands can earn some sooner.'
+DESC['intro_names'] = "Tithes: goods you hand over in The Sacrifice. They are taken for good.\n\nOfferings: side quests in a corner of the early chapters, open to anyone.\n\nDispensations: corner quests you can only do after buying that chapter's key."
+DESC['intro_prestige'] = "A prestige ends your run. You need at least 1 point earned during this run.\n\nThe team's leader or an officer presses P. You all return to the hub, where the Triumvirate judges the run. More points earns a kinder verdict."
+DESC['intro_lost'] = 'A prestige takes your inventory, ender chest, worn gear, XP, EMC, everything you learned for transmutation and all quest progress.\n\nYou also leave your island and start on a new one. Anything you built stays behind.'
+DESC['intro_kept'] = 'You keep your unspent points, the chapter keys and islands you bought, and your coins.'
+DESC['intro_spend'] = "The Triumvirate's Offer opens right after a prestige. It is the only time you can spend points, and once it is closed it stays closed until the next prestige.\n\nWhatever you don't spend carries over."
+DESC['intro_keys'] = "A key opens one chapter's Dispensation for every later run. Keys cost 2 to 8 points."
+DESC['intro_islands'] = "The starting islands are free. Harder islands with their own quest chapters cost points. You only learn a chapter's name until you buy its island."
+DESC['intro_again'] = 'Pick your next island at a gate in the hub. Quests are fresh, so their points can be earned again, and your keys are already open.'
+DESC['intro_coins'] = 'Coins are ordinary pay from most quests. They buy goods, never keys or islands.\n\nOpen the coin shop with its sidebar button, or talk to the Quartermaster in the hub.'
+DESC['intro_ending'] = 'The last quest of Magnum Opus calls the envoy. The ending you get depends on how many prestige quests you have finished across all your runs.\n\nEither ending opens endless mode.'

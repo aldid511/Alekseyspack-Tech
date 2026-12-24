@@ -9,13 +9,13 @@
 	id: "7A368C212343BD20"
 	images: [
 		{
-			height: 17.1d
+			height: 17.52d
 			image: "alekseyspack:textures/quests/ores_from_dust_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 22.89d
-			x: -1.2999999999999998d
-			y: 3.55d
+			width: 23.45d
+			x: 1.351136363636364d
+			y: 2.15d
 		}
 		{
 			height: 2.4d
@@ -23,7 +23,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 10.8d
-			x: -1.2999999999999998d
+			x: -1.3d
 			y: -2.3d
 		}
 		{
@@ -31,12 +31,12 @@
 			image: "alekseyspack:textures/quests/ores_from_dust_label0.png"
 			order: 1
 			rotation: 0.0d
-			width: 4.3d
-			x: -1.2999999999999998d
-			y: 9.2d
+			width: 6.2d
+			x: 6.3d
+			y: 5.1d
 		}
 	]
-	order_index: 1
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -361,9 +361,6 @@
 			y: 7.8d
 		}
 		{
-			dependencies: [
-				"4C01183E8773242E"
-			]
 			id: "29686C598621F944"
 			optional: true
 			rewards: [
@@ -384,13 +381,10 @@
 					type: "item"
 				}
 			]
-			x: -3.3d
-			y: 10.6d
+			x: 5.55d
+			y: 6.3d
 		}
 		{
-			dependencies: [
-				"29686C598621F944"
-			]
 			id: "482A75BD350EC346"
 			optional: true
 			rewards: [
@@ -411,11 +405,12 @@
 					type: "item"
 				}
 			]
-			x: -1.3d
-			y: 10.6d
+			x: 7.05d
+			y: 6.3d
 		}
 		{
 			dependencies: [
+				"29686C598621F944"
 				"482A75BD350EC346"
 			]
 			id: "6956D288926C6A3C"
@@ -439,8 +434,8 @@
 					type: "item"
 				}
 			]
-			x: 0.7d
-			y: 10.6d
+			x: 6.3d
+			y: 7.8d
 		}
 	]
 }

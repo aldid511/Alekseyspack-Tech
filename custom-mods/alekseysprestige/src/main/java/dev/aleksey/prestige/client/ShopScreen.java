@@ -26,7 +26,7 @@ public class ShopScreen extends ListScreen {
                 Component.translatable("gui.alekseysprestige.tab_islands"), b -> tab(true)));
         keysTab.active = islands;
         islandsTab.active = !islands;
-        addRenderableWidget(new PrestigeUi.GoldButton(font, left() + PW - 130, top() + panelHeight() - 26, 120, 18,
+        addRenderableWidget(new PrestigeUi.GoldButton(font, left() + panelWidth() - 130, top() + panelHeight() - 26, 120, 18,
                 Component.translatable(sure ? "gui.alekseysprestige.leave_sure" : "gui.alekseysprestige.leave"), b -> onClose()));
     }
 
@@ -101,7 +101,7 @@ public class ShopScreen extends ListScreen {
         super.renderBackground(g, mouseX, mouseY, partialTick);
         PrestigeSyncPayload s = PrestigeState.get();
         String points = String.valueOf(s.points());
-        int x = left() + PW - 12 - font.width(points);
+        int x = left() + panelWidth() - 12 - font.width(points);
         g.drawString(font, points, x, top() + 24, PrestigeUi.GLOW_HOT, true);
         PrestigeUi.drawPoint(g, x - 11, top() + 24);
         if (sure) {

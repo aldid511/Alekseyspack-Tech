@@ -2,19 +2,19 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "transmutation"
-	group: ""
+	group: "097503D344895135"
 	icon: {
 		id: "projecte:philosophers_stone"
 	}
 	id: "2116E36648747DD2"
 	images: [
 		{
-			height: 19.7d
+			height: 22.98d
 			image: "alekseyspack:textures/quests/transmutation_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 26.37d
-			x: -1.2000000000000002d
+			width: 30.76d
+			x: -0.3055069930069929d
 			y: -3.35d
 		}
 		{
@@ -23,7 +23,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 8.95d
-			x: -1.2000000000000002d
+			x: -1.2d
 			y: -10.5d
 		}
 		{
@@ -36,7 +36,7 @@
 			y: -3.2d
 		}
 	]
-	order_index: 17
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -105,6 +105,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 1 transmutation.condenser"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "6EA7CB5819C83641"
 					permission_level: 2
 					silent: true
@@ -193,6 +196,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 2 transmutation.dark_matter"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "6044F4EE346715A3"
 					permission_level: 2
 					silent: true
@@ -229,6 +235,9 @@
 			size: 1.5d
 			tasks: [
 				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
 					id: "3B18576FDF5A474A"
 					stage: "prestige_endless"
 					team_stage: true

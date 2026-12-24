@@ -99,7 +99,7 @@ SHAPE_BONUS = {"diamond": 3, "gear": 4}
 
 
 def coin_reward(chapter_index, q):
-    if q.key.startswith("start_") or q.key == "welcome" or q.repeat:
+    if q.key.startswith(("start_", "intro_")) or q.key == "welcome" or q.repeat:
         return 0
     if any(r["type"] == "coins" for r in q.rewards):
         return None  # set by hand
@@ -131,25 +131,13 @@ c = chapter("island_life", "1. Exile", f"{ED}:crook")
 c += [
     Q("welcome", "Well, Here We Are", [check()], shape="gear", size=2.0,
       rewards=[give("minecraft:bread", 8)]),
-    # Which island did you pick? Claiming one locks the other four (max_dependents). The claims are
-    # checkmarks on purpose: an item task would complete by itself and lock in the wrong island.
-    # Optional, so the locked ones don't block the chapter.
-    Q("start_pick", "Which Rock Is Yours?", [check()], ["welcome"], shape="hexagon", max_dependents=1),
-    Q("start_classic", "Classic: Lawn Care", [check()], ["start_pick"], optional=True, shape="square",
-      rewards=[give("minecraft:oak_sapling", 2)]),
-    Q("start_lone_tree", "Lone Tree: Down From the Leaves", [check()], ["start_pick"], optional=True, shape="square"),
-    Q("start_sapling", "Sapling: Grow Up", [check()], ["start_pick"], optional=True, shape="square",
-      rewards=[give("minecraft:bone_meal", 2)]),
-    Q("start_pond", "Pond: Free Water", [check()], ["start_pick"], optional=True, shape="square"),
-    Q("start_old_school", "Old School: Lava, Ice, Panic", [check()], ["start_pick"],
-      optional=True, shape="square"),
     Q("crook", "Crook", [item(f"{ED}:crook")], ["welcome"]),
     Q("barrel", "Rot Barrel", [item(f"{ED}:oak_barrel")], ["welcome"]),
     Q("dirt", "Room to Breathe", [item("minecraft:dirt", 32)], ["barrel"],
       rewards=[xp(2)]),
     Q("silkworm", "Worms!", [item(f"{ED}:silkworm")], ["crook"]),
     Q("string", "String", [item("minecraft:string", 8)], ["silkworm"]),
-    Q("cobble", "Cobble", [item("minecraft:cobblestone", 16)], ["sieve", "start_old_school"], any_dep=True),
+    Q("cobble", "Cobble", [item("minecraft:cobblestone", 16)], ["sieve", "isle_old_school"], any_dep=True),
     Q("water_crucible", "Leaf Soup", [item(f"{ED}:oak_crucible")], ["crook"]),
     Q("hammer", "Smash", [item(f"{ED}:wooden_hammer")], ["cobble"]),
     Q("gravel", "A Pile of Rubble", [item("minecraft:gravel", 32), item("minecraft:sand", 32), item(f"{ED}:dust", 16)], ["hammer"],
@@ -221,7 +209,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 5
-c = chapter("resource_animals", "5. Living Stock", "minecraft:egg")
+c = chapter("resource_animals", "Living Stock", "minecraft:egg")
 c += [
     Q("chickens", "A Place to Roost", [item("chickens:roost")], ["iron"], shape="hexagon",
       rewards=[give("minecraft:chicken_spawn_egg", 2)]),
@@ -240,7 +228,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 6
-c = chapter("immersive_engineering", "6. The Foundry", f"{IE}:hammer")
+c = chapter("immersive_engineering", "5. The Foundry", f"{IE}:hammer")
 c += [
     Q("manual", "Read the Manual", [item(f"{IE}:manual")], ["auto_sieve"], shape="hexagon"),
     Q("hammer_ie", "Engineer's Hammer", [item(f"{IE}:hammer")], ["manual"]),
@@ -259,7 +247,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 7
-c = chapter("mekanism", "7. The Refinery", f"{MEK}:steel_casing")
+c = chapter("mekanism", "6. The Refinery", f"{MEK}:steel_casing")
 c += [
     Q("osmium", "Osmium", [item(f"{MEK}:ingot_osmium", 16)], ["arc_furnace"], shape="hexagon"),
     Q("casing", "Steel Casing", [item(f"{MEK}:steel_casing")], ["osmium"]),
@@ -277,7 +265,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 8
-c = chapter("storage", "8. The Lattice", "ae2:controller")
+c = chapter("storage", "7. The Lattice", "ae2:controller")
 c += [
     Q("backpack", "Backpack", [item("sophisticatedbackpacks:backpack")], ["iron"], shape="hexagon"),
     Q("drawers", "Drawers", [item("functionalstorage:oak_1", 4), item("functionalstorage:storage_controller")], ["backpack"]),
@@ -292,7 +280,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 9
-c = chapter("gear", "9. Movement", "angelring:angel_ring")
+c = chapter("gear", "Movement", "angelring:angel_ring")
 c += [
     Q("jetpack", "Jetpack", [item("ironjetpacks:strap"), item("ironjetpacks:basic_coil")], ["steel"], shape="hexagon"),
     Q("angel_ring", "Angel Ring", [item("angelring:angel_ring")], ["jetpack"], shape="diamond", size=1.5, rewards=[xp(10)]),
@@ -304,7 +292,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 10
-c = chapter("atelier", "10. The Atelier", "rechiseled:chisel")
+c = chapter("atelier", "The Atelier", "rechiseled:chisel")
 c += [
     Q("chisel", "Chisel", [item("rechiseled:chisel")], ["iron"], shape="hexagon"),
     Q("stone_wand", "First Wand", [item("reconstructedwands:stone_wand")], ["chisel"]),
@@ -316,7 +304,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 11
-c = chapter("beyond_the_wither", "11. The Descent", "minecraft:nether_star")
+c = chapter("beyond_the_wither", "8. The Descent", "minecraft:nether_star")
 c += [
     Q("nether", "The Nether", [dim("minecraft:the_nether")], ["me_network"], shape="hexagon",
       rewards=[unlock("nether")]),
@@ -346,7 +334,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 12
-c = chapter("new_worlds", "12. Rifts", "rftoolsdim:dimension_builder")
+c = chapter("new_worlds", "9. Rifts", "rftoolsdim:dimension_builder")
 c += [
     Q("shards", "Dimensional Shards", [item("rftoolsbase:dimensionalshard", 16)], ["me_network", "wither"], shape="hexagon"),
     Q("machine_frame", "Machine Frame", [item("rftoolsbase:machine_frame")], ["shards"]),
@@ -367,7 +355,7 @@ c += [
 
 # ---------------------------------------------------------------- 13
 # What the Creative Energy Cell is made of. The cell itself stays in chapter 12 so its quest id is unchanged.
-c = chapter("magnum_opus", "13. Magnum Opus", "extendedcrafting:the_ultimate_catalyst")
+c = chapter("magnum_opus", "10. Magnum Opus", "extendedcrafting:the_ultimate_catalyst")
 c += [
     Q("opus_begin", "The Great Work", [check()], ["first_dim", "chaos"], shape="hexagon", size=1.5),
     Q("opus_table", "A Table Big Enough", [item("extendedcrafting:ultimate_table")], ["opus_begin"], shape="diamond"),
@@ -397,16 +385,19 @@ POINTS = {
 
 
 def second_line(filename, after, keyed, points, steps):
-    """A second quest line under a chapter. steps: (key, title, tasks). Keyed lines need a key from the shop."""
+    """A chapter's Tithe: a cluster of its own. steps: (key, title, tasks); the last one pays and needs the rest.
+
+    Keyed Tithes need their key from the shop and nothing else. (after is unused.)"""
     quests = next(c[3] for c in CHAPTERS if c[0] == filename)
-    prev = after
+    first = []
     if keyed:
-        prev = f"key_{filename}"
-        quests.append(Q(prev, "Under Seal", [stage(f"prestige_key_{filename}")], [after], shape="hexagon", line=2, optional=True))
+        first = [f"key_{filename}"]
+        quests.append(Q(first[0], "Under Seal", [stage(f"prestige_key_{filename}")], [], shape="hexagon", line=2,
+                        optional=True, icon="minecraft:tripwire_hook"))
     for n, (key, title, tasks) in enumerate(steps):
         last = n == len(steps) - 1
-        quests.append(Q(key, title, tasks, [prev], line=2, shape="diamond" if last else "", optional=True))
-        prev = key
+        deps = [k for k, _, _ in steps[:-1]] if last else list(first)
+        quests.append(Q(key, title, tasks, deps, line=2, shape="diamond" if last else "", optional=True))
         if last and points:
             POINTS[key] = points
 
@@ -488,9 +479,27 @@ second_line("magnum_opus", "opus_begin", True, 4, [
     ("echo_cubes", "Eight Cubes", [item(f"{MEK}:ultimate_energy_cube", 8)]),
 ])
 
+# Which island this run is on: the mod sets the stage.
+c = next(x[3] for x in CHAPTERS if x[0] == "island_life")
+# one gift for whichever of the first five islands this run is on; the harder ones have turn-ins too
+for _isle, _name, _gift in (
+        ("classic", "Classic", [give("minecraft:bone_meal", 32), give("minecraft:apple", 16)]),
+        ("pond", "Pond", [give("minecraft:fishing_rod"), give("minecraft:clay_ball", 32)]),
+        ("old_school", "Old School", [give("minecraft:lava_bucket"), give("minecraft:ice", 2)]),
+        ("lone_tree", "Lone Tree", [give("minecraft:dirt", 8), give("minecraft:birch_sapling", 2)]),
+        ("sapling", "Sapling", [give("minecraft:dirt", 8), give("minecraft:bone_meal", 16)])):
+    c.append(Q(f"isle_{_isle}", _name, [stage(f"prestige_island_{_isle}")], [], shape="square", rewards=_gift, optional=True,
+               icon="minecraft:grass_block"))
+c += [
+    Q("lone_timber", "Timber from One Tree", [consume("minecraft:oak_log", 512)], ["isle_lone_tree"], optional=True),
+    Q("lone_apples", "Fruit of One Tree", [consume("minecraft:apple", 64)], ["lone_timber"], shape="diamond", optional=True),
+    Q("sapling_earth", "Earth from Nothing", [consume("minecraft:dirt", 512)], ["isle_sapling"], optional=True),
+    Q("sapling_green", "A Forest", [consume("minecraft:oak_sapling", 128)], ["sapling_earth"], shape="diamond", optional=True),
+]
+
 # ---------------------------------------------------------------- 14
 # Turn-ins that take the goods away and pay prestige points. Each pays once per run except the last.
-c = chapter("sacrifice", "14. The Sacrifice", "minecraft:soul_lantern")
+c = chapter("sacrifice", "The Sacrifice", "minecraft:soul_lantern")
 c += [
     Q("altar", "The Altar", [check()], ["cobblegen"], shape="hexagon", size=1.5),
     Q("offer_stone", "Stone", [consume("minecraft:cobblestone", 2048)], ["altar"]),
@@ -501,21 +510,6 @@ c += [
     Q("offer_endless", "There Is Always More", [consume("rftoolsbase:dimensionalshard", 1024)], ["offer_shards"], shape="gear",
       repeat=True, optional=True),
 ]
-# one gift for whichever of the first five islands this run is on; the harder ones have turn-ins too
-for _isle, _name, _gift in (
-        ("classic", "Classic", [give("minecraft:bone_meal", 32), give("minecraft:apple", 16)]),
-        ("pond", "Pond", [give("minecraft:fishing_rod"), give("minecraft:clay_ball", 32)]),
-        ("old_school", "Old School", [give("minecraft:lava_bucket"), give("minecraft:ice", 2)]),
-        ("lone_tree", "Lone Tree", [give("minecraft:dirt", 8), give("minecraft:birch_sapling", 2)]),
-        ("sapling", "Sapling", [give("minecraft:dirt", 8), give("minecraft:bone_meal", 16)])):
-    c.append(Q(f"isle_{_isle}", _name, [stage(f"prestige_island_{_isle}")], [], shape="hexagon", rewards=_gift, optional=True))
-c += [
-    Q("lone_timber", "Timber from One Tree", [consume("minecraft:oak_log", 512)], ["isle_lone_tree"], optional=True),
-    Q("lone_apples", "Fruit of One Tree", [consume("minecraft:apple", 64)], ["lone_timber"], shape="diamond", optional=True),
-    Q("sapling_earth", "Earth from Nothing", [consume("minecraft:dirt", 512)], ["isle_sapling"], optional=True),
-    Q("sapling_green", "A Forest", [consume("minecraft:oak_sapling", 128)], ["sapling_earth"], shape="diamond", optional=True),
-]
-
 # ---------------------------------------------------------------- island chapters
 # Only the chapter's name is visible until the island is bought and picked.
 c = chapter("island_cold_athanor", "What the Fire Left", "minecraft:soul_campfire")
@@ -555,7 +549,7 @@ REPEAT_POINTS = {"offer_endless": 1}
 # ---------------------------------------------------------------- 15
 # Letters between the faction and the Concordance, one per milestone, then the two endings.
 # The stages come from the mod when the finale runs; how many prestige quests were finished decides which.
-c = chapter("verdict", "15. The Two Letters", "minecraft:writable_book")
+c = chapter("verdict", "The Two Letters", "minecraft:writable_book")
 c += [
     Q('letter_first', 'The First Letter', [check()], ['iron'], rewards=[coins(5)], secret=False, shape="hexagon"),
     Q('letter_reply', 'An Answer Not Sent', [check()], ['steam', 'letter_first'], rewards=[coins(5)], secret=True),
@@ -577,7 +571,7 @@ c += [
 # ---------------------------------------------------------------- 16
 # ProjectE. Gates and EMC values: docs/EMC.md.
 PE = "projecte"
-c = chapter("transmutation", "16. Transmutation", f"{PE}:philosophers_stone")
+c = chapter("transmutation", "Transmutation", f"{PE}:philosophers_stone")
 c += [
     Q("phil_stone", "The Stone", [item(f"{PE}:philosophers_stone")], ["andesite_alloy"], shape="hexagon", size=1.5),
     Q("trans_table", "The Table", [item(f"{PE}:transmutation_table")], ["phil_stone"]),
@@ -592,6 +586,46 @@ c += [
     Q("tome", "Every Name", [item(f"{PE}:tome")], ["endless_open"], shape="diamond", secret=True, optional=True),
 ]
 POINTS.update({"condenser": 1, "dark_matter": 2})
+
+# ---------------------------------------------------------------- book order
+# The main story in play order, then The Sacrifice, then the folders. (CHAPTERS keeps its old order so the
+# automatic coin rewards don't move.)
+MAIN = ["prologue", "island_life", "ores_from_dust", "mystical_breeding", "create", "immersive_engineering", "mekanism",
+        "storage", "beyond_the_wither", "new_worlds", "magnum_opus", "sacrifice"]
+GROUPS = [("side", "Side Works", ["resource_animals", "transmutation", "gear", "atelier", "verdict"]),
+          ("isles", "Island Chronicles", ["island_cold_athanor", "island_broken_ring"])]
+
+# The quest that hands the player on to the next main chapter.
+NEXT = {
+    "cobblegen": "Sifting", "diamond": "Crop Sticks", "diamond_crop": "The Athanor", "auto_sieve": "The Foundry",
+    "arc_furnace": "The Refinery", "five_x": "The Lattice", "me_network": "The Descent",
+    "wyvern_core": "Rifts", "first_dim": "Magnum Opus, once the Chaos Guardian falls",
+}
+
+# ---------------------------------------------------------------- introduction
+# First in the book (MAIN), last in this list so coin amounts don't move. It explains prestige and pays nothing.
+c = chapter("prologue", "The Terms", "minecraft:writable_book")
+
+
+def page(key, title, deps, icon, **kw):
+    return Q(key, title, [check()], deps, icon=icon, **kw)
+
+
+c += [
+    page("intro_terms", "The Terms", [], "minecraft:writable_book", shape="hexagon", size=2.0),
+    page("intro_points", "Earn Points", ["intro_terms"], "minecraft:amethyst_shard", shape="diamond", size=1.5),
+    page("intro_sources", "Which Quests Pay", ["intro_points"], "minecraft:soul_lantern"),
+    page("intro_names", "Tithes, Offerings, Dispensations", ["intro_points"], "minecraft:name_tag"),
+    page("intro_prestige", "Prestige", ["intro_points"], "minecraft:nether_star", shape="diamond", size=1.5),
+    page("intro_lost", "What You Lose", ["intro_prestige"], "minecraft:lava_bucket"),
+    page("intro_kept", "What You Keep", ["intro_prestige"], "minecraft:ender_chest"),
+    page("intro_spend", "The Offer", ["intro_prestige"], "minecraft:gold_ingot", shape="diamond", size=1.5),
+    page("intro_keys", "Chapter Keys", ["intro_spend"], "minecraft:tripwire_hook"),
+    page("intro_islands", "New Islands", ["intro_spend"], "minecraft:grass_block"),
+    page("intro_again", "Begin Again", ["intro_spend"], "minecraft:oak_sapling", shape="diamond", size=1.5),
+    page("intro_coins", "Coins Are Not Points", ["intro_again"], "minecraft:gold_nugget"),
+    page("intro_ending", "How It Ends", ["intro_again"], "minecraft:ender_eye"),
+]
 
 # ---------------------------------------------------------------- descriptions
 from text import DESC, STORY  # noqa: E402

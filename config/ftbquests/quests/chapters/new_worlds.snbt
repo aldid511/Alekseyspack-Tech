@@ -9,13 +9,13 @@
 	id: "714FF253FC6E3556"
 	images: [
 		{
-			height: 18.5d
+			height: 20.97d
 			image: "alekseyspack:textures/quests/new_worlds_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 24.76d
-			x: 0.0d
-			y: -0.35d
+			width: 28.07d
+			x: 4.632045454545455d
+			y: -1.75d
 		}
 		{
 			height: 2.4d
@@ -31,12 +31,12 @@
 			image: "alekseyspack:textures/quests/new_worlds_label0.png"
 			order: 1
 			rotation: 0.0d
-			width: 4.3d
-			x: 0.0d
-			y: 6.0d
+			width: 9.07d
+			x: 10.13d
+			y: -4.6d
 		}
 	]
-	order_index: 11
+	order_index: 9
 	quest_links: [ ]
 	quests: [
 		{
@@ -221,6 +221,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 5 new_worlds.first_dim"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "166D775E5DA02AC4"
 					permission_level: 2
 					silent: true
@@ -376,6 +379,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige finale"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "45443C6EF6F7F101"
 					permission_level: 2
 					silent: true
@@ -404,9 +410,9 @@
 			y: -1.2d
 		}
 		{
-			dependencies: [
-				"0CB32B2444BD6B27"
-			]
+			icon: {
+				id: "minecraft:tripwire_hook"
+			}
 			id: "23A30F4B063FA545"
 			optional: true
 			rewards: [
@@ -419,14 +425,17 @@
 			shape: "hexagon"
 			tasks: [
 				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
 					id: "4BEEBA8CC7692A08"
 					stage: "prestige_key_new_worlds"
 					team_stage: true
 					type: "gamestage"
 				}
 			]
-			x: -4.0d
-			y: 7.3999999999999995d
+			x: 10.13d
+			y: -3.4d
 		}
 		{
 			dependencies: [
@@ -452,12 +461,12 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: 7.3999999999999995d
+			x: 8.63d
+			y: -1.9d
 		}
 		{
 			dependencies: [
-				"6925DC95B43E7035"
+				"23A30F4B063FA545"
 			]
 			id: "14E2CC93E18BA498"
 			optional: true
@@ -479,12 +488,12 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 7.3999999999999995d
+			x: 10.13d
+			y: -1.9d
 		}
 		{
 			dependencies: [
-				"14E2CC93E18BA498"
+				"23A30F4B063FA545"
 			]
 			id: "29A03F26FD7977E6"
 			optional: true
@@ -506,11 +515,13 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 7.3999999999999995d
+			x: 11.63d
+			y: -1.9d
 		}
 		{
 			dependencies: [
+				"6925DC95B43E7035"
+				"14E2CC93E18BA498"
 				"29A03F26FD7977E6"
 			]
 			id: "3DCFE55AA1A2A325"
@@ -524,6 +535,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 3 new_worlds.rift_crystaltine"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "6CC6D12BC5840BCB"
 					permission_level: 2
 					silent: true
@@ -543,8 +557,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 7.3999999999999995d
+			x: 10.13d
+			y: -0.4d
 		}
 	]
 }

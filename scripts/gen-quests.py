@@ -104,35 +104,74 @@ def layout(quests):
     return pos
 
 
+# FTB Quests places a node at position * (button + spacing) but draws an image at size * button, so a picture
+# has to be asked for bigger than the area it should cover.
+IMAGE_SCALE = 7 / 6
+
+
+def label_width(text):
+    """How wide a section label is, in quest-book units."""
+    img = pixelart.label(text)
+    return 0.75 * img.width / img.height
+
+
+def place_cluster(filename, quests, pos, labels):
+    """Sets a chapter's side cluster into its corner, adding to pos and labels."""
+    line = [q for q in quests if q.line == 2]
+    if not line:
+        return
+    element, side, end = hand_layout.CLUSTERS[filename]
+    keyed = any(q.key.startswith("key_") for q in line)
+    name = f"{hand_layout.NAMES['keyed' if keyed else 'open']} of {element}"
+    seal = [q.key for q in line if q.key.startswith("key_")]
+    steps = [q.key for q in line if q.key not in seal]
+    rows = ([seal] if seal else []) + [steps[:-1], steps[-1:]]
+    half = max(label_width(name) / 2, (len(steps) - 2) * 0.75 + 0.7)
+    main = [pos[q.key] for q in quests if q.line == 1]
+    xs = [p[0] for p in main] + [l[1] for l in labels]
+    ys = [p[1] for p in main] + [l[2] for l in labels]
+    cx = (max(xs) if side > 0 else min(xs)) + side * (half + 1.2)
+    top = min(ys) if end < 0 else max(ys) - (len(rows) - 1) * 1.5 - 1.2
+    for r, row in enumerate(rows):
+        for i, key in enumerate(row):
+            pos[key] = (round(cx + (i - (len(row) - 1) / 2) * 1.5, 2), round(top + 1.2 + r * 1.5, 2))
+    labels.append((name, round(cx, 2), round(top, 2)))
+
+
 def background(filename, source, xs, ys):
     """The chapter's painted scene, dimmed so icons read, sized to cover every node and the banner."""
     img = Image.open(source).convert("RGB")
     img = ImageEnhance.Brightness(img).enhance(BACKDROP_BRIGHTNESS)
     img.save(ART / f"{filename}_bg.png")
     ratio = img.width / img.height
-    w = max(max(xs) - min(xs) + 5, (max(ys) - min(ys) + 3) * ratio)
+    w = max(max(xs) - min(xs) + 4, (max(ys) - min(ys) + 3) * ratio) * IMAGE_SCALE
     return {"image": f"{ART_NS}/{filename}_bg.png", "x": (min(xs) + max(xs)) / 2, "y": round((min(ys) + max(ys)) / 2, 2),
             "width": round(w, 2), "height": round(w / ratio, 2), "rotation": 0.0, "order": 0}
 
 
-def chapter_art(filename, title, spec, pos):
+def chapter_art(filename, title, spec, pos, main_keys):
     """Renders the banner and section labels for a chapter and returns FTB Quests image entries."""
     name = title.split(". ", 1)[-1]
     images = []
-    xs = [p[0] for p in pos.values()]
+    xs = [p[0] for p in pos.values()] + [l[1] + d * label_width(l[0]) / 2 for l in spec.get("labels", []) for d in (-1, 1)]
     ys = [p[1] for p in pos.values()]
     label_ys = [l[2] for l in spec.get("labels", [])]
     top = min(ys + label_ys)
+    mid = [pos[k][0] for k in main_keys]
+    mid = (min(mid) + max(mid)) / 2
 
+    banner = pixelart.banner(name, spec.get("subtitle", ""))
+    half = 1.2 * banner.width / banner.height
+    xs += [mid - half, mid + half]
     backdrop = ART_SRC / f"{filename}.jpg"
     if backdrop.exists():
         images.append(background(filename, backdrop, xs, ys + label_ys + [top - 3.5]))
 
-    img = pixelart.banner(name, spec.get("subtitle", ""))
+    img = banner
     img.save(ART / f"{filename}_banner.png")
     h = 2.4
     w = h * img.width / img.height
-    images.append({"image": f"{ART_NS}/{filename}_banner.png", "x": (min(xs) + max(xs)) / 2, "y": round(top - 2.3, 2),
+    images.append({"image": f"{ART_NS}/{filename}_banner.png", "x": round(mid, 2), "y": round(top - 2.3, 2),
                    "width": round(w, 2), "height": h, "rotation": 0.0, "order": 1})
     for n, (text, x, y) in enumerate(spec.get("labels", [])):
         img = pixelart.label(text)
@@ -141,6 +180,31 @@ def chapter_art(filename, title, spec, pos):
         images.append({"image": f"{ART_NS}/{filename}_label{n}.png", "x": float(x), "y": float(y),
                        "width": round(h * img.width / img.height, 2), "height": h, "rotation": 0.0, "order": 1})
     return images
+
+
+# Task titles that would otherwise show a raw stage or dimension id.
+STAGE_TITLES = {
+    "prestige_key_": f"Buy this {hand_layout.NAMES['keyed']}'s key from the Triumvirate",
+    "prestige_island_": "Start a run on this island",
+    "prestige_ending_": "Hear the envoy's verdict",
+    "prestige_endless": "Finish the Great Work",
+}
+DIMENSION_TITLES = {"minecraft:the_nether": "Enter the Nether", "minecraft:the_end": "Enter the End"}
+SHELVES = {"mob_drops": "Mob Drops", "metals": "Metals", "nether": "Nether", "the_end": "End", "boss_drops": "Boss Drops"}
+
+
+def reward_title(r):
+    """A name for a reward whose tooltip would otherwise show a raw command or category id."""
+    if r["type"] == "shop_unlock":
+        return f"Opens the {SHELVES[r['category']]} shelf in the coin shop"
+    words = r["command"].split()
+    if words[:2] == ["/prestige", "award"]:
+        return f"Prestige points: {words[2]}"
+    if words[:2] == ["/prestige", "finale"]:
+        return "Calls the envoy"
+    if words[0] == "/tag" and words[-1] == "end_access":
+        return "Travel to the End with /end"
+    raise SystemExit(f"no reward title for {r['command']}")
 
 
 def build(known_ids):
@@ -167,6 +231,11 @@ def build(known_ids):
     chapter_lang = {}
     for order, (filename, title, icon, quests) in enumerate(book.CHAPTERS):
         cid = qid("chapter", filename)
+        group, place = "", book.MAIN.index(filename) if filename in book.MAIN else None
+        for key, _, members in book.GROUPS:
+            if filename in members:
+                group, place = qid("group", key), members.index(filename)
+        assert place is not None, f"{filename}: not listed in book.MAIN or book.GROUPS"
         chapter_lang[f"chapter.{cid}.title"] = title
         pos = layout(quests)
         spec = hand_layout.CHAPTERS.get(filename, {})
@@ -177,20 +246,10 @@ def build(known_ids):
         if spec and missing:
             print(f"warning: {filename}: no hand position for {sorted(missing)}, using auto layout for them")
         pos.update({k: (float(x), float(y)) for k, (x, y) in spec.get("pos", {}).items()})
-        # second lines run in a row (two if long) under the main shape
-        second = [q.key for q in quests if q.line == 2]
         labels = list(spec.get("labels", []))
-        if second:
-            main = [pos[q.key] for q in quests if q.line == 1]
-            left, right = min(p[0] for p in main), max(p[0] for p in main)
-            low = max([p[1] for p in main] + [l[2] for l in labels])
-            mid = (left + right) / 2
-            for i, k in enumerate(second):
-                pos[k] = (round(mid + (i - (len(second) - 1) / 2) * 2.0, 2), low + 2.8)
-            locked = second[0].startswith("key_")
-            labels.append(("Sealed line" if locked else "Second line", mid, low + 1.4))
-            spec = dict(spec, labels=labels)
-        images = chapter_art(filename, title, spec, pos) if spec else []
+        place_cluster(filename, quests, pos, labels)
+        spec = dict(spec, labels=labels)
+        images = chapter_art(filename, title, spec, pos, [q.key for q in quests if q.line == 1]) if len(spec) > 1 else []
         lang = {}
         out_quests = []
         for q in quests:
@@ -213,8 +272,11 @@ def build(known_ids):
                 elif t["type"] == "gamestage":
                     task["stage"] = t["stage"]
                     task["team_stage"] = True
+                    lang[f"task.{task['id']}.title"] = next(v for k, v in STAGE_TITLES.items() if t["stage"].startswith(k))
+                    task["icon"] = {"id": "minecraft:tripwire_hook"}
                 elif t["type"] == "dimension":
                     task["dimension"] = t["dimension"]
+                    lang[f"task.{task['id']}.title"] = DIMENSION_TITLES[t["dimension"]]
                 tasks.append(task)
             rewards = []
             auto = book.coin_reward(order, q)
@@ -234,15 +296,22 @@ def build(known_ids):
                     rew["command"] = r["command"]
                     rew["permission_level"] = 2
                     rew["silent"] = True
-                    if r.get("shared"):  # once per team, claimed at once so a prestige can't lose it
+                    if r.get("shared"):  # once per team
                         rew["team_reward"] = True
-                        rew["auto"] = "enabled"
+                    rew["auto"] = "enabled"  # claimed at once so a prestige can't lose it
                 elif r["type"] == "coins":
                     rew["type"] = "questshop:coins"
                     rew["amount"] = r["amount"]
                 elif r["type"] == "shop_unlock":
                     rew["type"] = "questshop:category"
                     rew["category"] = "alekseyspack:" + r["category"]
+                    rew["auto"] = "enabled"
+                if r["type"] in ("command", "shop_unlock"):
+                    lang[f"reward.{rew['id']}.title"] = reward_title(r)
+                    if r["type"] == "command":
+                        rew["icon"] = {"id": "minecraft:amethyst_shard"}
+                if q.key.startswith("isle_"):  # a gift left unclaimed is lost at the next prestige
+                    rew.setdefault("auto", "enabled")
                 rewards.append(rew)
             x, y = pos[q.key]
             quest = {"id": id, "tasks": tasks, "x": float(x), "y": float(y)}
@@ -272,16 +341,19 @@ def build(known_ids):
             lang[f"quest.{id}.title"] = q.title
             if q.subtitle:
                 lang[f"quest.{id}.quest_subtitle"] = q.subtitle
-            if q.desc:
-                lang[f"quest.{id}.quest_desc"] = q.desc.split("\n")
+            desc = q.desc
+            if q.key in book.NEXT:  # point the reader on to the next chapter
+                desc = "\n\n".join(filter(None, (desc, f"&6Next: {book.NEXT[q.key]}.&r")))
+            if desc:
+                lang[f"quest.{id}.quest_desc"] = desc.split("\n")
         chapter = {
             "default_hide_dependency_lines": False,
             "default_quest_shape": "",
             "filename": filename,
-            "group": "",
+            "group": group,
             "icon": {"id": check_id(icon)},
             "id": cid,
-            "order_index": order,
+            "order_index": place,
             "quest_links": [],
             "quests": out_quests,
         }
@@ -302,7 +374,9 @@ def build(known_ids):
         "version": 13,
     }
     (OUT / "data.snbt").write_text(dump(data) + "\n")
-    (OUT / "chapter_groups.snbt").write_text(dump({"chapter_groups": []}) + "\n")
+    (OUT / "chapter_groups.snbt").write_text(dump({"chapter_groups": [{"id": qid("group", k)} for k, _, _ in book.GROUPS]}) + "\n")
+    for key, title, _ in book.GROUPS:
+        all_lang[f"chapter_group.{qid('group', key)}.title"] = title
     # FTB Quests 2101.1.x reads one file per language: lang/<locale>.snbt (not a lang/<locale>/ folder).
     all_lang.update(chapter_lang)
     all_lang["file.0000000000000001.title"] = "Alekseyspack: Skyblock"
