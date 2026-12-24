@@ -10,7 +10,7 @@ PlayerEvents.loggedIn(event => {
   at(100, () => {
     run(`fill ${X - 14} ${Y - 1} ${Z - 6} ${X + 14} ${Y - 1} ${Z + 12} minecraft:polished_blackstone_bricks`)
     run(`tp @a ${X} ${Y} ${Z + 9} 180 8`)
-    [1, 2, 3, 4, 5, 6, 7, 8, 9].forEach(i => run(`setblock ${X + (i - 5) * 3} ${Y} ${Z} alekseysprestige:dungeon_worldgate_${i}[facing=south]`))
+    ;[1, 2, 3, 4, 5, 6, 7, 8, 9].forEach(i => run(`setblock ${X + (i - 5) * 3} ${Y} ${Z} alekseysprestige:dungeon_worldgate_${i}[facing=south]`))
   })
   at(100, () => {}); shot('gates-day')
   at(40, () => { run('time set 18000'); run(`tp @a ${X - 6} ${Y} ${Z + 4} 160 12`) }); at(60, () => {}); shot('gates-night')
