@@ -8,7 +8,7 @@ Theurgy (alchemy) and Iron's Spells 'n Spellbooks (spell combat).
 - Ore and raw ore give 2 sulfur, not 5 and 3.
 - Nether stars, netherite, wither skulls, the dragon egg and elytra have no alchemy recipes.
 
-The changes are in `kubejs/server_scripts/magic.js`.
+The changes are in `kubejs/server_scripts/magic.js`. The quest chapter The Hermetic Art (Side Works) walks through it.
 
 ## Iron's Spells
 

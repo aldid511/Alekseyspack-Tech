@@ -171,6 +171,8 @@ def main():
     assets = OUT / f"assets/{MOD}"
     shutil.rmtree(assets / "textures/block/worldgate", ignore_errors=True)
     shutil.rmtree(assets / "models/block/worldgate", ignore_errors=True)
+    for old in OUT.rglob("dungeon_worldgate_*.json"):
+        old.unlink()
     frames = [portal(f) for f in range(FRAMES)]
     halves([rgba(light, alpha) for light, alpha, _ in frames], "light")
     halves([rgba(np.ones_like(white), white) for _, _, white in frames], "white")

@@ -36,7 +36,7 @@
 			y: -0.8d
 		}
 	]
-	order_index: 5
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
@@ -563,13 +563,19 @@
 			]
 			tasks: [
 				{
-					count: 256L
+					count: 32L
 					id: "1D2191142D9AB662"
 					item: {
 						count: 1
-						id: "immersiveengineering:coal_coke"
+						id: "alekseyspack:bale_coal_coke"
 					}
 					type: "item"
+				}
+				{
+					amount: 32000L
+					fluid: "immersiveengineering:creosote"
+					id: "5BD599AEE34CD553"
+					type: "fluid"
 				}
 			]
 			x: -5.73d
@@ -596,11 +602,11 @@
 			]
 			tasks: [
 				{
-					count: 128L
+					count: 16L
 					id: "05E222B58E30B670"
 					item: {
 						count: 1
-						id: "immersiveengineering:ingot_steel"
+						id: "alekseyspack:bale_ingot_steel"
 					}
 					type: "item"
 				}
@@ -655,20 +661,20 @@
 			shape: "diamond"
 			tasks: [
 				{
-					count: 32L
+					count: 4L
 					id: "4E1D8A02DDC0EAE2"
 					item: {
 						count: 1
-						id: "immersiveengineering:light_engineering"
+						id: "alekseyspack:bale_light_engineering"
 					}
 					type: "item"
 				}
 				{
-					count: 32L
+					count: 4L
 					id: "4B0E3D1CB2F7CEEB"
 					item: {
 						count: 1
-						id: "immersiveengineering:heavy_engineering"
+						id: "alekseyspack:bale_heavy_engineering"
 					}
 					type: "item"
 				}

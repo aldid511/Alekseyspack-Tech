@@ -36,7 +36,7 @@
 			y: -2.6d
 		}
 	]
-	order_index: 8
+	order_index: 9
 	quest_links: [ ]
 	quests: [
 		{
@@ -798,11 +798,11 @@
 			]
 			tasks: [
 				{
-					count: 128L
+					count: 16L
 					id: "77ADE5C79AF37E6F"
 					item: {
 						count: 1
-						id: "minecraft:blaze_rod"
+						id: "alekseyspack:bale_blaze_rod"
 					}
 					type: "item"
 				}
@@ -831,11 +831,10 @@
 			]
 			tasks: [
 				{
-					count: 8L
 					id: "3F3ADEFE22BAB430"
 					item: {
 						count: 1
-						id: "minecraft:nether_star"
+						id: "alekseyspack:bale_nether_star"
 					}
 					type: "item"
 				}
@@ -864,11 +863,11 @@
 			]
 			tasks: [
 				{
-					count: 128L
+					count: 16L
 					id: "1C78962653ED70DE"
 					item: {
 						count: 1
-						id: "draconicevolution:draconium_ingot"
+						id: "alekseyspack:bale_draconium_ingot"
 					}
 					type: "item"
 				}
@@ -924,11 +923,11 @@
 			shape: "diamond"
 			tasks: [
 				{
-					count: 32L
+					count: 4L
 					id: "687A50F877E94FAA"
 					item: {
 						count: 1
-						id: "draconicevolution:draconium_core"
+						id: "alekseyspack:bale_draconium_core"
 					}
 					type: "item"
 				}

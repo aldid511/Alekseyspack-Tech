@@ -33,7 +33,7 @@ Quest ids are one word: letters, digits, `_`, `.`, `-`, `+`. `/prestige addxp` i
 
 The last quest runs `/prestige finale` (permission level 2, silent, team reward). `Finale.java` picks the ending:
 
-- **You replace the Concordance** with at least `ending_quests` prestige quests, counted over all runs. The number is in `prestige_shop.json`, now 45: one full run has 21 without any keys and 29 with all of them, plus one on an island with its own turn-ins. Quests done again in a later run count again.
+- **You replace the Concordance** with at least `ending_quests` prestige quests, counted over all runs. The number is in `prestige_shop.json`, now 45: one full run has 24 without any keys and 32 with all of them, plus one on an island with its own turn-ins. Quests done again in a later run count again.
 - **The Concordance takes you back** with fewer. The team can prestige and finish again for the other ending.
 
 Everyone online sees the scene and wakes in the tribunal. Nothing is wiped. `/prestige epilogue` plays the scene again, for whoever missed it. The text is under `ending.alekseysprestige.*` in `en_us.json`. Later judgements open with a different line.

@@ -10,11 +10,12 @@ Never rename a quest key after players have started, or their progress on it is 
 """
 import hashlib, json, pathlib, shutil, sys
 
-from PIL import Image, ImageEnhance
+from PIL import Image, ImageDraw, ImageEnhance
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts" / "quests"))
 import book  # noqa: E402
+import tribute  # noqa: E402
 import layout as hand_layout  # noqa: E402
 import pixelart  # noqa: E402
 
@@ -24,7 +25,7 @@ ART_NS = "alekseyspack:textures/quests"
 ART_SRC = ROOT / "scripts/quests/art"  # painted chapter scenes, made with tools/theme/gemini_art.py
 BACKDROP_BRIGHTNESS = 0.6
 # Items registered at runtime (no lang key to check against).
-DYNAMIC_PREFIXES = ("minecraft:", "mysticalagriculture:")
+DYNAMIC_PREFIXES = ("minecraft:", "mysticalagriculture:", "alekseyspack:")
 
 
 def qid(*parts):
@@ -205,10 +206,67 @@ def lab_quests():
     return out
 
 
+def source(id):
+    """What a Bale or Sealed item is made of; anything else is itself."""
+    return tribute.USED[id][0] if id in tribute.USED else id
+
+
+def tribute_texture(kind, colour):
+    """16x16: a tied bundle for a Bale, a parcel with a wax seal for a Sealed item."""
+    img = Image.new("RGBA", (16, 16))
+    d = ImageDraw.Draw(img)
+    light = tuple(min(255, int(c * 1.3) + 12) for c in colour)
+    dark = tuple(int(c * 0.6) for c in colour)
+    cord, edge = (232, 224, 204), (34, 24, 44)
+    d.rounded_rectangle((1, 2, 14, 14), radius=3 if kind == "bale" else 1, fill=colour, outline=edge)
+    d.line((3, 3, 12, 3), fill=light)
+    d.line((3, 13, 12, 13), fill=dark)
+    d.line((13, 4, 13, 12), fill=dark)
+    d.line((2, 8, 13, 8), fill=cord)
+    if kind == "bale":
+        for x in (5, 10):
+            d.line((x, 3, x, 13), fill=cord)
+    else:
+        d.line((7, 3, 7, 13), fill=cord)
+        d.ellipse((5, 6, 10, 11), fill=(150, 60, 190), outline=edge)
+        d.point((7, 8), fill=(236, 200, 255))
+    return img
+
+
+def write_tributes():
+    """The KubeJS items, recipes and textures for the turn-in goods, and their EMC of 0."""
+    note = "// Written by scripts/gen-quests.py from scripts/quests/tribute.py. Do not edit.\n"
+    goods = sorted(tribute.USED.items())
+    items, recipes = [], []
+    art = ROOT / "kubejs/assets/alekseyspack/textures/item/tribute"
+    if art.exists():
+        shutil.rmtree(art)
+    art.mkdir(parents=True)
+    for id, (src, per, name) in goods:
+        path = id.split(":")[1]
+        tribute_texture(path.split("_")[0], tribute.GOODS[src][1]).save(art / f"{path}.png")
+        items.append(f"  event.create('{id}').displayName('{name}').texture('alekseyspack:item/tribute/{path}')")
+        recipes.append(f"  event.shaped('{id}', ['XXX', 'XSX', 'XXX'], {{ X: '{src}', S: 'minecraft:string' }})" if per > 1
+                       else f"  event.shapeless('{id}', ['{src}', 'minecraft:string'])")
+    (ROOT / "kubejs/startup_scripts/tribute_items.js").write_text(
+        note + "StartupEvents.registry('item', function (event) {\n" + "\n".join(items) + "\n})\n")
+    (ROOT / "kubejs/server_scripts/tribute_recipes.js").write_text(
+        note + "ServerEvents.recipes(function (event) {\n" + "\n".join(recipes) + "\n})\n")
+    path = ROOT / "config/ProjectE/custom_emc.json"
+    data = json.loads(path.read_text())
+    entries = [e for e in data["entries"] if not e["id"].startswith(("alekseyspack:bale_", "alekseyspack:sealed_"))]
+    buckets = [bucket for _, bucket in tribute.FLUIDS.values()]
+    entries = [e for e in entries if e["id"] not in buckets]
+    entries += [{"id": id, "emc": 0} for id in [id for id, _ in goods] + buckets]
+    path.write_text('{\n  "comment": %s,\n  "entries": [\n%s\n  ]\n}\n'
+                    % (json.dumps(data["comment"]), ",\n".join("    " + json.dumps(e) for e in entries)))
+
+
 def check_lab():
     """The rules for lab.json: real quests, a window that fits, no finale goods, nothing a paying quest wants too early."""
     quests = {q.key: (order, c[1], q) for order, c in enumerate(book.CHAPTERS) for q in c[3]}
-    main = {f: n for n, f in enumerate(book.MAIN + [f for g in book.GROUPS for f in g[2]])}
+    # By progress, not by place in the book: the Tithes span the whole run, so they count after the story.
+    main = {f: n for n, f in enumerate([f for f in book.MAIN if f != "sacrifice"] + ["sacrifice"] + [f for g in book.GROUPS for f in g[2]])}
     problems = [f"unknown quest {k}" for k in lab_quests() if k not in quests]
     never = {e["id"] for e in json.loads((ROOT / "config/ProjectE/custom_emc.json").read_text())["entries"]}
     never |= {t["id"] for q in ("creative", "ultimate") for t in quests[q][2].tasks if t["type"] == "item"}
@@ -223,12 +281,13 @@ def check_lab():
                 continue
             steps = [q] + [mine[d] for d in q.deps if d in mine and (q.line == 2 or f == "sacrifice" or f.startswith("island_"))]
             for t in (t for step in steps for t in step.tasks if t["type"] == "item"):
-                asked.setdefault(t["id"], set()).add(f)
+                asked.setdefault(source(t["id"]), set()).add(f)
     # The chapter an item belongs to is the first one that asks for it at all. Island chapters have no place in that order.
     home = {}
     for f, _, _, qs in book.CHAPTERS:
         for t in (t for q in qs for t in q.tasks if t["type"] == "item"):
-            home[t["id"]] = min(home.get(t["id"], 99), 0 if f.startswith("island_") else main[f])
+            i = source(t["id"])
+            home[i] = min(home.get(i, 99), 0 if f.startswith("island_") else main[f])
     chapter_of = {q.key: main[f] for f, _, _, qs in book.CHAPTERS for q in qs}
 
     tabs = [t["id"] for t in LAB["tabs"]]
@@ -275,6 +334,7 @@ def reward_title(r):
 
 
 def build(known_ids):
+    write_tributes()
     check_lab()
     lab = lab_quests()
     unknown = set()
@@ -335,6 +395,9 @@ def build(known_ids):
                         task["count"] = Long(t["count"])
                     if t.get("consume"):
                         task["consume_items"] = True
+                elif t["type"] == "fluid":
+                    task["fluid"] = t["id"]
+                    task["amount"] = Long(t["amount"])
                 elif t["type"] == "kill":
                     task["entity"] = t["entity"]
                     task["value"] = Long(t["count"])

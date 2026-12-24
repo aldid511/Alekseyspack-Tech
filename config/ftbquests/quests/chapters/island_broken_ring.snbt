@@ -389,7 +389,7 @@
 					id: "27BCF2B9B6206BB6"
 					item: {
 						count: 1
-						id: "minecraft:candle"
+						id: "alekseyspack:sealed_candle"
 					}
 					type: "item"
 				}

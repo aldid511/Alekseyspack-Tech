@@ -1,0 +1,531 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "theurgy"
+	group: "097503D344895135"
+	icon: {
+		id: "theurgy:liquefaction_cauldron"
+	}
+	id: "06C17FAC00190D88"
+	images: [
+		{
+			height: 2.4d
+			image: "alekseyspack:textures/quests/theurgy_banner.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.6d
+			x: 1.0d
+			y: -7.7d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"078495D9254D900B"
+			]
+			id: "1A227C1B33D15C44"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 theurgy.th_book"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "5D8AF78564185C3C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0A387752C416248C"
+					item: {
+						components: {
+							"modonomicon:book_id": "theurgy:the_hermetica"
+						}
+						count: 1
+						id: "modonomicon:modonomicon"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"1A227C1B33D15C44"
+			]
+			id: "4398A41312EF483D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 theurgy.th_brazier"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "693E947045A0A495"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "1702346F7385D0CB"
+					item: {
+						count: 1
+						id: "theurgy:pyromantic_brazier"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"4398A41312EF483D"
+			]
+			id: "283999722905D7C6"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 theurgy.th_solvent"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "7830EA643D040C7F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "178F78C13E12FAFB"
+					item: {
+						count: 1
+						id: "theurgy:sal_ammoniac_accumulator"
+					}
+					type: "item"
+				}
+				{
+					id: "0801AE3C346C2ACF"
+					item: {
+						count: 1
+						id: "theurgy:sal_ammoniac_tank"
+					}
+					type: "item"
+				}
+			]
+			x: -3.6d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"283999722905D7C6"
+			]
+			id: "67E33E004C977CF1"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 theurgy.th_sulfur"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "7B59CA2086734CF4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7705693B8F44A2A6"
+					item: {
+						count: 1
+						id: "theurgy:liquefaction_cauldron"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1D343B5AB11B93A3"
+					item: {
+						count: 1
+						id: "theurgy:alchemical_sulfur_iron"
+					}
+					type: "item"
+				}
+			]
+			x: -3.6d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"4398A41312EF483D"
+			]
+			id: "28DE9CBA973EBEDE"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 theurgy.th_salt"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "74C445BA267242A0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "41AA26EB3199BBB3"
+					item: {
+						count: 1
+						id: "theurgy:calcination_oven"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "62C030FEEDADC413"
+					item: {
+						count: 1
+						id: "theurgy:alchemical_salt_mineral"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"4398A41312EF483D"
+			]
+			id: "6C32699C4DD6C4D3"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 theurgy.th_mercury"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "08D90B830BFCC631"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0C3AD4F7BF8BEBD0"
+					item: {
+						count: 1
+						id: "theurgy:distiller"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0711E15799360156"
+					item: {
+						count: 1
+						id: "theurgy:mercury_shard"
+					}
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"67E33E004C977CF1"
+				"28DE9CBA973EBEDE"
+				"6C32699C4DD6C4D3"
+			]
+			id: "2BA299EA76ED859A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 theurgy.th_incubator"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "3B3DE452CFFEBAE7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "718467F15F8E14FA"
+					item: {
+						count: 1
+						id: "theurgy:incubator"
+					}
+					type: "item"
+				}
+				{
+					id: "78EB8958461E3D87"
+					item: {
+						count: 1
+						id: "theurgy:incubator_sulfur_vessel"
+					}
+					type: "item"
+				}
+				{
+					id: "5C055D6FA0AF06BD"
+					item: {
+						count: 1
+						id: "theurgy:incubator_salt_vessel"
+					}
+					type: "item"
+				}
+				{
+					id: "0FF0DC901B0FDB3B"
+					item: {
+						count: 1
+						id: "theurgy:incubator_mercury_vessel"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.6d
+		}
+		{
+			dependencies: [
+				"2BA299EA76ED859A"
+			]
+			id: "44A31B3BDD61205F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 theurgy.th_reform"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "16E1BC42009C6880"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "26B342F90271BBD9"
+					item: {
+						count: 1
+						id: "theurgy:mercury_catalyst"
+					}
+					type: "item"
+				}
+				{
+					id: "62E2429714AAC1AA"
+					item: {
+						count: 1
+						id: "theurgy:sulfuric_flux_emitter"
+					}
+					type: "item"
+				}
+				{
+					id: "02B51B79037424A6"
+					item: {
+						count: 1
+						id: "theurgy:reformation_source_pedestal"
+					}
+					type: "item"
+				}
+				{
+					id: "5E14BD0BE2530F91"
+					item: {
+						count: 1
+						id: "theurgy:reformation_target_pedestal"
+					}
+					type: "item"
+				}
+				{
+					id: "4F8105B0771D9456"
+					item: {
+						count: 1
+						id: "theurgy:reformation_result_pedestal"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"44A31B3BDD61205F"
+			]
+			id: "150A2840F003BA54"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 theurgy.th_ferment"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "3389595BA3807431"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "28C9F415F8331C9F"
+					item: {
+						count: 1
+						id: "theurgy:fermentation_vat"
+					}
+					type: "item"
+				}
+			]
+			x: -2.4d
+			y: -5.4d
+		}
+		{
+			dependencies: [
+				"44A31B3BDD61205F"
+			]
+			id: "7EC4961DD91BBDF8"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 theurgy.th_digest"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "730589433BE4099F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "24453F79681E55BA"
+					item: {
+						count: 1
+						id: "theurgy:digestion_vat"
+					}
+					type: "item"
+				}
+				{
+					id: "7817BB61CFEE7A94"
+					item: {
+						count: 1
+						id: "theurgy:purified_gold"
+					}
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: -5.4d
+		}
+		{
+			dependencies: [
+				"4398A41312EF483D"
+			]
+			id: "75657AA9D539F356"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 theurgy.th_flux"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "5C99025AF12B3F45"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "3990E8213CE5B970"
+					item: {
+						count: 1
+						id: "theurgy:caloric_flux_emitter"
+					}
+					type: "item"
+				}
+			]
+			x: 2.2d
+			y: 5.2d
+		}
+		{
+			dependencies: [
+				"6C32699C4DD6C4D3"
+			]
+			id: "718386F9B5D1A07F"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 theurgy.th_logistics"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "2BF955C6517069CD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "449877E4B7ECC921"
+					item: {
+						count: 1
+						id: "theurgy:mercurial_wand"
+					}
+					type: "item"
+				}
+				{
+					id: "53B729FBB0BFC8E4"
+					item: {
+						count: 1
+						id: "theurgy:logistics_item_extractor"
+					}
+					type: "item"
+				}
+				{
+					id: "1B980D8ADE5CA486"
+					item: {
+						count: 1
+						id: "theurgy:logistics_item_inserter"
+					}
+					type: "item"
+				}
+			]
+			x: 5.6d
+			y: 2.6d
+		}
+	]
+}

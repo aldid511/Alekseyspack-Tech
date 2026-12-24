@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/ProjectE/custom_emc.json"
-hash = "95a6337aad0f26ddbc9dc87281465ef30f7202a3fa6962ff7fbec082812f8e5b"
+hash = "c0b98b379e9a6ffc82965ded46aa8d11fd346aafd75e36d6f8b4b0d729aad186"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -10,55 +10,55 @@ hash = "9d172b7b6ce5e3b90553cb801af88f016889977960539b73d2beb45e3f23a14e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/atelier.snbt"
-hash = "b530589426178cdb3b59e88fdb596fd42b77cbaee265f4a28beaca17c097dcf0"
+hash = "bfff7322909f99e0c6624d2e926e9731196a9549026168360726187bf06ba144"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_wither.snbt"
-hash = "bff89d71bb2455a1e75d9e3194d2fc4d00f4b5327862f433424f2c501df37eb5"
+hash = "93c834f1e2c7eb3176622cb265fa407bb35e081322ddddd9ff0460305e06cea5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "3bd95cfb986a8c494a0d02c9660677035ac3b455a7ea71718edca5d4f354ca9e"
+hash = "c7c2e2391b74f75a917c8dd41154d7ed06eb15e8558de418918d0ee1d24f9de0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gear.snbt"
-hash = "d99b59cc666f12ac453a59ec1bf9fa24ae15ee6a9e245cdad683ce299d619f33"
+hash = "d0b72f11148c72dea830ca9f52631f10aef661a17c6d0a1f43cbaec86d8f56bd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"
-hash = "354f3aa3d16a5eb1b760ed401169a974cefd409eff7c4b97966c6f3aeb17c95f"
+hash = "e0a2f5121b7a67fd56ce4c9d9420ee2db6254defe5b542e2def97a8e07b9a1c3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_broken_ring.snbt"
-hash = "407342b40bcbb0bfb3e306c18329e4fc2a67092345e470924491ad8b2bf8fc90"
+hash = "3521a3e4bb6ee4389d75481c4491849abe778d725873a2092b4f4f02833098c8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_cold_athanor.snbt"
-hash = "7323f7164817e5eec6b71deef78f9fdb204cb8e4a86ba00d8f5d4037ac808b79"
+hash = "ce5f47606b7d851e09ec9316ac31975174c8c02052069c25a6fb8757e76b8a9d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_life.snbt"
-hash = "8fb0991860444f9a2c93b352c2cb84eb4466712f483ac8e1e10973e9491bd62a"
+hash = "588df166d24cae6e1ce17a9e7c788b47d8488de54250402d5739101ba4efb5d1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magnum_opus.snbt"
-hash = "5492d526d07201aad1b69fe770aae8cb91cd63c645a627dd65218f1ba89bbc0e"
+hash = "e3763671e1e65a9ce0b802400dac47b9c7db773eda38652fd4d874715cf356ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "8df33740f7f1d25fa9cf67dd983b8d5269dd60d586defd1e2f7edf84de029e58"
+hash = "287891a613932885d42ffcd0f2bcb81a8dd3eabded7516475be9e85a71316a67"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mystical_breeding.snbt"
-hash = "26e18772009a308685d9a31c6346325214c022454af516a0a174732c5f69c761"
+hash = "8859ce092391aba1b1f7757919f85329042df2fdb9122833a790e1e6e1965883"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/new_worlds.snbt"
-hash = "52bd71b9974b375033e9ad9e243c9a93630148739cdd987b4b569961349d1aa3"
+hash = "4b5382d55ea8662143932a02bc38c7f68580657ee1c9fc088487f04cf0f3e67a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ores_from_dust.snbt"
-hash = "e381ef6a8a8ca512891e338c98ab5e1379d480e15e31e020115df102c910e46b"
+hash = "8254619fb8e8da581445f58e333b6ba3a559f7d40d50cb415d3cfe69653b13ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/prologue.snbt"
@@ -66,27 +66,31 @@ hash = "ee1bec9809e03c0a7fd5f6ba6ee1244cb767a746341a90cb9f0e134da578238d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/resource_animals.snbt"
-hash = "ea392403a39a2f3ab6288fe2b804cf09e3d5294970611de862b7bd329c674e94"
+hash = "6522249fc7bd01ad3389ab0b1527cc6e1c891cae9f52709b481c6cf8f13b2a5f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sacrifice.snbt"
-hash = "8418aec6c0a6cb44db3ec0f245eef6b93226e0cae5262126eb81ad4f8dc033bc"
+hash = "7b83ef481bedd2d41be33c8dbb74b98381b5897f2b0dd6e5000ffcc4cb87b3bf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
-hash = "6a6f7933630375e4aebdf0d136bf3638aa1ec68c0f99d8989247a72396b4bd50"
+hash = "60e71d658e4d4dbf2c7298d239b171c4d24a16e52920af903604868d29f6513a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/theurgy.snbt"
+hash = "5dda8fc70bf3139a8db7a222464fcd17365fd482aad827bf4e2cc65dfcb878a4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/transmutation.snbt"
-hash = "1284be475d55979dd8a2daa68f98fe3befd94ea7d0b7fe2e806bfb8380a09eb5"
+hash = "de99211bb6faab560fc4deea2417d0e59fb281d98b1955b3c36d9798f099206b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/verdict.snbt"
-hash = "3aa68fd965bb5c3cf1e9fab9a935f4c975204c001e5dfbc6606ad1fcacb699e2"
+hash = "151cc5d15833b95abecda7dd50f976252772a09e63ff5d2e711e8113b7430d3a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/worldgates.snbt"
-hash = "ee41088b2fa0ba78df1e2c184f3dc473d544662d3c95208352cce2e4240e200e"
+hash = "d9f23930f3cecd87cf5fd18c1a78cdd9b0885f052d6076730deac7b92b5ab99b"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -94,7 +98,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8bacbae75dfe316607901c261c19591ff421c72cc98d588c6b682b45fead13d6"
+hash = "4660315746c277578b9b2afa6f673dac8d68072c949da2bb16837d745e73dea9"
 
 [[files]]
 file = "config/iris.properties"
@@ -132,6 +136,154 @@ hash = "d6eb00897cbb72088379651d4cd3e652e65e17f9df25c047c42b5650812baaf8"
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/item/athanor_sigil.png"
 hash = "7b5fa9a0ee9398d23816fb2c6357a58760ee06d2343b80ad9acfd970a11d24eb"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_alloy_infused.png"
+hash = "bad1f61b918925fbe0c2c9d4d200a7d15b53522edfeaa95c42ec7c5b8e88445a"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_apple.png"
+hash = "7e2f2be9ef3c6430f636ce13dde3bf23c6866f6b843288a63a39d80faabd9cb0"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_basic_coil.png"
+hash = "54bbec76473462c364bf982f1f1521b449bfbf8b1c6a2eea5b1def8bfbe5c715"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_basic_control_circuit.png"
+hash = "647af2e1d4e95df59019c6880a12c8090d186c46892719e0e73e4c7c5b26f68c"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_blaze_rod.png"
+hash = "92ed32dab5e07f9cf4296b8326f4eab2068e1ce2c6957acbf50ee96dcb8c4a24"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_bricks.png"
+hash = "b4b4ebf129e68e830f6d60ec996fd24fcba75637b644963b3a22ee5823ca2cf3"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_calculation_processor.png"
+hash = "4fdf39cb9c2ee37df0eaf9be2698926fea68e79e4e27f5d11c02084a45246c7e"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_certus_quartz_crystal.png"
+hash = "98deccc40f5c480e26a09e1f19783732ecc1984f6f8b380b29d8bb59f7f2cdaa"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_coal_coke.png"
+hash = "e6c73ac975dc8ea445ca06a610e53b2ff0dc2280108a3a3bd2d92065d4d64b3b"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_cobblestone.png"
+hash = "364bc0d05fff19b4e6dc9182d4e73167c8be2321a9f85da610bda949409e5899"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_dimensionalshard.png"
+hash = "3ff8fe12655becef4511eb79638f0f2121f78c2c8f6ea010e2a9c3dbae5387dc"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_dirt.png"
+hash = "55318d4928ea88f0c19499e3fc59101004a3082234f2f9f7c85214feec7a0d95"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_draconium_core.png"
+hash = "112ad81513f7a655f8eed5b6b4dbd79530824b8f79eccd119bfaabd8938911b6"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_draconium_ingot.png"
+hash = "011364d5ef1e959f805c0c007b413601ead7c614b0315a41ce27625972e51e84"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_empty_dimlet.png"
+hash = "7084decf8a063133bf486462136d45c79c3468708b9aba907fde0299aab4b900"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_engineering_processor.png"
+hash = "ab84f9f7b77a93178d2267164e8b2d894d65c3ac4c3e30ed60a76d1c9c629989"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_fluix_crystal.png"
+hash = "3094be75225ce44cfb99d5187a9adfdd2ad4770d4644506ca7c45d7c3f56c141"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_glass.png"
+hash = "54fe26db9adb8218fe74befb17a72cf3248edf2fad9acb6fc38966a0f0cfdd2b"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_heavy_engineering.png"
+hash = "7a77b6d261b5dc1d812c11c79afc0adc35661759936d7a7c06bcd7c979b682ed"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_ingot_osmium.png"
+hash = "71aa77ed387b897badf47ef3c45d8e3ca1e3cc3d9036d84e9abcd971c69950e2"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_ingot_steel.png"
+hash = "e30ef0158c923ce3092342c0493ad5eaf7dba17297440a33c1d228e26ce82616"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_light_engineering.png"
+hash = "f1aaabda89590ea7c887bf3c1fe4ebbfae84cbbdea3134488f9693d47f219421"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_logic_processor.png"
+hash = "3b3edcd586e8c894e7412daad4caf5120adb45b7d0550bf8a7e4a48de5b0a36c"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_machine_frame.png"
+hash = "6875667849c590fa64fa535c694431eeaccf268e1f9d8303191f4fe0aad87356"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_nether_star.png"
+hash = "79207ec104abcaf857675addb603a9403a050f49b7078ef3aefd1fdece5b8025"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_nether_wart.png"
+hash = "c1046b49012e9c79b042d62b089dbd1e4f11d66e9c4b41ea6362e7abc0d4b5f8"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_netherrack.png"
+hash = "1585eb78f87559941339edc8f9bd35f8181faa0044db46307579f06a62db4ce9"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_oak_log.png"
+hash = "cfdd770bbceac990f523979baadf08c71f8b3b97bcc661a35d6262df0708b062"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_oak_sapling.png"
+hash = "2de8e7fac751b6b7ac6a9d04154e27a403bed3928cc3cabab631480981e4e62a"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_sea_lantern.png"
+hash = "e1b7f74209ac6923c1be1740e0b20ed7d471e3925bfe2d34ae81c2dafa45201d"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_smooth_stone.png"
+hash = "e04b604590e64edc3da14d7a46e1ef079f4bd5aece158d02b0cb31e2ee8b7cef"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_steel_casing.png"
+hash = "f36b29db524d422e3473cdaaf3d1243bc246085000d784024f55ab52245d5e9a"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/bale_strap.png"
+hash = "728bb582ada42b2bbda38741133184f7781b874cefcced506948fb27cc13b873"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/sealed_candle.png"
+hash = "37be0f6bf6b44da22378ac7d0445d339fcd86143756f6998fa85e3791968d1ca"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/sealed_mekasuit_boots.png"
+hash = "89b7e580c27c519b19b0815b7e276be6620257c5e3f2995c23d3bb919bbc868b"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/sealed_mekasuit_helmet.png"
+hash = "9eacb8aff9207c02f798c21129a92cdd10fc95ee5f4d0a55da85611ed5072a5a"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/item/tribute/sealed_mekasuit_pants.png"
+hash = "d555bd38b6c5c21964391120154e063f44dbb1ac3fa788099d1a437b8c13d1ce"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/item/worldheart.png"
@@ -351,7 +503,7 @@ hash = "a9ea7535f0ae43a6570c289a9a7757aafe2532287077c9e30865bbe6fb3b7588"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/sacrifice_banner.png"
-hash = "4c84e7d095b59041a982badc6eedd4a969daa11507f638e095b8a76f1abaf4f3"
+hash = "3f8b079d1e0bbf47ed023a61c475dcf33cbdbbfcc69a78972afb96077480450c"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/sacrifice_bg.png"
@@ -372,6 +524,10 @@ hash = "710252c9168a5ecd7b000e8d8267495872fd06eb50c95100976cb223f86fda8f"
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/storage_label0.png"
 hash = "87d27dd413232907210182a2baedc9af57816d8b5e610f42c4c27000008b4d2c"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/theurgy_banner.png"
+hash = "7e33e1b3b9c97b57f75a809d4856fa67bbe47efee383768264a7fe8217c13e62"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/transmutation_banner.png"
@@ -799,7 +955,7 @@ hash = "0529e1da00d13708d457298054ec1cbea44bc65247177b7c1d0a331c625df18e"
 
 [[files]]
 file = "kubejs/data/alekseysprestige/lab_quests.json"
-hash = "2969dcffea7c6ecde5e5ecf4cf6cc9f30d5f14a2d5b507789084605af3ba5652"
+hash = "aa356ee3a74246089789c117d9b0dfa0c11d74480882aa02e5b3da73e947abf2"
 
 [[files]]
 file = "kubejs/data/alekseysprestige/prestige_shop.json"
@@ -826,6 +982,10 @@ file = "kubejs/server_scripts/recipes.js"
 hash = "e345331048c569f261241adf7a0a7db932a9a704fd1e76e2ebcddfe3c0b01371"
 
 [[files]]
+file = "kubejs/server_scripts/tribute_recipes.js"
+hash = "5a4881548060f4271af2b8584c3f244166e87af848026dec31c9999c9b215e04"
+
+[[files]]
 file = "kubejs/server_scripts/twerk_growth.js"
 hash = "2a311a0432a3120e0a106160df992279a46bcdc6c968f3e407c4fdcbd50d4823"
 
@@ -836,6 +996,10 @@ hash = "134ecad1aebb173a59e51c5226518882b8470fab579b7f62debc18155c61609f"
 [[files]]
 file = "kubejs/startup_scripts/items.js"
 hash = "2488e52060da17de4a158af62d5b62a473fad9fef5973e4fc06d48bc35d64957"
+
+[[files]]
+file = "kubejs/startup_scripts/tribute_items.js"
+hash = "6c0229d4afa3f74f16757af33e2809c71dcd339fd95203b3de22ff793e090e4f"
 
 [[files]]
 file = "mods/ae2.pw.toml"
@@ -1063,6 +1227,11 @@ hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
 metafile = true
 
 [[files]]
+file = "mods/l_enders-cataclysm.pw.toml"
+hash = "f262b49b1038ef9f67704e0629da6aafa84cf4f760273589f5d73530ca5d74b5"
+metafile = true
+
+[[files]]
 file = "mods/lambdynamiclights.pw.toml"
 hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
 metafile = true
@@ -1070,6 +1239,11 @@ metafile = true
 [[files]]
 file = "mods/libx.pw.toml"
 hash = "c89eb8fc2deafc4350c3de459473e44d718fa0afdf9e39341cdd9c91da7dff5d"
+metafile = true
+
+[[files]]
+file = "mods/lionfish-api.pw.toml"
+hash = "64acab1580ca6edd8b1dd185e914aeee7aa551a88a7cd7f0f9370a82aaadfef6"
 metafile = true
 
 [[files]]

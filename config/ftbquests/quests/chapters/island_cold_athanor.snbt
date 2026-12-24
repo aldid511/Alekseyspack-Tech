@@ -313,21 +313,21 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 512L
+					count: 64L
 					id: "2EF37D1143B4C7BE"
 					item: {
 						count: 1
-						id: "minecraft:netherrack"
+						id: "alekseyspack:bale_netherrack"
 					}
 					type: "item"
 				}
 				{
 					consume_items: true
-					count: 128L
+					count: 16L
 					id: "24A13180FAA5F28F"
 					item: {
 						count: 1
-						id: "minecraft:nether_wart"
+						id: "alekseyspack:bale_nether_wart"
 					}
 					type: "item"
 				}

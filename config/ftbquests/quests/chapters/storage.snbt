@@ -36,7 +36,7 @@
 			y: -2.0d
 		}
 	]
-	order_index: 7
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{
@@ -471,11 +471,11 @@
 			]
 			tasks: [
 				{
-					count: 256L
+					count: 32L
 					id: "0F3AD9F6B169CD79"
 					item: {
 						count: 1
-						id: "ae2:certus_quartz_crystal"
+						id: "alekseyspack:bale_certus_quartz_crystal"
 					}
 					type: "item"
 				}
@@ -504,11 +504,11 @@
 			]
 			tasks: [
 				{
-					count: 128L
+					count: 16L
 					id: "28413E18188411FC"
 					item: {
 						count: 1
-						id: "ae2:fluix_crystal"
+						id: "alekseyspack:bale_fluix_crystal"
 					}
 					type: "item"
 				}
@@ -563,29 +563,29 @@
 			shape: "diamond"
 			tasks: [
 				{
-					count: 64L
+					count: 8L
 					id: "7E6FA824914106C7"
 					item: {
 						count: 1
-						id: "ae2:logic_processor"
+						id: "alekseyspack:bale_logic_processor"
 					}
 					type: "item"
 				}
 				{
-					count: 64L
+					count: 8L
 					id: "09EA5629E0519291"
 					item: {
 						count: 1
-						id: "ae2:calculation_processor"
+						id: "alekseyspack:bale_calculation_processor"
 					}
 					type: "item"
 				}
 				{
-					count: 64L
+					count: 8L
 					id: "00E77101DB4EF6E8"
 					item: {
 						count: 1
-						id: "ae2:engineering_processor"
+						id: "alekseyspack:bale_engineering_processor"
 					}
 					type: "item"
 				}

@@ -36,7 +36,7 @@
 			y: -1.4d
 		}
 	]
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -125,87 +125,13 @@
 			dependencies: [
 				"5BDD0C18DCA5ADCD"
 			]
-			id: "76076D1797C3790A"
-			rewards: [
-				{
-					id: "23F138F7492DCBA7"
-					item: {
-						count: 1
-						id: "alekseysprestige:dungeon_worldgate_3"
-					}
-					type: "item"
-				}
-				{
-					auto: "enabled"
-					command: "/prestige essence 4000 worldgates.gate_wreck"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "6747C76390EF03D6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					entity: "minecraft:stray"
-					id: "3248E38E8DDD0A8F"
-					type: "kill"
-					value: 12L
-				}
-			]
-			x: -6.0d
-			y: 3.0d
-		}
-		{
-			dependencies: [
-				"76076D1797C3790A"
-			]
-			id: "7768E81D52C0485B"
-			rewards: [
-				{
-					id: "02F162FCC1C49A77"
-					item: {
-						count: 1
-						id: "alekseysprestige:dungeon_worldgate_4"
-					}
-					type: "item"
-				}
-				{
-					auto: "enabled"
-					command: "/prestige essence 4000 worldgates.gate_tower"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "015723FB0405B073"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					entity: "irons_spellbooks:cryomancer"
-					id: "75AC2668F94BA865"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: -3.2d
-			y: 4.8d
-		}
-		{
-			dependencies: [
-				"7768E81D52C0485B"
-			]
 			id: "06DF0C6FC038D425"
 			rewards: [
 				{
 					id: "200AE159EF239D28"
 					item: {
 						count: 1
-						id: "alekseysprestige:dungeon_worldgate_5"
+						id: "alekseysprestige:dungeon_worldgate_3"
 					}
 					type: "item"
 				}
@@ -229,8 +155,8 @@
 					value: 1L
 				}
 			]
-			x: 0.0d
-			y: 5.4d
+			x: -6.0d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -242,7 +168,7 @@
 					id: "552EE4B89308C513"
 					item: {
 						count: 1
-						id: "alekseysprestige:dungeon_worldgate_6"
+						id: "alekseysprestige:dungeon_worldgate_4"
 					}
 					type: "item"
 				}
@@ -266,7 +192,7 @@
 					value: 1L
 				}
 			]
-			x: 3.2d
+			x: -3.2d
 			y: 4.8d
 		}
 		{
@@ -279,7 +205,7 @@
 					id: "64AA9A7F36B07510"
 					item: {
 						count: 1
-						id: "alekseysprestige:dungeon_worldgate_7"
+						id: "alekseysprestige:dungeon_worldgate_5"
 					}
 					type: "item"
 				}
@@ -303,52 +229,15 @@
 					value: 1L
 				}
 			]
-			x: 5.4d
-			y: 2.8d
+			x: 0.0d
+			y: 5.4d
 		}
 		{
 			dependencies: [
 				"7B30668AE27BD9E9"
 			]
-			id: "3D1E9E197D7854AB"
-			rewards: [
-				{
-					id: "6466D0372528BB36"
-					item: {
-						count: 1
-						id: "alekseysprestige:dungeon_worldgate_8"
-					}
-					type: "item"
-				}
-				{
-					auto: "enabled"
-					command: "/prestige essence 4000 worldgates.gate_field"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "1D94C9D3190F1DE2"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					entity: "irons_spellbooks:citadel_keeper"
-					id: "2D7D43886B9C0716"
-					type: "kill"
-					value: 5L
-				}
-			]
-			x: 5.6d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"3D1E9E197D7854AB"
-			]
 			icon: {
-				id: "alekseysprestige:dungeon_worldgate_8"
+				id: "alekseysprestige:dungeon_worldgate_5"
 			}
 			id: "477B84EDB249D814"
 			rewards: [
@@ -356,15 +245,7 @@
 					id: "6AEB64616F0CA21E"
 					item: {
 						count: 1
-						id: "alekseysprestige:dungeon_worldgate_9"
-					}
-					type: "item"
-				}
-				{
-					id: "223329EF627BC592"
-					item: {
-						count: 1
-						id: "irons_spellbooks:cinderous_soulcaller"
+						id: "alekseysprestige:dungeon_worldgate_6"
 					}
 					type: "item"
 				}
@@ -374,7 +255,7 @@
 					icon: {
 						id: "minecraft:experience_bottle"
 					}
-					id: "6A998DC03878511F"
+					id: "223329EF627BC592"
 					permission_level: 2
 					silent: true
 					type: "command"
@@ -385,7 +266,7 @@
 					icon: {
 						id: "minecraft:amethyst_shard"
 					}
-					id: "1A4FAA91A090CBC1"
+					id: "6A998DC03878511F"
 					permission_level: 2
 					silent: true
 					team_reward: true
@@ -402,12 +283,167 @@
 					value: 1L
 				}
 			]
+			x: 3.2d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"477B84EDB249D814"
+			]
+			id: "140C8891E359B491"
+			rewards: [
+				{
+					id: "5B55A910A1032B5D"
+					item: {
+						count: 1
+						id: "alekseysprestige:dungeon_worldgate_7"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige essence 4000 worldgates.gate_factory"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "503FDEE93CE06170"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 2 worldgates.gate_factory"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
+					id: "14CCE5714B08A219"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:the_harbinger"
+					id: "144C5F85C46CD628"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 5.4d
+			y: 2.8d
+		}
+		{
+			dependencies: [
+				"140C8891E359B491"
+			]
+			id: "7F2A3B22E65D85E2"
+			rewards: [
+				{
+					id: "32B81F28168AE02A"
+					item: {
+						count: 1
+						id: "alekseysprestige:dungeon_worldgate_8"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige essence 4000 worldgates.gate_prison"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "7FCB1C7CBD87E925"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 2 worldgates.gate_prison"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
+					id: "48C724E62F667C47"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:maledictus"
+					id: "38FAAC0D53269552"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 5.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7F2A3B22E65D85E2"
+			]
+			id: "374084C38CE4154D"
+			rewards: [
+				{
+					id: "0B2ECF8EF19F8C86"
+					item: {
+						count: 1
+						id: "alekseysprestige:dungeon_worldgate_9"
+					}
+					type: "item"
+				}
+				{
+					id: "7228C6617D2EBB32"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cinderous_soulcaller"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige essence 4000 worldgates.gate_acropolis"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "3C72EBAEBD8DE42C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 2 worldgates.gate_acropolis"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
+					id: "4DA2AAD317A2EDF4"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:scylla"
+					id: "2125C02C85BC10BA"
+					type: "kill"
+					value: 1L
+				}
+			]
 			x: 3.6d
 			y: -2.2d
 		}
 		{
 			dependencies: [
-				"477B84EDB249D814"
+				"374084C38CE4154D"
 			]
 			icon: {
 				id: "irons_spellbooks:cinderous_soulcaller"

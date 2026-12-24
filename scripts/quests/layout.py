@@ -191,11 +191,22 @@ CHAPTERS = {
         # a spiral that winds down to the citadel
         "subtitle": "nine doors and a bell",
         "pos": {
-            "gate_begin": (-7.6, -2.6), "gate_hut": (-7.4, 0.4), "gate_wreck": (-6.0, 3.0), "gate_tower": (-3.2, 4.8),
-            "gate_pyre": (0, 5.4), "gate_fort": (3.2, 4.8), "gate_den": (5.4, 2.8), "gate_field": (5.6, 0),
-            "gate_king": (3.6, -2.2), "gate_tyros": (0, 0.6), "gate_mithril": (-9.4, 1.4),
+            "gate_begin": (-7.6, -2.6), "gate_hut": (-7.4, 0.4), "gate_pyre": (-6.0, 3.0), "gate_fort": (-3.2, 4.8),
+            "gate_den": (0, 5.4), "gate_king": (3.2, 4.8), "gate_factory": (5.4, 2.8), "gate_prison": (5.6, 0),
+            "gate_acropolis": (3.6, -2.2), "gate_tyros": (0, 0.6), "gate_mithril": (-9.4, 1.4),
         },
         "labels": [("The Citadel", 0, -1.4)],
+    },
+    "theurgy": {
+        # the three principles rise into one
+        "subtitle": "salt and sulfur and mercury",
+        "pos": {
+            "th_book": (0, 6), "th_brazier": (0, 4), "th_flux": (2.2, 5.2),
+            "th_solvent": (-3.6, 3), "th_sulfur": (-3.6, 1), "th_salt": (0, 1), "th_mercury": (3.6, 1),
+            "th_logistics": (5.6, 2.6), "th_incubator": (0, -1.6), "th_reform": (0, -4),
+            "th_ferment": (-2.4, -5.4), "th_digest": (2.4, -5.4),
+        },
+        "labels": [],
     },
     "magnum_opus": {
         # the red stone at the centre of an alchemical circle

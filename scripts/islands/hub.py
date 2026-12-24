@@ -786,9 +786,7 @@ def market(b):
             stall(b, x, s, goods[n], n); n += 1
     # the Transmutation Lab: a bench under a canopy, and a great seal on the wall behind
     b.sculpture("coin_counter", (-55, 1, 0), "east")
-    for z in (-1, 0, 1):                                         # a step, so they can be seen and clicked over the counter
-        b.put(-57, 1, z, "polished_blackstone_brick_slab", type="bottom", waterlogged=False)
-    b.person("quartermaster", -56.75, 1.5, 0, "east", "Quartermaster")
+    b.person("quartermaster", -54, 1, 2, "east", "Quartermaster")       # in front of the bench, where a click reaches them
     b.label(-53.5, 5.4, .5, "Transmutation Lab", "Talk to the Quartermaster", 1.5)
     for z in (-3, 3):
         b.sculpture("shelf", (-60, 1, z), "east")

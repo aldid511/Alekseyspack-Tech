@@ -45,7 +45,7 @@
 			y: -1.6d
 		}
 	]
-	order_index: 1
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -922,11 +922,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 512L
+					count: 64L
 					id: "45E0CA869B33BD3C"
 					item: {
 						count: 1
-						id: "minecraft:oak_log"
+						id: "alekseyspack:bale_oak_log"
 					}
 					type: "item"
 				}
@@ -981,11 +981,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 64L
+					count: 8L
 					id: "12364A7840400FC2"
 					item: {
 						count: 1
-						id: "minecraft:apple"
+						id: "alekseyspack:bale_apple"
 					}
 					type: "item"
 				}
@@ -1015,11 +1015,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 512L
+					count: 64L
 					id: "5E70A024A107A0B7"
 					item: {
 						count: 1
-						id: "minecraft:dirt"
+						id: "alekseyspack:bale_dirt"
 					}
 					type: "item"
 				}
@@ -1074,11 +1074,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 128L
+					count: 16L
 					id: "57755ABF98C3B642"
 					item: {
 						count: 1
-						id: "minecraft:oak_sapling"
+						id: "alekseyspack:bale_oak_sapling"
 					}
 					type: "item"
 				}

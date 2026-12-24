@@ -9,11 +9,11 @@
 	id: "1D0E41FC5C3BECC1"
 	images: [
 		{
-			height: 12.95d
+			height: 13.7d
 			image: "alekseyspack:textures/quests/sacrifice_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 17.33d
+			width: 18.34d
 			x: 0.0d
 			y: -1.05d
 		}
@@ -22,7 +22,7 @@
 			image: "alekseyspack:textures/quests/sacrifice_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 10.43d
+			width: 11.72d
 			x: 0.0d
 			y: -3.9d
 		}
@@ -36,7 +36,7 @@
 			y: 0.0d
 		}
 	]
-	order_index: 11
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -46,12 +46,20 @@
 			id: "5451FFE32D279797"
 			rewards: [
 				{
+					id: "72AA4A765E02E940"
+					item: {
+						count: 1
+						id: "ftbquests:screen_1"
+					}
+					type: "item"
+				}
+				{
 					auto: "enabled"
 					command: "/prestige essence 4000 sacrifice.altar"
 					icon: {
 						id: "minecraft:experience_bottle"
 					}
-					id: "72AA4A765E02E940"
+					id: "6834ED8E7B7FE142"
 					permission_level: 2
 					silent: true
 					type: "command"
@@ -113,11 +121,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 2048L
+					count: 256L
 					id: "6061E3AA60C29009"
 					item: {
 						count: 1
-						id: "minecraft:cobblestone"
+						id: "alekseyspack:bale_cobblestone"
 					}
 					type: "item"
 				}
@@ -170,13 +178,19 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 256L
+					count: 32L
 					id: "1798A29028628BB4"
 					item: {
 						count: 1
-						id: "immersiveengineering:ingot_steel"
+						id: "alekseyspack:bale_ingot_steel"
 					}
 					type: "item"
+				}
+				{
+					amount: 64000L
+					fluid: "immersiveengineering:creosote"
+					id: "31014204CE4BF720"
+					type: "fluid"
 				}
 			]
 			x: -2.4d
@@ -227,13 +241,19 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 256L
+					count: 32L
 					id: "7E8E4D6C3D02012C"
 					item: {
 						count: 1
-						id: "mekanism:basic_control_circuit"
+						id: "alekseyspack:bale_basic_control_circuit"
 					}
 					type: "item"
+				}
+				{
+					amount: 16000L
+					fluid: "mekanism:heavy_water"
+					id: "3C73D7D366C28F11"
+					type: "fluid"
 				}
 			]
 			x: -1.2d
@@ -285,13 +305,19 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 256L
+					count: 32L
 					id: "2CDB6CA9AA096FDE"
 					item: {
 						count: 1
-						id: "draconicevolution:draconium_ingot"
+						id: "alekseyspack:bale_draconium_ingot"
 					}
 					type: "item"
+				}
+				{
+					amount: 16000L
+					fluid: "industrialforegoing:latex"
+					id: "3BA1538137246CF5"
+					type: "fluid"
 				}
 			]
 			x: 1.2d
@@ -344,11 +370,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 512L
+					count: 64L
 					id: "5E327F7301BC5217"
 					item: {
 						count: 1
-						id: "rftoolsbase:dimensionalshard"
+						id: "alekseyspack:bale_dimensionalshard"
 					}
 					type: "item"
 				}
@@ -381,11 +407,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 1024L
+					count: 128L
 					id: "0030A3925D72862B"
 					item: {
 						count: 1
-						id: "rftoolsbase:dimensionalshard"
+						id: "alekseyspack:bale_dimensionalshard"
 					}
 					type: "item"
 				}

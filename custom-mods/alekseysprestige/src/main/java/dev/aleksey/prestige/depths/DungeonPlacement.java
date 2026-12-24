@@ -19,6 +19,8 @@ public final class DungeonPlacement extends StructurePlacement {
     /** Cell width in chunks. gen-depths.py gives the biomes the same width. */
     static final int CELL = 64;
     static final int TIERS = Dungeon.values().length;
+    /** The first row of cells. Worlds from mod 0.1.17 have dungeons of other tiers around row 0. */
+    private static final int FIRST_ROW = 16;
 
     public static final MapCodec<DungeonPlacement> CODEC = RecordCodecBuilder.mapCodec(i -> i.group(
             Codec.intRange(1, TIERS).fieldOf("tier").forGetter(p -> p.tier)).apply(i, DungeonPlacement::new));
@@ -47,7 +49,7 @@ public final class DungeonPlacement extends StructurePlacement {
      */
     static ChunkPos chunk(int tier, int slot) {
         int line = slot / 16;
-        int row = line % 2 == 0 ? line / 2 : -(line + 1) / 2;
+        int row = FIRST_ROW + (line % 2 == 0 ? line / 2 : -(line + 1) / 2);
         int column = TIERS * (slot % 16 - 8) + Math.floorMod(tier - 1 - row, TIERS);
         return new ChunkPos(column * CELL + CELL / 2, row * CELL + CELL / 2);
     }

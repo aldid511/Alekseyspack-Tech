@@ -12,12 +12,15 @@ import net.minecraft.util.Mth;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.Mirror;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.chunk.status.ChunkStatus;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.level.levelgen.structure.BoundingBox;
+import net.minecraft.world.level.levelgen.structure.PoolElementStructurePiece;
 import net.minecraft.world.level.levelgen.structure.StructurePiece;
 import net.minecraft.world.level.levelgen.structure.StructureStart;
+import net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate;
 
 /** Finds where players land at a dungeon, and sets up the gate that leads back. */
 final class Landing {
@@ -36,6 +39,8 @@ final class Landing {
         BlockPos arrival = switch (dungeon) {
             case CATACOMBS -> inside(level, start);
             case CITADEL -> arena(level, start);
+            case ANCIENT_FACTORY -> near(level, start, new BlockPos(37, 6, 39));
+            case ACROPOLIS -> near(level, start, new BlockPos(62, -14, 31));
             default -> outside(level, start);
         };
         BoundingBox heart = start.getPieces().getFirst().getBoundingBox();
@@ -68,6 +73,34 @@ final class Landing {
         }
         placeGate(level, feet.relative(side, 2), side.getOpposite());
         return feet;
+    }
+
+    // ---- dungeons that are always built the same: near a known spot, counted from the corner of their first piece ----
+
+    private static BlockPos near(ServerLevel level, StructureStart start, BlockPos spot) {
+        if (!(start.getPieces().getFirst() instanceof PoolElementStructurePiece first)) {
+            throw new IllegalStateException("Not built from pieces: " + start.getBoundingBox());
+        }
+        BlockPos middle = StructureTemplate.transform(spot, Mirror.NONE, first.getRotation(), BlockPos.ZERO).offset(first.getPosition());
+        BlockPos feet = room(level, middle, 6, 2, 6);
+        if (feet == null) throw new IllegalStateException("No room to land at " + middle);
+        return feet;
+    }
+
+    /** The closest spot with room for a player and the gate back, which it sets up. Null if there is none. */
+    private static BlockPos room(ServerLevel level, BlockPos middle, int x, int y, int z) {
+        for (BlockPos feet : BlockPos.withinManhattan(middle, x, y, z)) {
+            if (!canStand(level, feet)) continue;
+            for (Direction side : Direction.Plane.HORIZONTAL) {
+                BlockPos gate = feet.relative(side, 2);
+                if (canStand(level, gate) && isAir(level, gate.above(2)) && canStand(level, feet.relative(side))) {
+                    BlockPos arrival = feet.immutable();
+                    placeGate(level, gate, side.getOpposite());
+                    return arrival;
+                }
+            }
+        }
+        return null;
     }
 
     // ---- the lair: at the edge of the arena on top of the citadel, as nothing inside leads up to it ----
@@ -110,17 +143,8 @@ final class Landing {
         for (StructurePiece piece : pieces) {
             BoundingBox box = piece.getBoundingBox();
             if (Math.min(box.getXSpan(), box.getZSpan()) < 5) continue;
-            for (BlockPos feet : BlockPos.withinManhattan(box.getCenter(), box.getXSpan() / 2, box.getYSpan() / 2, box.getZSpan() / 2)) {
-                if (!canStand(level, feet)) continue;
-                for (Direction side : Direction.Plane.HORIZONTAL) {
-                    BlockPos gate = feet.relative(side, 2);
-                    if (canStand(level, gate) && isAir(level, gate.above(2)) && canStand(level, feet.relative(side))) {
-                        BlockPos arrival = feet.immutable();
-                        placeGate(level, gate, side.getOpposite());
-                        return arrival;
-                    }
-                }
-            }
+            BlockPos feet = room(level, box.getCenter(), box.getXSpan() / 2, box.getYSpan() / 2, box.getZSpan() / 2);
+            if (feet != null) return feet;
         }
         throw new IllegalStateException("No room to land in " + start.getBoundingBox());
     }

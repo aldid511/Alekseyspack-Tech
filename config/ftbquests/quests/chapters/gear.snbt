@@ -54,7 +54,7 @@
 			y: -2.4d
 		}
 	]
-	order_index: 3
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
@@ -357,20 +357,20 @@
 			]
 			tasks: [
 				{
-					count: 16L
+					count: 2L
 					id: "596D4F79C10E2FB4"
 					item: {
 						count: 1
-						id: "ironjetpacks:basic_coil"
+						id: "alekseyspack:bale_basic_coil"
 					}
 					type: "item"
 				}
 				{
-					count: 16L
+					count: 2L
 					id: "51325457D55B6BC6"
 					item: {
 						count: 1
-						id: "ironjetpacks:strap"
+						id: "alekseyspack:bale_strap"
 					}
 					type: "item"
 				}
@@ -402,7 +402,7 @@
 					id: "7E843A3D40D200A0"
 					item: {
 						count: 1
-						id: "mekanism:mekasuit_helmet"
+						id: "alekseyspack:sealed_mekasuit_helmet"
 					}
 					type: "item"
 				}
@@ -448,7 +448,7 @@
 					id: "153201E62903109A"
 					item: {
 						count: 1
-						id: "mekanism:mekasuit_pants"
+						id: "alekseyspack:sealed_mekasuit_pants"
 					}
 					type: "item"
 				}
@@ -456,7 +456,7 @@
 					id: "65B3BE3ED07A46E5"
 					item: {
 						count: 1
-						id: "mekanism:mekasuit_boots"
+						id: "alekseyspack:sealed_mekasuit_boots"
 					}
 					type: "item"
 				}

@@ -409,30 +409,30 @@ DESC.update({
     'shop_cogs': 'A stack of cogwheels. Some of them will even be used.',
     'shop_brass': 'Brass needs zinc, copper and heat.',
     'shop_precision': 'Eight precision mechanisms. Build the line once and let it run.',
-    'levy_coke': 'Four stacks of coal coke. Build a second coke oven.',
-    'levy_steel': 'Two stacks of steel. The arc furnace earns its keep here.',
+    'levy_coke': 'Coke for the levy. Build a second coke oven.',
+    'levy_steel': 'The arc furnace earns its keep here.',
     'levy_blocks': "Engineering blocks by the crate, for machines you haven't planned yet.",
-    'vat_osmium': 'Four stacks of osmium ingots.',
-    'vat_casings': 'Thirty two steel casings.',
-    'vat_circuits': 'A stack of basic control circuits. An infuser line helps.',
-    'vat_alloy': 'A stack of infused alloy.',
-    'archive_certus': "Four stacks of certus crystals. Grow them, don't mine them.",
-    'archive_fluix': 'Two stacks of fluix.',
-    'archive_logic': 'A stack of each processor. Automate the inscribers.',
+    'vat_osmium': 'Osmium for the vaults.',
+    'vat_casings': 'Casings, stacked in rows.',
+    'vat_circuits': 'Basic control circuits. An infuser line helps.',
+    'vat_alloy': 'Infused alloy, for whoever builds next.',
+    'archive_certus': "Grow the crystals, don't mine them.",
+    'archive_fluix': 'Fluix in bulk.',
+    'archive_logic': 'All three processors. Automate the inscribers.',
     'outfit_coils': 'Spares for sixteen jetpacks, in case the whole faction wants one.',
     'outfit_helmet': 'The MekaSuit helmet.',
     'outfit_legs': 'The rest of the suit: pants and boots.',
-    'hall_stone': 'Eight stacks of smooth stone.',
-    'hall_brick': 'Four stacks of brick blocks.',
-    'hall_glass': 'Four stacks of glass.',
-    'hall_light': 'A stack of sea lanterns. Prismarine has to come from somewhere.',
-    'war_blaze': 'Two stacks of blaze rods.',
+    'hall_stone': 'Smooth stone for the floors.',
+    'hall_brick': 'Brick blocks for the walls.',
+    'hall_glass': 'Glass for the windows.',
+    'hall_light': 'Sea lanterns. Prismarine has to come from somewhere.',
+    'war_blaze': 'Fire, stored for later.',
     'war_stars': 'Eight nether stars. Farm the crop or farm the Wither.',
-    'war_draconium': 'Two stacks of draconium ingots.',
-    'war_cores': 'Thirty two draconium cores.',
-    'rift_shards': 'Four stacks of dimensional shards.',
+    'war_draconium': 'Draconium ingots for the hoard.',
+    'war_cores': 'Draconium cores for the war.',
+    'rift_shards': 'Dimensional shards by the crate.',
     'rift_frames': 'Sixteen machine frames.',
-    'rift_dimlets': 'A stack of empty dimlets.',
+    'rift_dimlets': 'Blank dimlets, waiting for worlds.',
     'rift_crystaltine': 'A stack of crystaltine ingots.',
     'echo_supremium': 'Thirty two supremium blocks.',
     'echo_awakened': 'Thirty two awakened draconium blocks.',
@@ -481,21 +481,21 @@ STORY.update({
 # Sacrifice and island chapters
 DESC.update({
     'altar': 'Everything taken from here on is kept. The Sacrifice pays prestige points for goods handed over. Automate first.',
-    'offer_stone': '2048 cobblestone, taken. A cobble generator and patience.',
-    'offer_steel': '256 steel ingots, taken.',
-    'offer_circuits': '256 basic control circuits, taken.',
-    'offer_draconium': '256 draconium ingots, taken.',
-    'offer_shards': '512 dimensional shards, taken.',
-    'offer_endless': '1024 dimensional shards for one point, as often as you like. It does not count toward the ending.',
+    'offer_stone': 'Cobblestone. A cobble generator and patience.',
+    'offer_steel': 'Steel ingots.',
+    'offer_circuits': 'Basic control circuits.',
+    'offer_draconium': 'Draconium ingots.',
+    'offer_shards': 'Dimensional shards.',
+    'offer_endless': 'One point each time, as often as you like. It does not count toward the ending.',
     'isle_classic': 'A small gift for the usual start.',
     'isle_pond': 'A small gift for the pond.',
     'isle_old_school': 'A small gift for the old shape.',
     'isle_lone_tree': 'A small gift, and two turn-ins that only this island can finish.',
     'isle_sapling': 'A small gift, and two turn-ins that only this island can finish.',
-    'lone_timber': '512 oak logs, taken.',
-    'lone_apples': '64 apples, taken.',
-    'sapling_earth': '512 dirt, taken. Compost helps.',
-    'sapling_green': '128 oak saplings, taken.',
+    'lone_timber': 'Logs from your one tree.',
+    'lone_apples': 'Apples from your one tree.',
+    'sapling_earth': 'Dirt. Compost helps.',
+    'sapling_green': 'Oak saplings.',
     'cold_seal': 'Buy the island in the prestige shop and start a run on it to open this. It stays open in every later run.',
     'cold_stems': 'Crimson stems are your only wood.',
     'cold_tools': 'Blackstone makes stone tools and a furnace at once.',
@@ -503,7 +503,7 @@ DESC.update({
     'cold_soil': 'Ten wart or vines make one dirt.',
     'cold_green': 'Plant a sapling from the hearth chest, then keep it alive. Rain or leaves give water.',
     'cold_sieve': 'Silkworms from leaves, string, then a crimson sieve.',
-    'cold_stores': '512 netherrack and 128 nether wart, taken.',
+    'cold_stores': 'Netherrack and nether wart.',
     'ring_seal': 'Buy the island in the prestige shop and start a run on it to open this. It stays open in every later run.',
     'ring_one': 'Bridge one way round for water, clay and sugar cane.',
     'ring_two': 'A bee nest, moss and flowers.',
@@ -513,7 +513,7 @@ DESC.update({
     'ring_six': 'Lava.',
     'ring_five': 'Soul sand, nether wart and crimson.',
     'ring_four': 'Either way round reaches the last shard and its chest.',
-    'ring_whole': 'Nine candles, taken. Both ways round must be finished.',
+    'ring_whole': 'Both ways round must be finished.',
 })
 STORY.update({
     'altar': 'The Triumvirate does not accept thanks. It accepts matter.',
@@ -615,7 +615,7 @@ DESC["altar"] = "Everything handed over here is kept. A Tithe pays prestige poin
 DESC['intro_terms'] = 'The Triumvirate deals with you in one loop: earn prestige points, prestige, spend the points, then start a stronger run.\n\nRead clockwise from here. These pages only explain, so tick them and move on. Your work starts in chapter 1, Exile.'
 DESC['intro_points'] = 'Points come only from quests. A quest that pays shows "Prestige points" and a number among its rewards.\n\nThe points are paid the moment the quest is done, into one pool your whole team shares.'
 DESC['intro_sources'] = 'Milestones in the main chapters, the last quest of many side clusters, the Tithes in The Sacrifice and the island chapters pay points.\n\nThe first one open to everyone is Stone in The Sacrifice, once you have a cobble generator. The main chapters start paying in chapter 3, Crop Sticks.'
-DESC['intro_names'] = "Tithes: goods you hand over in The Sacrifice. They are taken for good.\n\nOfferings: side quests in a corner of the early chapters, open to anyone.\n\nDispensations: corner quests you can only do after buying that chapter's key."
+DESC['intro_names'] = "Tithes: goods you hand over in The Sacrifice, second in this book. They are taken for good.\n\nOfferings: side quests in a corner of the early chapters, open to anyone. Only these ask for things that have EMC.\n\nDispensations: corner quests you can only do after buying that chapter's key.\n\nTithes and Dispensations ask for things with no EMC, mostly Bales: 8 of an item around one string. A few also want liquids, piped into a Task Screen."
 DESC['intro_prestige'] = "A prestige ends your run. You need at least 1 point earned during this run.\n\nThe team's leader or an officer presses P. You all return to the hub, where the Triumvirate judges the run. More points earns a kinder verdict."
 DESC['intro_lost'] = 'A prestige takes your inventory, ender chest, worn gear, XP, EMC, everything you learned for transmutation and all quest progress.\n\nYou also leave your island and start on a new one. Anything you built stays behind.'
 DESC['intro_kept'] = 'You keep your unspent points, the chapter keys and islands you bought, your Quintessence and your lab recipes.'
@@ -636,38 +636,72 @@ DESC.update({
     "gate_hut": "A nice little cottage. Something is boiling.\n\n"
                 "The apothecarist doesn't mind visitors until you start a fight. Start a fight.\n\n"
                 "There are no ores out here, so leave the pickaxe at home. What's worth having is in the chests. A gold gate where you land leads back.",
-    "gate_wreck": "Parking was always going to be a problem.\n\n"
-                  "The crew never left. Put twelve strays to rest and search the captain's quarters.",
-    "gate_tower": "Heating not included.\n\n"
-                  "The cryomancer lives in the tower and answers rudeness with ice. Keep moving.",
     "gate_pyre": "The tower burned down. Its owner is fine with that.\n\n"
                  "The ruin is the easy part. Look for the stairs, because the pyromancer is in the cellar.",
     "gate_fort": "They have a flag, a wall and very poor manners.\n\n"
                  "Pillagers and vindicators hold the yard. The archevoker is at the top of the tower, and will not come down for you.",
     "gate_den": "You know that feeling of something on your neck?\n\n"
                 "The fort leads down into the ice. The spiders sleep in frosted eggs, and breaking one wakes it.",
-    "gate_field": "Nobody won.\n\n"
-                  "The knights rise once you walk to the middle of the field. Bring them down five times.",
     "gate_king": "He's only resting.\n\n"
                  "You land in the far halls. Find the throne room, and touch the skeleton on the throne when you're ready. "
                  "Not before. He gets up again when you think it's over.",
+    "gate_factory": "Everyone left. The machines were not told.\n\n"
+                    "Bring a nether star: the Harbinger stands asleep in the far hall until you right-click it with one. "
+                    "Watch the floor for shock plates on the way.\n\n"
+                    "The walls don't break in here, so keep the Hub Recall at hand.",
+    "gate_prison": "A whole mountain, for one inmate.\n\n"
+                   "His cell is at the bottom, behind the Door of Seal. The Aptrgangr, the big ones, carry strange keys that open it. "
+                   "Touch the tombstone behind the door when you're ready.",
+    "gate_acropolis": "Somebody dropped anchor from the sky.\n\n"
+                      "You land halfway up. Ride the bubble columns and take the stairs. Scylla waits in the round hall near the top. "
+                      "Mind the edges, because it's a long way down.",
     "gate_tyros": "All those gates, and it ends with a bell.\n\n"
                   "The gate opens at the edge of the arena, high up in the citadel. Walk to the middle and ring the Cinderous Soulcaller. Tyros answers. "
                   "Halfway through he takes to the air: hurt him quickly then, or take cover.\n\n"
                   "The bell breaks when it works. If he wins, make another from cinder essence, netherite scrap and mithril.",
     "gate_mithril": "Lighter than steel, and harder to find than an honest alchemist.\n\n"
-                    "Only the dungeons have it, as scrap: in some of the chests, and always on the last two bosses.",
+                    "Only the dungeons have it, as scrap: in some of the chests, and always on the last five bosses.",
 })
 STORY.update({
     "gate_begin": "The Athanor's scouts mapped nine ruins before the sentence, and folded a door to each into a brass dish. The Concordance never learned what the dishes were.",
     "gate_hut": "The first name on the scouts' map. The note beside it says only: do not drink anything.",
-    "gate_wreck": "A Concordance ship, sent to find the same ruins. The report says it was never launched.",
-    "gate_tower": "Two students left the colleges in one winter. One loved the cold.",
-    "gate_pyre": "The other did not. They haven't spoken since.",
+    "gate_pyre": "Two students left the colleges in one winter. One loved the cold. This is the other one.",
     "gate_fort": "The Concordance hires them when it would rather not be seen. The invoices are all here.",
     "gate_den": "The scouts drew this one very small, and very far from their camp.",
-    "gate_field": "Two armies, one oath. The armour still keeps it.",
     "gate_king": "He asked the Founder for a way not to die. The Founder refused. Someone else said yes.",
+    "gate_factory": "It made one thing, over and over, for a war that ended. The order was never cancelled.",
+    "gate_prison": "The Concordance did not invent exile. It only made it cheaper.",
+    "gate_acropolis": "The first alchemists built as high as they could, and the storm moved in. The Triumvirate still copies the columns.",
     "gate_tyros": "The First Flamebearer. Nine flames on the Athanor's seal, and the first was lit from his.",
     "gate_mithril": "The Concordance's crowns are made of it. So was the lock on your cell.",
+})
+
+# The Hermetic Art (Theurgy)
+DESC.update({
+    'th_book': "Theurgy takes matter apart into three principles and puts it back together. Sulfur is what a thing is, Salt is its body, Mercury is its energy.\n\nWhat it gets you: two Sulfur from one ore, so twice the ingots, and later the means to turn one material into another.\n\nThe guide is The Hermetica: a book and two sand in a crafting table. It shows every setup step by step.",
+    'th_brazier': "The Pyromantic Brazier goes under a machine and heats it. Feed it coal or charcoal. Every apparatus here stands on one.",
+    'th_solvent': "The Accumulator drips Sal Ammoniac from water into the Tank under it. Fill the Accumulator with water and wait. A Sal Ammoniac Crystal in the water speeds it up.",
+    'th_sulfur': "Fill the Liquefaction Cauldron with a bucket of Sal Ammoniac, right click it with raw iron or iron ore, and light the brazier below. You get 2 Iron Sulfur.",
+    'th_salt': "Put ores, raw metals or ingots in the Calcination Oven for Mineral Salt. The salt has to match the sulfur: metals and gems take Mineral Salt, plants take Plant Salt.",
+    'th_mercury': "The Distiller turns almost anything into Mercury Shards: crops, stone, sand, food. Cheap things take several for one shard.",
+    'th_incubator': "Put Sulfur, Salt and Mercury in their three vessels around the Incubator and heat it. Out comes the item. This is the whole loop: ore in, twice the ingots out.",
+    'th_reform': "Reformation turns one Sulfur into another of the same kind and rank, such as lapis into quartz. A Mercury Catalyst makes Mercury Flux, the emitter drives the change, and three pedestals hold source, target and result.",
+    'th_ferment': "The Fermentation Vat turns Sulfur into Niter, the idea of its kind. Reform Niter to cross from gems to metals.",
+    'th_digest': "The Digestion Vat joins lesser Niter into greater, such as common metals into rare. This is how iron ends up as gold. Purified Gold is the catalyst.",
+    'th_flux': "A Caloric Flux Emitter heats machines from a distance, so you can retire the coal.",
+    'th_logistics': "Link Mercurial nodes with the wand to move items and liquids between machines. Put an extractor on one end and an inserter on the other.",
+})
+STORY.update({
+    'th_book': "The Concordance lists this art as a hobby. The list of what it forbids says otherwise.",
+    'th_brazier': "The first Athanor was a fire that never went out.",
+    'th_solvent': "Water, waited on.",
+    'th_sulfur': "Take the soul out of a thing and see what is left.",
+    'th_salt': "Ash is honest. It is what stays.",
+    'th_mercury': "It runs from whoever holds it too tightly.",
+    'th_incubator': "Three made one. The elders would have wept, then taxed it.",
+    'th_reform': "Nothing is only what it is.",
+    'th_ferment': "Patience, and a little rot.",
+    'th_digest': "Lead into gold was always a metaphor. Until you do it.",
+    'th_flux': "No more coal under the fingernails.",
+    'th_logistics': "Mercury was also the messenger.",
 })

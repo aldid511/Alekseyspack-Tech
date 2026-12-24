@@ -4,6 +4,7 @@ import dev.aleksey.prestige.net.ActionPayload;
 import dev.aleksey.prestige.net.PrestigeSyncPayload;
 import java.util.List;
 import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.screens.ConfirmScreen;
 import net.minecraft.network.chat.Component;
 import net.neoforged.neoforge.network.PacketDistributor;
 
@@ -56,8 +57,13 @@ public class ShopScreen extends ListScreen {
     @Override
     protected void press(PrestigeSyncPayload.Entry entry) {
         sure = false;
-        PacketDistributor.sendToServer(new ActionPayload(
-                islands ? ActionPayload.Action.BUY_ISLAND : ActionPayload.Action.BUY_KEY, entry.id()));
+        ActionPayload buy = new ActionPayload(
+                islands ? ActionPayload.Action.BUY_ISLAND : ActionPayload.Action.BUY_KEY, entry.id());
+        minecraft.setScreen(new ConfirmScreen(yes -> {
+            minecraft.setScreen(this);
+            if (yes) PacketDistributor.sendToServer(buy);
+        }, Component.translatable("gui.alekseysprestige.lab.confirm_points", entry.price()),
+                Component.translatable("gui.alekseysprestige.confirm_shop_text", entry.name(), PrestigeState.get().points())));
     }
 
     @Override

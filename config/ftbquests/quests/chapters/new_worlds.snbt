@@ -36,7 +36,7 @@
 			y: -4.6d
 		}
 	]
-	order_index: 9
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{
@@ -548,11 +548,11 @@
 			]
 			tasks: [
 				{
-					count: 256L
+					count: 32L
 					id: "0E6C2CF8CCE184A5"
 					item: {
 						count: 1
-						id: "rftoolsbase:dimensionalshard"
+						id: "alekseyspack:bale_dimensionalshard"
 					}
 					type: "item"
 				}
@@ -581,11 +581,11 @@
 			]
 			tasks: [
 				{
-					count: 16L
+					count: 2L
 					id: "1ED4F03C0AEDB775"
 					item: {
 						count: 1
-						id: "rftoolsbase:machine_frame"
+						id: "alekseyspack:bale_machine_frame"
 					}
 					type: "item"
 				}
@@ -614,11 +614,11 @@
 			]
 			tasks: [
 				{
-					count: 64L
+					count: 8L
 					id: "69A8D01EEBADDC11"
 					item: {
 						count: 1
-						id: "rftoolsdim:empty_dimlet"
+						id: "alekseyspack:bale_empty_dimlet"
 					}
 					type: "item"
 				}

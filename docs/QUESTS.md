@@ -13,7 +13,7 @@ Renaming a key or a chapter file name gives the quest a new id and players lose 
 `--ids <index.json>` checks every item id against a map of known ids and fails on unknown ones.
 
 ## Chapters
-Main story, in play order (`MAIN` in `book.py`). The Terms comes first, The Sacrifice last:
+Main story, in play order (`MAIN` in `book.py`). The Terms comes first, then The Sacrifice (the Tithes), then:
 
 1. Exile: Ex Deorum basics, sieve, crucibles, cobble generator, the island quests
 2. Sifting: meshes, ore chunks, diamonds, prosperity shards
@@ -26,8 +26,8 @@ Main story, in play order (`MAIN` in `book.py`). The Terms comes first, The Sacr
 9. Rifts: RFTools Dimensions, Extended Crafting, the Creative Energy Cell
 10. Magnum Opus: everything the Creative Energy Cell is made of
 
-- The Terms: explains prestige. The Sacrifice: turn-ins that pay prestige points.
-- Side Works: The Worldgates (dungeons), Living Stock (chickens and bees), Transmutation (ProjectE), Movement (jetpacks, Angel Ring, Building Gadgets, MekaSuit), The Atelier (Rechiseled, building wands, RFTools Builder), The Two Letters.
+- The Terms: explains prestige. The Sacrifice: Tithes, the turn-ins that pay prestige points.
+- Side Works: The Hermetic Art (Theurgy), The Worldgates (dungeons), Living Stock (chickens and bees), Transmutation (ProjectE), Movement (jetpacks, Angel Ring, Building Gadgets, MekaSuit), The Atelier (Rechiseled, building wands, RFTools Builder), The Two Letters.
 - Island Chronicles: What the Fire Left (Cold Athanor), Nine Small Flames (Broken Ring).
 
 `worldgates` (The Worldgates) is a side chapter: nine dungeons, each quest giving the gate to the next (docs/WORLDGATES.md).
@@ -72,5 +72,9 @@ What the Transmutation Lab sells, and which quests open it, is in `kubejs/data/a
   the turn-ins in The Sacrifice. The words are in `NAMES` in `layout.py`.
 - `reward_title` in `gen-quests.py` names every command reward, so no raw command is shown.
 - "The Terms" (`prologue`) is first: it explains prestige in checkmark quests. Keep it true to `docs/PRESTIGE.md`.
-- Book order: `MAIN` is the story in play order with The Sacrifice after it; `GROUPS` are the folders.
+- Book order: `MAIN` is The Terms, The Sacrifice, then the story in play order; `GROUPS` are the folders.
+- Turn-ins: Tithes, Dispensations and island turn-ins only ask for things with no EMC. Use `bale(item, total)` (packs of 8
+  around one string) or `sealed(item, count)` in `book.py`, and add new items to `GOODS` in `tribute.py`. The generator
+  writes their KubeJS items, recipes, textures and EMC of 0. Only Offerings ask for things with EMC.
+  `fluid(id, buckets)` asks for a liquid, filled through an FTB Quests Task Screen; list it in `FLUIDS` in `tribute.py`.
 - Island lines are in the first chapter and open on the `prestige_island_<id>` stage. The team keeps that stage for good once it has started on the island.
