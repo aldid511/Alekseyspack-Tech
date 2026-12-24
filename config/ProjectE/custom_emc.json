@@ -36,9 +36,7 @@
     {"id": "irons_spellbooks:mithril_ingot", "emc": 0},
     {"id": "irons_spellbooks:mithril_ore", "emc": 0},
     {"id": "irons_spellbooks:deepslate_mithril_ore", "emc": 0},
-    {"id": "irons_spellbooks:raw_mithril_block", "emc": 0},
     {"id": "irons_spellbooks:mithril_weave", "emc": 0},
-    {"id": "irons_spellbooks:pyrium_ingot", "emc": 0},
-    {"id": "alekseysprestige:depths_rift", "emc": 0}
+    {"id": "irons_spellbooks:pyrium_ingot", "emc": 0}
   ]
 }

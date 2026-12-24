@@ -22,7 +22,7 @@ ServerEvents.recipes(function (event) {
   })
 
   // ---- Things that have to be earned can't be rebuilt out of other things ----
-  var earned = /\/(alchemical_sulfur_)?(nether_star|netherite|wither_skeleton_skull|dragon_egg|elytra)(_from_.*)?$/
+  var earned = /(nether_star|netherite|wither_skeleton_skull|dragon_egg|elytra)/
   ;['theurgy:liquefaction', 'theurgy:reformation', 'theurgy:incubation'].forEach(function (type) {
     event.remove({ type: type, id: earned })
   })

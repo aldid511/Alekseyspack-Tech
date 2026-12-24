@@ -20,8 +20,6 @@ The following paths are **overwritten by generators**. Always edit the generator
 | `config/ftbquests/quests/**` & `kubejs/assets/alekseyspack/textures/quests/*.png` | `scripts/quests/{book,text,layout,pixelart}.py` | `python3 scripts/gen-quests.py` |
 | `kubejs/data/alekseysprestige/lab_quests.json` (quest names for the lab) | `kubejs/data/alekseysprestige/lab.json` & `scripts/quests/book.py` | `python3 scripts/gen-quests.py` |
 | `kubejs/data/alekseyspack/agricraft/mutations/*.json`, `kubejs/client_scripts/hide_ma_crops.js`, `docs/ma-crop-tree.md` | `scripts/gen-ma-mutations.py` | `python3 scripts/gen-ma-mutations.py` |
-| The Depths in the mod's resources: `data/**/{dimension,dimension_type,worldgen,loot_modifiers}/`, `data/irons_spellbooks/**`, `loot_table/mithril/` | `scripts/gen-depths.py` | `python3 scripts/gen-depths.py <mcmeta 1.21.1-data-json> <Iron's sources>` |
-| Athanor Rift textures and models in the mod's resources | `scripts/depths_art.py` | `python3 scripts/depths_art.py` |
 | `config/skyblockbuilder/templates/islands/*.nbt` & `templates.json5` | `scripts/islands/gen_islands.py` | `python3 scripts/islands/gen_islands.py` |
 | `kubejs/data/alekseyspack/structure/islands/*.nbt` (islands sold for prestige points) | `scripts/islands/gen_unlock_islands.py` | `python3 scripts/islands/gen_unlock_islands.py` |
 | Hub blocks in `custom-mods/alekseysprestige/src/main/resources/`: `sculptures.json`, `blockstates/`, `models/block/sculpt/`, `textures/block/sculpt/`; also `scripts/islands/sculpt_parts.json` | `scripts/islands/sculpt.py` | `python3 scripts/islands/sculpt.py` |

@@ -302,8 +302,7 @@ c += [
 # ---------------------------------------------------------------- 11
 c = chapter("beyond_the_wither", "8. The Descent", "minecraft:nether_star")
 c += [
-    Q("nether", "The Nether", [dim("minecraft:the_nether")], ["me_network"], shape="hexagon",
-      rewards=[give("alekseysprestige:depths_rift")]),
+    Q("nether", "The Nether", [dim("minecraft:the_nether")], ["me_network"], shape="hexagon"),
     Q("blaze", "Blaze Rods", [item("minecraft:blaze_rod", 8)], ["nether"]),
     Q("wither_skulls", "Three Skulls", [item("minecraft:wither_skeleton_skull", 3)], ["nether"]),
     Q("wither", "The Wither", [kill("minecraft:wither")], ["wither_skulls", "blaze"], shape="diamond", size=2.0, rewards=[xp(30)]),
