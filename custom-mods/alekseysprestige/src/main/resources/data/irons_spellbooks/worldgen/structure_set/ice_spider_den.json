@@ -1,0 +1,12 @@
+{
+ "placement": {
+  "type": "alekseysprestige:dungeon",
+  "tier": 6
+ },
+ "structures": [
+  {
+   "structure": "irons_spellbooks:ice_spider_den",
+   "weight": 1
+  }
+ ]
+}

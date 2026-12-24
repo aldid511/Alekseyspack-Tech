@@ -1,0 +1,12 @@
+{
+ "placement": {
+  "type": "alekseysprestige:dungeon",
+  "tier": 1
+ },
+ "structures": [
+  {
+   "structure": "irons_spellbooks:mangrove_hut",
+   "weight": 1
+  }
+ ]
+}

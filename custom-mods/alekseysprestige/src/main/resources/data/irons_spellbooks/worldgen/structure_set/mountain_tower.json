@@ -1,0 +1,12 @@
+{
+ "placement": {
+  "type": "alekseysprestige:dungeon",
+  "tier": 3
+ },
+ "structures": [
+  {
+   "structure": "irons_spellbooks:mountain_tower",
+   "weight": 1
+  }
+ ]
+}

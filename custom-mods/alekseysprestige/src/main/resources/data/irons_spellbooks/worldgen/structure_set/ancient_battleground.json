@@ -1,0 +1,12 @@
+{
+ "placement": {
+  "type": "alekseysprestige:dungeon",
+  "tier": 7
+ },
+ "structures": [
+  {
+   "structure": "irons_spellbooks:ancient_battleground",
+   "weight": 1
+  }
+ ]
+}

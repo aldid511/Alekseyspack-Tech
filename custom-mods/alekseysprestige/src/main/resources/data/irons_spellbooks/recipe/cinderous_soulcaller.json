@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CNC",
+  "CMC",
+  "CNC"
+ ],
+ "key": {
+  "C": {
+   "item": "irons_spellbooks:cinder_essence"
+  },
+  "N": {
+   "item": "minecraft:netherite_scrap"
+  },
+  "M": {
+   "item": "irons_spellbooks:mithril_ingot"
+  }
+ },
+ "result": {
+  "id": "irons_spellbooks:cinderous_soulcaller",
+  "count": 1
+ }
+}

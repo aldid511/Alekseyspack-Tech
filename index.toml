@@ -10,7 +10,7 @@ hash = "9d172b7b6ce5e3b90553cb801af88f016889977960539b73d2beb45e3f23a14e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/atelier.snbt"
-hash = "d726bd2809b0d6f9f0d21246d3f2e6540145c10976ef0172dc1c29e0b3876f3f"
+hash = "b530589426178cdb3b59e88fdb596fd42b77cbaee265f4a28beaca17c097dcf0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_wither.snbt"
@@ -22,7 +22,7 @@ hash = "3bd95cfb986a8c494a0d02c9660677035ac3b455a7ea71718edca5d4f354ca9e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gear.snbt"
-hash = "d3668d2b3f906ec056f44776e52e101b1fbd8671dcc96b3e764f4b872a66454e"
+hash = "d99b59cc666f12ac453a59ec1bf9fa24ae15ee6a9e245cdad683ce299d619f33"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"
@@ -66,7 +66,7 @@ hash = "ee1bec9809e03c0a7fd5f6ba6ee1244cb767a746341a90cb9f0e134da578238d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/resource_animals.snbt"
-hash = "6e7dadc5e67e45d87262449ce4af0b1b95d19240fb08a9bc726defdbcf3c20f1"
+hash = "ea392403a39a2f3ab6288fe2b804cf09e3d5294970611de862b7bd329c674e94"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sacrifice.snbt"
@@ -78,11 +78,15 @@ hash = "6a6f7933630375e4aebdf0d136bf3638aa1ec68c0f99d8989247a72396b4bd50"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/transmutation.snbt"
-hash = "1c59b7853dc97f7a6d81c84b8bf1fbe63da07b0cbb7f8a68a1e165bb0f5dc110"
+hash = "1284be475d55979dd8a2daa68f98fe3befd94ea7d0b7fe2e806bfb8380a09eb5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/verdict.snbt"
-hash = "e19ccf5497675cdef6ee19935c30bd6820a64fa5bba6f4f87befafad73579a1b"
+hash = "3aa68fd965bb5c3cf1e9fab9a935f4c975204c001e5dfbc6606ad1fcacb699e2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/worldgates.snbt"
+hash = "ee41088b2fa0ba78df1e2c184f3dc473d544662d3c95208352cce2e4240e200e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -90,7 +94,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "df4f4283743771f1036a300127b0994917e1fc3b2476b3ce79871ce7d855dd02"
+hash = "8a80eec62ebaed3008205011e3ebe2f6f1b2f433fc69b771fb4c825424aa67c7"
 
 [[files]]
 file = "config/iris.properties"
@@ -396,6 +400,18 @@ hash = "605fdb22d56a3934556db095542947e05533cdc063f651ff7047aecf39b01045"
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/verdict_label1.png"
 hash = "323ccb02b642ec494f43c50fcfed8d7514e21f8b704060ae489d1fe98a235c20"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/worldgates_banner.png"
+hash = "a8b2e5a0dc939acbc1c93051cfc2f9ad042ae2fbd4354c506f6153ecf79fb969"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/worldgates_bg.png"
+hash = "b4443d67abe735c59093959aa8aa9cca69b09a078f61d67d5246f03bb472c24f"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/worldgates_label0.png"
+hash = "ec05100422d2e47a7b04c448773002fffeb35d88bbe4321ce56b6a7ce4cffd4b"
 
 [[files]]
 file = "kubejs/assets/minecraft/textures/environment/moon_phases.png"
