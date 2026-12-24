@@ -86,7 +86,7 @@ hash = "3aa68fd965bb5c3cf1e9fab9a935f4c975204c001e5dfbc6606ad1fcacb699e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/worldgates.snbt"
-hash = "ee41088b2fa0ba78df1e2c184f3dc473d544662d3c95208352cce2e4240e200e"
+hash = "b6dcffd45cee7bf83844e844f90404c17530c3c489529cce7cdba52f31ccff1e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -94,7 +94,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f73eea7a919c7b6e2acddb044e9b962b4ba2167b7f3f3f6316c642894faff37d"
+hash = "d61128ac25f5e716380da29d6c14e31402b72c7e1c91d206941a67dec65a3c83"
 
 [[files]]
 file = "config/iris.properties"
@@ -1063,6 +1063,11 @@ hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
 metafile = true
 
 [[files]]
+file = "mods/l_enders-cataclysm.pw.toml"
+hash = "f262b49b1038ef9f67704e0629da6aafa84cf4f760273589f5d73530ca5d74b5"
+metafile = true
+
+[[files]]
 file = "mods/lambdynamiclights.pw.toml"
 hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
 metafile = true
@@ -1070,6 +1075,11 @@ metafile = true
 [[files]]
 file = "mods/libx.pw.toml"
 hash = "c89eb8fc2deafc4350c3de459473e44d718fa0afdf9e39341cdd9c91da7dff5d"
+metafile = true
+
+[[files]]
+file = "mods/lionfish-api.pw.toml"
+hash = "64acab1580ca6edd8b1dd185e914aeee7aa551a88a7cd7f0f9370a82aaadfef6"
 metafile = true
 
 [[files]]

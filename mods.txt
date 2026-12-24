@@ -79,3 +79,5 @@ mr subtle-effects
 # Alchemy and spell combat. Gates and yields: kubejs/server_scripts/magic.js, docs/MAGIC.md
 mr theurgy
 mr irons-spells-n-spellbooks
+# Three big dungeons for the Dungeon Worldgates (docs/WORLDGATES.md). Non-commercial license: ask its author before the server sells anything
+mr l_enders-cataclysm

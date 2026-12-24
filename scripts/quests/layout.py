@@ -191,9 +191,9 @@ CHAPTERS = {
         # a spiral that winds down to the citadel
         "subtitle": "nine doors and a bell",
         "pos": {
-            "gate_begin": (-7.6, -2.6), "gate_hut": (-7.4, 0.4), "gate_wreck": (-6.0, 3.0), "gate_tower": (-3.2, 4.8),
-            "gate_pyre": (0, 5.4), "gate_fort": (3.2, 4.8), "gate_den": (5.4, 2.8), "gate_field": (5.6, 0),
-            "gate_king": (3.6, -2.2), "gate_tyros": (0, 0.6), "gate_mithril": (-9.4, 1.4),
+            "gate_begin": (-7.6, -2.6), "gate_hut": (-7.4, 0.4), "gate_pyre": (-6.0, 3.0), "gate_fort": (-3.2, 4.8),
+            "gate_den": (0, 5.4), "gate_king": (3.2, 4.8), "gate_factory": (5.4, 2.8), "gate_prison": (5.6, 0),
+            "gate_acropolis": (3.6, -2.2), "gate_tyros": (0, 0.6), "gate_mithril": (-9.4, 1.4),
         },
         "labels": [("The Citadel", 0, -1.4)],
     },

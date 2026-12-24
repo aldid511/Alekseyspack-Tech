@@ -1,0 +1,12 @@
+{
+ "placement": {
+  "type": "alekseysprestige:dungeon",
+  "tier": 8
+ },
+ "structures": [
+  {
+   "structure": "cataclysm:acropolis",
+   "weight": 1
+  }
+ ]
+}

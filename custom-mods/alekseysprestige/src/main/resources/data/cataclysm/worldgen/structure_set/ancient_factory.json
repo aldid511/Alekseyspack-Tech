@@ -1,0 +1,12 @@
+{
+ "placement": {
+  "type": "alekseysprestige:dungeon",
+  "tier": 6
+ },
+ "structures": [
+  {
+   "structure": "cataclysm:ancient_factory",
+   "weight": 1
+  }
+ ]
+}

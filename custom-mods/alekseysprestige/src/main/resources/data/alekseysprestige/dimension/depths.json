@@ -8,13 +8,13 @@
    "scale": 6,
    "biomes": [
     "alekseysprestige:drowned_mire",
-    "alekseysprestige:wreckers_shelf",
-    "alekseysprestige:rime_heights",
     "alekseysprestige:cinder_flats",
     "alekseysprestige:ashen_barrens",
     "alekseysprestige:webbed_glacier",
-    "alekseysprestige:field_of_the_fallen",
     "alekseysprestige:hollow_reach",
+    "alekseysprestige:silent_works",
+    "alekseysprestige:frozen_sentence",
+    "alekseysprestige:stormbound_shelf",
     "alekseysprestige:throne_of_embers"
    ]
   }

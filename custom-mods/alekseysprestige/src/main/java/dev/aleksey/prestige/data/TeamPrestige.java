@@ -1,5 +1,6 @@
 package dev.aleksey.prestige.data;
 
+import dev.aleksey.prestige.depths.Dungeon;
 import java.util.Collection;
 import java.util.LinkedHashSet;
 import java.util.Map;
@@ -81,7 +82,7 @@ public final class TeamPrestige {
         ListTag visits = new ListTag();
         dungeons.forEach((tier, visit) -> {
             CompoundTag entry = new CompoundTag();
-            entry.putInt("tier", tier);
+            entry.putString("dungeon", Dungeon.ofTier(tier).orElseThrow().id());
             entry.putLong("arrival", visit.arrival.asLong());
             entry.putFloat("yaw", visit.yaw);
             entry.putLong("made", visit.made);
@@ -117,7 +118,7 @@ public final class TeamPrestige {
             CompoundTag entry = visits.getCompound(i);
             Visit visit = new Visit(BlockPos.of(entry.getLong("arrival")), entry.getFloat("yaw"), entry.getLong("made"));
             visit.done = entry.getBoolean("done");
-            p.dungeons.put(entry.getInt("tier"), visit);
+            Dungeon.byId(entry.getString("dungeon")).ifPresent(d -> p.dungeons.put(d.tier(), visit));
         }
         return p;
     }

@@ -71,7 +71,7 @@ public final class Depths {
     public static final DeferredHolder<StructurePlacementType<?>, StructurePlacementType<DungeonPlacement>> PLACEMENT =
             PLACEMENTS.register("dungeon", () -> () -> DungeonPlacement.CODEC);
 
-    /** The nine players carry, by tier: place one, walk into its portal, and break it to take it along. */
+    /** The ones players carry, by tier: place one, walk into its portal, and break it to take it along. */
     public static final List<DeferredBlock<WorldgateBlock>> GATES = new ArrayList<>();
     /** The one waiting where players land. It can't be broken. */
     public static final DeferredBlock<WorldgateBlock> WAY_BACK = BLOCKS.registerBlock("worldgate_way_back",
