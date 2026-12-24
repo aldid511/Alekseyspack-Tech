@@ -75,13 +75,14 @@ public final class Teams {
         });
     }
 
-    /** Makes the team's stages match its keys and island. Returns true if anything changed. */
+    /** Makes the team's stages match its keys and every island it has started on, also in earlier runs. Returns true if anything changed. */
     public static boolean syncStages(Mine mine) {
         Set<String> wanted = new HashSet<>();
         for (String key : mine.data().keys) wanted.add(STAGE + "key_" + key);
         for (String ending : mine.data().endings) wanted.add(STAGE + "ending_" + ending);
         if (!mine.data().endings.isEmpty()) wanted.add(STAGE + "endless");
         if (!mine.data().island.isEmpty()) wanted.add(STAGE + "island_" + mine.data().island);
+        for (String island : mine.data().finishedIslands) wanted.add(STAGE + "island_" + island);
 
         Set<String> stale = new HashSet<>();
         for (String stage : TeamStagesHelper.getStages(mine.team())) {

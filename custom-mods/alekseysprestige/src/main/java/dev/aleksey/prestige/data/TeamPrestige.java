@@ -33,7 +33,7 @@ public final class TeamPrestige {
     /** Bought chapter keys and islands. Kept through a prestige. */
     public final Set<String> keys = new LinkedHashSet<>();
     public final Set<String> islands = new LinkedHashSet<>();
-    /** Islands the team has prestiged from. Kept through a prestige; the Orrery shows them. */
+    /** Islands the team has prestiged from. Kept through a prestige; the Orrery shows them and their quests stay open. */
     public final Set<String> finishedIslands = new LinkedHashSet<>();
     /** The key shop is open: from a prestige until the leader closes it. */
     public boolean shopOpen;

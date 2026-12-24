@@ -146,9 +146,8 @@ public final class Depths {
     }
 
     private static void enter(ServerPlayer player, Dungeon dungeon, BlockPos gate, Direction front) {
-        ServerLevel depths = player.server.getLevel(LEVEL);
         Teams.Mine mine = Teams.of(player).orElse(null);
-        if (depths == null || mine == null) {
+        if (mine == null) {
             tell(player, "depths_missing");
             return;
         }
@@ -159,6 +158,32 @@ public final class Depths {
             tell(player, "worldgate_locked", Component.translatable(Dungeon.ofTier(dungeon.tier() - 1).orElseThrow().nameKey()));
             return;
         }
+        BlockPos step = gate.relative(front);
+        boolean free = isFree(player.serverLevel(), step) && isFree(player.serverLevel(), step.above());
+        travel(player, mine, dungeon, free ? step : player.blockPosition(), front.toYRot());
+    }
+
+    /** For /testkit: into a dungeon whose guardian is still there, whatever the team has done so far. */
+    public static void visitForTest(ServerPlayer player, Dungeon dungeon) {
+        Teams.Mine mine = Teams.of(player).orElse(null);
+        if (mine == null) return;
+        TeamPrestige.Visit old = mine.data().dungeons.get(dungeon.tier());
+        boolean done = old != null && old.done;
+        if (done) mine.data().dungeons.remove(dungeon.tier());
+        travel(player, mine, dungeon, player.blockPosition(), player.getYRot());
+        TeamPrestige.Visit now = mine.data().dungeons.get(dungeon.tier());
+        if (done && now != null) now.done = true;       // the next gate stays open
+        else if (done) mine.data().dungeons.put(dungeon.tier(), old);
+    }
+
+    /** Takes them there, and remembers the way back. The first visit of a run picks the dungeon. */
+    private static void travel(ServerPlayer player, Teams.Mine mine, Dungeon dungeon, BlockPos back, float backYaw) {
+        ServerLevel depths = player.server.getLevel(LEVEL);
+        if (depths == null) {
+            tell(player, "depths_missing");
+            return;
+        }
+        Map<Integer, TeamPrestige.Visit> visits = mine.data().dungeons;
         TeamPrestige.Visit visit = visits.get(dungeon.tier());
         if (visit == null) {
             PrestigeData data = PrestigeData.get(player.server);
@@ -174,9 +199,7 @@ public final class Depths {
             visits.put(dungeon.tier(), visit);
         }
         if (player.level().dimension() != LEVEL) {
-            BlockPos step = gate.relative(front);
-            boolean free = isFree(player.serverLevel(), step) && isFree(player.serverLevel(), step.above());
-            remember(player, free ? step : player.blockPosition(), front.toYRot());
+            remember(player, back, backYaw);
         }
         go(player, depths, visit.arrival, visit.yaw);
         player.displayClientMessage(Component.translatable("msg.alekseysprestige.worldgate_arrived", numeral(dungeon.tier()),

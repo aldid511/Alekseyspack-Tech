@@ -28,7 +28,7 @@ public final class PrestigeSync {
                 .map(k -> new PrestigeSyncPayload.Entry(k.id(), k.name(), k.desc(), k.price(), team.keys.contains(k.id())))
                 .toList();
         List<PrestigeSyncPayload.Entry> islands = catalogue.islands().stream().map(i -> {
-            boolean open = i.price() == 0 || team.islands.contains(i.id());
+            boolean open = PrestigeActions.isOpen(player.server, i);
             return new PrestigeSyncPayload.Entry(i.id(), open ? i.name() : i.chapter(), open ? i.desc() : "", i.price(), open);
         }).toList();
         PacketDistributor.sendToPlayer(player, new PrestigeSyncPayload(team.points, PrestigeData.get(player.server).lab(player.getUUID()).balance, team.runs, team.runPoints,
