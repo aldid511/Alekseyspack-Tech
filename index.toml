@@ -86,7 +86,7 @@ hash = "3aa68fd965bb5c3cf1e9fab9a935f4c975204c001e5dfbc6606ad1fcacb699e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/worldgates.snbt"
-hash = "beb4e93c569c2ab52463594d2dd60230f0ff9f7daca962f954d5813b92138280"
+hash = "ee41088b2fa0ba78df1e2c184f3dc473d544662d3c95208352cce2e4240e200e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
