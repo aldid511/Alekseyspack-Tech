@@ -23,6 +23,12 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - There are no coins (2026-12-24). The hub has its own EMC, which is personal, starts at zero and never wipes, and a Transmutation Lab where the shop was. Quests make sets of recipes available, and players buy them with prestige points or a lot of hub EMC. The island's Transmutation Table refuses what the lab makes. Early recipes work from day one, late ones once the run reaches their chapter, and finale ingredients are never sold. See [LAB.md](LAB.md).
 - The prestige moment, in order: the screen fades out, with sound and story text; the Triumvirate judges the run, harshly and dismissively, based on how well it went, and each line waits for a press; the team is returned to the hub; the key shop opens. Once the shop is closed, it stays closed until the next prestige.
 
+**The lab window** (2026-12-24)
+- The Quartermaster stands beside or in front of the bench, easy to click.
+- Locked tabs have a light red overlay.
+- Every purchase asks first, and says plainly when it spends prestige points.
+- The quest book can be opened from the lab window, if that can be done.
+
 **EMC and the late game**
 - The pack adds an EMC mod, and EMC is available early on: the Transmutation Table arrives with Create.
 - Teammates can share island EMC and learned items by inviting each other (`/teamper invite`). See [EMC.md](EMC.md).
@@ -39,6 +45,10 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - Harder islands get extra turn-in quests for mass-produced items, at the normal point rate. No island has a prestige multiplier.
 
 **Quest book and art**
+- New players start with the quest book (2026-12-24). It is given again at the start of each run, since a prestige takes the inventory.
+- The Sacrifice, where the Tithes are, sits between The Terms and Exile (2026-12-24).
+- Turn-ins (2026-12-24): Tithes are items that must be crafted or processed and have no EMC. Dispensations only ever ask for items with no EMC. Turn-ins include fluids, which have no EMC either. Offerings are the only EMC and recipe checks; flip that only if balance needs it.
+- Theurgy needs explaining in the book (2026-12-24).
 - Every chapter has its own layout and a full pixel-art scene behind it.
 - The style is Roman and alchemical, but futuristic and arcane, in purple.
 - The first chapter, The Terms, explains prestige to players. Update it whenever a prestige rule changes.

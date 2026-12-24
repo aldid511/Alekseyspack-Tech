@@ -4,7 +4,7 @@
 	chapter.10138904D2605D92.title: "6. The Refinery"
 	chapter.140D6D56B9922BE6.title: "Living Stock"
 	chapter.196FFD5A84A1E07E.title: "The Terms"
-	chapter.1D0E41FC5C3BECC1.title: "The Sacrifice"
+	chapter.1D0E41FC5C3BECC1.title: "The Sacrifice: Tithes"
 	chapter.1E8B8B9F5C68C68A.title: "1. Exile"
 	chapter.1FD4041F4511584D.title: "The Worldgates"
 	chapter.2116E36648747DD2.title: "Transmutation"
@@ -61,7 +61,7 @@
 		""
 		"256 basic control circuits, taken."
 	]
-	quest.0396FEBDC50B20B3.title: "Thought"
+	quest.0396FEBDC50B20B3.title: "Tithe of Thought"
 	quest.03C2EA239C18DFB0.quest_desc: [
 		"Silkworms from leaves, string, then a crimson sieve."
 	]
@@ -317,7 +317,7 @@
 		""
 		"2048 cobblestone, taken. A cobble generator and patience."
 	]
-	quest.13914A683B89F16E.title: "Stone"
+	quest.13914A683B89F16E.title: "Tithe of Stone"
 	quest.1395D414C52007AE.quest_desc: [
 		"Five measures from one. The Concordance calls it impossible without fraud. Show them the fraud is excellent."
 		""
@@ -659,7 +659,7 @@
 		""
 		"512 dimensional shards, taken."
 	]
-	quest.2B7868D18A5DF9D0.title: "Other Worlds"
+	quest.2B7868D18A5DF9D0.title: "Tithe of Other Worlds"
 	quest.2B865C021EE7CBB0.quest_desc: [
 		"128 oak saplings, taken."
 	]
@@ -859,7 +859,7 @@
 		""
 		"1024 dimensional shards for one point, as often as you like. It does not count toward the ending."
 	]
-	quest.3A0369B879203EBB.title: "There Is Always More"
+	quest.3A0369B879203EBB.title: "The Endless Tithe"
 	quest.3A1BFFDF85EB4FB7.quest_desc: [
 		"Steel built the Concordance's walls. Time the Athanor had some of its own."
 		""
@@ -933,7 +933,7 @@
 		""
 		"256 draconium ingots, taken."
 	]
-	quest.3E83634E66DDECC4.title: "Dragon Metal"
+	quest.3E83634E66DDECC4.title: "Tithe of Dragon Metal"
 	quest.3FA6A182C2B40E3B.quest_desc: [
 		"Simpler than gadgets. Still magic."
 		""
@@ -1629,7 +1629,7 @@
 		""
 		"256 steel ingots, taken."
 	]
-	quest.7282F25FB1CD05E3.title: "Steel"
+	quest.7282F25FB1CD05E3.title: "Tithe of Steel"
 	quest.729C578FA9A0A350.quest_desc: [
 		"A world the Concordance never charted and cannot tax. It is yours. The Triumvirate will say it is theirs."
 		""

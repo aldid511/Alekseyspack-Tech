@@ -9,11 +9,11 @@
 	id: "1D0E41FC5C3BECC1"
 	images: [
 		{
-			height: 12.95d
+			height: 13.7d
 			image: "alekseyspack:textures/quests/sacrifice_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 17.33d
+			width: 18.34d
 			x: 0.0d
 			y: -1.05d
 		}
@@ -22,7 +22,7 @@
 			image: "alekseyspack:textures/quests/sacrifice_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 10.43d
+			width: 11.72d
 			x: 0.0d
 			y: -3.9d
 		}
@@ -36,7 +36,7 @@
 			y: 0.0d
 		}
 	]
-	order_index: 11
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{

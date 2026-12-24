@@ -494,15 +494,15 @@ c += [
 
 # ---------------------------------------------------------------- 14
 # Turn-ins that take the goods away and pay prestige points. Each pays once per run except the last.
-c = chapter("sacrifice", "The Sacrifice", "minecraft:soul_lantern")
+c = chapter("sacrifice", "The Sacrifice: Tithes", "minecraft:soul_lantern")
 c += [
     Q("altar", "The Altar", [check()], ["cobblegen"], shape="hexagon", size=1.5),
-    Q("offer_stone", "Stone", [consume("minecraft:cobblestone", 2048)], ["altar"]),
-    Q("offer_steel", "Steel", [consume(f"{IE}:ingot_steel", 256)], ["offer_stone"]),
-    Q("offer_circuits", "Thought", [consume(f"{MEK}:basic_control_circuit", 256)], ["offer_steel"]),
-    Q("offer_draconium", "Dragon Metal", [consume(f"{DE}:draconium_ingot", 256)], ["offer_circuits"], shape="diamond"),
-    Q("offer_shards", "Other Worlds", [consume("rftoolsbase:dimensionalshard", 512)], ["offer_draconium"], shape="diamond", size=1.5),
-    Q("offer_endless", "There Is Always More", [consume("rftoolsbase:dimensionalshard", 1024)], ["offer_shards"], shape="gear",
+    Q("offer_stone", "Tithe of Stone", [consume("minecraft:cobblestone", 2048)], ["altar"]),
+    Q("offer_steel", "Tithe of Steel", [consume(f"{IE}:ingot_steel", 256)], ["offer_stone"]),
+    Q("offer_circuits", "Tithe of Thought", [consume(f"{MEK}:basic_control_circuit", 256)], ["offer_steel"]),
+    Q("offer_draconium", "Tithe of Dragon Metal", [consume(f"{DE}:draconium_ingot", 256)], ["offer_circuits"], shape="diamond"),
+    Q("offer_shards", "Tithe of Other Worlds", [consume("rftoolsbase:dimensionalshard", 512)], ["offer_draconium"], shape="diamond", size=1.5),
+    Q("offer_endless", "The Endless Tithe", [consume("rftoolsbase:dimensionalshard", 1024)], ["offer_shards"], shape="gear",
       repeat=True, optional=True),
 ]
 # ---------------------------------------------------------------- island chapters
@@ -610,10 +610,10 @@ c += [
 POINTS.update({"gate_king": 2, "gate_tyros": 4})
 
 # ---------------------------------------------------------------- book order
-# The main story in play order, then The Sacrifice, then the folders. (CHAPTERS keeps its old order so the
+# The Sacrifice (the Tithes) right after The Terms so it is easy to find, then the main story in play order, then the folders. (CHAPTERS keeps its old order so the
 # automatic hub EMC doesn't move.)
-MAIN = ["prologue", "island_life", "ores_from_dust", "mystical_breeding", "create", "immersive_engineering", "mekanism",
-        "storage", "beyond_the_wither", "new_worlds", "magnum_opus", "sacrifice"]
+MAIN = ["prologue", "sacrifice", "island_life", "ores_from_dust", "mystical_breeding", "create", "immersive_engineering", "mekanism",
+        "storage", "beyond_the_wither", "new_worlds", "magnum_opus"]
 GROUPS = [("side", "Side Works", ["worldgates", "resource_animals", "transmutation", "gear", "atelier", "verdict"]),
           ("isles", "Island Chronicles", ["island_cold_athanor", "island_broken_ring"])]
 

@@ -15,11 +15,16 @@ import java.util.Set;
 import java.util.UUID;
 import java.util.stream.Collectors;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.network.PacketDistributor;
 import org.slf4j.Logger;
@@ -31,6 +36,7 @@ import org.slf4j.LoggerFactory;
  */
 public final class PrestigeActions {
     private static final String TEAM_EMC = "teamprojecte_reborn";
+    private static final ResourceLocation QUEST_BOOK = ResourceLocation.fromNamespaceAndPath("ftbquests", "book");
     private static final Logger LOGGER = LoggerFactory.getLogger(AlekseysPrestige.MODID);
 
     /** The screen is black after this many ticks; CutsceneScreen fades in the same time. */
@@ -168,12 +174,19 @@ public final class PrestigeActions {
         player.setHealth(player.getMaxHealth());
         player.getFoodData().setFoodLevel(20);
         player.removeTag("end_access");         // from the Twelve Eyes quest, which is reset too
+        giveQuestBook(player);                  // went with the inventory
         if (mine.data().home == null) {
             toHub(player, true);
         } else {
             player.setRespawnPosition(player.server.overworld().dimension(), null, 0f, false, false);  // not the old bed
             goHome(player, mine.data());
         }
+    }
+
+    /** The FTB Quests book, for a new player and at the start of each run. */
+    public static void giveQuestBook(ServerPlayer player) {
+        Item book = BuiltInRegistries.ITEM.get(QUEST_BOOK);
+        if (book != Items.AIR && !player.getInventory().contains(new ItemStack(book))) player.getInventory().add(new ItemStack(book));
     }
 
     private static void run(MinecraftServer server, String command) {
