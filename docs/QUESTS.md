@@ -77,4 +77,4 @@ What the Transmutation Lab sells, and which quests open it, is in `kubejs/data/a
   around one string) or `sealed(item, count)` in `book.py`, and add new items to `GOODS` in `tribute.py`. The generator
   writes their KubeJS items, recipes, textures and EMC of 0. Only Offerings ask for things with EMC.
   `fluid(id, buckets)` asks for a liquid, filled through an FTB Quests Task Screen; list it in `FLUIDS` in `tribute.py`.
-- Island lines are in the first chapter and open on the `prestige_island_<id>` stage.
+- Island lines are in the first chapter and open on the `prestige_island_<id>` stage. The team keeps that stage for good once it has started on the island.

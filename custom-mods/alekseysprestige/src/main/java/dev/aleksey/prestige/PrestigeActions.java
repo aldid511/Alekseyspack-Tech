@@ -13,10 +13,11 @@ import java.util.List;
 import java.util.Optional;
 import java.util.Set;
 import java.util.UUID;
-import java.util.stream.Collectors;
+import javax.annotation.Nullable;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
@@ -25,6 +26,8 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.phys.Vec3;
 import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.network.PacketDistributor;
 import org.slf4j.Logger;
@@ -197,6 +200,14 @@ public final class PrestigeActions {
         }
     }
 
+    /**
+     * Whether an island can be picked. For now one team's purchase opens it for everyone. What each team bought is kept in
+     * its own TeamPrestige.islands, so gates per team only need this method, and Hub.showGates, to ask for the team.
+     */
+    public static boolean isOpen(MinecraftServer server, Catalogue.Island island) {
+        return island.price() == 0 || PrestigeData.get(server).isBought(island.id());
+    }
+
     // ---- the shop, open from a prestige until the leader or an officer closes it ----
 
     public static void buy(ServerPlayer player, boolean island, String id) {
@@ -212,12 +223,18 @@ public final class PrestigeActions {
             return;
         }
         Catalogue catalogue = Catalogue.load(player.server);
+        if (island && catalogue.island(id).filter(i -> isOpen(player.server, i)).isPresent()) return;
         Optional<Integer> price = island ? catalogue.island(id).map(Catalogue.Island::price) : catalogue.key(id).map(Catalogue.Key::price);
         var owned = island ? team.islands : team.keys;
-        if (price.isEmpty() || island && price.get() == 0 || owned.contains(id) || team.points < price.get()) return;
+        if (price.isEmpty() || owned.contains(id) || team.points < price.get()) return;
         team.points -= price.get();
         owned.add(id);
         changed(mine);
+        if (island) {       // it is open for the other teams too
+            for (ServerPlayer other : player.server.getPlayerList().getPlayers()) {
+                Teams.of(other).ifPresent(theirs -> PrestigeSync.send(other, theirs));
+            }
+        }
         player.playNotifySound(PrestigeSounds.KEY.get(), SoundSource.PLAYERS, 1f, 1f);
     }
 
@@ -254,23 +271,15 @@ public final class PrestigeActions {
         }
     }
 
-    /** Leads to a bought island if there is one. Otherwise names what is still sealed, and nothing more than the name. */
-    public static void useSealedGate(ServerPlayer player) {
-        Teams.Mine mine = Teams.of(player).orElse(null);
-        if (mine == null) return;
-        List<Catalogue.Island> islands = Catalogue.load(player.server).islands();
-        List<Catalogue.Island> bought = islands.stream().filter(i -> i.price() > 0 && mine.data().islands.contains(i.id())).toList();
-        if (mine.data().home == null && !bought.isEmpty()) {
-            useGate(player, bought.size() == 1 ? bought.getFirst().id() : "");      // the gate asks about one island, or lists them
-            return;
-        }
-        String names = islands.stream()
-                .filter(i -> i.price() > 0 && !mine.data().islands.contains(i.id()))
-                .map(Catalogue.Island::chapter).collect(Collectors.joining(", "));
-        if (names.isEmpty()) {
+    /** Names what is sealed behind this gate, and nothing more than the name. Empty for a gate that has no island yet. */
+    public static void useSealedGate(ServerPlayer player, String id) {
+        Catalogue.Island island = Catalogue.load(player.server).island(id).orElse(null);
+        if (island == null) {
             tell(player, "sealed_empty");
+        } else if (isOpen(player.server, island)) {     // bought a moment ago, the gate is about to change
+            useGate(player, id);
         } else {
-            tell(player, "sealed", names);
+            tell(player, "sealed", island.chapter());
         }
     }
 
@@ -283,7 +292,7 @@ public final class PrestigeActions {
             return;
         }
         Catalogue.Island island = Catalogue.load(player.server).island(id).orElse(null);
-        if (island == null || island.price() > 0 && !team.islands.contains(id)) return;
+        if (island == null || !isOpen(player.server, island)) return;
 
         PrestigeData data = PrestigeData.get(player.server);
         int slot = data.islandCounter + 1;
@@ -307,15 +316,44 @@ public final class PrestigeActions {
 
     private static void goHome(ServerPlayer player, TeamPrestige team) {
         ServerLevel level = player.server.overworld();
-        // A bed on the island stays the respawn point. Only one in the hub, or none, is replaced.
-        BlockPos respawn = player.getRespawnPosition();
-        if (respawn == null || Hub.contains(player) && Hub.contains(level, respawn.getX(), respawn.getZ())) {
+        // A bed stays the respawn point. Forced ones are the hub's, Skyblock Builder's or an earlier home.
+        if (player.getRespawnPosition() == null || player.isRespawnForced()) {
             player.setRespawnPosition(level.dimension(), team.home, team.homeYaw, true, false);
         }
+        BlockPos feet = Hub.clearSpot(level, team.home);     // they may have built on it
         player.stopRiding();
-        player.teleportTo(level, team.home.getX() + 0.5, team.home.getY(), team.home.getZ() + 0.5, team.homeYaw, 0f);
+        player.teleportTo(level, feet.getX() + 0.5, feet.getY(), feet.getZ() + 0.5, team.homeYaw, 0f);
         player.resetFallDistance();
         player.playNotifySound(PrestigeSounds.GATE_TRAVEL.get(), SoundSource.PLAYERS, 0.8f, 1f);
+    }
+
+    /** Where the game put a player who respawns, and the bed (or anchor) it was for, if they have one. */
+    public record Respawn(ServerLevel level, Vec3 pos, float yaw, @Nullable ResourceKey<Level> bedLevel, @Nullable BlockPos bed, float bedYaw) {
+        public static Respawn of(ServerPlayer player) {
+            boolean bed = player.getRespawnPosition() != null && !player.isRespawnForced();
+            return new Respawn(player.serverLevel(), player.position(), player.getYRot(),
+                    bed ? player.getRespawnDimension() : null, bed ? player.getRespawnPosition() : null, player.getRespawnAngle());
+        }
+    }
+
+    /**
+     * After a death. Skyblock Builder sends everyone without a bed to an island of its own, which is not the one they
+     * picked at the gates, and makes them respawn there from then on. This puts them back at their bed, or on their
+     * island, or in the hub if they have none. `before` is from before Skyblock Builder's turn.
+     */
+    public static void respawn(ServerPlayer player, Respawn before) {
+        Teams.Mine mine = Teams.of(player).orElse(null);
+        if (mine == null) return;
+        TeamPrestige team = mine.data();
+        if (team.home == null && team.runs == 0 && !PrestigeData.get(player.server).startInHub) return;   // the old way of starting
+        if (before.bed() != null) {
+            player.setRespawnPosition(before.bedLevel(), before.bed(), before.bedYaw(), false, false);
+            player.teleportTo(before.level(), before.pos().x, before.pos().y, before.pos().z, before.yaw(), 0f);
+        } else if (team.home != null) {
+            goHome(player, team);
+        } else {
+            toHub(player, false);
+        }
     }
 
     /** /hub. Worlds from before this version have no home saved, so the island the player leaves from becomes it. */

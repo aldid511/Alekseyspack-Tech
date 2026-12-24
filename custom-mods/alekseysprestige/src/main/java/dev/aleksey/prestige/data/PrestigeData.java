@@ -48,6 +48,11 @@ public final class PrestigeData extends SavedData {
         return lab.computeIfAbsent(player, k -> new LabPlayer());
     }
 
+    /** Whether any team has bought this island. */
+    public boolean isBought(String island) {
+        return teams.values().stream().anyMatch(team -> team.islands.contains(island));
+    }
+
     private static PrestigeData load(CompoundTag tag, HolderLookup.Provider registries) {
         PrestigeData data = new PrestigeData();
         data.islandCounter = tag.getInt("islandCounter");
