@@ -9,13 +9,13 @@
 	id: "1E8B8B9F5C68C68A"
 	images: [
 		{
-			height: 20.7d
+			height: 22.98d
 			image: "alekseyspack:textures/quests/island_life_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 27.71d
-			x: 4.9d
-			y: 3.75d
+			width: 30.76d
+			x: 1.6569755244755253d
+			y: 3.25d
 		}
 		{
 			height: 2.4d
@@ -33,16 +33,16 @@
 			rotation: 0.0d
 			width: 4.3d
 			x: 4.8d
-			y: 9.8d
+			y: 5.2d
 		}
 		{
 			height: 0.75d
 			image: "alekseyspack:textures/quests/island_life_label1.png"
 			order: 1
 			rotation: 0.0d
-			width: 4.3d
-			x: 4.9d
-			y: 11.200000000000001d
+			width: 6.61d
+			x: -4.51d
+			y: -1.6d
 		}
 	]
 	order_index: 0
@@ -71,124 +71,6 @@
 			]
 			x: 0.0d
 			y: 6.0d
-		}
-		{
-			dependencies: [
-				"7A992470E2A7ECC0"
-			]
-			id: "4609088EAD1F8EA6"
-			max_completable_dependents: 1
-			shape: "hexagon"
-			tasks: [
-				{
-					id: "3BC28B9DCD85B506"
-					type: "checkmark"
-				}
-			]
-			x: 4.8d
-			y: 4.4d
-		}
-		{
-			dependencies: [
-				"4609088EAD1F8EA6"
-			]
-			id: "1166D4D863A54401"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "58294B5DA08F9248"
-					item: {
-						count: 1
-						id: "minecraft:oak_sapling"
-					}
-					type: "item"
-				}
-			]
-			shape: "square"
-			tasks: [
-				{
-					id: "18582CEF750FE42F"
-					type: "checkmark"
-				}
-			]
-			x: 2.4d
-			y: 6.2d
-		}
-		{
-			dependencies: [
-				"4609088EAD1F8EA6"
-			]
-			id: "3B5CB5722A6FAEBA"
-			optional: true
-			shape: "square"
-			tasks: [
-				{
-					id: "5811E07D51FC0A07"
-					type: "checkmark"
-				}
-			]
-			x: 3.4d
-			y: 7.6d
-		}
-		{
-			dependencies: [
-				"4609088EAD1F8EA6"
-			]
-			id: "2B7019304DBDF1FA"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "78A307E48F488559"
-					item: {
-						count: 1
-						id: "minecraft:bone_meal"
-					}
-					type: "item"
-				}
-			]
-			shape: "square"
-			tasks: [
-				{
-					id: "46681C5ECE2CBB4A"
-					type: "checkmark"
-				}
-			]
-			x: 4.8d
-			y: 8.2d
-		}
-		{
-			dependencies: [
-				"4609088EAD1F8EA6"
-			]
-			id: "0F2449BC511D0DEC"
-			optional: true
-			shape: "square"
-			tasks: [
-				{
-					id: "408D6DF756717B13"
-					type: "checkmark"
-				}
-			]
-			x: 6.2d
-			y: 7.6d
-		}
-		{
-			dependencies: [
-				"4609088EAD1F8EA6"
-			]
-			id: "48E57667234013C8"
-			optional: true
-			shape: "square"
-			tasks: [
-				{
-					id: "33B993CC4357E3E5"
-					type: "checkmark"
-				}
-			]
-			x: 7.2d
-			y: 6.2d
 		}
 		{
 			dependencies: [
@@ -325,7 +207,7 @@
 		{
 			dependencies: [
 				"0A146985289B8F56"
-				"48E57667234013C8"
+				"7AC1B1965E253D28"
 			]
 			dependency_requirement: "one_completed"
 			id: "6C245B34B62AE586"
@@ -550,6 +432,7 @@
 					xp_levels: 5
 				}
 				{
+					auto: "enabled"
 					category: "alekseyspack:mob_drops"
 					id: "5EA0E36D087EB6D7"
 					type: "questshop:category"
@@ -571,9 +454,6 @@
 			y: 7.0d
 		}
 		{
-			dependencies: [
-				"223452A0AD8DA2F3"
-			]
 			id: "4D84340C545B9000"
 			optional: true
 			rewards: [
@@ -594,13 +474,10 @@
 					type: "item"
 				}
 			]
-			x: 2.9d
-			y: 12.600000000000001d
+			x: -5.26d
+			y: -0.4d
 		}
 		{
-			dependencies: [
-				"4D84340C545B9000"
-			]
 			id: "20F0ABE18B234885"
 			optional: true
 			rewards: [
@@ -621,11 +498,12 @@
 					type: "item"
 				}
 			]
-			x: 4.9d
-			y: 12.600000000000001d
+			x: -3.76d
+			y: -0.4d
 		}
 		{
 			dependencies: [
+				"4D84340C545B9000"
 				"20F0ABE18B234885"
 			]
 			id: "599554F6E2F4D241"
@@ -649,8 +527,389 @@
 					type: "item"
 				}
 			]
-			x: 6.9d
-			y: 12.600000000000001d
+			x: -4.51d
+			y: 1.1d
+		}
+		{
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "241BDA2848853A52"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					count: 32
+					id: "2E4DDDDABBBB541A"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					count: 16
+					id: "36F2C62331D02CDF"
+					item: {
+						count: 1
+						id: "minecraft:apple"
+					}
+					type: "item"
+				}
+				{
+					amount: 5
+					auto: "enabled"
+					id: "7A8EFF39330CC0BF"
+					type: "questshop:coins"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
+					id: "6B0BA9F6FCAB7659"
+					stage: "prestige_island_classic"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: 2.4d
+			y: 6.6d
+		}
+		{
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "6B810D93FF02ACB8"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1C8AA4FF62A9E831"
+					item: {
+						count: 1
+						id: "minecraft:fishing_rod"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					count: 32
+					id: "3D9E1A6F5C894EA4"
+					item: {
+						count: 1
+						id: "minecraft:clay_ball"
+					}
+					type: "item"
+				}
+				{
+					amount: 5
+					auto: "enabled"
+					id: "3E9DC453831AD8A8"
+					type: "questshop:coins"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
+					id: "766583E18439EEBC"
+					stage: "prestige_island_pond"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: 6.2d
+			y: 7.8d
+		}
+		{
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "7AC1B1965E253D28"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "4E8DB2FFEA135BA6"
+					item: {
+						count: 1
+						id: "minecraft:lava_bucket"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					count: 2
+					id: "5E04DE913D247FB3"
+					item: {
+						count: 1
+						id: "minecraft:ice"
+					}
+					type: "item"
+				}
+				{
+					amount: 5
+					auto: "enabled"
+					id: "043838B060737EC3"
+					type: "questshop:coins"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
+					id: "0481B7E19AF2D70C"
+					stage: "prestige_island_old_school"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: 7.2d
+			y: 6.6d
+		}
+		{
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "1A7D45CBD64E9EAC"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					count: 8
+					id: "6E3E89E06309B0CA"
+					item: {
+						count: 1
+						id: "minecraft:dirt"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					count: 2
+					id: "26B6BB8F700E704F"
+					item: {
+						count: 1
+						id: "minecraft:birch_sapling"
+					}
+					type: "item"
+				}
+				{
+					amount: 5
+					auto: "enabled"
+					id: "028D91F7407AC968"
+					type: "questshop:coins"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
+					id: "789B4B6E5E4D568D"
+					stage: "prestige_island_lone_tree"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: 3.4d
+			y: 7.8d
+		}
+		{
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "146B4114DA4D762C"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					count: 8
+					id: "445A1499AC659531"
+					item: {
+						count: 1
+						id: "minecraft:dirt"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					count: 16
+					id: "5B6EEBA573F0C785"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					amount: 5
+					auto: "enabled"
+					id: "7AF9628250E6AEB5"
+					type: "questshop:coins"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
+					id: "242F476FD3CE119D"
+					stage: "prestige_island_sapling"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: 4.8d
+			y: 8.4d
+		}
+		{
+			dependencies: [
+				"1A7D45CBD64E9EAC"
+			]
+			id: "75E2D8D7343A8B56"
+			optional: true
+			rewards: [
+				{
+					amount: 5
+					id: "2EB2D916553BE1A0"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 512L
+					id: "45E0CA869B33BD3C"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 9.4d
+		}
+		{
+			dependencies: [
+				"75E2D8D7343A8B56"
+			]
+			id: "1A8496088E00668B"
+			optional: true
+			rewards: [
+				{
+					amount: 15
+					id: "3563CB836A9FC534"
+					type: "questshop:coins"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 2 island_life.lone_apples"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
+					id: "35DB505A1053221C"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "12364A7840400FC2"
+					item: {
+						count: 1
+						id: "minecraft:apple"
+					}
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 10.9d
+		}
+		{
+			dependencies: [
+				"146B4114DA4D762C"
+			]
+			id: "702553FAC4381F6E"
+			optional: true
+			rewards: [
+				{
+					amount: 5
+					id: "4EECD4FD760BDFBA"
+					type: "questshop:coins"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 512L
+					id: "5E70A024A107A0B7"
+					item: {
+						count: 1
+						id: "minecraft:dirt"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"702553FAC4381F6E"
+			]
+			id: "2B865C021EE7CBB0"
+			optional: true
+			rewards: [
+				{
+					amount: 15
+					id: "2B4D9A6D3082936E"
+					type: "questshop:coins"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 2 island_life.sapling_green"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
+					id: "3496738A9FA9227F"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: true
+					count: 128L
+					id: "57755ABF98C3B642"
+					item: {
+						count: 1
+						id: "minecraft:oak_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 11.6d
 		}
 	]
 }

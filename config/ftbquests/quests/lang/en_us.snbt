@@ -1,22 +1,24 @@
 {
 	chapter.092D47EA7BBF4EA1.title: "3. Crop Sticks"
-	chapter.0E77E388D0A9F0D1.title: "8. The Lattice"
-	chapter.10138904D2605D92.title: "7. The Refinery"
-	chapter.140D6D56B9922BE6.title: "5. Living Stock"
-	chapter.1D0E41FC5C3BECC1.title: "14. The Sacrifice"
+	chapter.0E77E388D0A9F0D1.title: "7. The Lattice"
+	chapter.10138904D2605D92.title: "6. The Refinery"
+	chapter.140D6D56B9922BE6.title: "Living Stock"
+	chapter.1D0E41FC5C3BECC1.title: "The Sacrifice"
 	chapter.1E8B8B9F5C68C68A.title: "1. Exile"
-	chapter.2116E36648747DD2.title: "16. Transmutation"
+	chapter.2116E36648747DD2.title: "Transmutation"
 	chapter.2185B56913185F49.title: "Nine Small Flames"
 	chapter.22342087C3E31DF2.title: "4. The Athanor"
-	chapter.416E1D1677E9D70F.title: "10. The Atelier"
-	chapter.459194B83D1E22FC.title: "9. Movement"
-	chapter.46241502AD047BC9.title: "6. The Foundry"
+	chapter.416E1D1677E9D70F.title: "The Atelier"
+	chapter.459194B83D1E22FC.title: "Movement"
+	chapter.46241502AD047BC9.title: "5. The Foundry"
 	chapter.4B8567D19524A457.title: "What the Fire Left"
-	chapter.50BF388EADAD05A2.title: "11. The Descent"
-	chapter.5870976EE347C702.title: "15. The Two Letters"
-	chapter.714FF253FC6E3556.title: "12. Rifts"
-	chapter.725BF27F58EB4992.title: "13. Magnum Opus"
+	chapter.50BF388EADAD05A2.title: "8. The Descent"
+	chapter.5870976EE347C702.title: "The Two Letters"
+	chapter.714FF253FC6E3556.title: "9. Rifts"
+	chapter.725BF27F58EB4992.title: "10. Magnum Opus"
 	chapter.7A368C212343BD20.title: "2. Sifting"
+	chapter_group.097503D344895135.title: "Side Works"
+	chapter_group.36F185B41FF85CF7.title: "Island Chronicles"
 	file.0000000000000001.title: "Alekseyspack: Skyblock"
 	quest.00375F87DBA63184.quest_desc: [
 		"It does not run out. Your blocks will."
@@ -126,12 +128,6 @@
 		"Engineering blocks by the crate, for machines you haven't planned yet."
 	]
 	quest.07521CA5E055F7FB.title: "Frames of the Foundry"
-	quest.07789DA1C2D24A6F.quest_desc: [
-		"Hard start. Better story."
-		""
-		"A small gift, and two turn-ins that only this island can finish."
-	]
-	quest.07789DA1C2D24A6F.title: "Sapling"
 	quest.078495D9254D900B.quest_desc: [
 		"An athanor is a furnace that never goes out. Before you can keep one, you need things that turn."
 		""
@@ -157,7 +153,7 @@
 	]
 	quest.088215DD3C16256C.title: "The Nether"
 	quest.099AE462746B219C.quest_desc: [
-		"A locked line. The key to Magnum Opus is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own."
+		"The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige."
 	]
 	quest.099AE462746B219C.title: "Under Seal"
 	quest.0A146985289B8F56.quest_desc: [
@@ -168,10 +164,6 @@
 		"There's stuff in the dirt. Seeds, rocks, and a lot more once you get a better mesh. Lots of clicking ahead."
 	]
 	quest.0A146985289B8F56.title: "The Sieve"
-	quest.0A73D771B6043432.quest_desc: [
-		"A small gift for the pond."
-	]
-	quest.0A73D771B6043432.title: "Pond"
 	quest.0A749D52605A3662.quest_desc: [
 		"Flight was a privilege of rank. You've been stripped of rank. Take it anyway."
 		""
@@ -186,10 +178,6 @@
 		"Burn items into the table to earn EMC, then buy back anything you have burned before. A prestige empties both."
 	]
 	quest.0A947D18457573C7.title: "The Table"
-	quest.0AC4C975FD36195C.quest_desc: [
-		"64 apples, taken."
-	]
-	quest.0AC4C975FD36195C.title: "Fruit of One Tree"
 	quest.0AC688C788338AB5.quest_desc: [
 		"Iron that grew on a stick. Breed the iron crop first."
 	]
@@ -234,12 +222,6 @@
 		"Bigger again."
 	]
 	quest.0E59236DD1AE5B7F.title: "Longer Still"
-	quest.0F2449BC511D0DEC.quest_desc: [
-		"A pond, some sand. Basically a resort."
-		""
-		"Two by two is a magic number for water. Maybe don't dig under it."
-	]
-	quest.0F2449BC511D0DEC.title: "Pond: Free Water"
 	quest.0F33ADE6B8C5ED5A.quest_desc: [
 		"The Dragon's price: its death powers everything that comes after."
 		""
@@ -276,16 +258,6 @@
 		"Buy the island in the prestige shop and start a run on it to open this."
 	]
 	quest.1156971D2B229C43.title: "Under Seal"
-	quest.1166D4D863A54401.quest_desc: [
-		"The comfy start. A whole lawn. Practically a mansion."
-		""
-		"Grass spreads. A second tree is cheap insurance against one bad swing."
-	]
-	quest.1166D4D863A54401.title: "Classic: Lawn Care"
-	quest.1238B1C3E53BFD57.quest_desc: [
-		"A small gift for the old shape."
-	]
-	quest.1238B1C3E53BFD57.title: "Old School"
 	quest.12563A5F7F1F052E.quest_desc: [
 		"A friend inside the Concordance writes on thin paper: your names are still in their archive. Not struck out. Filed. 'They want the Lattice,' the friend says. 'They cannot build one. Think what that means before you answer anything.'"
 		""
@@ -310,12 +282,20 @@
 		"Five ingots per ore. You have become the factory."
 		""
 		"Dissolve, wash, crystallize. It's a lot of machines and a lot of pipes. EMI follows the chain backwards nicely."
+		""
+		"&6Next: The Lattice.&r"
 	]
 	quest.1395D414C52007AE.title: "Five"
 	quest.140C10085D64876D.quest_desc: [
 		"Two stacks of blaze rods."
 	]
 	quest.140C10085D64876D.title: "Fire in Store"
+	quest.146B4114DA4D762C.quest_desc: [
+		"Hard start. Better story."
+		""
+		"Two dirt and a stick with leaves on it. A small gift, and two turn-ins only this island can finish."
+	]
+	quest.146B4114DA4D762C.title: "Sapling"
 	quest.146EA475DD3DB6A6.quest_desc: [
 		"Sixteen antimatter pellets."
 	]
@@ -326,6 +306,8 @@
 		"You've officially stopped doing manual labor."
 		""
 		"Rocks in one end, ore out the other, you nowhere near it. Click the checkmark when it works on its own."
+		""
+		"&6Next: The Foundry.&r"
 	]
 	quest.148D26D6A6418165.title: "Hands Off"
 	quest.14E2CC93E18BA498.quest_desc: [
@@ -382,6 +364,16 @@
 		"It's a crop, of course. One parent comes from the Nether side of things, the other from the sand."
 	]
 	quest.1919BE58AF5DC635.title: "Certus Quartz"
+	quest.1A7D45CBD64E9EAC.quest_desc: [
+		"One tree. They want to see what you make of it."
+		""
+		"One block of grass and a tree. A small gift, and two turn-ins only this island can finish."
+	]
+	quest.1A7D45CBD64E9EAC.title: "Lone Tree"
+	quest.1A8496088E00668B.quest_desc: [
+		"64 apples, taken."
+	]
+	quest.1A8496088E00668B.title: "Fruit of One Tree"
 	quest.1AFADDB9968699DF.quest_desc: [
 		"The quartermaster's draft, never posted: 'We took hens, hives and what was in our own heads. Which of these would you like back?' The Triumvirate has crossed out the question and written: do not give them ideas."
 		""
@@ -492,6 +484,8 @@
 		"Infinite rocks. You're technically rich now."
 		""
 		"You've got water and you've got lava. You know what to do. Click the checkmark when the rocks keep coming."
+		""
+		"&6Next: Sifting.&r"
 	]
 	quest.223452A0AD8DA2F3.title: "Infinite Rocks"
 	quest.2290EFAF1F644A1A.quest_desc: [
@@ -505,13 +499,13 @@
 	]
 	quest.22CA0B1A6DFF3725.title: "Blaze Rods"
 	quest.23A30F4B063FA545.quest_desc: [
-		"A locked line. The key to Rifts is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own."
+		"The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige."
 	]
 	quest.23A30F4B063FA545.title: "Under Seal"
-	quest.244CEEAFB275D0EC.quest_desc: [
-		"A small gift for the usual start."
+	quest.241BDA2848853A52.quest_desc: [
+		"The comfy start. A whole lawn. A small gift to go with it."
 	]
-	quest.244CEEAFB275D0EC.title: "Classic"
+	quest.241BDA2848853A52.title: "Classic"
 	quest.25E97BA07D473622.quest_desc: [
 		"A tiny garden in a jar."
 		""
@@ -548,16 +542,6 @@
 		"Drawers hold a lot of one thing. A controller lets you dump into all of them at once."
 	]
 	quest.27E5A184C4AEE1DF.title: "Drawers"
-	quest.27EADAFEECB3896F.quest_desc: [
-		"512 oak logs, taken."
-	]
-	quest.27EADAFEECB3896F.title: "Timber from One Tree"
-	quest.27EC6D1EE000E803.quest_desc: [
-		"One tree. They want to see what you make of it."
-		""
-		"A small gift, and two turn-ins that only this island can finish."
-	]
-	quest.27EC6D1EE000E803.title: "Lone Tree"
 	quest.281963B7CBFEDD3A.quest_desc: [
 		"When the sentence fell, the Ninth Athanor was given one night to leave. The apprentices saved two things from the courtyard: the hens and the hives."
 		""
@@ -624,12 +608,6 @@
 		"Buy the island in the prestige shop and start a run on it to open this."
 	]
 	quest.2B264995D8DA71A1.title: "Under Seal"
-	quest.2B7019304DBDF1FA.quest_desc: [
-		"Two dirt blocks and a stick with leaves on it. Bold choice."
-		""
-		"Trees like light and patience. Here's a little bone meal for the impatient part. Also, try crouching next to it. Repeatedly. Nobody's watching."
-	]
-	quest.2B7019304DBDF1FA.title: "Sapling: Grow Up"
 	quest.2B785F08124567C3.quest_desc: [
 		"The rest of the suit: pants and boots."
 	]
@@ -640,6 +618,10 @@
 		"512 dimensional shards, taken."
 	]
 	quest.2B7868D18A5DF9D0.title: "Other Worlds"
+	quest.2B865C021EE7CBB0.quest_desc: [
+		"128 oak saplings, taken."
+	]
+	quest.2B865C021EE7CBB0.title: "A Forest"
 	quest.2C678BDE14BDA99A.quest_desc: [
 		"Metal that grows. This alone would have had you expelled, if you weren't already."
 		""
@@ -679,7 +661,7 @@
 	]
 	quest.2F6D276D36B4BF4E.title: "Draconium Core"
 	quest.2F94B6609401A9F1.quest_desc: [
-		"A locked line. The key to The Atelier is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own."
+		"The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige."
 	]
 	quest.2F94B6609401A9F1.title: "Under Seal"
 	quest.2FFB22C0A92AC872.quest_desc: [
@@ -820,12 +802,6 @@
 		"Give it power and it'll do the harvesting for you."
 	]
 	quest.3AF4E21E7A622029.title: "Stop Clicking Crops"
-	quest.3B5CB5722A6FAEBA.quest_desc: [
-		"One block of grass and a tree, and you're standing in the leaves. Don't look down."
-		""
-		"Think about which leaf you're standing on before you break it."
-	]
-	quest.3B5CB5722A6FAEBA.title: "Lone Tree: Down From the Leaves"
 	quest.3B7E9F0CBBFDC497.quest_desc: [
 		"Prints circuits. Very high tech."
 		""
@@ -844,6 +820,8 @@
 		"Diamonds, farmed. Took a while, huh."
 		""
 		"Gold plus the hardest block you can make with a bucket. It wants the best dirt you can make."
+		""
+		"&6Next: The Athanor.&r"
 	]
 	quest.3DCBDB08B90C2321.title: "Diamonds, Farmed"
 	quest.3DCFE55AA1A2A325.quest_desc: [
@@ -940,16 +918,8 @@
 		"Moves EMC from stored fuel into your stars and condensers."
 	]
 	quest.4592DF87F4B7BF14.title: "Relay"
-	quest.4609088EAD1F8EA6.quest_desc: [
-		"The Athanor dropped its people wherever there was rock to hold them. This is the record of where you landed."
-		""
-		"Five rocks in the void, and you only get to be stuck on one."
-		""
-		"Tick the square for the island you actually started on. Choose carefully: the other four lock for good."
-	]
-	quest.4609088EAD1F8EA6.title: "Which Rock Is Yours?"
 	quest.460B4FA41F05869D.quest_desc: [
-		"A locked line. The key to The Refinery is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own."
+		"The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige."
 	]
 	quest.460B4FA41F05869D.title: "Under Seal"
 	quest.46C7849D3C241F65.quest_desc: [
@@ -970,12 +940,6 @@
 		"Leaves are hiding more saplings than they let on, and maybe something that wriggles."
 	]
 	quest.485846BE44FD5A44.title: "Crook"
-	quest.48E57667234013C8.quest_desc: [
-		"A chest with a bucket of lava and some ice. What could possibly go wrong."
-		""
-		"Ice melts. Lava flows. Put them next to each other and you've got rocks. Just don't pour the lava off the edge."
-	]
-	quest.48E57667234013C8.title: "Old School: Lava, Ice, Panic"
 	quest.4979167A7D694096.quest_desc: [
 		"Eight precision mechanisms. Build the line once and let it run."
 	]
@@ -1018,6 +982,8 @@
 		"The big one. Your power bill will notice."
 		""
 		"Biggest build in the manual so far, and it eats electrodes. Click the checkmark when it makes something."
+		""
+		"&6Next: The Refinery.&r"
 	]
 	quest.4B3357330892FEBF.title: "Arc Furnace"
 	quest.4B6536CECB611480.quest_desc: [
@@ -1088,6 +1054,8 @@
 		"One terminal, everything you own. Feels good."
 		""
 		"A brain, a drive, a screen, and cables between them. The AE2 Guide walks through the first setup."
+		""
+		"&6Next: The Descent.&r"
 	]
 	quest.4D1D4E206C50F7C4.title: "ME System"
 	quest.4D84340C545B9000.quest_desc: [
@@ -1147,7 +1115,7 @@
 	quest.5451FFE32D279797.quest_desc: [
 		"The Triumvirate does not accept thanks. It accepts matter."
 		""
-		"Everything taken from here on is kept. The Sacrifice pays prestige points for goods handed over. Automate first."
+		"Everything handed over here is kept. A Tithe pays prestige points for goods. Automate first."
 	]
 	quest.5451FFE32D279797.title: "The Altar"
 	quest.54952CC2E7CB33B6.quest_desc: [
@@ -1262,6 +1230,8 @@
 		"Your first diamond came out of a pile of gravel. Don't think about it too hard."
 		""
 		"Keep sifting. It'll show up."
+		""
+		"&6Next: Crop Sticks.&r"
 	]
 	quest.5D98E4F8A6EEA310.title: "Shiny"
 	quest.5DDFADC84C2BCE64.quest_desc: [
@@ -1306,10 +1276,6 @@
 		"Your new crystal and a pile of old goo. Then fancier dirt for the fancier crops."
 	]
 	quest.600BCFCF026C422D.title: "Prudentium"
-	quest.604474DCF4B73E39.quest_desc: [
-		"128 oak saplings, taken."
-	]
-	quest.604474DCF4B73E39.title: "A Forest"
 	quest.611DBEFFFE7B7245.quest_desc: [
 		"A crafting table, but huge and slightly unhinged."
 		""
@@ -1378,6 +1344,8 @@
 		"Getting serious now."
 		""
 		"This one needs a souvenir from the dragon."
+		""
+		"&6Next: Rifts.&r"
 	]
 	quest.65F67254FB37FF12.title: "Wyvern Core"
 	quest.661E313AF13F27D0.quest_desc: [
@@ -1407,9 +1375,13 @@
 	]
 	quest.6956D288926C6A3C.title: "Red Dust"
 	quest.69766C40A1DD998E.quest_desc: [
-		"A locked line. The key to The Descent is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own."
+		"The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige."
 	]
 	quest.69766C40A1DD998E.title: "Under Seal"
+	quest.6B810D93FF02ACB8.quest_desc: [
+		"A pond, some sand. A small gift to go with it."
+	]
+	quest.6B810D93FF02ACB8.title: "Pond"
 	quest.6C245B34B62AE586.quest_desc: [
 		"Rocks. The most exciting thing you'll own for the next hour."
 		""
@@ -1433,7 +1405,7 @@
 	]
 	quest.6CBD453C3486F3D1.title: "Coal and Nature"
 	quest.6DD73FAFD1C2CF00.quest_desc: [
-		"A locked line. The key to The Lattice is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own."
+		"The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige."
 	]
 	quest.6DD73FAFD1C2CF00.title: "Under Seal"
 	quest.6E7D0D0BE84036B7.quest_desc: [
@@ -1483,7 +1455,7 @@
 	]
 	quest.6F95C3C7DA3BE043.title: "More from Nothing"
 	quest.6FA298F885A90BD5.quest_desc: [
-		"A locked line. The key to Movement is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own."
+		"The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige."
 	]
 	quest.6FA298F885A90BD5.title: "Under Seal"
 	quest.6FCF5DB88C05D377.quest_desc: [
@@ -1500,6 +1472,10 @@
 		"This one's built step by step on a belt. Look up Sequenced Assembly in Ponder."
 	]
 	quest.702159AF05644A9F.title: "Precision Mechanism"
+	quest.702553FAC4381F6E.quest_desc: [
+		"512 dirt, taken. Compost helps."
+	]
+	quest.702553FAC4381F6E.title: "Earth from Nothing"
 	quest.7282F25FB1CD05E3.quest_desc: [
 		"Steel is the first thing they respect."
 		""
@@ -1514,6 +1490,8 @@
 		"Put the pieces together and build it. Step inside if you dare."
 		""
 		"Stay a while: every 5 minutes in a created world gives each player there one Worldsalt, which the finale needs."
+		""
+		"&6Next: Magnum Opus, once the Chaos Guardian falls.&r"
 	]
 	quest.729C578FA9A0A350.title: "A World of Your Own"
 	quest.72E50EBB2603E6B7.quest_desc: [
@@ -1534,10 +1512,10 @@
 		"Four stacks of certus crystals. Grow them, don't mine them."
 	]
 	quest.751FCFF7E1E61B67.title: "Crystal Archive"
-	quest.765D515D111AD658.quest_desc: [
-		"512 dirt, taken. Compost helps."
+	quest.75E2D8D7343A8B56.quest_desc: [
+		"512 oak logs, taken."
 	]
-	quest.765D515D111AD658.title: "Earth from Nothing"
+	quest.75E2D8D7343A8B56.title: "Timber from One Tree"
 	quest.774AB65FFC3B9B1B.quest_desc: [
 		"They will tell you no exile has managed this. They are wrong, but not by much."
 		""
@@ -1575,7 +1553,7 @@
 	]
 	quest.796511A11EE85F17.title: "The End"
 	quest.79C0AF9309FBAA2C.quest_desc: [
-		"A locked line. The key to The Foundry is sold in the hub, only in the moment after a prestige. Buy it and this opens on its own."
+		"The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige."
 	]
 	quest.79C0AF9309FBAA2C.title: "Under Seal"
 	quest.7A992470E2A7ECC0.quest_desc: [
@@ -1585,11 +1563,15 @@
 		""
 		"Whatever you do, don't lose that tree without saplings to replace it."
 		""
-		"Grab your bread, then tell the book which island you picked."
+		"Grab your bread, then the book already knows which island you picked."
 		""
 		"Quests pay in coins. Spend them in the shop (the coin button on the sidebar, or /hqs shop). Big milestones open new shelves."
 	]
 	quest.7A992470E2A7ECC0.title: "Well, Here We Are"
+	quest.7AC1B1965E253D28.quest_desc: [
+		"A chest with lava and ice. A small gift to go with it."
+	]
+	quest.7AC1B1965E253D28.title: "Old School"
 	quest.7ACD4B0A9F3B9AB4.quest_desc: [
 		"The first handful of soil in a long while."
 		""
@@ -1652,4 +1634,63 @@
 		"The suit is just the start. Some of its upgrades let you leave the ground."
 	]
 	quest.7F0309598260C9A1.title: "MekaSuit"
+	reward.04076D56F7F161F2.title: "Opens the Boss Drops shelf in the coin shop"
+	reward.0CD69E0A8085C442.title: "Opens the Metals shelf in the coin shop"
+	reward.131A00470631532F.title: "Prestige points: 4"
+	reward.166D775E5DA02AC4.title: "Prestige points: 5"
+	reward.1691248CE1392219.title: "Prestige points: 8"
+	reward.179B1AFD9B749969.title: "Prestige points: 2"
+	reward.198497BD3022B809.title: "Prestige points: 1"
+	reward.20F56A98D366C7FA.title: "Prestige points: 3"
+	reward.264DF1DEAD51865B.title: "Prestige points: 1"
+	reward.2660C3A42C5630E1.title: "Prestige points: 1"
+	reward.27253F91F0713F9B.title: "Prestige points: 1"
+	reward.2E21D1C595900785.title: "Prestige points: 1"
+	reward.331938C620DDAE57.title: "Prestige points: 1"
+	reward.3496738A9FA9227F.title: "Prestige points: 2"
+	reward.34DCAC40805DA573.title: "Prestige points: 1"
+	reward.35DB505A1053221C.title: "Prestige points: 2"
+	reward.3642F409A22AC6B7.title: "Prestige points: 1"
+	reward.3706A1BC25A43E58.title: "Opens the End shelf in the coin shop"
+	reward.3775F0B632419F10.title: "Prestige points: 3"
+	reward.3A88C5D1962420F3.title: "Prestige points: 1"
+	reward.3CB94862F2C8F597.title: "Prestige points: 1"
+	reward.3EA8795A80CC519E.title: "Prestige points: 2"
+	reward.403980DEDEFA3BCA.title: "Prestige points: 2"
+	reward.45443C6EF6F7F101.title: "Calls the envoy"
+	reward.4A3E10549AFB9295.title: "Prestige points: 2"
+	reward.59E2263760D21C3C.title: "Travel to the End with /end"
+	reward.5CA4FD16D58D9F4F.title: "Prestige points: 1"
+	reward.5E417CDBD80C410C.title: "Opens the Nether shelf in the coin shop"
+	reward.5EA0E36D087EB6D7.title: "Opens the Mob Drops shelf in the coin shop"
+	reward.5F2957EE9C6F7062.title: "Prestige points: 1"
+	reward.6044F4EE346715A3.title: "Prestige points: 2"
+	reward.6183D9698DBF024A.title: "Prestige points: 2"
+	reward.6CC6D12BC5840BCB.title: "Prestige points: 3"
+	reward.6EA7CB5819C83641.title: "Prestige points: 1"
+	reward.6FED302FFC5E97AE.title: "Prestige points: 4"
+	reward.76BAD90247E93322.title: "Prestige points: 3"
+	reward.79FB2E9363B771A6.title: "Prestige points: 1"
+	reward.7C32A873BC668A02.title: "Prestige points: 1"
+	reward.7FB232239849DB43.title: "Prestige points: 3"
+	task.006460933389BEE9.title: "Buy this Dispensation's key from the Triumvirate"
+	task.02BC58488E99E3C0.title: "Buy this Dispensation's key from the Triumvirate"
+	task.0345ECC166843814.title: "Buy this Dispensation's key from the Triumvirate"
+	task.0481B7E19AF2D70C.title: "Start a run on this island"
+	task.136A02957CB3FF43.title: "Start a run on this island"
+	task.15C6FA6052A22432.title: "Hear the envoy's verdict"
+	task.17F8D0CCA5CCD6E2.title: "Start a run on this island"
+	task.1CEB640C4EF2F23A.title: "Enter the Nether"
+	task.242F476FD3CE119D.title: "Start a run on this island"
+	task.27B1933BD9279571.title: "Hear the envoy's verdict"
+	task.3B18576FDF5A474A.title: "Finish the Great Work"
+	task.4BEEBA8CC7692A08.title: "Buy this Dispensation's key from the Triumvirate"
+	task.6075C5132AA454CC.title: "Buy this Dispensation's key from the Triumvirate"
+	task.6465A84624E589DC.title: "Buy this Dispensation's key from the Triumvirate"
+	task.65FC1A7D2DD1F423.title: "Buy this Dispensation's key from the Triumvirate"
+	task.6B0BA9F6FCAB7659.title: "Start a run on this island"
+	task.6C5BD583D39FFC0A.title: "Enter the End"
+	task.766583E18439EEBC.title: "Start a run on this island"
+	task.789B4B6E5E4D568D.title: "Start a run on this island"
+	task.79F0DF999C8C337A.title: "Buy this Dispensation's key from the Triumvirate"
 }

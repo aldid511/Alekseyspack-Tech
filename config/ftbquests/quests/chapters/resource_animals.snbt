@@ -2,20 +2,20 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "resource_animals"
-	group: ""
+	group: "097503D344895135"
 	icon: {
 		id: "minecraft:egg"
 	}
 	id: "140D6D56B9922BE6"
 	images: [
 		{
-			height: 15.7d
+			height: 18.64d
 			image: "alekseyspack:textures/quests/resource_animals_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 21.02d
-			x: 0.0d
-			y: 1.05d
+			width: 24.95d
+			x: 3.570506993006994d
+			y: -0.35d
 		}
 		{
 			height: 2.4d
@@ -49,12 +49,12 @@
 			image: "alekseyspack:textures/quests/resource_animals_label2.png"
 			order: 1
 			rotation: 0.0d
-			width: 4.3d
-			x: 0.0d
-			y: 6.0d
+			width: 6.07d
+			x: 9.23d
+			y: 1.9d
 		}
 	]
-	order_index: 4
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
@@ -415,9 +415,6 @@
 			y: -0.4d
 		}
 		{
-			dependencies: [
-				"281963B7CBFEDD3A"
-			]
 			id: "1D3CC2D7B030FD59"
 			optional: true
 			rewards: [
@@ -438,13 +435,10 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 7.3999999999999995d
+			x: 7.73d
+			y: 3.1d
 		}
 		{
-			dependencies: [
-				"1D3CC2D7B030FD59"
-			]
 			id: "1373FE3B63E32A8C"
 			optional: true
 			rewards: [
@@ -465,13 +459,10 @@
 					type: "item"
 				}
 			]
-			x: -1.0d
-			y: 7.3999999999999995d
+			x: 9.23d
+			y: 3.1d
 		}
 		{
-			dependencies: [
-				"1373FE3B63E32A8C"
-			]
 			id: "0109AD3480AF2D71"
 			optional: true
 			rewards: [
@@ -492,11 +483,13 @@
 					type: "item"
 				}
 			]
-			x: 1.0d
-			y: 7.3999999999999995d
+			x: 10.73d
+			y: 3.1d
 		}
 		{
 			dependencies: [
+				"1D3CC2D7B030FD59"
+				"1373FE3B63E32A8C"
 				"0109AD3480AF2D71"
 			]
 			id: "4C677428FCBDC141"
@@ -520,8 +513,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 7.3999999999999995d
+			x: 9.23d
+			y: 4.6d
 		}
 	]
 }
