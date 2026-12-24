@@ -1,0 +1,499 @@
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] start at -
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload kubejs:sync_server_data
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload projecte:sync_world_transmutations
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload modonomicon:sync_book_data
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload modonomicon:sync_multiblock_data
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload irons_spellbooks:sync_config
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload productivebees:beedata
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload brandonscore:network
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload extendedcrafting:sync_singularities
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ironjetpacks:sync_jetpacks
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload mysticalagriculture:sync_essence_vessel_colors
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload mysticalagriculture:reload_ingredient_cache
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload creativecore:1s
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload creativecore:2s
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload curios:sync_data
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload curios:sync_curios
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload curios:set_icons
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload rechiseled:main
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] position packet 3.50 73.000 1.50
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload xaerolib:main
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload xaeroworldmap:main
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload xaerominimap:main
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload neoforge:custom_time_packet
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload projecte:sync_knowledge
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload modonomicon:sync_book_unlock_states
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload modonomicon:sync_book_visual_states
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ftbultimine:sync_ultimine_time_packet
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ftblibrary:sync_config_from_server_packet
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ftblibrary:sync_known_server_registries
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ftbquests:create_other_team_data_message
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ftbteams:sync_teams
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ftbteams:sync_msg_history
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ftbteams:toggle_chat_response
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ftbteams:update_presence
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ftbchunks:send_general_data_packet
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ftbchunks:login_data_packet
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ftbchunks:player_visibility_packet
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ftbquests:sync_quests_message
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ftbquests:sync_editor_permission_message
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ftbquests:sync_translation_table
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload ftbquests:send_change_desc
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload irons_lib:sync_patreon_data
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload irons_lib:sync_attribute_remaps
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload exdeorum:void_world_msg
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] chat BootTester60 has made the advancement [Don't Look Down...]
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload sophisticatedcore:sync_recent_crafted_results
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload projecte:sync_all_bag_data
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload emi:ping
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload rftoolsdim:propagate_data_to_clients
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload titanium:reward_sync
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload jade:server_ping_v1
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload kubejs:sync_stages
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload immersiveengineering:multiblock_sync
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload astages:sync_restricted_structures_s2c
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload astages:sync_player_stages_s2c
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload astages:sync_server_stages_s2c
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload astages:sync_simple_ids_s2c
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload astages:sync_known_stages_s2c
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload astages:sync_dimension_ids_s2c
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload astages:request_reload_s2c
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload irons_spellbooks:sync_cooldowns
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload irons_spellbooks:sync_recasts
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload irons_spellbooks:sync_player_data
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload irons_spellbooks:sync_mana
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload irons_spellbooks:sync_all_camera_shake
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload reconstructedwands:config
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload reconstructedwands:history
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload create:sync_edge_group
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload agricraft:crop_fluids
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload rftoolsdim:senddimletpackages
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload skyblockbuilder:skyblock_data_update
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload skyblockbuilder:profiles_update
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload skyblockbuilder:update_template_names
+[18:57:33] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] position packet 2.50 68.200 4.50
+[18:57:34] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload appleskin:saturation
+[18:57:34] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload appleskin:exhaustion
+[18:57:34] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] position packet 0.50 131.000 -19889.50
+[18:57:34] [Server thread/INFO] [BOOTTEST/]: BT t=0 [join] payload create:clientbound_chain_conveyor
+[18:57:34] [Server thread/INFO] [BOOTTEST/]: BT t=1 [join] payload mcjtylib:sendpreferences
+[18:57:34] [Server thread/INFO] [BOOTTEST/]: BT t=1 [join] payload rftoolsutility:sendbuffstoclient
+[18:57:34] [Server thread/INFO] [BOOTTEST/]: BT t=1 [join] payload mekanism:player_radiation
+[18:57:34] [Server thread/INFO] [BOOTTEST/]: BT t=1 [join] payload alekseysprestige:sync
+[18:57:34] [Server thread/INFO] [BOOTTEST/]: BT t=3 [join] payload create:server_speed
+[18:57:35] [Server thread/INFO] [BOOTTEST/]: BT t=40 [join] payload alekseysprestige:orrery
+[18:57:36] [Server thread/INFO] [BOOTTEST/]: BT t=60 [join] joined 0.50 131.000 -19889.50 in minecraft:overworld hub=true feet=Block{minecraft:air} below=Block{minecraft:magenta_stained_glass} respawn=BlockPos{x=0, y=131, z=-19890} home= null
+[18:57:36] [Server thread/INFO] [BOOTTEST/]: BT t=60 [join] QUESTS start 146B4114DA4D762C quest=true done=false canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[] gameTime=119
+[18:57:36] [Server thread/INFO] [BOOTTEST/]: BT t=60 [join] GATE start z=-19948 {Block{alekseysprestige:sealed_gate}=134, Block{minecraft:air}=74, Block{minecraft:polished_blackstone_bricks}=2} {"text":"Sealed Gate","extra":[{"text":"\nNot yet unlocked","color":"#E0DCE6","bold":false}],"color":"#E6C65C","bold":true}
+[18:57:36] [Server thread/INFO] [BOOTTEST/]: BT t=60 [join] GATE start z=-19920 {Block{alekseysprestige:sealed_gate}=134, Block{minecraft:air}=74, Block{minecraft:polished_blackstone_bricks}=2} {"text":"Sealed Gate","extra":[{"text":"\nNot yet unlocked","color":"#E0DCE6","bold":false}],"color":"#E6C65C","bold":true}
+[18:57:36] [Server thread/INFO] [BOOTTEST/]: BT t=70 [sapling gate] start at 0.50 131.000 -19889.50 in minecraft:overworld hub=true
+[18:57:36] [Server thread/INFO] [BOOTTEST/]: BT t=70 [sapling gate] payload astages:sync_restricted_structures_s2c
+[18:57:36] [Server thread/INFO] [BOOTTEST/]: BT t=70 [sapling gate] position packet 54.50 131.200 -19925.50
+[18:57:36] [Server thread/INFO] [BOOTTEST/]: BT t=70 [sapling gate] payload irons_spellbooks:sync_mana
+[18:57:36] [Server thread/INFO] [BOOTTEST/]: BT t=70 [sapling gate] payload rftoolsdim:propagate_data_to_clients
+[18:57:36] [Server thread/INFO] [BOOTTEST/]: BT t=70 [sapling gate] payload create:clientbound_chain_conveyor
+[18:57:37] [Server thread/INFO] [BOOTTEST/]: BT t=80 [sapling gate] payload neoforge:custom_time_packet
+[18:57:37] [Server thread/INFO] [BOOTTEST/]: BT t=87 [sapling gate] payload create:server_speed
+[18:57:38] [Server thread/INFO] [BOOTTEST/]: BT t=100 [sapling gate] after the first try, not yet 54.50 131.125 -19921.90 in minecraft:overworld hub=true feet=Block{alekseysprestige:island_gate}[facing=north,part=3] below=Block{minecraft:purple_stained_glass} respawn=BlockPos{x=0, y=131, z=-19890} home= null
+[18:57:38] [Server thread/INFO] [BOOTTEST/]: BT t=112 [sapling gate again, half a second later] start at 54.50 131.125 -19921.90 in minecraft:overworld hub=true
+[18:57:38] [Server thread/INFO] [BOOTTEST/]: BT t=117 [sapling gate again, half a second later] SCREEN OpenScreenPayload[screen=2, focus=sapling]
+[18:57:38] [Server thread/INFO] [BOOTTEST/]: BT t=117 [sapling gate again, half a second later] position packet 54.50 131.125 -19922.90
+[18:57:39] [Server thread/INFO] [BOOTTEST/]: BT t=120 [sapling gate again, half a second later] payload neoforge:custom_time_packet
+[18:57:39] [Server thread/INFO] [BOOTTEST/]: BT t=120 [sapling gate again, half a second later] payload irons_spellbooks:sync_mana
+[18:57:39] [Server thread/INFO] [BOOTTEST/]: BT t=120 [sapling gate again, half a second later] payload rftoolsdim:propagate_data_to_clients
+[18:57:39] [Server thread/INFO] [BOOTTEST/]: BT t=120 [sapling gate again, half a second later] payload create:clientbound_chain_conveyor
+[18:57:39] [Server thread/INFO] [BOOTTEST/]: BT t=127 [sapling gate again, half a second later] SCREEN OpenScreenPayload[screen=2, focus=sapling]
+[18:57:39] [Server thread/INFO] [BOOTTEST/]: BT t=127 [sapling gate again, half a second later] position packet 54.50 131.125 -19922.90
+[18:57:39] [Server thread/INFO] [BOOTTEST/]: BT t=129 [sapling gate again, half a second later] payload create:server_speed
+[18:57:40] [Server thread/INFO] [BOOTTEST/]: BT t=140 [sapling gate again, half a second later] after the second try 54.50 131.125 -19921.50 in minecraft:overworld hub=true feet=Block{alekseysprestige:island_gate}[facing=north,part=3] below=Block{minecraft:purple_stained_glass} respawn=BlockPos{x=0, y=131, z=-19890} home= null
+[18:57:40] [Server thread/INFO] [BOOTTEST/]: BT t=150 [pond gate] start at 54.50 131.125 -19921.50 in minecraft:overworld hub=true
+[18:57:40] [Server thread/INFO] [BOOTTEST/]: BT t=150 [pond gate] position packet 57.00 131.000 -19933.50
+[18:57:40] [Server thread/INFO] [BOOTTEST/]: BT t=150 [pond gate] payload irons_spellbooks:sync_mana
+[18:57:40] [Server thread/INFO] [BOOTTEST/]: BT t=150 [pond gate] payload rftoolsdim:propagate_data_to_clients
+[18:57:40] [Server thread/INFO] [BOOTTEST/]: BT t=150 [pond gate] payload create:server_speed
+[18:57:40] [Server thread/INFO] [BOOTTEST/]: BT t=150 [pond gate] payload create:clientbound_chain_conveyor
+[18:57:41] [Server thread/INFO] [BOOTTEST/]: BT t=160 [pond gate] payload neoforge:custom_time_packet
+[18:57:42] [Server thread/INFO] [BOOTTEST/]: BT t=185 [pond gate] SCREEN OpenScreenPayload[screen=2, focus=pond]
+[18:57:42] [Server thread/INFO] [BOOTTEST/]: BT t=185 [pond gate] position packet 59.00 131.125 -19933.50
+[18:57:42] [Server thread/INFO] [BOOTTEST/]: BT t=190 [pond gate] after pond 59.40 131.000 -19933.50 in minecraft:overworld hub=true feet=Block{minecraft:air} below=Block{minecraft:deepslate_tiles} respawn=BlockPos{x=0, y=131, z=-19890} home= null
+[18:57:43] [Server thread/INFO] [BOOTTEST/]: BT t=200 [sealed gates] start at 59.40 131.000 -19933.50 in minecraft:overworld hub=true
+[18:57:43] [Server thread/INFO] [BOOTTEST/]: BT t=200 [sealed gates] payload astages:sync_restricted_structures_s2c
+[18:57:43] [Server thread/INFO] [BOOTTEST/]: BT t=200 [sealed gates] position packet 46.50 131.000 -19933.50
+[18:57:43] [Server thread/INFO] [BOOTTEST/]: BT t=200 [sealed gates] payload neoforge:custom_time_packet
+[18:57:43] [Server thread/INFO] [BOOTTEST/]: BT t=200 [sealed gates] payload irons_spellbooks:sync_mana
+[18:57:43] [Server thread/INFO] [BOOTTEST/]: BT t=200 [sealed gates] payload rftoolsdim:propagate_data_to_clients
+[18:57:43] [Server thread/INFO] [BOOTTEST/]: BT t=200 [sealed gates] payload create:clientbound_chain_conveyor
+[18:57:43] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] click BlockPos{x=38, y=132, z=-19922} Block{minecraft:air} -> PASS
+[18:57:43] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] click BlockPos{x=46, y=132, z=-19920} Block{minecraft:air} -> PASS
+[18:57:43] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] click BlockPos{x=38, y=132, z=-19946} Block{minecraft:air} -> PASS
+[18:57:43] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] click BlockPos{x=46, y=132, z=-19948} Block{minecraft:air} -> PASS
+[18:57:43] [Server thread/INFO] [BOOTTEST/]: BT t=202 [sealed gates] click BlockPos{x=54, y=132, z=-19946} Block{minecraft:air} -> PASS
+[18:57:43] [Server thread/INFO] [BOOTTEST/]: BT t=213 [sealed gates] payload create:server_speed
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] start at 46.50 131.000 -19933.50 in minecraft:overworld hub=true
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] payload ftbteams:update_properties_response
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] payload alekseysprestige:sync
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] payload astages:sync_restricted_structures_s2c
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] position packet 5001.50 65.000 4000.50
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] now 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] QUESTS at once 146B4114DA4D762C quest=true done=false canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[prestige_island_sapling] gameTime=279
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] payload neoforge:custom_time_packet
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] payload irons_spellbooks:sync_mana
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] payload rftoolsdim:propagate_data_to_clients
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=220 [choose sapling] payload create:clientbound_chain_conveyor
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=221 [choose sapling] payload ftbquests:update_task_progress_message
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=221 [choose sapling] payload ftbquests:object_started_message
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=221 [choose sapling] payload ftbquests:object_completed_message
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=221 [choose sapling] payload ftbquests:notify_completion_message
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=221 [choose sapling] payload ftbquests:notify_item_reward_message
+[18:57:44] [Server thread/INFO] [BOOTTEST/]: BT t=221 [choose sapling] payload ftbquests:claim_reward_response_message
+[18:57:45] [Server thread/INFO] [BOOTTEST/]: BT t=221 [choose sapling] chat +500 Quintessence
+[18:57:45] [Server thread/INFO] [BOOTTEST/]: BT t=221 [choose sapling] payload ftbquests:notify_reward_message
+[18:57:45] [Server thread/INFO] [BOOTTEST/]: BT t=221 [choose sapling] payload ftbquests:toggle_pinned_response_message
+[18:57:45] [Server thread/INFO] [BOOTTEST/]: BT t=221 [choose sapling] payload modonomicon:sync_book_unlock_states
+[18:57:45] [Server thread/INFO] [BOOTTEST/]: BT t=234 [choose sapling] payload create:server_speed
+[18:57:45] [Server thread/INFO] [BOOTTEST/]: BT t=245 [choose sapling] on the island 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[18:57:45] [Server thread/INFO] [BOOTTEST/]: BT t=245 [choose sapling] QUESTS later 146B4114DA4D762C quest=true done=true canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[prestige_island_sapling] gameTime=304
+[18:57:49] [Server thread/INFO] [BOOTTEST/]: BT t=330 [choose sapling] on the island 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[18:57:49] [Server thread/INFO] [BOOTTEST/]: BT t=330 [choose sapling] QUESTS later 146B4114DA4D762C quest=true done=true canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[prestige_island_sapling] gameTime=389
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] start at 5001.50 65.000 4000.50 in minecraft:overworld hub=false
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload irons_spellbooks:sync_recasts
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] chat BootTester60 was killed
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] dead=true
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload ftbchunks:player_death_packet
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload astages:sync_restricted_structures_s2c
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] position packet 5001.50 65.100 4000.50
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload xaerolib:main
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload xaeroworldmap:main
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload xaerominimap:main
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload neoforge:custom_time_packet
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload projecte:sync_knowledge
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload modonomicon:sync_book_unlock_states
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload modonomicon:sync_book_visual_states
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload curios:sync_curios
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload projecte:sync_all_bag_data
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] position packet 2.50 68.200 4.50
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload sophisticatedcore:sync_player_settings
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload kubejs:sync_stages
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload mekanism:player_radiation
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload mekanism:environmental_radiation
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload mekanism:reset_client
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] position packet 5001.50 65.100 4000.50
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] respawned from the island 5001.50 65.100 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload mcjtylib:sendpreferences
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload rftoolsutility:sendbuffstoclient
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload irons_spellbooks:sync_mana
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload rftoolsdim:propagate_data_to_clients
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=340 [die on the island] payload create:clientbound_chain_conveyor
+[18:57:50] [Server thread/INFO] [BOOTTEST/]: BT t=350 [die on the island] ten ticks later 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[18:57:51] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] start at 5001.50 65.000 4000.50 in minecraft:overworld hub=false
+[18:57:51] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] run testkit 8
+[18:57:51] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] chat BootTester60 has completed the challenge [Cover Me in Debris]
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload astages:sync_restricted_structures_s2c
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] position packet -66060.50 -5.000 505.50
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload modonomicon:sync_book_unlock_states
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload modonomicon:sync_book_visual_states
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload curios:sync_curios
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload xaerolib:main
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload xaeroworldmap:main
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload xaerominimap:main
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload neoforge:custom_time_packet
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload ftblibrary:sync_game_stage
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload projecte:sync_knowledge
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload projecte:sync_all_bag_data
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload sophisticatedcore:sync_player_settings
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload kubejs:sync_stages
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload mekanism:reset_client
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload mekanism:player_radiation
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload mekanism:environmental_radiation
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] chat Tier VIII: Catacombs
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] in the dungeon -66060.50 -5.000 505.50 in alekseysprestige:depths hub=false feet=Block{minecraft:air} below=Block{minecraft:stone_bricks} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[18:57:52] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] ARMOR [1 minecraft:netherite_boots, 1 minecraft:netherite_leggings, 1 minecraft:netherite_chestplate, 1 minecraft:netherite_helmet] [1 minecraft:netherite_sword, 1 minecraft:bow, 8 minecraft:golden_apple, 64 minecraft:arrow, 32 minecraft:cooked_beef]
+[18:57:54] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] chat BootTester60 has made the advancement [Dungeon Delving]
+[18:57:54] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload rftoolsdim:propagate_data_to_clients
+[18:57:54] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload irons_spellbooks:sync_mana
+[18:57:54] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload create:server_speed
+[18:57:54] [Server thread/INFO] [BOOTTEST/]: BT t=360 [testkit] payload create:clientbound_chain_conveyor
+[18:57:56] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] start at -66060.50 -5.000 505.50 in alekseysprestige:depths hub=false
+[18:57:56] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] dead=false
+[18:57:56] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload ftbchunks:player_death_packet
+[18:57:56] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload astages:sync_restricted_structures_s2c
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] position packet 5001.50 65.100 4000.50
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload xaerolib:main
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload xaeroworldmap:main
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload xaerominimap:main
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload neoforge:custom_time_packet
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload projecte:sync_knowledge
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload modonomicon:sync_book_unlock_states
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload modonomicon:sync_book_visual_states
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload curios:sync_curios
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload projecte:sync_all_bag_data
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] position packet 2.50 68.200 4.50
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload sophisticatedcore:sync_player_settings
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload kubejs:sync_stages
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload mekanism:player_radiation
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload mekanism:reset_client
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] position packet 5001.50 65.100 4000.50
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] respawned from the dungeon 5001.50 65.100 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload mcjtylib:sendpreferences
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload rftoolsutility:sendbuffstoclient
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload irons_spellbooks:sync_mana
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload rftoolsdim:propagate_data_to_clients
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=400 [die in the dungeon] payload create:clientbound_chain_conveyor
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=402 [die in the dungeon] payload create:server_speed
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=410 [die in the dungeon] ten ticks later 5001.50 65.000 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:dirt} respawn=BlockPos{x=5001, y=65, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=420 [bed] start at 5001.50 65.000 4000.50 in minecraft:overworld hub=false
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=420 [bed] payload neoforge:custom_time_packet
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=420 [bed] payload irons_spellbooks:sync_mana
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=420 [bed] payload rftoolsdim:propagate_data_to_clients
+[18:57:57] [Server thread/INFO] [BOOTTEST/]: BT t=420 [bed] payload create:clientbound_chain_conveyor
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=423 [bed] payload create:server_speed
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload irons_spellbooks:sync_recasts
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] chat BootTester60 was killed
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] dead=true
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload ftbchunks:player_death_packet
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload astages:sync_restricted_structures_s2c
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] position packet 5001.50 69.563 4000.50
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload xaerolib:main
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload xaeroworldmap:main
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload xaerominimap:main
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload projecte:sync_knowledge
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload modonomicon:sync_book_unlock_states
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload modonomicon:sync_book_visual_states
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload curios:sync_curios
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload projecte:sync_all_bag_data
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload sophisticatedcore:sync_player_settings
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload kubejs:sync_stages
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload mekanism:player_radiation
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload mekanism:reset_client
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] position packet 5001.50 69.563 4000.50
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] respawned at a bed 5001.50 69.563 4000.50 in minecraft:overworld hub=false feet=Block{minecraft:red_bed}[facing=north,occupied=false,part=foot] below=Block{minecraft:stone} respawn=BlockPos{x=5001, y=69, z=4000} home=sapling BlockPos{x=5001, y=65, z=4000}
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload mcjtylib:sendpreferences
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=425 [bed] payload rftoolsutility:sendbuffstoclient
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=440 [hub] start at 5001.50 69.563 4000.50 in minecraft:overworld hub=false
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=440 [hub] payload astages:sync_restricted_structures_s2c
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=440 [hub] position packet 0.50 131.000 -19889.50
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=440 [hub] payload neoforge:custom_time_packet
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=440 [hub] payload irons_spellbooks:sync_mana
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=440 [hub] payload rftoolsdim:propagate_data_to_clients
+[18:57:58] [Server thread/INFO] [BOOTTEST/]: BT t=440 [hub] payload create:clientbound_chain_conveyor
+[18:57:59] [Server thread/INFO] [BOOTTEST/]: BT t=444 [hub] payload create:server_speed
+[18:58:00] [Server thread/INFO] [BOOTTEST/]: BT t=480 [hub] QUESTS back in the hub 146B4114DA4D762C quest=true done=true canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[prestige_island_sapling] gameTime=539
+[18:58:00] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] start at 0.50 131.000 -19889.50 in minecraft:overworld hub=true
+[18:58:00] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] run prestige award 10 test
+[18:58:00] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] payload alekseysprestige:sync
+[18:58:00] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] chat +10 prestige points for the team
+[18:58:00] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] chat Paid 10 prestige points to the team.
+[18:58:00] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] payload alekseysprestige:cutscene
+[18:58:00] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] payload neoforge:custom_time_packet
+[18:58:00] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] payload irons_spellbooks:sync_mana
+[18:58:00] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] payload rftoolsdim:propagate_data_to_clients
+[18:58:00] [Server thread/INFO] [BOOTTEST/]: BT t=480 [prestige] payload create:clientbound_chain_conveyor
+[18:58:01] [Server thread/INFO] [BOOTTEST/]: BT t=486 [prestige] payload create:server_speed
+[18:58:02] [Server thread/INFO] [BOOTTEST/]: BT t=519 [prestige] payload projecte:sync_knowledge
+[18:58:02] [Server thread/INFO] [BOOTTEST/]: BT t=519 [prestige] payload astages:sync_restricted_structures_s2c
+[18:58:02] [Server thread/INFO] [BOOTTEST/]: BT t=519 [prestige] position packet 0.50 132.000 -19975.50
+[18:58:02] [Server thread/INFO] [BOOTTEST/]: BT t=519 [prestige] payload ftbquests:object_started_reset_message
+[18:58:02] [Server thread/INFO] [BOOTTEST/]: BT t=519 [prestige] payload ftbquests:object_completed_reset_message
+[18:58:02] [Server thread/INFO] [BOOTTEST/]: BT t=519 [prestige] payload ftbquests:update_task_progress_message
+[18:58:02] [Server thread/INFO] [BOOTTEST/]: BT t=519 [prestige] payload ftbquests:reset_reward_message
+[18:58:02] [Server thread/INFO] [BOOTTEST/]: BT t=521 [prestige] payload ftbquests:object_started_message
+[18:58:02] [Server thread/INFO] [BOOTTEST/]: BT t=521 [prestige] payload ftbquests:object_completed_message
+[18:58:02] [Server thread/INFO] [BOOTTEST/]: BT t=521 [prestige] payload ftbquests:notify_completion_message
+[18:58:02] [Server thread/INFO] [BOOTTEST/]: BT t=521 [prestige] payload ftbquests:notify_item_reward_message
+[18:58:02] [Server thread/INFO] [BOOTTEST/]: BT t=521 [prestige] payload ftbquests:claim_reward_response_message
+[18:58:02] [Server thread/INFO] [BOOTTEST/]: BT t=521 [prestige] chat +500 Quintessence
+[18:58:02] [Server thread/INFO] [BOOTTEST/]: BT t=521 [prestige] payload ftbquests:notify_reward_message
+[18:58:02] [Server thread/INFO] [BOOTTEST/]: BT t=521 [prestige] payload ftbquests:toggle_pinned_response_message
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=545 [prestige] payload alekseysprestige:orrery
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] after 0.50 131.063 -19975.50 in minecraft:overworld hub=true feet=Block{alekseysprestige:tribunal_seal}[part=53] below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=0, y=132, z=-19976} home= null
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] QUESTS after the prestige 146B4114DA4D762C quest=true done=true canStart=true; 1156971D2B229C43 quest=true done=false canStart=true; locked=false stages=[prestige_island_sapling] gameTime=619
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] payload irons_spellbooks:sync_recasts
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] chat BootTester60 was killed
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] dead=true
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] payload ftbchunks:player_death_packet
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] position packet 0.50 132.100 -19975.50
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] payload xaerolib:main
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] payload xaeroworldmap:main
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] payload xaerominimap:main
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] payload modonomicon:sync_book_unlock_states
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] payload modonomicon:sync_book_visual_states
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] payload curios:sync_curios
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] payload projecte:sync_all_bag_data
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] position packet 2.50 68.200 4.50
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] payload sophisticatedcore:sync_player_settings
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] payload kubejs:sync_stages
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] payload mekanism:player_radiation
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] payload mekanism:reset_client
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] position packet 0.50 132.100 -19975.50
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] respawned without an island 0.50 132.100 -19975.50 in minecraft:overworld hub=true feet=Block{minecraft:air} below=Block{alekseysprestige:tribunal_seal}[part=53] respawn=BlockPos{x=0, y=132, z=-19976} home= null
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] payload mcjtylib:sendpreferences
+[18:58:04] [Server thread/INFO] [BOOTTEST/]: BT t=560 [prestige] payload rftoolsutility:sendbuffstoclient
+[18:58:06] [Server thread/INFO] [BOOTTEST/]: BT t=600 [buy] start at 0.50 131.063 -19975.50 in minecraft:overworld hub=true
+[18:58:06] [Server thread/INFO] [BOOTTEST/]: BT t=600 [buy] payload alekseysprestige:sync
+[18:58:06] [Server thread/INFO] [BOOTTEST/]: BT t=600 [buy] chat The offer is withdrawn. The gate hall is open: pick your next island there.
+[18:58:06] [Server thread/INFO] [BOOTTEST/]: BT t=600 [buy] payload neoforge:custom_time_packet
+[18:58:06] [Server thread/INFO] [BOOTTEST/]: BT t=600 [buy] payload irons_spellbooks:sync_mana
+[18:58:06] [Server thread/INFO] [BOOTTEST/]: BT t=600 [buy] payload rftoolsdim:propagate_data_to_clients
+[18:58:06] [Server thread/INFO] [BOOTTEST/]: BT t=600 [buy] payload create:clientbound_chain_conveyor
+[18:58:07] [Server thread/INFO] [BOOTTEST/]: BT t=605 [buy] payload astages:sync_restricted_structures_s2c
+[18:58:07] [Server thread/INFO] [BOOTTEST/]: BT t=605 [buy] position packet 46.50 131.000 -19933.50
+[18:58:07] [Server thread/INFO] [BOOTTEST/]: BT t=612 [buy] payload create:server_speed
+[18:58:09] [Server thread/INFO] [BOOTTEST/]: BT t=660 [buy] GATE after buying z=-19948 {Block{alekseysprestige:sealed_gate}=134, Block{minecraft:air}=74, Block{minecraft:polished_blackstone_bricks}=2} {"text":"Sealed Gate","extra":[{"text":"\nNot yet unlocked","color":"#E0DCE6","bold":false}],"color":"#E6C65C","bold":true}
+[18:58:09] [Server thread/INFO] [BOOTTEST/]: BT t=660 [buy] GATE after buying z=-19920 {Block{alekseysprestige:island_gate}=123, Block{minecraft:air}=85, Block{minecraft:polished_blackstone_bricks}=2} {"text":"","extra":[{"text":"Cold Athanor","color":"#E6C65C","bold":true},{"text":"\nIsland gate","color":"#E0DCE6"}]}
+[18:58:10] [Server thread/INFO] [BOOTTEST/]: BT t=670 [walk into the bought gate] start at 46.50 131.000 -19933.50 in minecraft:overworld hub=true
+[18:58:10] [Server thread/INFO] [BOOTTEST/]: BT t=670 [walk into the bought gate] position packet 46.50 131.200 -19923.50
+[18:58:10] [Server thread/INFO] [BOOTTEST/]: BT t=670 [walk into the bought gate] payload irons_spellbooks:sync_mana
+[18:58:10] [Server thread/INFO] [BOOTTEST/]: BT t=670 [walk into the bought gate] payload rftoolsdim:propagate_data_to_clients
+[18:58:10] [Server thread/INFO] [BOOTTEST/]: BT t=670 [walk into the bought gate] payload create:clientbound_chain_conveyor
+[18:58:10] [Server thread/INFO] [BOOTTEST/]: BT t=675 [walk into the bought gate] payload create:server_speed
+[18:58:10] [Server thread/INFO] [BOOTTEST/]: BT t=680 [walk into the bought gate] payload neoforge:custom_time_packet
+[18:58:12] [Server thread/INFO] [BOOTTEST/]: BT t=707 [walk into the bought gate] payload astages:sync_restricted_structures_s2c
+[18:58:12] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] after 46.50 131.125 -19919.90 in minecraft:overworld hub=true feet=Block{alekseysprestige:island_gate}[facing=north,part=3] below=Block{minecraft:obsidian} respawn=BlockPos{x=0, y=132, z=-19976} home= null
+[18:58:12] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] SCREEN OpenScreenPayload[screen=2, focus=cold_athanor]
+[18:58:12] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] click BlockPos{x=43, y=132, z=-19920} Block{alekseysprestige:island_gate}[facing=north,part=10] -> SUCCESS
+[18:58:12] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] click BlockPos{x=38, y=132, z=-19922} Block{minecraft:air} -> PASS
+[18:58:12] [Server thread/INFO] [BOOTTEST/]: BT t=710 [walk into the bought gate] click BlockPos{x=46, y=132, z=-19948} Block{minecraft:air} -> PASS
+[18:58:12] [Server thread/INFO] [BOOTTEST/]: BT t=720 [choose cold athanor] start at 46.50 131.125 -19919.90 in minecraft:overworld hub=true
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=720 [choose cold athanor] payload ftbteams:update_properties_response
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=720 [choose cold athanor] payload alekseysprestige:sync
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=720 [choose cold athanor] payload astages:sync_restricted_structures_s2c
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=720 [choose cold athanor] position packet 10009.50 79.000 4014.50
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=720 [choose cold athanor] now 10009.50 79.000 4014.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=10009, y=79, z=4014} home=cold_athanor BlockPos{x=10009, y=79, z=4014}
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=720 [choose cold athanor] payload neoforge:custom_time_packet
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=720 [choose cold athanor] payload irons_spellbooks:sync_mana
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=720 [choose cold athanor] payload rftoolsdim:propagate_data_to_clients
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=720 [choose cold athanor] payload create:clientbound_chain_conveyor
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=721 [choose cold athanor] payload ftbquests:update_task_progress_message
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=721 [choose cold athanor] payload ftbquests:object_started_message
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=721 [choose cold athanor] payload ftbquests:object_completed_message
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=721 [choose cold athanor] payload ftbquests:notify_completion_message
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=721 [choose cold athanor] chat +4,000 Quintessence
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=721 [choose cold athanor] payload ftbquests:notify_reward_message
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=721 [choose cold athanor] payload ftbquests:claim_reward_response_message
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=721 [choose cold athanor] payload ftbquests:toggle_pinned_response_message
+[18:58:14] [Server thread/INFO] [BOOTTEST/]: BT t=738 [choose cold athanor] payload create:server_speed
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] later 10009.50 79.000 4014.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=10009, y=79, z=4014} home=cold_athanor BlockPos{x=10009, y=79, z=4014}
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] QUESTS later 146B4114DA4D762C quest=true done=true canStart=true; 1156971D2B229C43 quest=true done=true canStart=true; locked=false stages=[prestige_island_cold_athanor, prestige_island_sapling] gameTime=889
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload irons_spellbooks:sync_recasts
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] chat BootTester60 was killed
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] dead=true
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload ftbchunks:player_death_packet
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] position packet 10009.50 79.100 4014.50
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload xaerolib:main
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload xaeroworldmap:main
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload xaerominimap:main
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload projecte:sync_knowledge
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload modonomicon:sync_book_unlock_states
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload modonomicon:sync_book_visual_states
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload curios:sync_curios
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload projecte:sync_all_bag_data
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] position packet 2.50 68.200 4.50
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload sophisticatedcore:sync_player_settings
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload kubejs:sync_stages
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload mekanism:player_radiation
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload mekanism:reset_client
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] position packet 10009.50 79.100 4014.50
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] respawned from cold athanor 10009.50 79.100 4014.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=10009, y=79, z=4014} home=cold_athanor BlockPos{x=10009, y=79, z=4014}
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload mcjtylib:sendpreferences
+[18:58:18] [Server thread/INFO] [BOOTTEST/]: BT t=830 [choose cold athanor] payload rftoolsutility:sendbuffstoclient
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] start at 10009.50 79.000 4014.50 in minecraft:overworld hub=false
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] chat BootTester60 left the game
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ftbteams:update_presence
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload mekanism:reset_client
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload kubejs:sync_server_data
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload projecte:sync_world_transmutations
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload modonomicon:sync_book_data
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload modonomicon:sync_multiblock_data
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload irons_spellbooks:sync_config
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload productivebees:beedata
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload brandonscore:network
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload extendedcrafting:sync_singularities
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ironjetpacks:sync_jetpacks
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload mysticalagriculture:sync_essence_vessel_colors
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload mysticalagriculture:reload_ingredient_cache
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload creativecore:1s
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload creativecore:2s
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload curios:sync_data
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload curios:sync_curios
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload curios:set_icons
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload rechiseled:main
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] position packet 1.50 73.000 3.50
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload xaerolib:main
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload xaeroworldmap:main
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload xaerominimap:main
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload neoforge:custom_time_packet
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload projecte:sync_knowledge
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload modonomicon:sync_book_unlock_states
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload modonomicon:sync_book_visual_states
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ftbultimine:sync_ultimine_time_packet
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ftblibrary:sync_config_from_server_packet
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ftblibrary:sync_known_server_registries
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ftbquests:create_other_team_data_message
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ftbteams:sync_teams
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ftbteams:sync_msg_history
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ftbteams:toggle_chat_response
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ftbchunks:send_general_data_packet
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ftbchunks:login_data_packet
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ftbchunks:player_visibility_packet
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ftbquests:sync_quests_message
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ftbquests:sync_editor_permission_message
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ftbquests:sync_translation_table
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload ftbquests:send_change_desc
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload irons_lib:sync_patreon_data
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload irons_lib:sync_attribute_remaps
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload exdeorum:void_world_msg
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] chat BootTester910 has made the advancement [Don't Look Down...]
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload sophisticatedcore:sync_recent_crafted_results
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload projecte:sync_all_bag_data
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload emi:ping
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload rftoolsdim:propagate_data_to_clients
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload titanium:reward_sync
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload jade:server_ping_v1
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload kubejs:sync_stages
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload immersiveengineering:multiblock_sync
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload astages:sync_restricted_structures_s2c
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload astages:sync_player_stages_s2c
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload astages:sync_server_stages_s2c
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload astages:sync_simple_ids_s2c
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload astages:sync_known_stages_s2c
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload astages:sync_dimension_ids_s2c
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload astages:request_reload_s2c
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload irons_spellbooks:sync_cooldowns
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload irons_spellbooks:sync_recasts
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload irons_spellbooks:sync_player_data
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload irons_spellbooks:sync_mana
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload irons_spellbooks:sync_all_camera_shake
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload reconstructedwands:config
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload reconstructedwands:history
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload create:sync_edge_group
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload agricraft:crop_fluids
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload rftoolsdim:senddimletpackages
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload skyblockbuilder:skyblock_data_update
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload skyblockbuilder:profiles_update
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload skyblockbuilder:update_template_names
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] position packet 2.50 68.200 4.50
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload mcjtylib:sendpreferences
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload rftoolsutility:sendbuffstoclient
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload mekanism:player_radiation
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload appleskin:saturation
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload appleskin:exhaustion
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] position packet 0.50 131.000 -19889.50
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=850 [second player] payload create:clientbound_chain_conveyor
+[18:58:19] [Server thread/INFO] [BOOTTEST/]: BT t=851 [second player] payload alekseysprestige:sync
+[18:58:20] [Server thread/INFO] [BOOTTEST/]: BT t=864 [second player] payload create:server_speed
+[18:58:21] [Server thread/INFO] [BOOTTEST/]: BT t=890 [second player] payload alekseysprestige:orrery
+[18:58:23] [Server thread/INFO] [BOOTTEST/]: BT t=930 [second player] joined 0.50 131.000 -19889.50 in minecraft:overworld hub=true feet=Block{minecraft:air} below=Block{minecraft:magenta_stained_glass} respawn=BlockPos{x=0, y=131, z=-19890} home= null
+[18:58:23] [Server thread/INFO] [BOOTTEST/]: BT t=930 [second player] SCREEN OpenScreenPayload[screen=2, focus=cold_athanor]
+[18:58:23] [Server thread/INFO] [BOOTTEST/]: BT t=930 [second player] payload ftbteams:update_properties_response
+[18:58:23] [Server thread/INFO] [BOOTTEST/]: BT t=930 [second player] position packet 15009.50 79.000 4014.50
+[18:58:23] [Server thread/INFO] [BOOTTEST/]: BT t=930 [second player] chose without buying 15009.50 79.000 4014.50 in minecraft:overworld hub=false feet=Block{minecraft:air} below=Block{minecraft:polished_blackstone} respawn=BlockPos{x=15009, y=79, z=4014} home=cold_athanor BlockPos{x=15009, y=79, z=4014}
+[18:58:23] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] payload ftbquests:update_task_progress_message
+[18:58:23] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] payload ftbquests:object_started_message
+[18:58:23] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] payload ftbquests:object_completed_message
+[18:58:23] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] payload ftbquests:notify_completion_message
+[18:58:23] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] chat +4,000 Quintessence
+[18:58:23] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] payload ftbquests:notify_reward_message
+[18:58:23] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] payload ftbquests:claim_reward_response_message
+[18:58:23] [Server thread/INFO] [BOOTTEST/]: BT t=941 [second player] payload ftbquests:toggle_pinned_response_message
+[18:58:28] [Server thread/INFO] [BOOTTEST/]: BT t=1040 [second player] QUESTS second player 146B4114DA4D762C quest=true done=false canStart=true; 1156971D2B229C43 quest=true done=true canStart=true; locked=false stages=[prestige_island_cold_athanor] gameTime=1099
+[18:58:28] [Server thread/INFO] [BOOTTEST/]: BT t=1040 [second player] DONE
