@@ -582,12 +582,39 @@ c += [
 ]
 POINTS.update({"condenser": 1, "dark_matter": 2})
 
+# ---------------------------------------------------------------- 17
+# The dungeons of Iron's Spells, one worldgate each. The tiers are in the mod: depths/Dungeon.java. docs/WORLDGATES.md.
+ISS = "irons_spellbooks"
+
+
+def gate(tier):
+    return give(f"alekseysprestige:dungeon_worldgate_{tier}")
+
+
+c = chapter("worldgates", "The Worldgates", "alekseysprestige:dungeon_worldgate_1")
+c += [
+    Q("gate_begin", "A Door in a Box", [check()], ["nether"], shape="hexagon", size=1.5,
+      rewards=[gate(1), give("alekseysprestige:hub_recall")]),
+    Q("gate_hut", "I. The Mangrove Hut", [kill(f"{ISS}:apothecarist")], ["gate_begin"], rewards=[gate(2)]),
+    Q("gate_wreck", "II. The Impaled Icebreaker", [kill("minecraft:stray", 12)], ["gate_hut"], rewards=[gate(3)]),
+    Q("gate_tower", "III. The Mountain Tower", [kill(f"{ISS}:cryomancer")], ["gate_wreck"], rewards=[gate(4)]),
+    Q("gate_pyre", "IV. The Pyromancer Tower", [kill(f"{ISS}:pyromancer")], ["gate_tower"], rewards=[gate(5)]),
+    Q("gate_fort", "V. The Evoker Fort", [kill(f"{ISS}:archevoker")], ["gate_pyre"], rewards=[gate(6)]),
+    Q("gate_den", "VI. The Ice Spider Den", [kill(f"{ISS}:ice_spider")], ["gate_fort"], rewards=[gate(7)]),
+    Q("gate_field", "VII. The Ancient Battleground", [kill(f"{ISS}:citadel_keeper", 5)], ["gate_den"], rewards=[gate(8)]),
+    Q("gate_king", "VIII. The Catacombs", [kill(f"{ISS}:dead_king")], ["gate_field"], shape="diamond", size=1.5,
+      rewards=[gate(9), give(f"{ISS}:cinderous_soulcaller")]),
+    Q("gate_tyros", "IX. The Citadel", [kill(f"{ISS}:fire_boss")], ["gate_king"], shape="gear", size=2.5, rewards=[xp(50)]),
+    Q("gate_mithril", "Mithril", [item(f"{ISS}:mithril_ingot")], ["gate_hut"], optional=True),
+]
+POINTS.update({"gate_king": 2, "gate_tyros": 4})
+
 # ---------------------------------------------------------------- book order
 # The main story in play order, then The Sacrifice, then the folders. (CHAPTERS keeps its old order so the
 # automatic hub EMC doesn't move.)
 MAIN = ["prologue", "island_life", "ores_from_dust", "mystical_breeding", "create", "immersive_engineering", "mekanism",
         "storage", "beyond_the_wither", "new_worlds", "magnum_opus", "sacrifice"]
-GROUPS = [("side", "Side Works", ["resource_animals", "transmutation", "gear", "atelier", "verdict"]),
+GROUPS = [("side", "Side Works", ["worldgates", "resource_animals", "transmutation", "gear", "atelier", "verdict"]),
           ("isles", "Island Chronicles", ["island_cold_athanor", "island_broken_ring"])]
 
 # The quest that hands the player on to the next main chapter.

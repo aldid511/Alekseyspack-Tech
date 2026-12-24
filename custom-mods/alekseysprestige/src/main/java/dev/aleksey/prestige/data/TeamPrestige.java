@@ -2,7 +2,9 @@ package dev.aleksey.prestige.data;
 
 import java.util.Collection;
 import java.util.LinkedHashSet;
+import java.util.Map;
 import java.util.Set;
+import java.util.TreeMap;
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.ListTag;
@@ -39,6 +41,22 @@ public final class TeamPrestige {
     public String island = "";
     public BlockPos home;
     public float homeYaw;
+    /** This run's dungeons by tier, from the first time its worldgate is used. Emptied by a prestige. */
+    public final Map<Integer, Visit> dungeons = new TreeMap<>();
+
+    /** One dungeon the team has been to: where they land, when it was made (game time), and whether its guardian fell. */
+    public static final class Visit {
+        public final BlockPos arrival;
+        public final float yaw;
+        public final long made;
+        public boolean done;
+
+        public Visit(BlockPos arrival, float yaw, long made) {
+            this.arrival = arrival;
+            this.yaw = yaw;
+            this.made = made;
+        }
+    }
 
     public CompoundTag save() {
         CompoundTag t = new CompoundTag();
@@ -60,6 +78,17 @@ public final class TeamPrestige {
             t.putLong("home", home.asLong());
             t.putFloat("homeYaw", homeYaw);
         }
+        ListTag visits = new ListTag();
+        dungeons.forEach((tier, visit) -> {
+            CompoundTag entry = new CompoundTag();
+            entry.putInt("tier", tier);
+            entry.putLong("arrival", visit.arrival.asLong());
+            entry.putFloat("yaw", visit.yaw);
+            entry.putLong("made", visit.made);
+            entry.putBoolean("done", visit.done);
+            visits.add(entry);
+        });
+        t.put("dungeons", visits);
         return t;
     }
 
@@ -82,6 +111,13 @@ public final class TeamPrestige {
         if (t.contains("home")) {
             p.home = BlockPos.of(t.getLong("home"));
             p.homeYaw = t.getFloat("homeYaw");
+        }
+        ListTag visits = t.getList("dungeons", Tag.TAG_COMPOUND);
+        for (int i = 0; i < visits.size(); i++) {
+            CompoundTag entry = visits.getCompound(i);
+            Visit visit = new Visit(BlockPos.of(entry.getLong("arrival")), entry.getFloat("yaw"), entry.getLong("made"));
+            visit.done = entry.getBoolean("done");
+            p.dungeons.put(entry.getInt("tier"), visit);
         }
         return p;
     }

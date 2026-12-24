@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "entries": [
+  "alekseysprestige:mithril/chests_catacombs_coffin_loot",
+  "alekseysprestige:mithril/chests_catacombs_armory_loot",
+  "alekseysprestige:mithril/chests_catacombs_dead_king_vault",
+  "alekseysprestige:mithril/chests_citadel_rampart_chest",
+  "alekseysprestige:mithril/chests_citadel_spawner_reward",
+  "alekseysprestige:mithril/chests_mountain_tower_mountain_tower",
+  "alekseysprestige:mithril/chests_evoker_fort",
+  "alekseysprestige:mithril/chests_pyromancer_tower_pyromancer_basic_storage",
+  "alekseysprestige:mithril/chests_ice_spider_den_dungeon",
+  "alekseysprestige:mithril/chests_mangrove_hut",
+  "alekseysprestige:mithril/entities_dead_king",
+  "alekseysprestige:mithril/entities_fire_boss"
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "alekseysprestige:item/hub_recall"
+ }
+}
