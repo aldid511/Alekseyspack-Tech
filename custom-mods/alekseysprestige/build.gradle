@@ -28,7 +28,7 @@ repositories {
 dependencies {
     compileOnly('dev.ftb.mods:ftb-teams-neoforge:2101.1.12') { transitive = false }
     compileOnly('dev.ftb.mods:ftb-library-neoforge:2101.1.41') { transitive = false }
-    compileOnly('curse.maven:quest-shop-1338320:10406483') { transitive = false }      // project and file id, 1.6.0
+    compileOnly('curse.maven:projecte-226410:6611984') { transitive = false }          // project and file id, 1.1.0
     compileOnly('maven.modrinth:s8yzno9t:5Oubeti2') { transitive = false }             // TeamProjectE Reborn 1.1.0
 }
 

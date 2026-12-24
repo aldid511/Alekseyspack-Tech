@@ -58,7 +58,6 @@ mr iron-jetpacks
 # Builder wands (Building Gadgets 2 ships under the old "building-gadgets" project)
 cf building-gadgets
 mr reconstructed-wands
-cf quest-shop
 # Decoration: Chisel has no 1.21.1 build; Rechiseled is the closest match (Fusion = connected textures)
 mr rechiseled
 mr fusion-connected-textures

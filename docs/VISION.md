@@ -18,9 +18,9 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - There are two parallel quest lines. In the first few chapters both are open inside the chapter. In later chapters, a line has to be unlocked with a chapter key.
 - The whole team shares one pool of prestige points.
 - New worlds start in the hub, and players pick their island at its gates.
-- Prestige points buy only chapter keys and islands. Keys are sold only at the moment of prestige, and islands are sold in the same shop.
-- A prestige wipes the player's items and all quest progress. Keys and unspent points are kept, and so are unlocked islands.
-- Coins and the coin shop stay, for buying items. The coin shop works both in the hub and on the island.
+- Prestige points buy chapter keys, islands and lab recipes. Keys and islands are sold only at the moment of prestige; recipes are sold in the hub at any time.
+- A prestige wipes the player's items and all quest progress. Keys and unspent points are kept, and so are unlocked islands, hub EMC and lab recipes.
+- There are no coins (2026-12-24). The hub has its own EMC, which is personal, starts at zero and never wipes, and a Transmutation Lab where the shop was. Quests make sets of recipes available, and players buy them with prestige points or a lot of hub EMC. The island's Transmutation Table refuses what the lab makes. Early recipes work from day one, late ones once the run reaches their chapter, and finale ingredients are never sold. See [LAB.md](LAB.md).
 - The prestige moment, in order: the screen fades out, with sound and story text; the Triumvirate judges the run, harshly and dismissively, based on how well it went; the team is returned to the hub; the key shop opens. Once the shop is closed, it stays closed until the next prestige.
 
 **EMC and the late game**
@@ -50,7 +50,9 @@ Build the suggestion until Aleksey says otherwise, and say so in the PR. The sug
 |---|---|---|
 | What is the faction's goal? | Finish the Magnum Opus, which the Concordance declared impossible | Last chapter |
 | How many quests does the better ending need? | 45 over all runs; one full run has about 26. Built, and set in `prestige_shop.json` | Endings |
-| Do coins survive a prestige? | Yes. Built this way in PR 7 | Nothing |
+| What is hub EMC called? | Quintessence. Set in `lab.json` | Nothing |
+| Can island EMC become hub EMC? | No, or farms would make it unlimited | Nothing |
+| Who gets a recipe bought with the team's points? | Only the buyer | Nothing |
 
 ## What this replaces
 

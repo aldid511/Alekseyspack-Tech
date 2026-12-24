@@ -541,35 +541,53 @@ def great_coin(x, y, z):
     return m
 
 
-def coin_counter(x, y, z):
-    """The coin shop's counter: coins on its front, a scale and piles of coins on top."""
+def lab_bench(x, y, z):
+    """The Transmutation Lab's bench: alchemical signs on its front, a still and a row of flasks on top."""
     U, V, W, m = z - .5, y, x, np.zeros(x.shape, np.uint8)
     aU = abs(U)
     paint(m, (aU < 4.35) & (V < 1.05) & (W > .35) & (W < 1.75), STEEL)
     paint(m, (aU < 4.45) & (V < .18) & (W > .25) & (W < 1.85), STONE)
     paint(m, (aU < 4.48) & (V >= 1.05) & (V < 1.22) & (W > .12) & (W < 1.9), GOLD)
     paint(m, (aU < 4.3) & (V >= 1.12) & (V < 1.24) & (W > .3) & (W < 1.75), SEAL)
-    for u in (-3.2, -1.6, 0, 1.6, 3.2):
-        q = np.hypot(U - u, V - .62)
-        paint(m, (q < .36) & (W > .22) & (W < .4), GOLD)
-        paint(m, (q < .2) & (W > .22) & (W < .3), COPPER)
-        paint(m, (q < .11) & (W > .16) & (W < .3), GLOW)
+    for i, u in enumerate((-3.2, -1.6, 0, 1.6, 3.2)):           # fire, water, the Work, air and earth
+        q, up = np.hypot(U - u, V - .62), 1 if i % 4 == 0 else -1
+        paint(m, (q < .4) & (q > .31) & (W > .22) & (W < .4), GOLD)
+        t = (V - .62) * up
+        tri = lambda k: (t > -.16 * k) & (abs(U - u) < (.26 * k - t) * .62)
+        paint(m, (tri(1) & ~tri(.55) if i != 2 else q < .15) & (W > .2) & (W < .4), GLOW)
+        if i in (1, 3):
+            paint(m, (abs(V - .6) < .03) & (abs(U - u) < .2) & (W > .2) & (W < .4), GLOW)
         paint(m, (abs(U - u - .8) < .07) & (V < 1.05) & (W > .22) & (W < .4), GOLD)
-    for i, (u, w) in enumerate(((-3.9, .7), (-3.5, .9), (-3.7, 1.3), (-3.1, .65), (-2.8, 1.1), (1.9, .7), (2.2, 1.1), (3.9, 1.2))):
-        h = .15 + .14 * ((i * 5) % 4)
-        paint(m, (np.hypot(U - u, W - w) < .17) & (V >= 1.24) & (V < 1.24 + h), GOLD)
-    paint(m, (np.hypot(U - 3, W - 1) < .3) & (V > 1.2) & (V < 1.35), GOLD)     # the scale
-    paint(m, (np.hypot(U - 3, W - 1) < .07) & (V > 1.2) & (V < 2.5), GOLD)
-    paint(m, (abs(U - 3) < .85) & (abs(W - 1) < .06) & (abs(V - 2.4 - (U - 3) * .12) < .05), GOLD)
-    for s in (-1, 1):
-        top = 2.4 + s * .8 * .12
-        paint(m, (abs(np.hypot(U - 3 - s * .8, W - 1) - .02) < .04) & (V > top - .55) & (V < top), COPPER)
-        paint(m, (np.hypot(U - 3 - s * .8, W - 1) < .33) & (abs(V - top + .58) < .05), GOLD)
-    paint(m, (np.hypot(U - 3.8, W - 1) < .14) & (V > 1.93) & (V < 2.1), GLOW)
-    paint(m, (abs(U + .2) < .5) & (abs(W - 1) < .35) & (V >= 1.24) & (V < 1.33), PALE)
-    paint(m, (abs(U + .2) < .03) & (abs(W - 1) < .35) & (V >= 1.24) & (V < 1.37), GOLD)
-    return m
 
+    def flask(u, w, r, h, liquid):
+        """A round flask in a metal shell, open at the front so the liquid shows."""
+        q = np.sqrt((U - u) ** 2 + (W - w) ** 2 + (V - 1.24 - r) ** 2)
+        axis = np.hypot(U - u, W - w)
+        paint(m, (q < r) & (V >= 1.24), liquid)
+        paint(m, (q < r + .05) & (V >= 1.24) & (abs(V - 1.24 - r) < .05), GOLD)
+        paint(m, (axis < r * .36) & (V > 1.24 + r * 1.8) & (V < 1.24 + r * 2 + h), PALE)
+        paint(m, (axis < r * .5) & (abs(V - 1.24 - r * 2 - h) < .05), GOLD)
+
+    for u, w, r, h, liquid in ((-3.8, .95, .3, .3, GLOW), (-3, 1.15, .24, .45, SEA), (-2.3, .85, .28, .25, COPPER),
+                               (2.5, 1.1, .3, .4, MOSS), (3.2, .85, .24, .3, GLOW), (3.85, 1.15, .28, .3, ROBE)):
+        flask(u, w, r, h, liquid)
+    # the still: a kettle on a burner, and a beak that drips into a bowl
+    axis = np.hypot(U - 1.7, W - 1.05)
+    paint(m, (axis < .34) & (V >= 1.24) & (V < 1.36), GOLD)
+    paint(m, (axis < .2) & (V >= 1.36) & (V < 1.5), GLOW)
+    ball = np.sqrt(axis ** 2 + (V - 1.92) ** 2)
+    paint(m, ball < .45, COPPER)
+    paint(m, (axis < .48) & (abs(V - 1.92) < .05), GOLD)
+    paint(m, (axis < .17) & (V > 2.3) & (V < 2.6), COPPER)
+    paint(m, np.sqrt(axis ** 2 + (V - 2.62) ** 2) < .23, COPPER)
+    beak = 2.62 - (1.7 - U) * .75
+    paint(m, (U < 1.7) & (U > .45) & (abs(V - beak) < .09) & (abs(W - 1.05) < .09), COPPER)
+    bowl = np.hypot(U - .4, W - 1.05)
+    paint(m, (bowl < .3) & (V >= 1.24) & (V < 1.44), PALE)
+    paint(m, (bowl < .23) & (V >= 1.36) & (V < 1.48), GLOW)
+    paint(m, (abs(U + 1.35) < .42) & (abs(W - .95) < .32) & (V >= 1.24) & (V < 1.32), PALE)     # the open book
+    paint(m, (abs(U + 1.35) < .03) & (abs(W - .95) < .32) & (V >= 1.24) & (V < 1.35), GOLD)
+    return m
 
 BIG, SMALL = 20, 9
 _span = math.hypot(6, 6)
@@ -601,7 +619,7 @@ SCULPTURES = {
     "bench": (bench, 16, (0, 0, -1), (1, 1, 3), 0, True),
     "shelf": (shelf, 16, (0, 0, -1), (1, 3, 3), 4, True),
     "tool_rack": (tool_rack, 16, (0, 0, -1), (1, 3, 3), 0, True),
-    "coin_counter": (coin_counter, 16, (0, 0, -4), (2, 3, 9), 6, True),
+    "coin_counter": (lab_bench, 16, (0, 0, -4), (2, 3, 9), 8, True),      # keeps its old id: HubEvents.java goes by it
     "great_coin": (great_coin, 8, (0, -3, -3), (1, 7, 7), 0, False),
     "orrery": (orrery, 8, (-4, 0, -4), (9, 11, 9), 14, False),
     "world_pedestal": (world_pedestal, 16, (0, 0, 0), (1, 1, 1), 7, False),
@@ -635,6 +653,7 @@ EFFECTS = {
     "brazier": ["minecraft:witch", .15, "minecraft:block.campfire.crackle", .03, .4],
     "tribunal_seal": ["minecraft:enchant", .06, "minecraft:block.beacon.ambient", .0008, .3],
     "orrery": ["minecraft:end_rod", .01, "minecraft:block.amethyst_block.chime", .001, .5],
+    "coin_counter": ["minecraft:witch", .02, "minecraft:block.brewing_stand.brew", .0008, .3],
     "forge_anvil": ["minecraft:electric_spark", .01, "", 0, 0],
 }
 TURNS = {"west": 0, "north": 90, "east": 180, "south": 270}

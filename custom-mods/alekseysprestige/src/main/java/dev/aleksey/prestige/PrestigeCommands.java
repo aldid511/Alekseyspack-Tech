@@ -7,6 +7,8 @@ import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import dev.aleksey.prestige.data.PrestigeData;
 import dev.aleksey.prestige.data.TeamPrestige;
 import dev.aleksey.prestige.hub.Hub;
+import dev.aleksey.prestige.lab.Lab;
+import dev.aleksey.prestige.lab.LabPlayer;
 import dev.aleksey.prestige.net.OpenScreenPayload;
 import java.io.IOException;
 import net.minecraft.commands.CommandSourceStack;
@@ -19,8 +21,9 @@ import net.neoforged.neoforge.event.RegisterCommandsEvent;
 import net.neoforged.neoforge.network.PacketDistributor;
 
 /**
- * For players: /hub, /prestige, which opens the prestige window, and /prestige epilogue. For quests and operators:
- * /prestige award &lt;points&gt; [quest id], finale, closeshop, reset and rebuildhub.
+ * For players: /hub, /lab, /prestige, which opens the prestige window, and /prestige epilogue. For quests and operators:
+ * /prestige award &lt;points&gt; [quest id], essence &lt;hub EMC&gt; [quest id], reach &lt;quest&gt;, finale, closeshop, reset, resetlab and
+ * rebuildhub.
  */
 @EventBusSubscriber(modid = AlekseysPrestige.MODID)
 public final class PrestigeCommands {
@@ -30,6 +33,10 @@ public final class PrestigeCommands {
     public static void register(RegisterCommandsEvent event) {
         event.getDispatcher().register(Commands.literal("hub").executes(ctx -> {
             PrestigeActions.visitHub(ctx.getSource().getPlayerOrException());
+            return 1;
+        }));
+        event.getDispatcher().register(Commands.literal("lab").executes(ctx -> {
+            Lab.open(ctx.getSource().getPlayerOrException());
             return 1;
         }));
         event.getDispatcher().register(Commands.literal("prestige")
@@ -42,6 +49,27 @@ public final class PrestigeCommands {
                                 .executes(ctx -> award(ctx, null))
                                 .then(Commands.argument("quest", StringArgumentType.word())
                                         .executes(ctx -> award(ctx, StringArgumentType.getString(ctx, "quest"))))))
+                .then(Commands.literal("essence").requires(s -> s.hasPermission(2))
+                        .then(Commands.argument("amount", LongArgumentType.longArg(1))
+                                .executes(ctx -> essence(ctx, null))
+                                .then(Commands.argument("quest", StringArgumentType.word())
+                                        .executes(ctx -> essence(ctx, StringArgumentType.getString(ctx, "quest"))))))
+                .then(Commands.literal("reach").requires(s -> s.hasPermission(2))
+                        .then(Commands.argument("quest", StringArgumentType.word()).executes(ctx -> {
+                            Lab.reach(ctx.getSource().getPlayerOrException(), StringArgumentType.getString(ctx, "quest"));
+                            return 1;
+                        })))
+                .then(Commands.literal("resetlab").requires(s -> s.hasPermission(2))
+                        .executes(ctx -> {
+                            ServerPlayer player = ctx.getSource().getPlayerOrException();
+                            LabPlayer lab = PrestigeData.get(player.server).lab(player.getUUID());
+                            lab.balance = 0;
+                            lab.recipes.clear();
+                            lab.known.clear();
+                            lab.paid.clear();
+                            Teams.of(player).ifPresent(PrestigeActions::changed);
+                            return done(ctx, "Your hub EMC and lab recipes are reset.");
+                        }))
                 .then(Commands.literal("finale").requires(s -> s.hasPermission(2))
                         .executes(ctx -> {
                             Finale.play(ctx.getSource().getPlayerOrException());
@@ -97,6 +125,15 @@ public final class PrestigeCommands {
             return 0;
         }
         return done(ctx, "Paid " + points + " prestige points to the team.");
+    }
+
+    private static int essence(CommandContext<CommandSourceStack> ctx, String quest) throws CommandSyntaxException {
+        long amount = LongArgumentType.getLong(ctx, "amount");
+        if (!Lab.pay(ctx.getSource().getPlayerOrException(), amount, quest)) {
+            ctx.getSource().sendFailure(Component.literal("Already paid in this run: " + quest));
+            return 0;
+        }
+        return done(ctx, "Paid " + amount + " hub EMC.");
     }
 
     private static int done(CommandContext<CommandSourceStack> ctx, String message) {

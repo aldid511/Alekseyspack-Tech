@@ -2,6 +2,7 @@ package dev.aleksey.prestige;
 
 import dev.aleksey.prestige.data.PrestigeData;
 import dev.aleksey.prestige.hub.Hub;
+import dev.aleksey.prestige.lab.Lab;
 import dev.aleksey.prestige.net.OpenScreenPayload;
 import dev.aleksey.prestige.net.PrestigeSync;
 import java.io.IOException;
@@ -84,6 +85,7 @@ public final class PrestigeEvents {
             if (seen == null) return;       // welcome comes first, it decides where a new player starts
             PrestigeActions.catchUp(player, mine);
             Finale.giveSigil(player, mine.data());
+            Lab.catchUp(player, mine);
             boolean moved = !seen.team().equals(mine.team().getId());
             if (Teams.syncStages(mine) || moved) PrestigeSync.send(player, mine);
         });

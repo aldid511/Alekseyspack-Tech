@@ -46,9 +46,15 @@
 			id: "5451FFE32D279797"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 sacrifice.altar"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "72AA4A765E02E940"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -69,9 +75,15 @@
 			id: "13914A683B89F16E"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 sacrifice.offer_stone"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "040EBB6AF543DB7D"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -80,6 +92,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "3642F409A22AC6B7"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach offer_stone"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "393421C302F446D1"
 					permission_level: 2
 					silent: true
 					team_reward: true
@@ -108,9 +132,15 @@
 			id: "7282F25FB1CD05E3"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 sacrifice.offer_steel"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5DFD3EFF95A97B21"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -119,6 +149,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "3A88C5D1962420F3"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach offer_steel"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "6D5C6AE0CF61B604"
 					permission_level: 2
 					silent: true
 					team_reward: true
@@ -147,9 +189,15 @@
 			id: "0396FEBDC50B20B3"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 sacrifice.offer_circuits"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "49290D3B92B23CAF"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -158,6 +206,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "3EA8795A80CC519E"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach offer_circuits"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "5FEECC7471EC24AF"
 					permission_level: 2
 					silent: true
 					team_reward: true
@@ -186,9 +246,15 @@
 			id: "3E83634E66DDECC4"
 			rewards: [
 				{
-					amount: 120
+					auto: "enabled"
+					command: "/prestige essence 12000 sacrifice.offer_draconium"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "545E91B185FAFF71"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -197,6 +263,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "3775F0B632419F10"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach offer_draconium"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "21B643EC427E0D1D"
 					permission_level: 2
 					silent: true
 					team_reward: true
@@ -226,9 +304,15 @@
 			id: "2B7868D18A5DF9D0"
 			rewards: [
 				{
-					amount: 120
+					auto: "enabled"
+					command: "/prestige essence 12000 sacrifice.offer_shards"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "32FAFD4617B40B34"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -237,6 +321,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "7FB232239849DB43"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach offer_shards"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "6BEE062ABB8EC0E8"
 					permission_level: 2
 					silent: true
 					team_reward: true

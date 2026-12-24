@@ -46,9 +46,27 @@
 			id: "078495D9254D900B"
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 create.andesite_alloy"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0963587760D3DEC9"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach andesite_alloy"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "5DD1C1699E928717"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -73,9 +91,15 @@
 			id: "4A558E349A316F4E"
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 create.water_wheel"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "25874C21428BF52E"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -117,9 +141,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 create.goggles"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0D29762D7BE507DD"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -142,9 +172,15 @@
 			id: "43CDFE0D36955627"
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 create.press"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "729A3259C9F6372E"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -167,9 +203,15 @@
 			id: "73ABDD82B3B8728E"
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 create.fan"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "77C700C2B9633E1B"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -192,9 +234,15 @@
 			id: "58E475D1AD14792D"
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 create.millstone"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "09801B7B12F9AC64"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -225,9 +273,15 @@
 					type: "item"
 				}
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 create.mixer"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "06311646BDBFFF8E"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -258,9 +312,27 @@
 			id: "504F80DB7D216741"
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 create.zinc"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "470EA9EAFC9A8E62"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach zinc"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "2B61B39EF8A052AC"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -299,9 +371,27 @@
 					xp_levels: 10
 				}
 				{
-					amount: 48
+					auto: "enabled"
+					command: "/prestige essence 4800 create.auto_sieve"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7EB1723B52DDBF30"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach auto_sieve"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "5FBD59091E657052"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			shape: "gear"
@@ -322,9 +412,15 @@
 			id: "702159AF05644A9F"
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 create.precision"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "60C64A88DB591036"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -348,9 +444,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 create.crafter"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6ABAB5839BE71B19"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -374,9 +476,15 @@
 			id: "1E310B523930CF1F"
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 create.steam"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "322148C988B82F23"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -385,6 +493,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "27253F91F0713F9B"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach steam"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "11E70A73CB7E1859"
 					permission_level: 2
 					silent: true
 					team_reward: true
@@ -417,9 +537,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 create.shop_alloy"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "271AAC962BB5F9E1"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -441,9 +567,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 create.shop_cogs"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3CEA93249DF3C945"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -465,9 +597,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 12
+					auto: "enabled"
+					command: "/prestige essence 1200 create.shop_brass"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "2FD08553C2071148"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -494,9 +632,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 36
+					auto: "enabled"
+					command: "/prestige essence 3600 create.shop_precision"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7441D6EBB8950AB7"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -505,6 +649,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "198497BD3022B809"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach shop_precision"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "3A75D07AE6D3F14A"
 					permission_level: 2
 					silent: true
 					team_reward: true

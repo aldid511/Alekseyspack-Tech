@@ -19,6 +19,8 @@ public final class TeamPrestige {
     public long runPoints;
     /** Prestige quests already paid in this run, so each pays the team once per run. */
     public final Set<String> runQuests = new LinkedHashSet<>();
+    /** Quests of this run that the lab goes by: which bundles can be bought, and which work already. */
+    public final Set<String> reached = new LinkedHashSet<>();
     /** Every prestige quest ever finished, and how many times in total. Kept for the ending. */
     public final Set<String> questsEver = new LinkedHashSet<>();
     public int questsTotal;
@@ -44,6 +46,7 @@ public final class TeamPrestige {
         t.putInt("runs", runs);
         t.putLong("runPoints", runPoints);
         t.put("runQuests", strings(runQuests));
+        t.put("reached", strings(reached));
         t.put("questsEver", strings(questsEver));
         t.putInt("questsTotal", questsTotal);
         t.put("endings", strings(endings));
@@ -66,6 +69,7 @@ public final class TeamPrestige {
         p.runs = t.getInt("runs");
         p.runPoints = t.getLong("runPoints");
         read(t, "runQuests", p.runQuests);
+        read(t, "reached", p.reached);
         read(t, "questsEver", p.questsEver);
         p.questsTotal = t.getInt("questsTotal");
         read(t, "endings", p.endings);

@@ -55,9 +55,15 @@
 			id: "2FFB22C0A92AC872"
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.osmium"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3B26565B61211E40"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -82,9 +88,27 @@
 			id: "3054E52D93CA7854"
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.casing"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "140AF90E26C9C06E"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach casing"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "01E6F9ADC1AEFC6C"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -107,9 +131,15 @@
 			id: "2AED3FB9C4DAE8A5"
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.enrichment"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "1325E778C3B5D49D"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -132,9 +162,15 @@
 			id: "2161E4BA59946777"
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.purification"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "477FE32219B8DF0F"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -157,9 +193,15 @@
 			id: "4A1D7E04A792CF08"
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.injection"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0065FD0E8523F50D"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -187,9 +229,15 @@
 					xp_levels: 20
 				}
 				{
-					amount: 60
+					auto: "enabled"
+					command: "/prestige essence 6000 mekanism.five_x"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "74586CE7CD0999EF"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -198,6 +246,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "6183D9698DBF024A"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach five_x"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "4E4EDF08442AA3C7"
 					permission_level: 2
 					silent: true
 					team_reward: true
@@ -242,9 +302,15 @@
 			id: "5CFE979B8D29AEC3"
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.energy_cube"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "043C1D5DC2637815"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -268,9 +334,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.gas_gen"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6B898FE4AEB2FAB2"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -293,9 +365,15 @@
 			id: "4D1AF2931BD6E782"
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.powah_orb"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "64AE89E0F5E9135D"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -326,9 +404,15 @@
 			id: "0D6C8704C4AA6E2D"
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.powah_crystals"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "58F33DDD63167E73"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -360,9 +444,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.powah_reactor"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "21255FC948769AED"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -387,9 +477,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.fission"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6EDB669BE2079282"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -414,9 +510,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.key_mekanism"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "76351F82ABDE3BDC"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -442,9 +544,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.vat_osmium"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "295CB303B5E6076C"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -469,9 +577,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.vat_casings"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5571B8E1AC460B19"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -496,9 +610,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 20
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.vat_circuits"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5C1B3A5E39E2DFAE"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -525,9 +645,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 60
+					auto: "enabled"
+					command: "/prestige essence 6000 mekanism.vat_alloy"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0EA67780EB6FC89D"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -536,6 +662,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "264DF1DEAD51865B"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach vat_alloy"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "4138F9554E01D141"
 					permission_level: 2
 					silent: true
 					team_reward: true

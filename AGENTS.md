@@ -18,6 +18,7 @@ The following paths are **overwritten by generators**. Always edit the generator
 | Generated Output (DO NOT HAND-EDIT) | Source of Truth to Edit | Regenerate Command |
 |---|---|---|
 | `config/ftbquests/quests/**` & `kubejs/assets/alekseyspack/textures/quests/*.png` | `scripts/quests/{book,text,layout,pixelart}.py` | `python3 scripts/gen-quests.py` |
+| `kubejs/data/alekseysprestige/lab_quests.json` (quest names for the lab) | `kubejs/data/alekseysprestige/lab.json` & `scripts/quests/book.py` | `python3 scripts/gen-quests.py` |
 | `kubejs/data/alekseyspack/agricraft/mutations/*.json`, `kubejs/client_scripts/hide_ma_crops.js`, `docs/ma-crop-tree.md` | `scripts/gen-ma-mutations.py` | `python3 scripts/gen-ma-mutations.py` |
 | `config/skyblockbuilder/templates/islands/*.nbt` & `templates.json5` | `scripts/islands/gen_islands.py` | `python3 scripts/islands/gen_islands.py` |
 | `kubejs/data/alekseyspack/structure/islands/*.nbt` (islands sold for prestige points) | `scripts/islands/gen_unlock_islands.py` | `python3 scripts/islands/gen_unlock_islands.py` |
@@ -40,7 +41,7 @@ When splitting tasks across parallel workers (`/swarm`, `/teamwork`, or backgrou
 |---|---|---|
 | `@prestige-mod` | `custom-mods/alekseysprestige/src/**`, `build.gradle` | `gradle.properties` (`mod_version`), `index.toml`, `pack.toml` |
 | `@quests` | `scripts/quests/**`, `scripts/gen-quests.py`, `docs/QUESTS.md` | `kubejs/server_scripts/**`, `index.toml`, `pack.toml` |
-| `@progression` | `kubejs/server_scripts/**`, `kubejs/data/alekseyspack/{recipe,questshop}/**`, `config/questshop-common.toml` | `scripts/quests/**`, `index.toml`, `pack.toml` |
+| `@progression` | `kubejs/server_scripts/**`, `kubejs/data/alekseyspack/recipe/**`, `kubejs/data/alekseysprestige/**` | `scripts/quests/**`, `index.toml`, `pack.toml` |
 | `@crops-islands` | `scripts/gen-ma-mutations.py`, `scripts/islands/**`, `docs/ISLANDS.md` | `index.toml`, `pack.toml` |
 | `@verifier` | Runs builds, executes generators, runs `packwiz refresh`, bumps `mod_version` once at integration time | Feature logic unless fixing a reported build/index failure |
 

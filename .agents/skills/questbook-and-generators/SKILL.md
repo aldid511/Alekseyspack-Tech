@@ -15,7 +15,7 @@ Read `docs/VISION.md` for the story and `docs/PRESTIGE.md` for how quests pay pr
 ## 1. FTB Quests Book (`scripts/gen-quests.py`)
 
 1. Edit the source modules:
-   - `scripts/quests/book.py` — chapters, quest keys, tasks, rewards, QuestShop coin multipliers, and Prestige XP rewards.
+   - `scripts/quests/book.py` — chapters, quest keys, tasks, rewards, hub EMC amounts and prestige points.
    - `scripts/quests/text.py` — quest titles and descriptions (every quest needs a short joke + a hint; point to the mod's own guide for big multiblocks).
    - `scripts/quests/layout.py` — hand-tuned `x/y` coordinates, chapter colors, subtitles, and section labels.
    - `scripts/quests/pixelart.py` — 5x7 pixel-font chapter banner renderer.

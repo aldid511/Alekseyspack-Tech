@@ -62,6 +62,16 @@ public final class PrestigeUi {
         g.fill(x + 3, y + 2, x + 4, y + 5, GLOW_HOT);
     }
 
+    /** The hub EMC symbol: a small gold flask, 7 by 7. */
+    public static void drawFlask(GuiGraphics g, int x, int y) {
+        g.fill(x + 2, y, x + 5, y + 1, GOLD);
+        g.fill(x + 3, y + 1, x + 4, y + 3, GOLD);
+        g.fill(x + 2, y + 3, x + 5, y + 4, GOLD);
+        g.fill(x + 1, y + 4, x + 6, y + 5, GOLD);
+        g.fill(x, y + 5, x + 7, y + 7, GOLD);
+        g.fill(x + 2, y + 5, x + 5, y + 6, GLOW_HOT);
+    }
+
     /** A gold-rimmed button. */
     public static final class GoldButton extends Button {
         private final Font font;

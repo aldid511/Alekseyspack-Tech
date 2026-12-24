@@ -46,9 +46,15 @@
 			id: "3A1BFFDF85EB4FB7"
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.manual"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6235572E5F9541FC"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -72,9 +78,15 @@
 			id: "62B5B7CC58F091F7"
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.hammer_ie"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "737CC645C30EB588"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -97,9 +109,15 @@
 			id: "34D21B3F4CD59637"
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.coke_oven"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0C6DC273EC5CC142"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -123,9 +141,15 @@
 			id: "21925FF6DE9FB768"
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.coke"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "769DA2B13DC83EAD"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -149,9 +173,15 @@
 			id: "5EBD18A2C5A0C832"
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.blast_furnace"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6E67CB78ED25B25C"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -181,14 +211,26 @@
 				}
 				{
 					auto: "enabled"
-					category: "alekseyspack:metals"
+					command: "/prestige essence 4500 immersive_engineering.steel"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0CD69E0A8085C442"
-					type: "questshop:category"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
-					amount: 45
+					auto: "enabled"
+					command: "/prestige reach steel"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
 					id: "2F6B26A6BFDB1F50"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -214,9 +256,15 @@
 			id: "1F9A5D3CBBC46229"
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.dynamo"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "21D7823492CFDD23"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -239,9 +287,15 @@
 			id: "4A6C1B9CB0C4A205"
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.wires"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "1267014FDAA75151"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -273,9 +327,15 @@
 			id: "38539B6734AE64E9"
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.engineering"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "076DB4AF95244788"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -309,9 +369,15 @@
 			id: "4A69185969BDB2AE"
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.crusher"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0E2D0638CD88FAFE"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -331,9 +397,15 @@
 			id: "014E2854DB5DD399"
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.metal_press"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "2F76093F738EFEDB"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -358,9 +430,15 @@
 					xp_levels: 15
 				}
 				{
-					amount: 60
+					auto: "enabled"
+					command: "/prestige essence 6000 immersive_engineering.arc_furnace"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6C535CEE35B995CE"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -369,6 +447,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "4A3E10549AFB9295"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach arc_furnace"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "182D5C819F5AE2BA"
 					permission_level: 2
 					silent: true
 					team_reward: true
@@ -394,9 +484,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.cloche"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "6C91448738457611"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -420,9 +516,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.key_immersive_engineering"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5E07349DF105A353"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -448,9 +550,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.levy_coke"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "66E1AFF74A691A6A"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -475,9 +583,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 15
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.levy_steel"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "58D84A3680D42811"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -503,9 +617,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 45
+					auto: "enabled"
+					command: "/prestige essence 4500 immersive_engineering.levy_blocks"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "193FD1C34F37D6C9"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -514,6 +634,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "3CB94862F2C8F597"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach levy_blocks"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "4D6937EE0F52D081"
 					permission_level: 2
 					silent: true
 					team_reward: true

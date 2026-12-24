@@ -46,9 +46,15 @@
 			id: "0510F43F94016182"
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 atelier.chisel"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "10E65C9E0E276FBB"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -72,9 +78,15 @@
 			id: "39633212D667D894"
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 atelier.stone_wand"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "32C3F4A258224054"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -97,9 +109,15 @@
 			id: "63C29F10AC65513F"
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 atelier.iron_wand"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5E0CD5F6B008CE25"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -123,9 +141,15 @@
 			id: "0E59236DD1AE5B7F"
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 atelier.diamond_wand"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "73E52B3C71FCF083"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -150,9 +174,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 atelier.infinity_wand"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "327289FA05B0C03C"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -176,9 +206,15 @@
 			id: "190F65F7F67CD23E"
 			rewards: [
 				{
-					amount: 75
+					auto: "enabled"
+					command: "/prestige essence 7500 atelier.quarry_builder"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "1000E4E5AEA44DD1"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -187,6 +223,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "2E21D1C595900785"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach quarry_builder"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "0E7BBD970A7E7C8A"
 					permission_level: 2
 					silent: true
 					team_reward: true
@@ -215,9 +263,15 @@
 			id: "5531A589C980629E"
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 atelier.shape_card"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5A5A17823E6577EF"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -241,9 +295,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 atelier.key_atelier"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "4A3EBF2252FE823A"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -269,9 +329,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 atelier.hall_stone"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "34B943504A05932B"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -296,9 +362,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 atelier.hall_brick"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "7FD5990AF42271B7"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -323,9 +395,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 25
+					auto: "enabled"
+					command: "/prestige essence 2500 atelier.hall_glass"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "156D2797283A8E2A"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -352,9 +430,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 75
+					auto: "enabled"
+					command: "/prestige essence 7500 atelier.hall_light"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "315CAE35066E45E2"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -363,6 +447,18 @@
 						id: "minecraft:amethyst_shard"
 					}
 					id: "331938C620DDAE57"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach hall_light"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "7BC8ABFBF53DDB63"
 					permission_level: 2
 					silent: true
 					team_reward: true

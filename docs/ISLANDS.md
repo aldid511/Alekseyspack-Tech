@@ -28,8 +28,8 @@ with an error if the two disagree. Until an island is bought, players see only i
 
 **Cold Athanor.** Wood comes from crimson stems. Nether wart and weeping vines regrow and rot into dirt in a crimson
 barrel (ten to a block). Water is rain, caught in a barrel or wooden crucible. The chest in the hearth holds
-three oak saplings, and leaves are the only way to silkworms, string and the sieve. If all three are lost, the coin shop
-sells more. In return, lava, soul sand, nether wart and netherrack are there from the first minute.
+three oak saplings, and leaves are the only way to silkworms, string and the sieve. If all three are lost, the Transmutation
+Lab makes more. In return, lava, soul sand, nether wart and netherrack are there from the first minute.
 
 **Broken Ring.** You start under an oak on one shard. Each of the other eight holds one thing the rest lacks, and the
 gaps are five to eight blocks. One way round: water and clay, bees and moss, crops. The other way: stone and coal,

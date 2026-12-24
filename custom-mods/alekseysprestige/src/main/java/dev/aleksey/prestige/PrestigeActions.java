@@ -114,6 +114,7 @@ public final class PrestigeActions {
         team.runs++;
         team.runPoints = 0;
         team.runQuests.clear();
+        team.reached.clear();
         team.sigils.clear();
         team.shopOpen = true;
         if (!team.island.isEmpty()) team.finishedIslands.add(team.island);
@@ -146,6 +147,7 @@ public final class PrestigeActions {
         // Someone new to the team keeps what they bring.
         if (before == null || !before.team().equals(now.team()) || before.run() > now.run()) return;
 
+        data.lab(player.getUUID()).paid.clear();     // quests pay hub EMC again in the new run
         player.closeContainer();
         player.getInventory().clearContent();
         player.getEnderChestInventory().clearContent();
@@ -338,7 +340,7 @@ public final class PrestigeActions {
     }
 
     /** Saves, updates the quest book's stages and tells every member's client. */
-    static void changed(Teams.Mine mine) {
+    public static void changed(Teams.Mine mine) {
         MinecraftServer server = null;
         Teams.syncStages(mine);
         for (ServerPlayer member : mine.online()) {

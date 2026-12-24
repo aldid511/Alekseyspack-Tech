@@ -47,9 +47,15 @@
 			id: "644E3F6318887088"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.opus_begin"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3FCDE263ECFE489B"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -70,9 +76,15 @@
 			id: "38ADD6B37A3594A7"
 			rewards: [
 				{
-					amount: 120
+					auto: "enabled"
+					command: "/prestige essence 12000 magnum_opus.opus_table"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "001616D21781A281"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -96,9 +108,15 @@
 			id: "4A900E1AE879AECA"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.opus_awakened"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "5B311D7D5677DA3A"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -122,9 +140,15 @@
 			id: "21471CCCBD157330"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.opus_salt"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3E0531AA601DFCF1"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -148,9 +172,15 @@
 			id: "31FE94E8F549FF81"
 			rewards: [
 				{
-					amount: 120
+					auto: "enabled"
+					command: "/prestige essence 12000 magnum_opus.opus_worldheart"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "77B3790B4DB225B2"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -175,9 +205,15 @@
 			id: "3972B483211082B8"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.opus_crystaltine"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "42B29310697D8B16"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -201,9 +237,15 @@
 			id: "0693C6DC58589EB6"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.opus_supremium"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "1E249825845D7EB3"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -227,9 +269,15 @@
 			id: "0FC2BA32BBF3622B"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.opus_insanium"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3127E0700411C3CA"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -253,9 +301,15 @@
 			id: "631CE268E45E65BC"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.opus_ultimate_block"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0363868076E3A607"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -279,9 +333,15 @@
 			id: "5C70104A1C601A31"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.opus_ender_star"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "33D8DA8AA0935DA3"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -305,9 +365,15 @@
 			id: "2A89661132E28CA4"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.opus_chaotic"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "37D3EEECB03010E6"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -331,9 +397,15 @@
 			id: "6F222BF5FBB523F5"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.opus_nitro"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0EE19CCBA57B938A"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -357,9 +429,15 @@
 			id: "51CF3A9745432676"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.opus_antimatter"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "14353F5D7714A65C"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -383,9 +461,15 @@
 			id: "7B4173595DAD5D13"
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.opus_cube"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "544368D5159D4597"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -425,9 +509,15 @@
 					xp_levels: 50
 				}
 				{
-					amount: 200
+					auto: "enabled"
+					command: "/prestige essence 20000 magnum_opus.opus_ready"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "2838AEB2DD9B83AB"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
@@ -461,9 +551,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.key_magnum_opus"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "361EFFDB02E76D2B"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			shape: "hexagon"
@@ -489,9 +585,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.echo_supremium"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "0B5C9509335EBD7F"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -516,9 +618,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.echo_awakened"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "3DDB7457D2D1E987"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -543,9 +651,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 40
+					auto: "enabled"
+					command: "/prestige essence 4000 magnum_opus.echo_antimatter"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "663DEB623D391B23"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 			]
 			tasks: [
@@ -572,9 +686,15 @@
 			optional: true
 			rewards: [
 				{
-					amount: 120
+					auto: "enabled"
+					command: "/prestige essence 12000 magnum_opus.echo_cubes"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
 					id: "44B6D55CA07F4356"
-					type: "questshop:coins"
+					permission_level: 2
+					silent: true
+					type: "command"
 				}
 				{
 					auto: "enabled"
