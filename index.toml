@@ -402,6 +402,10 @@ file = "kubejs/assets/alekseyspack/textures/quests/verdict_label1.png"
 hash = "323ccb02b642ec494f43c50fcfed8d7514e21f8b704060ae489d1fe98a235c20"
 
 [[files]]
+file = "kubejs/assets/minecraft/textures/environment/moon_phases.png"
+hash = "c1f5211a66fcd13b84c7eb3ba8868c02e57725735fe6adafc4813e90c14de5b8"
+
+[[files]]
 file = "kubejs/client_scripts/hide_ma_crops.js"
 hash = "12b179c92e1ced929ebcd1a6b5e705761d026841158d82e69870c24dbb7be412"
 
