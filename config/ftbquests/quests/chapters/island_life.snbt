@@ -45,7 +45,7 @@
 			y: -1.6d
 		}
 	]
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{

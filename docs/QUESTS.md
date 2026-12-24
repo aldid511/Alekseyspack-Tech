@@ -81,5 +81,6 @@ Players open the shop with the sidebar button or `/hqs shop`. Mob coin drops are
   in the early chapters, a sealed "Dispensation" later, which needs only its key from the prestige shop. "Tithes" are
   the turn-ins in The Sacrifice. The words are in `NAMES` in `layout.py`.
 - `reward_title` in `gen-quests.py` names every command and shelf-unlock reward, so no raw command is shown.
+- "The Terms" (`prologue`) is first: it explains prestige in checkmark quests. Keep it true to `docs/PRESTIGE.md`.
 - Book order: `MAIN` is the story in play order with The Sacrifice after it; `GROUPS` are the folders.
 - Island lines are in the first chapter and open on the `prestige_island_<id>` stage.

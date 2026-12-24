@@ -3,6 +3,7 @@
 	chapter.0E77E388D0A9F0D1.title: "7. The Lattice"
 	chapter.10138904D2605D92.title: "6. The Refinery"
 	chapter.140D6D56B9922BE6.title: "Living Stock"
+	chapter.196FFD5A84A1E07E.title: "The Terms"
 	chapter.1D0E41FC5C3BECC1.title: "The Sacrifice"
 	chapter.1E8B8B9F5C68C68A.title: "1. Exile"
 	chapter.2116E36648747DD2.title: "Transmutation"
@@ -142,6 +143,14 @@
 		"Plank, honey bottle, plank. Four cages. A caged bee travels quietly."
 	]
 	quest.07E7411EA7166035.title: "Bee Cages"
+	quest.08731904A0A55B01.quest_desc: [
+		"Tithes: goods you hand over in The Sacrifice. They are taken for good."
+		""
+		"Offerings: side quests in a corner of the early chapters, open to anyone."
+		""
+		"Dispensations: corner quests you can only do after buying that chapter's key."
+	]
+	quest.08731904A0A55B01.title: "Tithes, Offerings, Dispensations"
 	quest.088215DD3C16256C.quest_desc: [
 		"The Descent. The Athanor's records of what waits below are short, and the last page is scorched."
 		""
@@ -156,6 +165,12 @@
 		"The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige."
 	]
 	quest.099AE462746B219C.title: "Under Seal"
+	quest.0A04D75F627861EE.quest_desc: [
+		"The last quest of Magnum Opus calls the envoy. The ending you get depends on how many prestige quests you have finished across all your runs."
+		""
+		"Either ending opens endless mode."
+	]
+	quest.0A04D75F627861EE.title: "How It Ends"
 	quest.0A146985289B8F56.quest_desc: [
 		"Everything is matter, the Athanor teaches, and matter has worth. Begin by sorting it."
 		""
@@ -188,6 +203,12 @@
 		"The envoy judges the Work by the prestige quests you have finished, across every run."
 	]
 	quest.0B08E72CC3FB80A4.title: "An Envoy Is Coming"
+	quest.0B467A6F829CBBE6.quest_desc: [
+		"A prestige takes your inventory, ender chest, worn gear, XP, EMC, everything you learned for transmutation and all quest progress."
+		""
+		"You also leave your island and start on a new one. Anything you built stays behind."
+	]
+	quest.0B467A6F829CBBE6.title: "What You Lose"
 	quest.0BB0928736512CBE.quest_desc: [
 		"A battery the size of a house."
 		""
@@ -222,6 +243,12 @@
 		"Bigger again."
 	]
 	quest.0E59236DD1AE5B7F.title: "Longer Still"
+	quest.0E8A578A4A2907E9.quest_desc: [
+		"Milestones in the main chapters, the last quest of many side clusters, the Tithes in The Sacrifice and the island chapters pay points."
+		""
+		"Your first ones come in chapter 3, Crop Sticks. Lone Tree and Sapling islands can earn some sooner."
+	]
+	quest.0E8A578A4A2907E9.title: "Which Quests Pay"
 	quest.0F33ADE6B8C5ED5A.quest_desc: [
 		"The Dragon's price: its death powers everything that comes after."
 		""
@@ -264,6 +291,12 @@
 		"Read it, then tick it."
 	]
 	quest.12563A5F7F1F052E.title: "Your Name in Their Archive"
+	quest.127304FC211AF178.quest_desc: [
+		"The Triumvirate deals with you in one loop: earn prestige points, prestige, spend the points, then start a stronger run."
+		""
+		"Read clockwise from here. These pages only explain, so tick them and move on. Your work starts in chapter 1, Exile."
+	]
+	quest.127304FC211AF178.title: "The Terms"
 	quest.1373FE3B63E32A8C.quest_desc: [
 		"Someone is writing the faction's side of the story."
 		""
@@ -630,6 +663,10 @@
 		"Rocks plus something you burn. It wants even fancier dirt than Prudentium."
 	]
 	quest.2C678BDE14BDA99A.title: "Iron Grows on Trees Now"
+	quest.2C91470C4B3643F8.quest_desc: [
+		"A key opens one chapter's Dispensation for every later run. Keys cost 2 to 8 points."
+	]
+	quest.2C91470C4B3643F8.title: "Chapter Keys"
 	quest.2CAC839704610473.quest_desc: [
 		"Fancy clay for fancy pots."
 		""
@@ -796,6 +833,16 @@
 		"Every machine in this chapter is in the Engineer's Manual, with pictures. It's a good book."
 	]
 	quest.3A1BFFDF85EB4FB7.title: "Read the Manual"
+	quest.3A8B3647A52FB2F6.quest_desc: [
+		"You keep your unspent points, the chapter keys and islands you bought, and your coins."
+	]
+	quest.3A8B3647A52FB2F6.title: "What You Keep"
+	quest.3ABD025CFD1FA1EA.quest_desc: [
+		"A prestige ends your run. You need at least 1 point earned during this run."
+		""
+		"The team's leader or an officer presses P. You all return to the hub, where the Triumvirate judges the run. More points earns a kinder verdict."
+	]
+	quest.3ABD025CFD1FA1EA.title: "Prestige"
 	quest.3AF4E21E7A622029.quest_desc: [
 		"Right clicking crops is not a hobby. Stop."
 		""
@@ -828,6 +875,10 @@
 		"A stack of crystaltine ingots."
 	]
 	quest.3DCFE55AA1A2A325.title: "Crystaltine Stores"
+	quest.3E16E32ABE197F8C.quest_desc: [
+		"The starting islands are free. Harder islands with their own quest chapters cost points. You only learn a chapter's name until you buy its island."
+	]
+	quest.3E16E32ABE197F8C.title: "New Islands"
 	quest.3E1A3BBB9BF8BABD.quest_desc: [
 		"Somebody tended this furnace once, and left in a hurry."
 		""
@@ -1188,6 +1239,12 @@
 		"Wood runs out faster than you think. Plant more than one tree."
 	]
 	quest.599554F6E2F4D241.title: "Timber Stores"
+	quest.59FCEE608EE0F189.quest_desc: [
+		"Points come only from quests. A quest that pays shows \"Prestige points\" and a number among its rewards."
+		""
+		"The points are paid the moment the quest is done, into one pool your whole team shares."
+	]
+	quest.59FCEE608EE0F189.title: "Earn Points"
 	quest.5A01CBEF127E0E1F.quest_desc: [
 		"The banner was never a joke."
 		""
@@ -1288,6 +1345,12 @@
 		"Runs on power, which you don't have yet. Worth knowing it exists."
 	]
 	quest.61C65D18BD7B9CA0.title: "Let a Machine Do It"
+	quest.62458473079F779C.quest_desc: [
+		"The Triumvirate's Offer opens right after a prestige. It is the only time you can spend points, and once it is closed it stays closed until the next prestige."
+		""
+		"Whatever you don't spend carries over."
+	]
+	quest.62458473079F779C.title: "The Offer"
 	quest.626BCEE867A9BFB4.quest_desc: [
 		"The only seed in this pack you're allowed to craft. Treasure it."
 		""
@@ -1338,6 +1401,10 @@
 		"Four stacks of inferium. A bigger farm is the only honest answer."
 	]
 	quest.64865F59BF32D5FE.title: "The First Tithe"
+	quest.64D46A7C37F8CE98.quest_desc: [
+		"Pick your next island at a gate in the hub. Quests are fresh, so their points can be earned again, and your keys are already open."
+	]
+	quest.64D46A7C37F8CE98.title: "Begin Again"
 	quest.65F67254FB37FF12.quest_desc: [
 		"The first thing you've made that the Concordance couldn't copy."
 		""
@@ -1616,6 +1683,12 @@
 		"The pardon, read out. Tick it when you're ready."
 	]
 	quest.7D5119024D60A4A6.title: "The Terms"
+	quest.7D9A6BF556CCBE6B.quest_desc: [
+		"Coins are ordinary pay from most quests. They buy goods, never keys or islands."
+		""
+		"Open the coin shop with its sidebar button, or talk to the Quartermaster in the hub."
+	]
+	quest.7D9A6BF556CCBE6B.title: "Coins Are Not Points"
 	quest.7E30537FAEAF8492.quest_desc: [
 		"Orange iron. Still useful, mostly."
 		""
