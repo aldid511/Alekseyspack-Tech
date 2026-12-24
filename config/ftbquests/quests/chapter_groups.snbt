@@ -1,3 +1,10 @@
 {
-	chapter_groups: [ ]
+	chapter_groups: [
+		{
+			id: "097503D344895135"
+		}
+		{
+			id: "36F185B41FF85CF7"
+		}
+	]
 }

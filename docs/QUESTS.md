@@ -73,12 +73,14 @@ Two more shelves are open from the start: "Builder's Yard" (building and storage
 
 Players open the shop with the sidebar button or `/hqs shop`. Mob coin drops are off (`config/questshop-common.toml`).
 
-## Prestige points and second lines
+## Prestige points, Tithes and Dispensations
 
 - The last quest of each chapter's main line pays points once per run (`POINTS` in `scripts/quests/book.py`), with
   `/prestige award <points> <chapter>.<quest>`. Each paid quest also counts toward the ending.
-- Every chapter has a second line (`second_line` in `book.py`). Chapters 1 to 5 have theirs open.
-  Chapters 6 to 13 are sealed until the team buys that chapter's key in the prestige shop.
-- A full first run pays 27 points from the main lines and 16 from second lines. The numbers are estimates and haven't been played.
-- The Sacrifice (`sacrifice`) pays 10 points once per run from the main turn-ins, and 1 point for each repeat of the last one.
-  Island chapters (`island_<id>`) open with the `prestige_island_<id>` stage.
+- Chapters have a side cluster in a corner (`second_line` in `book.py`, `CLUSTERS` in `layout.py`): an open "Offering"
+  in the early chapters, a sealed "Dispensation" later, which needs only its key from the prestige shop. "Tithes" are
+  the turn-ins in The Sacrifice. The words are in `NAMES` in `layout.py`.
+- `reward_title` in `gen-quests.py` names every command and shelf-unlock reward, so no raw command is shown.
+- "The Terms" (`prologue`) is first: it explains prestige in checkmark quests. Keep it true to `docs/PRESTIGE.md`.
+- Book order: `MAIN` is the story in play order with The Sacrifice after it; `GROUPS` are the folders.
+- Island lines are in the first chapter and open on the `prestige_island_<id>` stage.

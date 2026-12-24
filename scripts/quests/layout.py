@@ -5,7 +5,22 @@ LABELS: (text, x, y) section labels drawn as pixel-art images.
 Quests missing from POS fall back to the automatic column layout.
 """
 
+# What the kinds of turn-in are called (text.py, gen-quests.py and prestige_shop.json use them in sentences too).
+NAMES = {"keyed": "Dispensation", "open": "Offering", "sacrifice": "Tithes"}
+
 CHAPTERS = {
+    "prologue": {
+        # the loop, clockwise: earn, prestige, spend, begin again
+        "subtitle": "how prestige works",
+        "pos": {
+            "intro_terms": (-3.6, -3.4),
+            "intro_points": (0, -3.4), "intro_sources": (-1.2, -1.6), "intro_names": (1.2, -1.6),
+            "intro_prestige": (4.2, 0), "intro_lost": (6.4, -1.2), "intro_kept": (6.4, 1.2),
+            "intro_spend": (0, 3.4), "intro_keys": (1.4, 5.2), "intro_islands": (-1.4, 5.2),
+            "intro_again": (-4.2, 0), "intro_coins": (-6.4, 1.2), "intro_ending": (-6.4, -1.2),
+        },
+        "labels": [("1. Earn", 2.4, -3.8), ("2. Prestige", 4.6, -2.4), ("3. Spend", 2.4, 3.4), ("4. Again", -4.2, 1.8)],
+    },
     "island_life": {
         # a broken Roman arch over the island choices
         "subtitle": "don't drop the sapling",
@@ -13,10 +28,11 @@ CHAPTERS = {
             "welcome": (0, 6), "crook": (0, 4), "silkworm": (0, 2), "string": (0.6, 0.2),
             "barrel": (1.8, 4.8), "dirt": (1.8, 2.8), "water_crucible": (7.4, 2.2), "sieve": (4.8, -1.6),
             "cobble": (7.2, -1.2), "hammer": (9, 0), "gravel": (9.8, 1.6), "porcelain": (9.8, 3.4),
-            "lava_crucible": (9.8, 5.2), "cobblegen": (9.8, 7), "start_pick": (4.8, 4.4), "start_classic": (2.4, 6.2),
-            "start_lone_tree": (3.4, 7.6), "start_sapling": (4.8, 8.2), "start_pond": (6.2, 7.6), "start_old_school": (7.2, 6.2),
+            "lava_crucible": (9.8, 5.2), "cobblegen": (9.8, 7), "isle_classic": (2.4, 6.6),
+            "isle_lone_tree": (3.4, 7.8), "isle_sapling": (4.8, 8.4), "isle_pond": (6.2, 7.8), "isle_old_school": (7.2, 6.6),
+            "lone_timber": (3.0, 9.4), "lone_apples": (2.4, 10.9), "sapling_earth": (4.8, 10.0), "sapling_green": (4.8, 11.6),
         },
-        "labels": [("Your Island", 4.8, 9.8)],
+        "labels": [("Your Island", 4.8, 5.2)],
     },
     "ores_from_dust": {
         # dust falling through a funnel
@@ -136,11 +152,8 @@ CHAPTERS = {
         "pos": {
             "altar": (0, 3), "offer_stone": (-2.4, 1.8), "offer_steel": (-2.4, 0), "offer_circuits": (-1.2, -1.6),
             "offer_draconium": (1.2, -1.6), "offer_shards": (2.4, 0), "offer_endless": (2.4, 2),
-            "isle_classic": (-4.8, 6.4), "isle_pond": (-2.4, 6.4), "isle_old_school": (0, 6.4),
-            "isle_lone_tree": (2.4, 6.4), "isle_sapling": (4.8, 6.4),
-            "lone_timber": (2.4, 8.2), "lone_apples": (2.4, 10), "sapling_earth": (4.8, 8.2), "sapling_green": (4.8, 10),
         },
-        "labels": [("Your island", -2.4, 4.8)],
+        "labels": [(NAMES["sacrifice"], 0, 0)],
     },
     "island_cold_athanor": {
         # a dead chimney
@@ -195,4 +208,21 @@ CHAPTERS = {
         },
         "labels": [],
     },
+}
+
+# A chapter's side cluster sits in one corner: (element, side, end). side -1 = left, 1 = right; end -1 = top, 1 = bottom.
+CLUSTERS = {
+    "island_life": ("Earth", -1, -1),
+    "ores_from_dust": ("Dust", 1, 1),
+    "mystical_breeding": ("Seed", 1, 1),
+    "create": ("Air", -1, -1),
+    "resource_animals": ("Life", 1, 1),
+    "immersive_engineering": ("Fire", -1, 1),
+    "mekanism": ("Water", -1, 1),
+    "storage": ("Aether", 1, -1),
+    "gear": ("Wind", 1, 1),
+    "atelier": ("Stone", -1, 1),
+    "beyond_the_wither": ("Blood", -1, -1),
+    "new_worlds": ("the Void", 1, -1),
+    "magnum_opus": ("Gold", 1, 1),
 }

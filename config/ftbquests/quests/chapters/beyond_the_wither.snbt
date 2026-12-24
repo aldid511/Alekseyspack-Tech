@@ -9,13 +9,13 @@
 	id: "50BF388EADAD05A2"
 	images: [
 		{
-			height: 19.7d
+			height: 25.9d
 			image: "alekseyspack:textures/quests/beyond_the_wither_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 26.37d
-			x: 8.2d
-			y: 2.25d
+			width: 34.67d
+			x: 3.5415909090909086d
+			y: 0.85d
 		}
 		{
 			height: 2.4d
@@ -31,12 +31,12 @@
 			image: "alekseyspack:textures/quests/beyond_the_wither_label0.png"
 			order: 1
 			rotation: 0.0d
-			width: 4.3d
-			x: 8.2d
-			y: 9.2d
+			width: 8.11d
+			x: -5.26d
+			y: -2.6d
 		}
 	]
-	order_index: 10
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{
@@ -46,6 +46,7 @@
 			id: "088215DD3C16256C"
 			rewards: [
 				{
+					auto: "enabled"
 					category: "alekseyspack:nether"
 					id: "5E417CDBD80C410C"
 					type: "questshop:category"
@@ -182,7 +183,11 @@
 			id: "2130818BF3BCBF14"
 			rewards: [
 				{
+					auto: "enabled"
 					command: "/tag @s add end_access"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "59E2263760D21C3C"
 					permission_level: 2
 					silent: true
@@ -217,6 +222,7 @@
 			id: "796511A11EE85F17"
 			rewards: [
 				{
+					auto: "enabled"
 					category: "alekseyspack:the_end"
 					id: "3706A1BC25A43E58"
 					type: "questshop:category"
@@ -249,6 +255,7 @@
 					xp_levels: 30
 				}
 				{
+					auto: "enabled"
 					category: "alekseyspack:boss_drops"
 					id: "04076D56F7F161F2"
 					type: "questshop:category"
@@ -531,6 +538,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 4 beyond_the_wither.chaos"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "6FED302FFC5E97AE"
 					permission_level: 2
 					silent: true
@@ -590,9 +600,9 @@
 			y: -2.4d
 		}
 		{
-			dependencies: [
-				"088215DD3C16256C"
-			]
+			icon: {
+				id: "minecraft:tripwire_hook"
+			}
 			id: "69766C40A1DD998E"
 			optional: true
 			rewards: [
@@ -605,14 +615,17 @@
 			shape: "hexagon"
 			tasks: [
 				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
 					id: "0345ECC166843814"
 					stage: "prestige_key_beyond_the_wither"
 					team_stage: true
 					type: "gamestage"
 				}
 			]
-			x: 4.2d
-			y: 10.6d
+			x: -5.26d
+			y: -1.4d
 		}
 		{
 			dependencies: [
@@ -638,12 +651,12 @@
 					type: "item"
 				}
 			]
-			x: 6.2d
-			y: 10.6d
+			x: -6.76d
+			y: 0.1d
 		}
 		{
 			dependencies: [
-				"140C10085D64876D"
+				"69766C40A1DD998E"
 			]
 			id: "1674638470FBD7E3"
 			optional: true
@@ -665,12 +678,12 @@
 					type: "item"
 				}
 			]
-			x: 8.2d
-			y: 10.6d
+			x: -5.26d
+			y: 0.1d
 		}
 		{
 			dependencies: [
-				"1674638470FBD7E3"
+				"69766C40A1DD998E"
 			]
 			id: "4E1DA015F3C4A2E8"
 			optional: true
@@ -692,11 +705,13 @@
 					type: "item"
 				}
 			]
-			x: 10.2d
-			y: 10.6d
+			x: -3.76d
+			y: 0.1d
 		}
 		{
 			dependencies: [
+				"140C10085D64876D"
+				"1674638470FBD7E3"
 				"4E1DA015F3C4A2E8"
 			]
 			id: "69116ED22D1B7B53"
@@ -710,6 +725,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 2 beyond_the_wither.war_cores"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "179B1AFD9B749969"
 					permission_level: 2
 					silent: true
@@ -729,8 +747,8 @@
 					type: "item"
 				}
 			]
-			x: 12.2d
-			y: 10.6d
+			x: -5.26d
+			y: 1.6d
 		}
 	]
 }

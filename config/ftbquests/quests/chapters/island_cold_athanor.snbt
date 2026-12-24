@@ -2,19 +2,19 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "island_cold_athanor"
-	group: ""
+	group: "36F185B41FF85CF7"
 	icon: {
 		id: "minecraft:soul_campfire"
 	}
 	id: "4B8567D19524A457"
 	images: [
 		{
-			height: 16.9d
+			height: 19.72d
 			image: "alekseyspack:textures/quests/island_cold_athanor_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 22.62d
-			x: -0.30000000000000004d
+			width: 26.39d
+			x: -0.2999999999999998d
 			y: 0.05d
 		}
 		{
@@ -23,11 +23,11 @@
 			order: 1
 			rotation: 0.0d
 			width: 12.83d
-			x: -0.30000000000000004d
+			x: -0.3d
 			y: -5.7d
 		}
 	]
-	order_index: 14
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
@@ -43,6 +43,9 @@
 			size: 1.5d
 			tasks: [
 				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
 					id: "17F8D0CCA5CCD6E2"
 					stage: "prestige_island_cold_athanor"
 					team_stage: true
@@ -235,6 +238,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 3 island_cold_athanor.cold_stores"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "20F56A98D366C7FA"
 					permission_level: 2
 					silent: true

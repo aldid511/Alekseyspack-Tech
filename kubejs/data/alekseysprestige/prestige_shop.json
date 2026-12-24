@@ -1,14 +1,14 @@
 {
   "ending_quests": 45,
   "keys": [
-    {"id": "immersive_engineering", "name": "6. The Foundry", "desc": "Opens the second quest line of this chapter.", "price": 2},
-    {"id": "mekanism", "name": "7. The Refinery", "desc": "Opens the second quest line of this chapter.", "price": 3},
-    {"id": "storage", "name": "8. The Lattice", "desc": "Opens the second quest line of this chapter.", "price": 3},
-    {"id": "gear", "name": "9. Movement", "desc": "Opens the second quest line of this chapter.", "price": 3},
-    {"id": "atelier", "name": "10. The Atelier", "desc": "Opens the second quest line of this chapter.", "price": 3},
-    {"id": "beyond_the_wither", "name": "11. The Descent", "desc": "Opens the second quest line of this chapter.", "price": 5},
-    {"id": "new_worlds", "name": "12. Rifts", "desc": "Opens the second quest line of this chapter.", "price": 6},
-    {"id": "magnum_opus", "name": "13. Magnum Opus", "desc": "Opens the second quest line of this chapter.", "price": 8}
+    {"id": "immersive_engineering", "name": "5. The Foundry", "desc": "Opens this chapter's Dispensation.", "price": 2},
+    {"id": "mekanism", "name": "6. The Refinery", "desc": "Opens this chapter's Dispensation.", "price": 3},
+    {"id": "storage", "name": "7. The Lattice", "desc": "Opens this chapter's Dispensation.", "price": 3},
+    {"id": "gear", "name": "Movement", "desc": "Opens this chapter's Dispensation.", "price": 3},
+    {"id": "atelier", "name": "The Atelier", "desc": "Opens this chapter's Dispensation.", "price": 3},
+    {"id": "beyond_the_wither", "name": "8. The Descent", "desc": "Opens this chapter's Dispensation.", "price": 5},
+    {"id": "new_worlds", "name": "9. Rifts", "desc": "Opens this chapter's Dispensation.", "price": 6},
+    {"id": "magnum_opus", "name": "10. Magnum Opus", "desc": "Opens this chapter's Dispensation.", "price": 8}
   ],
   "islands": [
     {"id": "classic", "name": "Classic", "desc": "A tree on a patch of grass. The usual start.", "price": 0, "template": "Classic"},

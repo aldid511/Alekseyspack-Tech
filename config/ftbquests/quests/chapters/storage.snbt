@@ -9,13 +9,13 @@
 	id: "0E77E388D0A9F0D1"
 	images: [
 		{
-			height: 17.3d
+			height: 18.29d
 			image: "alekseyspack:textures/quests/storage_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 23.16d
-			x: 0.0d
-			y: 1.65d
+			width: 24.48d
+			x: 3.829912587412588d
+			y: 0.25d
 		}
 		{
 			height: 2.4d
@@ -31,9 +31,9 @@
 			image: "alekseyspack:textures/quests/storage_label0.png"
 			order: 1
 			rotation: 0.0d
-			width: 4.3d
-			x: 0.0d
-			y: 7.4d
+			width: 8.52d
+			x: 8.06d
+			y: -2.0d
 		}
 	]
 	order_index: 7
@@ -289,6 +289,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 2 storage.autocraft"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "403980DEDEFA3BCA"
 					permission_level: 2
 					silent: true
@@ -318,9 +321,9 @@
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"1919BE58AF5DC635"
-			]
+			icon: {
+				id: "minecraft:tripwire_hook"
+			}
 			id: "6DD73FAFD1C2CF00"
 			optional: true
 			rewards: [
@@ -333,14 +336,17 @@
 			shape: "hexagon"
 			tasks: [
 				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
 					id: "02BC58488E99E3C0"
 					stage: "prestige_key_storage"
 					team_stage: true
 					type: "gamestage"
 				}
 			]
-			x: -3.0d
-			y: 8.8d
+			x: 8.06d
+			y: -0.8d
 		}
 		{
 			dependencies: [
@@ -366,12 +372,12 @@
 					type: "item"
 				}
 			]
-			x: -1.0d
-			y: 8.8d
+			x: 7.31d
+			y: 0.7d
 		}
 		{
 			dependencies: [
-				"751FCFF7E1E61B67"
+				"6DD73FAFD1C2CF00"
 			]
 			id: "6C675D16C6F50B68"
 			optional: true
@@ -393,11 +399,12 @@
 					type: "item"
 				}
 			]
-			x: 1.0d
-			y: 8.8d
+			x: 8.81d
+			y: 0.7d
 		}
 		{
 			dependencies: [
+				"751FCFF7E1E61B67"
 				"6C675D16C6F50B68"
 			]
 			id: "0D0D09DAC51D939B"
@@ -411,6 +418,9 @@
 				{
 					auto: "enabled"
 					command: "/prestige award 1 storage.archive_logic"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 					id: "2660C3A42C5630E1"
 					permission_level: 2
 					silent: true
@@ -448,8 +458,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 8.8d
+			x: 8.06d
+			y: 2.2d
 		}
 	]
 }
