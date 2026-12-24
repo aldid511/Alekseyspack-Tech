@@ -48,6 +48,14 @@ GOODS = {
 }
 BALE = 8
 
+# Liquids that are only made by processing: (name, the bucket, which gets no EMC either)
+FLUIDS = {
+    "immersiveengineering:creosote": ("Creosote Oil", "immersiveengineering:creosote_bucket"),
+    "mekanism:brine": ("Brine", "mekanism:brine_bucket"),
+    "mekanism:heavy_water": ("Heavy Water", "mekanism:heavy_water_bucket"),
+    "industrialforegoing:latex": ("Latex", "industrialforegoing:latex_bucket"),
+}
+
 # item id: (source, how many of the source, name); filled in as the book asks for them
 USED = {}
 
@@ -62,6 +70,7 @@ def use(kind, source, per):
 def how(tasks):
     """The line under a quest's text that says how to make what it asks for."""
     lines = []
+    liquid = [f"{t['amount'] // 1000} buckets of {FLUIDS[t['id']][0]}." for t in tasks if t["type"] == "fluid"]
     for t in tasks:
         if t.get("id") not in USED:
             continue
@@ -69,7 +78,11 @@ def how(tasks):
         what = GOODS[source][0]
         recipe = f"{per} {what} around one string" if per > 1 else f"one {what} and one string"
         lines.append(f"{t['count']} x {name}: {recipe}.")
-    if not lines:
-        return ""
-    taken = "They are taken for good." if any(t.get("consume") for t in tasks) else "You keep them."
-    return "\n".join(lines) + f"\nThese have no EMC, so the table can't make them. {taken}"
+    out = []
+    if lines:
+        taken = "They are taken for good." if any(t.get("consume") for t in tasks) else "You keep them."
+        out.append("\n".join(lines) + f"\nThese have no EMC, so the table can't make them. {taken}")
+    if liquid:
+        out.append("\n".join(liquid) + "\nLiquids go in through a Task Screen (The Altar gives one): place it, right click it, "
+                   "pick this quest's liquid and pipe it in. It is taken for good.")
+    return "\n\n".join(out)

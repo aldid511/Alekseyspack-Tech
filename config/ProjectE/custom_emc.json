@@ -74,6 +74,10 @@
     {"id": "alekseyspack:sealed_candle", "emc": 0},
     {"id": "alekseyspack:sealed_mekasuit_boots", "emc": 0},
     {"id": "alekseyspack:sealed_mekasuit_helmet", "emc": 0},
-    {"id": "alekseyspack:sealed_mekasuit_pants", "emc": 0}
+    {"id": "alekseyspack:sealed_mekasuit_pants", "emc": 0},
+    {"id": "immersiveengineering:creosote_bucket", "emc": 0},
+    {"id": "mekanism:brine_bucket", "emc": 0},
+    {"id": "mekanism:heavy_water_bucket", "emc": 0},
+    {"id": "industrialforegoing:latex_bucket", "emc": 0}
   ]
 }

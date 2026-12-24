@@ -66,6 +66,9 @@
 		""
 		"32 x Bale of Control Circuits: 8 Control Circuits around one string."
 		"These have no EMC, so the table can't make them. They are taken for good."
+		""
+		"16 buckets of Heavy Water."
+		"Liquids go in through a Task Screen (The Altar gives one): place it, right click it, pick this quest's liquid and pipe it in. It is taken for good."
 	]
 	quest.0396FEBDC50B20B3.title: "Tithe of Thought"
 	quest.03C2EA239C18DFB0.quest_desc: [
@@ -175,7 +178,7 @@
 		""
 		"Dispensations: corner quests you can only do after buying that chapter's key."
 		""
-		"Tithes and Dispensations ask for things with no EMC, mostly Bales: 8 of an item around one string."
+		"Tithes and Dispensations ask for things with no EMC, mostly Bales: 8 of an item around one string. A few also want liquids, piped into a Task Screen."
 	]
 	quest.08731904A0A55B01.title: "Tithes, Offerings, Dispensations"
 	quest.088215DD3C16256C.quest_desc: [
@@ -397,6 +400,9 @@
 		""
 		"32 x Bale of Osmium: 8 Osmium around one string."
 		"These have no EMC, so the table can't make them. You keep them."
+		""
+		"16 buckets of Brine."
+		"Liquids go in through a Task Screen (The Altar gives one): place it, right click it, pick this quest's liquid and pipe it in. It is taken for good."
 	]
 	quest.14F9B1EC98A2895E.title: "Osmium Vaults"
 	quest.156136EC279BD56C.quest_desc: [
@@ -433,6 +439,9 @@
 		""
 		"32 x Bale of Coal Coke: 8 Coal Coke around one string."
 		"These have no EMC, so the table can't make them. You keep them."
+		""
+		"32 buckets of Creosote Oil."
+		"Liquids go in through a Task Screen (The Altar gives one): place it, right click it, pick this quest's liquid and pipe it in. It is taken for good."
 	]
 	quest.18CB655A64483FE1.title: "Coke for the Levy"
 	quest.190F65F7F67CD23E.quest_desc: [
@@ -1005,6 +1014,9 @@
 		""
 		"32 x Bale of Draconium: 8 Draconium around one string."
 		"These have no EMC, so the table can't make them. They are taken for good."
+		""
+		"16 buckets of Latex."
+		"Liquids go in through a Task Screen (The Altar gives one): place it, right click it, pick this quest's liquid and pipe it in. It is taken for good."
 	]
 	quest.3E83634E66DDECC4.title: "Tithe of Dragon Metal"
 	quest.3FA6A182C2B40E3B.quest_desc: [
@@ -1728,6 +1740,9 @@
 		""
 		"32 x Bale of Steel: 8 Steel around one string."
 		"These have no EMC, so the table can't make them. They are taken for good."
+		""
+		"64 buckets of Creosote Oil."
+		"Liquids go in through a Task Screen (The Altar gives one): place it, right click it, pick this quest's liquid and pipe it in. It is taken for good."
 	]
 	quest.7282F25FB1CD05E3.title: "Tithe of Steel"
 	quest.729C578FA9A0A350.quest_desc: [
@@ -2222,6 +2237,7 @@
 	reward.66E1AFF74A691A6A.title: "1,500 Quintessence"
 	reward.6747C76390EF03D6.title: "4,000 Quintessence"
 	reward.67CEC858A8DD24D4.title: "500 Quintessence"
+	reward.6834ED8E7B7FE142.title: "4,000 Quintessence"
 	reward.690CCCD9A1C8E7B1.title: "4,000 Quintessence"
 	reward.6A998DC03878511F.title: "12,000 Quintessence"
 	reward.6ABAB5839BE71B19.title: "1,200 Quintessence"
@@ -2251,7 +2267,6 @@
 	reward.7258FF4F7430085F.title: "4,000 Quintessence"
 	reward.72600DEABEA179D1.title: "1,000 Quintessence"
 	reward.729A3259C9F6372E.title: "1,200 Quintessence"
-	reward.72AA4A765E02E940.title: "4,000 Quintessence"
 	reward.72B61DC2D13A3EF2.title: "4,000 Quintessence"
 	reward.737CC645C30EB588.title: "1,500 Quintessence"
 	reward.73E52B3C71FCF083.title: "2,500 Quintessence"

@@ -46,12 +46,20 @@
 			id: "5451FFE32D279797"
 			rewards: [
 				{
+					id: "72AA4A765E02E940"
+					item: {
+						count: 1
+						id: "ftbquests:screen_1"
+					}
+					type: "item"
+				}
+				{
 					auto: "enabled"
 					command: "/prestige essence 4000 sacrifice.altar"
 					icon: {
 						id: "minecraft:experience_bottle"
 					}
-					id: "72AA4A765E02E940"
+					id: "6834ED8E7B7FE142"
 					permission_level: 2
 					silent: true
 					type: "command"
@@ -178,6 +186,12 @@
 					}
 					type: "item"
 				}
+				{
+					amount: 64000L
+					fluid: "immersiveengineering:creosote"
+					id: "31014204CE4BF720"
+					type: "fluid"
+				}
 			]
 			x: -2.4d
 			y: 0.0d
@@ -234,6 +248,12 @@
 						id: "alekseyspack:bale_basic_control_circuit"
 					}
 					type: "item"
+				}
+				{
+					amount: 16000L
+					fluid: "mekanism:heavy_water"
+					id: "3C73D7D366C28F11"
+					type: "fluid"
 				}
 			]
 			x: -1.2d
@@ -292,6 +312,12 @@
 						id: "alekseyspack:bale_draconium_ingot"
 					}
 					type: "item"
+				}
+				{
+					amount: 16000L
+					fluid: "industrialforegoing:latex"
+					id: "3BA1538137246CF5"
+					type: "fluid"
 				}
 			]
 			x: 1.2d

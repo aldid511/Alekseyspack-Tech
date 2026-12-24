@@ -73,6 +73,12 @@ def sealed(source, count=1, taken=False):
     return dict(task, consume=True) if taken else task
 
 
+def fluid(id, buckets):
+    """Fluid task, filled through an FTB Quests Task Screen. The liquid is taken."""
+    assert id in tribute.FLUIDS, id
+    return {"type": "fluid", "id": id, "amount": buckets * 1000}
+
+
 def stage(name):
     """Task that completes when the team holds a game stage (the key shop grants these)."""
     return {"type": "gamestage", "stage": name}
@@ -443,12 +449,12 @@ second_line("resource_animals", "chickens", False, 0, [
     ("tally_treats", "Treats", [item("productivebees:honey_treat", 16)]),
 ])
 second_line("immersive_engineering", "manual", True, 1, [
-    ("levy_coke", "Coke for the Levy", [bale("immersiveengineering:coal_coke", 256)]),
+    ("levy_coke", "Coke for the Levy", [bale("immersiveengineering:coal_coke", 256), fluid("immersiveengineering:creosote", 32)]),
     ("levy_steel", "A Steel Levy", [bale("immersiveengineering:ingot_steel", 128)]),
     ("levy_blocks", "Frames of the Foundry", [bale("immersiveengineering:light_engineering", 32), bale("immersiveengineering:heavy_engineering", 32)]),
 ])
 second_line("mekanism", "osmium", True, 1, [
-    ("vat_osmium", "Osmium Vaults", [bale("mekanism:ingot_osmium", 256)]),
+    ("vat_osmium", "Osmium Vaults", [bale("mekanism:ingot_osmium", 256), fluid("mekanism:brine", 16)]),
     ("vat_casings", "Casings in Rows", [bale("mekanism:steel_casing", 32)]),
     ("vat_circuits", "Thinking Metal", [bale("mekanism:basic_control_circuit", 64)]),
     ("vat_alloy", "Infused Alloy", [bale("mekanism:alloy_infused", 64)]),
@@ -511,11 +517,11 @@ c += [
 # Turn-ins that take the goods away and pay prestige points. Each pays once per run except the last.
 c = chapter("sacrifice", "The Sacrifice: Tithes", "minecraft:soul_lantern")
 c += [
-    Q("altar", "The Altar", [check()], ["cobblegen"], shape="hexagon", size=1.5),
+    Q("altar", "The Altar", [check()], ["cobblegen"], shape="hexagon", size=1.5, rewards=[give("ftbquests:screen_1")]),
     Q("offer_stone", "Tithe of Stone", [bale("minecraft:cobblestone", 2048, taken=True)], ["altar"]),
-    Q("offer_steel", "Tithe of Steel", [bale("immersiveengineering:ingot_steel", 256, taken=True)], ["offer_stone"]),
-    Q("offer_circuits", "Tithe of Thought", [bale("mekanism:basic_control_circuit", 256, taken=True)], ["offer_steel"]),
-    Q("offer_draconium", "Tithe of Dragon Metal", [bale("draconicevolution:draconium_ingot", 256, taken=True)], ["offer_circuits"], shape="diamond"),
+    Q("offer_steel", "Tithe of Steel", [bale("immersiveengineering:ingot_steel", 256, taken=True), fluid("immersiveengineering:creosote", 64)], ["offer_stone"]),
+    Q("offer_circuits", "Tithe of Thought", [bale("mekanism:basic_control_circuit", 256, taken=True), fluid("mekanism:heavy_water", 16)], ["offer_steel"]),
+    Q("offer_draconium", "Tithe of Dragon Metal", [bale("draconicevolution:draconium_ingot", 256, taken=True), fluid("industrialforegoing:latex", 16)], ["offer_circuits"], shape="diamond"),
     Q("offer_shards", "Tithe of Other Worlds", [bale("rftoolsbase:dimensionalshard", 512, taken=True)], ["offer_draconium"], shape="diamond", size=1.5),
     Q("offer_endless", "The Endless Tithe", [bale("rftoolsbase:dimensionalshard", 1024, taken=True)], ["offer_shards"], shape="gear",
       repeat=True, optional=True),

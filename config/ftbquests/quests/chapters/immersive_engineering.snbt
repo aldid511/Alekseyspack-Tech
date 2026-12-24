@@ -571,6 +571,12 @@
 					}
 					type: "item"
 				}
+				{
+					amount: 32000L
+					fluid: "immersiveengineering:creosote"
+					id: "5BD599AEE34CD553"
+					type: "fluid"
+				}
 			]
 			x: -5.73d
 			y: 1.9d

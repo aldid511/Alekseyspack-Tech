@@ -565,6 +565,12 @@
 					}
 					type: "item"
 				}
+				{
+					amount: 16000L
+					fluid: "mekanism:brine"
+					id: "2F1D9AF1611954C6"
+					type: "fluid"
+				}
 			]
 			x: -9.96d
 			y: 2.3d

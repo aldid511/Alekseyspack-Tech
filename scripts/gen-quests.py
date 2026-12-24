@@ -255,7 +255,9 @@ def write_tributes():
     path = ROOT / "config/ProjectE/custom_emc.json"
     data = json.loads(path.read_text())
     entries = [e for e in data["entries"] if not e["id"].startswith(("alekseyspack:bale_", "alekseyspack:sealed_"))]
-    entries += [{"id": id, "emc": 0} for id, _ in goods]
+    buckets = [bucket for _, bucket in tribute.FLUIDS.values()]
+    entries = [e for e in entries if e["id"] not in buckets]
+    entries += [{"id": id, "emc": 0} for id in [id for id, _ in goods] + buckets]
     path.write_text('{\n  "comment": %s,\n  "entries": [\n%s\n  ]\n}\n'
                     % (json.dumps(data["comment"]), ",\n".join("    " + json.dumps(e) for e in entries)))
 
@@ -393,6 +395,9 @@ def build(known_ids):
                         task["count"] = Long(t["count"])
                     if t.get("consume"):
                         task["consume_items"] = True
+                elif t["type"] == "fluid":
+                    task["fluid"] = t["id"]
+                    task["amount"] = Long(t["amount"])
                 elif t["type"] == "kill":
                     task["entity"] = t["entity"]
                     task["value"] = Long(t["count"])
