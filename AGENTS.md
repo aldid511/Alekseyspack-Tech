@@ -75,7 +75,7 @@ When splitting tasks across parallel workers (`/swarm`, `/teamwork`, or backgrou
 - **Never merge while the "Game tests" check is failing or running.** The reason for a failure is at the end of the failed job's log.
 - A new `mod_version` on `main` is published only after the same tests pass there.
 - They catch crashes, a game that hangs, errors from our mod, and KubeJS scripts or recipes that don't load. They don't judge how anything looks or plays, so that still goes on the playtest list.
-- If a change moves the hub or renames `/hub`, update `scripts/gametest/client.sh` in the same PR.
+- If a change moves the hub or renames `/hub`, update `scripts/gametest/visit_hub.js` in the same PR.
 - Run "Sync mods" and "Generate test worlds" on a work branch, never on `main`.
 
 ### Before the PR

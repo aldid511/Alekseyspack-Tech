@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
 # Starts the real game on a virtual screen, opens the test world and visits the hub.
 # Usage: scripts/gametest/client.sh <mod jar>, after install.sh client.
-# Needs Xvfb, xdotool, Mesa, and python3 with portablemc 4.4.1 and nbtlib.
+# Needs Xvfb, Mesa, and python3 with portablemc 4.4.1 and nbtlib.
 source "$(dirname "$0")/common.sh"
 prepare "$1"
 cd "$GAME"
+cp "$ROOT/scripts/gametest/visit_hub.js" kubejs/server_scripts/
 # Otherwise a warning about experimental settings waits for a click.
 python3 - <<'P'
 import nbtlib
@@ -22,19 +23,10 @@ sleep 3
 python3 "$ROOT/scripts/gametest/launch.py" "$NEO" "$GAME" > "$LOG" 2>&1 &
 PID=$!
 wait_for 'Dev joined the game' 900 "the player is in the test world"
-sleep 45   # the world is still drawing its first frames
-alive "standing in the test world"
-
-say() { xdotool key t; sleep 2; xdotool type --delay 60 "$1"; sleep 1; xdotool key Return; sleep 2; }
-say "/hub"
-sleep 30
-alive "drawing the hub"
-# Only answers if the player is really there. The hub is around 0 131 -19933.
-say "/execute positioned 0 131 -19933 if entity @s[distance=..150] run say gametest hub"
-wait_for '\[Dev\] gametest hub' 60 "the player is in the hub"
-sleep 20
-say "/say gametest end"
-wait_for '\[Dev\] gametest end' 60 "the game still answers after a while in the hub"
+# visit_hub.js does the rest. Chat lines are logged by the thread that draws, so they also show it isn't stuck.
+wait_for 'Render thread.*\[CHAT\] gametest hub: ' 300 "the hub trip is over"
+grep -q 'gametest hub: true' "$LOG" || fail "/hub did not take the player to the hub"
+wait_for 'Render thread.*\[CHAT\] gametest end' 180 "the game still draws after a while in the hub"
 alive "standing in the hub"
 check_log
 kill $PID 2>/dev/null || true
