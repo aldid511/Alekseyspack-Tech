@@ -52,7 +52,7 @@ cf sophisticated-backpacks
 # Endgame
 cf draconic-evolution
 mr extended-crafting
-# Flight: Angel Ring early (XP drain), MekaSuit / Draconic chestpiece mid-late, Iron Jetpacks as backup
+# Flight: Angel Ring early (free flight), MekaSuit / Draconic chestpiece mid-late, Iron Jetpacks as backup
 cf angel-ring
 mr iron-jetpacks
 # Builder wands (Building Gadgets 2 ships under the old "building-gadgets" project)

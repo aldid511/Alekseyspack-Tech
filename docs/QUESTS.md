@@ -13,19 +13,22 @@ Renaming a key or a chapter file name gives the quest a new id and players lose 
 `--ids <index.json>` checks every item id against a map of known ids and fails on unknown ones.
 
 ## Chapters
-1. Exile: Ex Deorum basics, sieve, crucibles, cobble generator
+Main story, in play order (`MAIN` in `book.py`). The Terms comes first, The Sacrifice last:
+
+1. Exile: Ex Deorum basics, sieve, crucibles, cobble generator, the island quests
 2. Sifting: meshes, ore chunks, diamonds, prosperity shards
 3. Crop Sticks: inferium, crop sticks, analyzer, the crop tree up to diamond
 4. The Athanor: Create
-5. Living Stock: chickens and bees (side chapter)
-6. The Foundry: Immersive Engineering
-7. The Refinery: Mekanism 5x ore processing, Powah
-8. The Lattice: backpacks, drawers, pipes, AE2
-9. Movement: jetpacks, Angel Ring, Building Gadgets, MekaSuit
-10. The Atelier: Rechiseled, building wands, RFTools Builder (side chapter)
-11. The Descent: Wither, Dragon, Draconic Evolution, Chaos Guardian
-12. Rifts: RFTools Dimensions, Extended Crafting, the Creative Energy Cell
-13. Magnum Opus: everything the Creative Energy Cell is made of
+5. The Foundry: Immersive Engineering
+6. The Refinery: Mekanism 5x ore processing, Powah
+7. The Lattice: backpacks, drawers, pipes, AE2
+8. The Descent: Wither, Dragon, Draconic Evolution, Chaos Guardian
+9. Rifts: RFTools Dimensions, Extended Crafting, the Creative Energy Cell
+10. Magnum Opus: everything the Creative Energy Cell is made of
+
+- The Terms: explains prestige. The Sacrifice: turn-ins that pay prestige points.
+- Side Works: Living Stock (chickens and bees), Transmutation (ProjectE), Movement (jetpacks, Angel Ring, Building Gadgets, MekaSuit), The Atelier (Rechiseled, building wands, RFTools Builder), The Two Letters.
+- Island Chronicles: What the Fire Left (Cold Athanor), Nine Small Flames (Broken Ring).
 
 The story is the exiled Ninth Athanor (docs/VISION.md). Story lines live in `STORY` in `text.py` and are shown above
 a quest's hint.
@@ -35,7 +38,6 @@ a quest's hint.
 
 ## Not done yet
 - AStages gating (quests only guide for now; items are not locked).
-- Chicken and bee quests use checkmarks until their item ids are confirmed.
 
 ## Layout and art
 - `scripts/quests/layout.py` places every quest by hand and sets each chapter's subtitle and section labels.
@@ -61,7 +63,7 @@ What the Transmutation Lab sells, and which quests open it, is in `kubejs/data/a
 
 ## Prestige points, Tithes and Dispensations
 
-- The last quest of each chapter's main line pays points once per run (`POINTS` in `scripts/quests/book.py`), with
+- Milestones, the last quest of most side clusters and the turn-ins pay points once per run (`POINTS` in `scripts/quests/book.py`), with
   `/prestige award <points> <chapter>.<quest>`. Each paid quest also counts toward the ending.
 - Chapters have a side cluster in a corner (`second_line` in `book.py`, `CLUSTERS` in `layout.py`): an open "Offering"
   in the early chapters, a sealed "Dispensation" later, which needs only its key from the prestige shop. "Tithes" are

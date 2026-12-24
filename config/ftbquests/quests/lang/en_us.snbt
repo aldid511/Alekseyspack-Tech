@@ -184,7 +184,7 @@
 		""
 		"You can fly now. Do not abuse this."
 		""
-		"It runs on XP while you fly. A mob farm suddenly sounds like a good idea."
+		"It costs nothing to use. Wear it, jump, and jump again."
 	]
 	quest.0A749D52605A3662.title: "Angel Ring"
 	quest.0A947D18457573C7.quest_desc: [
@@ -246,7 +246,7 @@
 	quest.0E8A578A4A2907E9.quest_desc: [
 		"Milestones in the main chapters, the last quest of many side clusters, the Tithes in The Sacrifice and the island chapters pay points."
 		""
-		"Your first ones come in chapter 3, Crop Sticks. Lone Tree and Sapling islands can earn some sooner."
+		"The first one open to everyone is Stone in The Sacrifice, once you have a cobble generator. The main chapters start paying in chapter 3, Crop Sticks."
 	]
 	quest.0E8A578A4A2907E9.title: "Which Quests Pay"
 	quest.0F33ADE6B8C5ED5A.quest_desc: [
@@ -1642,7 +1642,7 @@
 		""
 		"Grab your bread, then the book already knows which island you picked."
 		""
-		"Quests pay in Quintessence. Spend it at the Transmutation Lab in the hub (/hub, then ask the Quartermaster). Big milestones open new shelves."
+		"Quests pay in Quintessence. Spend it at the Transmutation Lab in the hub (/hub, then ask the Quartermaster). Big milestones open new sets of recipes there."
 	]
 	quest.7A992470E2A7ECC0.title: "Well, Here We Are"
 	quest.7AC1B1965E253D28.quest_desc: [
@@ -1714,7 +1714,7 @@
 	quest.7F0309598260C9A1.quest_desc: [
 		"Armour fit for a member of the Triumvirate. Don't let them see you in it."
 		""
-		"Fly on power instead of XP. Classy."
+		"Armour that runs on power. Classy."
 		""
 		"The suit is just the start. Some of its upgrades let you leave the ground."
 	]
