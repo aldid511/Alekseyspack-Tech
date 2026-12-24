@@ -1067,6 +1067,16 @@
 		"The end of the replaced road."
 	]
 	quest.4C34C5A9142F5228.title: "Four Thrones"
+	quest.4C3A8C93175FEE2D.quest_desc: [
+		"Playing with friends? You can share your EMC and learned items. Skip this if you play alone."
+		""
+		"1. One teammate types /teamper invite and the friend's name."
+		"2. The friend clicks Accept in chat. They use the team's EMC and learned items while they stay in it."
+		"3. /teamper members lists the team. /teamper leave leaves it."
+		""
+		"This team is separate from your FTB team, so keep it inside one FTB team: a prestige empties the whole shared pool. Invitations are lost if the server restarts."
+	]
+	quest.4C3A8C93175FEE2D.title: "Sharing EMC"
 	quest.4C63A7C2F89BCCB7.quest_desc: [
 		"Swap a whole wall of cobble for something pretty."
 		""
