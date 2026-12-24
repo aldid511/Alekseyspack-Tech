@@ -41,10 +41,14 @@ public final class DungeonPlacement extends StructurePlacement {
         return Depths.PLACEMENT.get();
     }
 
-    /** Where the dungeon of a tier stands. Every slot is a cell of its own, far from any other. */
+    /**
+     * Where the dungeon of a tier stands. Every slot is a cell of its own, far from any other. Slots fill rows of 16
+     * outward from the middle, as graphics get jittery millions of blocks out.
+     */
     static ChunkPos chunk(int tier, int slot) {
-        int column = TIERS * (slot % 2000 - 1000) + tier - 1;
-        int row = TIERS * (slot / 2000);
+        int line = slot / 16;
+        int row = line % 2 == 0 ? line / 2 : -(line + 1) / 2;
+        int column = TIERS * (slot % 16 - 8) + Math.floorMod(tier - 1 - row, TIERS);
         return new ChunkPos(column * CELL + CELL / 2, row * CELL + CELL / 2);
     }
 }

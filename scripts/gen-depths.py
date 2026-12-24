@@ -30,13 +30,19 @@ DUNGEONS = [
 OWN_TAG = ["mangrove_hut", "impaled_icebreaker", "mountain_tower", "pyromancer_tower", "evoker_fort", "ice_spider_den", "catacombs"]
 # Changes to Iron's structures: these two stood in the Nether's caves and now stand on the ground, the catacombs
 # always stay well below it, and the wreck gets a crew, as it has no one in it.
+# The citadel is sunk so that the walk along its ramparts, the only way in, is level with the ground.
 GROUND = {"start_height": {"absolute": -1}, "project_start_to_heightmap": "WORLD_SURFACE_WG"}
 CHANGED = {
-    "citadel": GROUND, "ancient_battleground": GROUND,
+    "citadel": GROUND | {"start_height": {"absolute": -19}}, "ancient_battleground": GROUND,
     "catacombs": {"start_height": {"type": "minecraft:uniform", "min_inclusive": {"absolute": -25}, "max_inclusive": {"absolute": -5}}},
     "impaled_icebreaker": {"spawn_overrides": {"monster": {"bounding_box": "full", "spawns": [
         {"type": "minecraft:stray", "weight": 1, "minCount": 2, "maxCount": 4}]}}},
 }
+# A few ores are built into the dungeons. These lists, which Iron's runs over its rooms, now swap them for plain rock.
+ORES = {"ancient_debris": "blackstone", "emerald_ore": "stone", "deepslate_coal_ore": "deepslate"}
+ORE_LISTS = {"ancient_battlegrounds_randomization": ORES, "citadel_randomization": ORES, "citadel_library_randomization": ORES,
+             "catacombs_randomization": ORES, "weather_stone_blocks": ORES,
+             "ice_spider_den_randomizer": ORES | {f"{ISS}:mithril_ore": "packed_ice"}}
 # Chest or boss loot table, chance of mithril, and how much scrap.
 MITHRIL = {"chests/catacombs/coffin_loot": (0.08, 1, 1), "chests/catacombs/armory_loot": (0.35, 1, 2),
            "chests/catacombs/dead_king_vault": (1.0, 3, 6), "chests/citadel/rampart_chest": (0.3, 1, 2),
@@ -142,6 +148,14 @@ def main(mcmeta, iss):
             if name not in OWN_TAG:
                 structure["biomes"] = f"{MOD}:{place}"
             write(f"{ISS}/worldgen/structure/{name}.json", structure)
+
+    for name, swaps in ORE_LISTS.items():
+        rooms = json.loads((source / f"processor_list/{name}.json").read_text())
+        rooms["processors"].append({"processor_type": "minecraft:rule", "rules": [
+            {"input_predicate": {"predicate_type": "minecraft:block_match", "block": ore if ":" in ore else f"minecraft:{ore}"},
+             "location_predicate": {"predicate_type": "minecraft:always_true"}, "output_state": block(rock)}
+            for ore, rock in swaps.items()]})
+        write(f"{ISS}/worldgen/processor_list/{name}.json", rooms)
 
     # The bell that calls Tyros. Iron's wants an echo shard, and nothing in the pack gives one.
     write(f"{ISS}/recipe/cinderous_soulcaller.json", {
