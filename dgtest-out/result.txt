@@ -1,2 +1,0 @@
-OK: the server is up
-PASS: the server started, ran, saved and stopped.
