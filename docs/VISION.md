@@ -68,6 +68,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The style is Roman and alchemical, but futuristic and arcane, in purple.
 - The first chapter, The Terms, explains prestige to players. Update it whenever a prestige rule changes.
 - Players never see raw commands, category ids or stage ids.
+- A quest that asks for something made of wood takes any tree's version, such as any wooden barrel (2026-12-25). The two Cold Athanor station quests take crimson or warped.
 - There are extra chapters, including quality-of-life ones (storage, movement, building) with mods to match.
 
 ## Not decided yet

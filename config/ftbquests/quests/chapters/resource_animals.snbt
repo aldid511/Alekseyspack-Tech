@@ -325,8 +325,11 @@
 				{
 					id: "52F308D29F2EB89B"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(productivebees:advanced_oak_beehive)item(productivebees:advanced_spruce_beehive)item(productivebees:advanced_birch_beehive)item(productivebees:advanced_jungle_beehive)item(productivebees:advanced_acacia_beehive)item(productivebees:advanced_dark_oak_beehive)item(productivebees:advanced_mangrove_beehive)item(productivebees:advanced_cherry_beehive)item(productivebees:advanced_bamboo_beehive)item(productivebees:advanced_crimson_beehive)item(productivebees:advanced_warped_beehive))"
+						}
 						count: 1
-						id: "productivebees:advanced_oak_beehive"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}

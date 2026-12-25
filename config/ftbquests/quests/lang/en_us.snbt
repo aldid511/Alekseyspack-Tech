@@ -73,7 +73,7 @@
 	]
 	quest.0396FEBDC50B20B3.title: "Tithe of Thought"
 	quest.03C2EA239C18DFB0.quest_desc: [
-		"Silkworms from leaves, string, then a crimson sieve."
+		"Silkworms from leaves, string, then a crimson or warped sieve."
 	]
 	quest.03C2EA239C18DFB0.title: "Sifting the Ashes"
 	quest.03FE9795096BB208.quest_desc: [
@@ -767,9 +767,9 @@
 	]
 	quest.2B7868D18A5DF9D0.title: "Tithe of Other Worlds"
 	quest.2B865C021EE7CBB0.quest_desc: [
-		"Oak saplings."
+		"Saplings of any tree."
 		""
-		"16 x Bale of Oak Saplings: 8 Oak Saplings around one string."
+		"16 x Bale of Saplings: 8 Saplings around one string."
 		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.2B865C021EE7CBB0.title: "A Forest"
@@ -1394,7 +1394,7 @@
 	]
 	quest.5451FFE32D279797.title: "The Altar"
 	quest.54952CC2E7CB33B6.quest_desc: [
-		"A crimson barrel. Nether wart and weeping vines rot in it."
+		"A crimson or warped barrel. Nether wart and weeping vines rot in it."
 	]
 	quest.54952CC2E7CB33B6.title: "A Red Barrel"
 	quest.54DE44FFAE0A9DDE.quest_desc: [
@@ -1864,7 +1864,7 @@
 	quest.75E2D8D7343A8B56.quest_desc: [
 		"Logs from your one tree."
 		""
-		"64 x Bale of Oak Logs: 8 Oak Logs around one string."
+		"64 x Bale of Logs: 8 Logs around one string."
 		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.75E2D8D7343A8B56.title: "Timber from One Tree"
@@ -2401,23 +2401,34 @@
 	reward.7FD5990AF42271B7.title: "2,500 Quintessence"
 	reward.7FE64F4B4283E626.title: "500 Quintessence"
 	task.006460933389BEE9.title: "Buy this Dispensation's key from the Triumvirate"
+	task.00D8F47F433BC9C1.title: "Logs of any tree"
 	task.02BC58488E99E3C0.title: "Buy this Dispensation's key from the Triumvirate"
 	task.0345ECC166843814.title: "Buy this Dispensation's key from the Triumvirate"
 	task.0481B7E19AF2D70C.title: "Start a run on this island"
+	task.091BECBF987CEF57.title: "A crimson or warped barrel"
 	task.136A02957CB3FF43.title: "Start a run on this island"
+	task.14920584DD325988.title: "Any wooden sieve"
 	task.15C6FA6052A22432.title: "Hear the envoy's verdict"
 	task.17F8D0CCA5CCD6E2.title: "Start a run on this island"
 	task.1CEB640C4EF2F23A.title: "Enter the Nether"
+	task.1DD7E5705CD3E7E5.title: "Any wooden barrel"
 	task.242F476FD3CE119D.title: "Start a run on this island"
 	task.27B1933BD9279571.title: "Hear the envoy's verdict"
+	task.2A45DBCFAAF606B9.title: "Crimson or warped stems"
 	task.3B18576FDF5A474A.title: "Finish the Great Work"
 	task.4BEEBA8CC7692A08.title: "Buy this Dispensation's key from the Triumvirate"
+	task.518B175CFE7D6A4C.title: "Logs of any Overworld tree"
+	task.52F308D29F2EB89B.title: "Any advanced beehive"
+	task.54D135AC47B68709.title: "Any wooden crucible"
+	task.583DD92CED5F250A.title: "A crimson or warped sieve"
 	task.6075C5132AA454CC.title: "Buy this Dispensation's key from the Triumvirate"
 	task.6465A84624E589DC.title: "Buy this Dispensation's key from the Triumvirate"
 	task.65FC1A7D2DD1F423.title: "Buy this Dispensation's key from the Triumvirate"
 	task.6B0BA9F6FCAB7659.title: "Start a run on this island"
 	task.6C5BD583D39FFC0A.title: "Enter the End"
+	task.75BBFBAE83D15368.title: "Any wooden drawers"
 	task.766583E18439EEBC.title: "Start a run on this island"
 	task.789B4B6E5E4D568D.title: "Start a run on this island"
 	task.79F0DF999C8C337A.title: "Buy this Dispensation's key from the Triumvirate"
+	task.7AC68AB271E7EC09.title: "Any wooden compressed sieve"
 }

@@ -106,8 +106,11 @@
 					count: 4L
 					id: "75BBFBAE83D15368"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(functionalstorage:oak_1)item(functionalstorage:spruce_1)item(functionalstorage:birch_1)item(functionalstorage:jungle_1)item(functionalstorage:acacia_1)item(functionalstorage:dark_oak_1)item(functionalstorage:mangrove_1)item(functionalstorage:cherry_1)item(functionalstorage:crimson_1)item(functionalstorage:warped_1))"
+						}
 						count: 1
-						id: "functionalstorage:oak_1"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}

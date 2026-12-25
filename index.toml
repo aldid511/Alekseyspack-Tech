@@ -34,11 +34,11 @@ hash = "3521a3e4bb6ee4389d75481c4491849abe778d725873a2092b4f4f02833098c8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_cold_athanor.snbt"
-hash = "ce5f47606b7d851e09ec9316ac31975174c8c02052069c25a6fb8757e76b8a9d"
+hash = "f453e2b43578b884d297e7e94a97266d68777bea9f55e520e79cabca1e2ee9d1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_life.snbt"
-hash = "588df166d24cae6e1ce17a9e7c788b47d8488de54250402d5739101ba4efb5d1"
+hash = "d9193a672d9fb67b0c7a0509ec0f1e5ff35dcdec01641102ba5224f3bfc20322"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magnum_opus.snbt"
@@ -58,7 +58,7 @@ hash = "4b5382d55ea8662143932a02bc38c7f68580657ee1c9fc088487f04cf0f3e67a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ores_from_dust.snbt"
-hash = "8254619fb8e8da581445f58e333b6ba3a559f7d40d50cb415d3cfe69653b13ff"
+hash = "bed62b394d424158a37826d1115f5ef8bc62b5774767862580494bef559e3c5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/prologue.snbt"
@@ -66,7 +66,7 @@ hash = "ee1bec9809e03c0a7fd5f6ba6ee1244cb767a746341a90cb9f0e134da578238d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/resource_animals.snbt"
-hash = "6522249fc7bd01ad3389ab0b1527cc6e1c891cae9f52709b481c6cf8f13b2a5f"
+hash = "3c34a0abc1090362be16c356cb52fab492b9b51df86e4f84b2ed3ed19ec9ae10"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sacrifice.snbt"
@@ -74,7 +74,7 @@ hash = "7b83ef481bedd2d41be33c8dbb74b98381b5897f2b0dd6e5000ffcc4cb87b3bf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
-hash = "60e71d658e4d4dbf2c7298d239b171c4d24a16e52920af903604868d29f6513a"
+hash = "961bf2268b9d4a38af1841b3b7b96765b35a3c50486f54a59222d2ccf3b9540c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/theurgy.snbt"
@@ -98,7 +98,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "387e8a6adc46b1812399698d81a6abe99ba3fbd9dc46a9ddddd77e769d6416e3"
+hash = "a1f9ebd8a64f223c6d85f06fa281683b301f8a931cc767d56ca20f98d31f1ef3"
 
 [[files]]
 file = "config/iris.properties"
@@ -983,7 +983,7 @@ hash = "e345331048c569f261241adf7a0a7db932a9a704fd1e76e2ebcddfe3c0b01371"
 
 [[files]]
 file = "kubejs/server_scripts/tribute_recipes.js"
-hash = "5a4881548060f4271af2b8584c3f244166e87af848026dec31c9999c9b215e04"
+hash = "6773ad2b26f7abfd1531e91bbf1b7590f04f7a5c20915e3f55eb50db1caa0f7a"
 
 [[files]]
 file = "kubejs/server_scripts/twerk_growth.js"
@@ -999,7 +999,7 @@ hash = "2488e52060da17de4a158af62d5b62a473fad9fef5973e4fc06d48bc35d64957"
 
 [[files]]
 file = "kubejs/startup_scripts/tribute_items.js"
-hash = "6c0229d4afa3f74f16757af33e2809c71dcd339fd95203b3de22ff793e090e4f"
+hash = "2fa91766f81ca5db1a7188c0090be3907430909cec7df710dbd2b45691a5198a"
 
 [[files]]
 file = "mods/ae2.pw.toml"

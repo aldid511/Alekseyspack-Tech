@@ -85,8 +85,11 @@
 					count: 16L
 					id: "2A45DBCFAAF606B9"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(minecraft:crimson_stem)item(minecraft:warped_stem))"
+						}
 						count: 1
-						id: "minecraft:crimson_stem"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -157,8 +160,11 @@
 				{
 					id: "091BECBF987CEF57"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:crimson_barrel)item(exdeorum:warped_barrel))"
+						}
 						count: 1
-						id: "exdeorum:crimson_barrel"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -223,8 +229,11 @@
 					count: 16L
 					id: "518B175CFE7D6A4C"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(minecraft:logs_that_burn)"
+						}
 						count: 1
-						id: "minecraft:oak_log"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -255,8 +264,11 @@
 				{
 					id: "583DD92CED5F250A"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:crimson_sieve)item(exdeorum:warped_sieve))"
+						}
 						count: 1
-						id: "exdeorum:crimson_sieve"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
