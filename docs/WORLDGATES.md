@@ -38,7 +38,7 @@ The code is CC BY-NC-ND 4.0 and the art is all rights reserved. The pack only li
 
 ## For testing
 
-`/testkit <tier>` (needs cheats) gives the gear that should just beat a dungeon's guardian and takes you there, also if the tiers below aren't done. Used again after the guardian fell, it leads to a fresh dungeon. The kits are in `TestKit.java` and are guesses from the guardians' health and damage. Switch to survival to fight.
+`/testkit <tier>` (needs cheats) gives gear that should beat a dungeon's guardian and takes you there, also if the tiers below aren't done. Used again after the guardian fell, it leads to a fresh dungeon. The kits are in `TestKit.java` and are guesses from the guardians' health and damage. Switch to survival to fight.
 
 ## How it works
 
