@@ -15,6 +15,7 @@ public class PrestigeScreen extends Screen {
 
     private Button button;
     private Button delete;
+    private Button home;
     private boolean sure;
 
     public PrestigeScreen() {
@@ -26,7 +27,12 @@ public class PrestigeScreen extends Screen {
         int px = (width - PW) / 2;
         int py = (height - PH) / 2;
         button = addRenderableWidget(new PrestigeUi.GoldButton(font, px + 10, py + PH - 52, PW - 20, 20, Component.empty(), b -> press()));
-        delete = addRenderableWidget(new PrestigeUi.GoldButton(font, px + 50, py + PH - 26, PW - 100, 18,
+        home = addRenderableWidget(new PrestigeUi.GoldButton(font, px + 10, py + PH - 26, PW / 2 - 13, 18,
+                Component.translatable("gui.alekseysprestige.set_home"), b -> {
+                    PacketDistributor.sendToServer(new ActionPayload(ActionPayload.Action.SET_HOME, ""));
+                    onClose();      // so the answer can be read
+                }));
+        delete = addRenderableWidget(new PrestigeUi.GoldButton(font, px + PW / 2 + 3, py + PH - 26, PW / 2 - 13, 18,
                 Component.translatable("gui.alekseysprestige.delete_island"), b -> minecraft.setScreen(new DeleteIslandScreen())));
         refresh();
     }
@@ -39,6 +45,7 @@ public class PrestigeScreen extends Screen {
     private void refresh() {
         PrestigeSyncPayload s = PrestigeState.get();
         delete.active = s.canDecide() && s.hasIsland() && !s.shopOpen();
+        home.active = s.canDecide() && s.hasIsland();
         button.active = s.canDecide() && (s.shopOpen() || s.runPoints() > 0);
         button.setMessage(Component.translatable("gui.alekseysprestige." + (s.shopOpen() ? "open_shop" : sure ? "button_sure" : "button")));
     }
