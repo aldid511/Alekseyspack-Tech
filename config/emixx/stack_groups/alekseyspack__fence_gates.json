@@ -1,7 +1,0 @@
-{
-  "name": "Fence gates",
-  "id": "alekseyspack:fence_gates",
-  "includes": [
-    "#item:minecraft:fence_gates"
-  ]
-}
