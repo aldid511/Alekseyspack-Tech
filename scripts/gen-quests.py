@@ -186,7 +186,7 @@ def chapter_art(filename, title, spec, pos, main_keys):
 # Task titles that would otherwise show a raw stage or dimension id.
 STAGE_TITLES = {
     "prestige_key_": f"Buy this {hand_layout.NAMES['keyed']}'s key from the Triumvirate",
-    "prestige_island_": "Start a run on this island",
+    "prestige_island_": "Click to start your run here",
     "prestige_ending_": "Hear the envoy's verdict",
     "prestige_endless": "Finish the Great Work",
 }
@@ -246,8 +246,9 @@ def write_tributes():
         path = id.split(":")[1]
         tribute_texture(path.split("_")[0], tribute.GOODS[src][1]).save(art / f"{path}.png")
         items.append(f"  event.create('{id}').displayName('{name}').texture('alekseyspack:item/tribute/{path}')")
-        recipes.append(f"  event.shaped('{id}', ['XXX', 'XSX', 'XXX'], {{ X: '{src}', S: 'minecraft:string' }})" if per > 1
-                       else f"  event.shapeless('{id}', ['{src}', 'minecraft:string'])")
+        take = "#" + tribute.ANY_TREE[src] if src in tribute.ANY_TREE else src
+        recipes.append(f"  event.shaped('{id}', ['XXX', 'XSX', 'XXX'], {{ X: '{take}', S: 'minecraft:string' }})" if per > 1
+                       else f"  event.shapeless('{id}', ['{take}', 'minecraft:string'])")
     (ROOT / "kubejs/startup_scripts/tribute_items.js").write_text(
         note + "StartupEvents.registry('item', function (event) {\n" + "\n".join(items) + "\n})\n")
     (ROOT / "kubejs/server_scripts/tribute_recipes.js").write_text(
@@ -392,6 +393,11 @@ def build(known_ids):
                 task = {"id": qid(filename, q.key, "task", str(n)), "type": t["type"]}
                 if t["type"] == "item":
                     task["item"] = item_stack(check_id(t["id"]), t.get("components"))
+                    if t.get("filter"):
+                        for i in t["ids"]:
+                            check_id(i)
+                        task["item"] = item_stack("ftbfiltersystem:smart_filter", {"ftbfiltersystem:filter": t["filter"]})
+                        lang[f"task.{task['id']}.title"] = t["label"]
                     if t.get("components"):
                         task["match_components"] = "fuzzy"
                     if t["count"] > 1:
@@ -408,7 +414,8 @@ def build(known_ids):
                     task["stage"] = t["stage"]
                     task["team_stage"] = True
                     lang[f"task.{task['id']}.title"] = next(v for k, v in STAGE_TITLES.items() if t["stage"].startswith(k))
-                    task["icon"] = {"id": "minecraft:tripwire_hook"}
+                    task["icon"] = {"id": "alekseysprestige:island_tick" if t["stage"].startswith("prestige_island_")
+                                    else "minecraft:tripwire_hook"}
                 elif t["type"] == "dimension":
                     task["dimension"] = t["dimension"]
                     lang[f"task.{task['id']}.title"] = DIMENSION_TITLES[t["dimension"]]

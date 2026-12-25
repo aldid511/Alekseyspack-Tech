@@ -62,8 +62,11 @@
 				{
 					id: "6DD90944D0C298FC"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:flint_mesh)item(exdeorum:iron_mesh)item(exdeorum:diamond_mesh)item(exdeorum:netherite_mesh))"
+						}
 						count: 1
-						id: "exdeorum:flint_mesh"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -234,8 +237,11 @@
 				{
 					id: "4FBC28D181F64886"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:iron_mesh)item(exdeorum:diamond_mesh)item(exdeorum:netherite_mesh))"
+						}
 						count: 1
-						id: "exdeorum:iron_mesh"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -265,8 +271,11 @@
 				{
 					id: "37659172FFE90E9D"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:iron_hammer)item(exdeorum:diamond_hammer)item(exdeorum:netherite_hammer))"
+						}
 						count: 1
-						id: "exdeorum:iron_hammer"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -409,8 +418,11 @@
 				{
 					id: "7AC68AB271E7EC09"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:oak_compressed_sieve)item(exdeorum:spruce_compressed_sieve)item(exdeorum:birch_compressed_sieve)item(exdeorum:jungle_compressed_sieve)item(exdeorum:acacia_compressed_sieve)item(exdeorum:dark_oak_compressed_sieve)item(exdeorum:mangrove_compressed_sieve)item(exdeorum:cherry_compressed_sieve)item(exdeorum:bamboo_compressed_sieve)item(exdeorum:crimson_compressed_sieve)item(exdeorum:warped_compressed_sieve))"
+						}
 						count: 1
-						id: "exdeorum:oak_compressed_sieve"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}

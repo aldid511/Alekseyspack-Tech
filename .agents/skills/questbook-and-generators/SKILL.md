@@ -50,6 +50,4 @@ Only run `packwiz refresh` during the single-thread completion step or in `@veri
 
 ```bash
 packwiz refresh
-python3 scripts/test-worlds/preserve.py index.toml "saves/TechTest/"
-packwiz refresh
 ```

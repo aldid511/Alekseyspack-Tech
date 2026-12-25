@@ -163,6 +163,18 @@ public final class PrestigeActions {
         if (before == null || !before.team().equals(now.team()) || before.run() > now.run()) return;
 
         data.lab(player.getUUID()).paid.clear();     // quests pay hub EMC again in the new run
+        wipe(player);
+        player.removeTag("end_access");         // from the Twelve Eyes quest, which is reset too
+        if (mine.data().home == null) {
+            toHub(player, true);
+        } else {
+            player.setRespawnPosition(player.server.overworld().dimension(), null, 0f, false, false);  // not the old bed
+            goHome(player, mine.data());
+        }
+    }
+
+    /** Takes everything a player carries: items, ender chest, island EMC (unless the team pools it) and XP. */
+    private static void wipe(ServerPlayer player) {
         player.closeContainer();
         player.getInventory().clearContent();
         player.getEnderChestInventory().clearContent();
@@ -181,14 +193,7 @@ public final class PrestigeActions {
         player.clearFire();
         player.setHealth(player.getMaxHealth());
         player.getFoodData().setFoodLevel(20);
-        player.removeTag("end_access");         // from the Twelve Eyes quest, which is reset too
         giveQuestBook(player);                  // went with the inventory
-        if (mine.data().home == null) {
-            toHub(player, true);
-        } else {
-            player.setRespawnPosition(player.server.overworld().dimension(), null, 0f, false, false);  // not the old bed
-            goHome(player, mine.data());
-        }
     }
 
     /** The FTB Quests book, for a new player and at the start of each run. */
@@ -288,6 +293,27 @@ public final class PrestigeActions {
         }
     }
 
+    /** A click on an island's quest: asks "begin here?" if this player can start it now, and otherwise says why not. */
+    public static void askIsland(ServerPlayer player, String id) {
+        Teams.Mine mine = Teams.of(player).orElse(null);
+        Catalogue.Island island = Catalogue.load(player.server).island(id).orElse(null);
+        if (mine == null || island == null) return;
+        TeamPrestige team = mine.data();
+        if (team.home != null) {
+            tell(player, "have_island");
+        } else if (team.shopOpen) {
+            tell(player, "wait_shop");
+        } else if (!mine.canDecide(player)) {
+            tell(player, "wait_island");
+        } else if (!Hub.contains(player)) {
+            tell(player, "island_from_hub");
+        } else if (!isOpen(player.server, island)) {
+            tell(player, "sealed", island.chapter());
+        } else {
+            PacketDistributor.sendToPlayer(player, new OpenScreenPayload(OpenScreenPayload.ISLANDS, id));
+        }
+    }
+
     public static void chooseIsland(ServerPlayer player, String id) {
         Teams.Mine mine = Teams.of(player).orElse(null);
         if (mine == null || !Hub.contains(player)) return;
@@ -313,10 +339,115 @@ public final class PrestigeActions {
         team.island = id;
         team.home = placed.spawn();
         team.homeYaw = placed.yaw();
+        team.start = team.home;
+        team.startYaw = team.homeYaw;
         changed(mine);
         for (ServerPlayer member : mine.online()) {
             if (Hub.contains(member)) goHome(member, team);
         }
+    }
+
+    /**
+     * Gives up this run's island so another can be picked. It takes what the team carries too (inventory, ender chest, XP,
+     * island EMC), so starter chests can't be collected again and again. Quests and points stay. The island's blocks stay
+     * in the world, far from everything, with no way back.
+     */
+    public static void deleteIsland(ServerPlayer player) {
+        Teams.Mine mine = Teams.of(player).orElse(null);
+        if (mine == null) return;
+        TeamPrestige team = mine.data();
+        if (team.home == null || team.shopOpen) return;
+        if (!mine.canDecide(player)) {
+            tell(player, "officers_only");
+            return;
+        }
+        if (mine.online().stream().anyMatch(m -> m.level().dimension() == Depths.LEVEL)) {
+            tell(player, "delete_from_dungeon");
+            return;
+        }
+        team.island = "";
+        team.home = null;
+        team.deleted++;
+        team.toMove.clear();
+        mine.team().getMembers().forEach(id -> team.toMove.add(id.toString()));
+        if (ModList.get().isLoaded(TEAM_EMC)) {     // pooled, so wiped once for everyone, as at a prestige
+            Set<UUID> everyone = new HashSet<>(mine.team().getMembers());
+            for (ServerPlayer member : mine.online()) everyone.add(member.getUUID());
+            TeamEmc.wipe(everyone);
+        }
+        for (ServerPlayer member : mine.online()) {
+            team.toMove.add(member.getUUID().toString());
+            moveOff(member, team);
+            tell(member, "island_deleted");
+        }
+        changed(mine);
+    }
+
+    /** Takes a member off a deleted island, bed and all. Someone dead is moved when they respawn. */
+    public static void moveOff(ServerPlayer player, TeamPrestige team) {
+        if (!team.toMove.contains(player.getUUID().toString())) return;
+        player.setRespawnPosition(player.server.overworld().dimension(), null, 0f, false, false);
+        if (player.isDeadOrDying()) return;
+        team.toMove.remove(player.getUUID().toString());
+        player.closeContainer();
+        player.stopRiding();
+        player.resetFallDistance();
+        wipe(player);
+        toHub(player, false);
+        PrestigeData.get(player.server).setDirty();
+    }
+
+    /**
+     * Moves this run's home to where the player stands, anywhere on their own island. A party's leader or officers decide it,
+     * a player alone always can. It becomes the player's respawn point too, until they next sleep in a bed.
+     */
+    public static void setHome(ServerPlayer player) {
+        Teams.Mine mine = Teams.of(player).orElse(null);
+        if (mine == null) return;
+        TeamPrestige team = mine.data();
+        if (team.home == null) {
+            tell(player, "home_no_island");
+            return;
+        }
+        if (!mine.canDecide(player)) {
+            tell(player, "officers_only");
+            return;
+        }
+        ServerLevel level = player.server.overworld();
+        BlockPos spot = BlockPos.containing(player.getX(), player.getY() + 0.5, player.getZ());     // on top of a slab
+        if (player.level() != level || Hub.contains(player) || !sameIsland(spot, team.home)) {
+            tell(player, "home_not_island");
+            return;
+        }
+        if (!player.onGround() || player.isPassenger() || player.isInLava()) {
+            tell(player, "home_no_footing");
+            return;
+        }
+        if (team.start == null) {       // from before homes could move
+            team.start = team.home;
+            team.startYaw = team.homeYaw;
+        }
+        team.home = spot;
+        team.homeYaw = player.getYRot();
+        player.setRespawnPosition(level.dimension(), spot, team.homeYaw, true, false);
+        changed(mine);
+        for (ServerPlayer member : mine.online()) tell(member, "home_set");
+    }
+
+    /** Islands stand in a row, ISLAND_SPACING apart. Each one's ground reaches halfway to the next. */
+    private static boolean sameIsland(BlockPos a, BlockPos b) {
+        return Math.floorDiv(a.getX() + ISLAND_SPACING / 2, ISLAND_SPACING) == Math.floorDiv(b.getX() + ISLAND_SPACING / 2, ISLAND_SPACING)
+                && Math.floorDiv(a.getZ() - ISLAND_Z + ISLAND_SPACING / 2, ISLAND_SPACING)
+                == Math.floorDiv(b.getZ() - ISLAND_Z + ISLAND_SPACING / 2, ISLAND_SPACING);
+    }
+
+    /** Whether there is anything to land on: the floor of a home someone chose may have been mined since. */
+    private static boolean hasFloor(ServerLevel level, BlockPos spot) {
+        for (int down = 0; down <= 8; down++) {
+            BlockPos pos = spot.below(down);
+            if (!level.getBlockState(pos).getCollisionShape(level, pos).isEmpty()) return true;
+        }
+        return false;
     }
 
     /** To this run's island, or to the hub while the team has none. */
@@ -328,13 +459,20 @@ public final class PrestigeActions {
 
     private static void goHome(ServerPlayer player, TeamPrestige team) {
         ServerLevel level = player.server.overworld();
-        // A bed stays the respawn point. Forced ones are the hub's, Skyblock Builder's or an earlier home.
-        if (player.getRespawnPosition() == null || player.isRespawnForced()) {
-            player.setRespawnPosition(level.dimension(), team.home, team.homeYaw, true, false);
+        BlockPos home = team.home;
+        float yaw = team.homeYaw;
+        if (team.start != null && !hasFloor(level, home)) {     // don't drop them into the void
+            home = team.start;
+            yaw = team.startYaw;
+            tell(player, "home_gone");
         }
-        BlockPos feet = Hub.clearSpot(level, team.home);     // they may have built on it
+        // A bed stays the respawn point. Forced ones are the hub's, Skyblock Builder's or a home.
+        if (player.getRespawnPosition() == null || player.isRespawnForced()) {
+            player.setRespawnPosition(level.dimension(), home, yaw, true, false);
+        }
+        BlockPos feet = Hub.clearSpot(level, home);     // they may have built on it
         player.stopRiding();
-        player.teleportTo(level, feet.getX() + 0.5, feet.getY(), feet.getZ() + 0.5, team.homeYaw, 0f);
+        player.teleportTo(level, feet.getX() + 0.5, feet.getY(), feet.getZ() + 0.5, yaw, 0f);
         player.resetFallDistance();
         player.playNotifySound(PrestigeSounds.GATE_TRAVEL.get(), SoundSource.PLAYERS, 0.8f, 1f);
     }
@@ -357,7 +495,12 @@ public final class PrestigeActions {
         Teams.Mine mine = Teams.of(player).orElse(null);
         if (mine == null) return;
         TeamPrestige team = mine.data();
-        if (team.home == null && team.runs == 0 && !PrestigeData.get(player.server).startInHub) return;   // the old way of starting
+        if (team.toMove.remove(player.getUUID().toString())) {     // their island was deleted while they were dead or away
+            wipe(player);
+            toHub(player, false);
+            return;
+        }
+        if (team.home == null && team.runs == 0 && team.deleted == 0 && !PrestigeData.get(player.server).startInHub) return;   // the old way of starting
         if (before.bed() != null) {
             player.setRespawnPosition(before.bedLevel(), before.bed(), before.bedYaw(), false, false);
             player.teleportTo(before.level(), before.pos().x, before.pos().y, before.pos().z, before.yaw(), 0f);
@@ -383,7 +526,7 @@ public final class PrestigeActions {
             return;
         }
         TeamPrestige team = mine.data();
-        if (team.home == null && team.runs == 0 && !Hub.contains(player) && !PrestigeData.get(player.server).startInHub) {
+        if (team.home == null && team.runs == 0 && team.deleted == 0 && !Hub.contains(player) && !PrestigeData.get(player.server).startInHub) {
             if (player.level() != player.server.overworld() || !player.onGround()) {
                 tell(player, "stand_at_home");
                 return;

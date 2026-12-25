@@ -10,8 +10,8 @@ recipe, texture, EMC 0).
 GOODS = {
     "minecraft:cobblestone": ("Cobblestone", (128, 128, 132)),
     "minecraft:dirt": ("Dirt", (134, 96, 67)),
-    "minecraft:oak_log": ("Oak Logs", (160, 128, 76)),
-    "minecraft:oak_sapling": ("Oak Saplings", (86, 140, 58)),
+    "minecraft:oak_log": ("Logs", (160, 128, 76)),
+    "minecraft:oak_sapling": ("Saplings", (86, 140, 58)),
     "minecraft:apple": ("Apples", (192, 52, 44)),
     "minecraft:netherrack": ("Netherrack", (122, 52, 52)),
     "minecraft:nether_wart": ("Nether Wart", (156, 30, 40)),
@@ -47,6 +47,9 @@ GOODS = {
     "rftoolsdim:empty_dimlet": ("Empty Dimlets", (90, 130, 200)),
 }
 BALE = 8
+
+# Goods any tree's version goes into: source item -> the tag its recipe takes
+ANY_TREE = {"minecraft:oak_log": "minecraft:logs_that_burn", "minecraft:oak_sapling": "minecraft:saplings"}
 
 # Liquids that are only made by processing: (name, the bucket, which gets no EMC either)
 FLUIDS = {

@@ -1,0 +1,7 @@
+{
+  "name": "Crop essences",
+  "id": "alekseyspack:crop_essences",
+  "includes": [
+    "#item:alekseyspack:emi/crop_essences"
+  ]
+}

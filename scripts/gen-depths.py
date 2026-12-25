@@ -17,7 +17,7 @@ CELL_BLOCKS = 1024       # DungeonPlacement.java: CELL chunks
 UNDEAD = [("zombie", 90, 3), ("skeleton", 90, 3), ("spider", 50, 2)]
 COLD = [("stray", 100, 3), ("skeleton", 40, 2)]
 DUNGEONS = [
-    (ISS, "mangrove_hut", "drowned_mire", 0.8, 0x1E2B3A, 0x22393A, ("mud", "packed_mud"), UNDEAD + [("witch", 10, 1)]),
+    (ISS, "mangrove_hut", "drowned_mire", 0.8, 0x1E2B3A, 0x22393A, ("mud", "packed_mud"), UNDEAD),
     (ISS, "pyromancer_tower", "cinder_flats", 0.8, 0x2E1149, 0x3A1C3E, ("basalt", "blackstone"), UNDEAD),
     (ISS, "evoker_fort", "ashen_barrens", 0.8, 0x2E1149, 0x33204F, ("coarse_dirt", "tuff"), UNDEAD),
     (ISS, "ice_spider_den", "webbed_glacier", 0.0, 0x3A2A5C, 0x7E6A99, ("snow_block", "packed_ice"), COLD),

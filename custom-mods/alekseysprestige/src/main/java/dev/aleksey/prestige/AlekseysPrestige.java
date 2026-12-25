@@ -3,6 +3,7 @@ package dev.aleksey.prestige;
 import dev.aleksey.prestige.depths.Depths;
 import dev.aleksey.prestige.hub.Sculptures;
 import dev.aleksey.prestige.lab.LabMark;
+import dev.aleksey.prestige.lab.PlacedMarks;
 import dev.aleksey.prestige.orrery.Orrery;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.bus.api.IEventBus;
@@ -23,7 +24,9 @@ public class AlekseysPrestige {
         PrestigeSounds.register(modBus);
         Orrery.register(modBus);
         LabMark.register(modBus);
+        PlacedMarks.register(modBus);
         Depths.register(modBus);
+        IslandTick.register(modBus);
         // Everything else registers itself through @EventBusSubscriber classes.
     }
 

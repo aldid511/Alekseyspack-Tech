@@ -38,6 +38,31 @@ def item(id, count=1):
     return {"type": "item", "id": id, "count": count}
 
 
+# Every vanilla tree. Items made per tree go by these names.
+TREES = ["oak", "spruce", "birch", "jungle", "acacia", "dark_oak", "mangrove", "cherry", "bamboo", "crimson", "warped"]
+NETHER_TREES = ["crimson", "warped"]
+
+
+def any_of(label, pattern, count=1, trees=TREES):
+    """Item task any of the trees' versions completes, such as pattern "exdeorum:{}_barrel". `trees` fills the pattern.
+
+    Needs FTB Filter System and FTB XMod Compat. `label` is the task's title; "id" is the variant it falls back to.
+    """
+    ids = [pattern.format(t) for t in trees]
+    return dict(item(ids[0], count), label=label, filter="or(%s)" % "".join(f"item({i})" for i in ids), ids=ids)
+
+
+# Tools and parts that come in tiers: a quest takes its own tier or any better one unless it says otherwise.
+HAMMERS = ["wooden", "stone", "golden", "iron", "diamond", "netherite"]
+MESHES = ["string", "flint", "iron", "golden", "diamond", "netherite"]
+RODS = ["starter", "basic", "hardened", "blazing", "niotic", "spirited", "nitro"]
+
+
+def any_tag(label, tag, count=1):
+    """Item task anything in an item tag completes. "id" is only the tag's everyday example."""
+    return dict(item(tag[0], count), label=label, filter=f"item_tag({tag[1]})", ids=[tag[0]])
+
+
 def part(id, components, count=1):
     """Item task for one variant of an item (a chicken type, a comb type). Extra components are ignored."""
     return {"type": "item", "id": id, "count": count, "components": components}
@@ -132,6 +157,8 @@ ED = "exdeorum"
 CR = "create"
 IE = "immersiveengineering"
 MEK = "mekanism"
+# Overworld logs and wood, stripped or not (crimson and warped stems do not burn)
+LOGS = ("minecraft:oak_log", "minecraft:logs_that_burn")
 
 # (filename, title, icon, quests)
 CHAPTERS = []
@@ -148,19 +175,19 @@ c = chapter("island_life", "1. Exile", f"{ED}:crook")
 c += [
     Q("welcome", "Well, Here We Are", [check()], shape="gear", size=2.0,
       rewards=[give("minecraft:bread", 8)]),
-    Q("crook", "Crook", [item(f"{ED}:crook")], ["welcome"]),
-    Q("barrel", "Rot Barrel", [item(f"{ED}:oak_barrel")], ["welcome"]),
+    Q("crook", "Crook", [any_of("Any crook", f"{ED}:{{}}", trees=["crook", "bone_crook"])], ["welcome"]),
+    Q("barrel", "Rot Barrel", [any_of("Any wooden barrel", f"{ED}:{{}}_barrel")], ["welcome"]),
     Q("dirt", "Room to Breathe", [item("minecraft:dirt", 32)], ["barrel"],
       rewards=[xp(2)]),
     Q("silkworm", "Worms!", [item(f"{ED}:silkworm")], ["crook"]),
     Q("string", "String", [item("minecraft:string", 8)], ["silkworm"]),
     Q("cobble", "Cobble", [item("minecraft:cobblestone", 16)], ["sieve", "isle_old_school"], any_dep=True),
-    Q("water_crucible", "Leaf Soup", [item(f"{ED}:oak_crucible")], ["crook"]),
-    Q("hammer", "Smash", [item(f"{ED}:wooden_hammer")], ["cobble"]),
+    Q("water_crucible", "Leaf Soup", [any_of("Any wooden crucible", f"{ED}:{{}}_crucible")], ["crook"]),
+    Q("hammer", "Smash", [any_of("Any hammer", f"{ED}:{{}}_hammer", trees=HAMMERS)], ["cobble"]),
     Q("gravel", "A Pile of Rubble", [item("minecraft:gravel", 32), item("minecraft:sand", 32), item(f"{ED}:dust", 16)], ["hammer"],
       rewards=[xp(3)]),
-    Q("sieve", "The Sieve", [item(f"{ED}:oak_sieve"), item(f"{ED}:string_mesh")], ["string", "dirt"], shape="hexagon", size=1.5),
-    Q("porcelain", "Porcelain", [item(f"{ED}:porcelain_clay_ball", 8)], ["sieve", "gravel"]),
+    Q("sieve", "The Sieve", [any_of("Any wooden sieve", f"{ED}:{{}}_sieve"), any_of("Any mesh", f"{ED}:{{}}_mesh", trees=MESHES)], ["string", "dirt"], shape="hexagon", size=1.5),
+    Q("porcelain", "Porcelain", [item(f"{ED}:porcelain_clay_ball", 7)], ["sieve", "gravel"]),
     Q("lava_crucible", "Hot Pot", [item(f"{ED}:porcelain_crucible")], ["porcelain"]),
     Q("cobblegen", "Infinite Rocks", [check()], ["lava_crucible", "water_crucible"], shape="diamond", rewards=[xp(5)]),
 ]
@@ -168,16 +195,16 @@ c += [
 # ---------------------------------------------------------------- 2
 c = chapter("ores_from_dust", "2. Sifting", f"{ED}:iron_ore_chunk")
 c += [
-    Q("flint_mesh", "Flint Mesh", [item(f"{ED}:flint_mesh")], ["sieve"], shape="hexagon"),
+    Q("flint_mesh", "Flint Mesh", [any_of("A flint mesh or better", f"{ED}:{{}}_mesh", trees=["flint", "iron", "diamond", "netherite"])], ["sieve"], shape="hexagon"),
     Q("iron", "Iron", [item(f"{ED}:iron_ore_chunk", 4), item("minecraft:iron_ingot", 8)], ["flint_mesh"], rewards=[xp(3)]),
     Q("copper", "Copper", [item(f"{ED}:copper_ore_chunk", 4), item("minecraft:copper_ingot", 8)], ["flint_mesh"]),
     Q("gold", "Gold", [item(f"{ED}:gold_ore_chunk", 4), item("minecraft:gold_ingot", 8)], ["flint_mesh"]),
-    Q("iron_mesh", "Iron Mesh", [item(f"{ED}:iron_mesh")], ["iron"], shape="hexagon"),
-    Q("stone_hammer", "A Hammer That Lasts", [item(f"{ED}:iron_hammer")], ["iron"]),
+    Q("iron_mesh", "Iron Mesh", [any_of("An iron mesh or better", f"{ED}:{{}}_mesh", trees=["iron", "diamond", "netherite"])], ["iron"], shape="hexagon"),
+    Q("stone_hammer", "A Hammer That Lasts", [any_of("An iron hammer or better", f"{ED}:{{}}_hammer", trees=["iron", "diamond", "netherite"])], ["iron"]),
     Q("redstone", "Redstone", [item("minecraft:redstone", 32)], ["iron_mesh"]),
     Q("diamond", "Shiny", [item("minecraft:diamond")], ["iron_mesh"], rewards=[xp(5)]),
     Q("prosperity", "Prosperity Shards", [item(f"{MA}:prosperity_shard", 4)], ["iron_mesh"]),
-    Q("compressed", "Bigger Sieve", [item(f"{ED}:oak_compressed_sieve")], ["iron_mesh"], optional=True),
+    Q("compressed", "Bigger Sieve", [any_of("Any wooden compressed sieve", f"{ED}:{{}}_compressed_sieve")], ["iron_mesh"], optional=True),
     Q("mech_sieve", "Let a Machine Do It", [item(f"{ED}:mechanical_sieve")], ["redstone"], shape="gear"),
 ]
 
@@ -186,7 +213,7 @@ c = chapter("mystical_breeding", "3. Crop Sticks", f"{MA}:inferium_essence")
 c += [
     Q("inferium_essence", "Inferium", [item(f"{MA}:inferium_essence", 16)], ["sieve"], shape="hexagon", size=1.5),
     Q("inferium_seeds", "The Only Seed You Can Craft", [item(f"{MA}:inferium_seeds", 2)], ["inferium_essence"]),
-    Q("crop_sticks", "Crop Sticks", [item("agricraft:wooden_crop_sticks", 16)], ["inferium_essence"]),
+    Q("crop_sticks", "Crop Sticks", [any_of("Any crop sticks", "agricraft:{}_crop_sticks", 16, ["wooden", "iron", "obsidian"])], ["inferium_essence"]),
     Q("analyzer", "Know Your Seeds", [item("agricraft:seed_analyzer"), item("agricraft:journal")], ["crop_sticks"]),
     Q("first_cross", "The Elements", [item(f"{MA}:air_essence"), item(f"{MA}:earth_essence"),
                                       item(f"{MA}:water_essence"), item(f"{MA}:fire_essence")],
@@ -235,9 +262,9 @@ c += [
     Q("iron_chicken", "A Hen That Lays Iron", [chicken(203)], ["chicken_breeder"], shape="diamond", size=1.5),
     Q("gold_chicken", "Gold", [chicken(300)], ["iron_chicken"], optional=True),
     Q("diamond_chicken", "Diamond", [chicken(301)], ["gold_chicken"], optional=True),
-    Q("bees", "A Proper Hive", [item("productivebees:advanced_oak_beehive")], ["iron"], shape="hexagon",
+    Q("bees", "A Proper Hive", [any_of("Any advanced beehive", "productivebees:advanced_{}_beehive")], ["iron"], shape="hexagon",
       rewards=[give("minecraft:bee_spawn_egg", 2)]),
-    Q("bee_cage", "Bee Cages", [item("productivebees:bee_cage", 4)], ["bees"]),
+    Q("bee_cage", "Bee Cages", [any_of("Bee cages or sturdy bee cages", "productivebees:{}", 4, ["bee_cage", "sturdy_bee_cage"])], ["bees"]),
     Q("centrifuge", "Spin the Comb", [item("productivebees:centrifuge")], ["bees"]),
     Q("bee_breeding", "A Bee That Makes Iron", [comb("iron", 8)], ["bee_cage", "centrifuge"], shape="diamond", size=1.5),
     Q("redstone_bee", "Redstone", [comb("redstone", 8)], ["bee_breeding"], optional=True),
@@ -273,9 +300,9 @@ c += [
     Q("injection", "Chemical Injection", [item(f"{MEK}:chemical_injection_chamber")], ["purification"]),
     Q("five_x", "Five", [item(f"{MEK}:chemical_dissolution_chamber"), item(f"{MEK}:chemical_washer"),
                          item(f"{MEK}:chemical_crystallizer")], ["injection"], shape="diamond", size=1.5, rewards=[xp(20)]),
-    Q("energy_cube", "Battery", [item(f"{MEK}:basic_energy_cube")], ["casing"]),
+    Q("energy_cube", "Battery", [any_of("Any energy cube", f"{MEK}:{{}}_energy_cube", trees=["basic", "advanced", "elite", "ultimate"])], ["casing"]),
     Q("gas_gen", "Burning Gas", [item("mekanismgenerators:gas_burning_generator")], ["energy_cube"], optional=True),
-    Q("powah_orb", "Energizing Orb", [item("powah:energizing_orb"), item("powah:energizing_rod_basic")], ["casing"]),
+    Q("powah_orb", "Energizing Orb", [item("powah:energizing_orb"), any_of("Any energizing rod", "powah:energizing_rod_{}", trees=RODS[1:] + RODS[:1])], ["casing"]),
     Q("powah_crystals", "Crystals", [item("powah:crystal_blazing"), item("powah:crystal_niotic")], ["powah_orb"]),
     Q("powah_reactor", "Powah Reactor", [item("powah:reactor_basic", 36)], ["powah_crystals"], optional=True),
     Q("fission", "Fission", [item("mekanismgenerators:fission_reactor_casing", 16)], ["five_x"], optional=True),
@@ -284,16 +311,18 @@ c += [
 # ---------------------------------------------------------------- 8
 c = chapter("storage", "7. The Lattice", "ae2:controller")
 c += [
-    Q("backpack", "Backpack", [item("sophisticatedbackpacks:backpack")], ["iron"], shape="hexagon"),
-    Q("drawers", "Drawers", [item("functionalstorage:oak_1", 4), item("functionalstorage:storage_controller")], ["backpack"]),
+    Q("backpack", "Backpack", [any_of("Any backpack", "sophisticatedbackpacks:{}", trees=["backpack"] + [
+        f"{m}_backpack" for m in ["copper", "iron", "gold", "diamond", "netherite"]])], ["iron"], shape="hexagon"),
+    Q("drawers", "Drawers", [any_of("Any wooden drawers", "functionalstorage:{}_1", 4,
+                                  [t for t in TREES if t != "bamboo"]), item("functionalstorage:storage_controller")], ["backpack"]),
     Q("pipez", "Pipes", [item("pipez:item_pipe", 16), item("pipez:energy_pipe", 16)], ["backpack"]),
     Q("certus", "Certus Quartz", [item("ae2:certus_quartz_crystal", 16)], ["pipez", "five_x"]),
     Q("inscriber", "Inscriber", [item("ae2:inscriber")], ["certus"]),
     Q("processors", "Processors", [item("ae2:logic_processor"), item("ae2:calculation_processor"),
                                    item("ae2:engineering_processor")], ["inscriber"]),
-    Q("me_network", "ME System", [item("ae2:controller"), item("ae2:drive"), item("ae2:terminal")], ["processors"],
+    Q("me_network", "ME System", [item("ae2:controller"), item("ae2:drive"), any_of("An ME terminal or crafting terminal", "ae2:{}", trees=["terminal", "crafting_terminal"])], ["processors"],
       shape="diamond", size=1.5, rewards=[xp(15)]),
-    Q("autocraft", "Autocrafting", [item("ae2:pattern_provider"), item("ae2:crafting_unit")], ["me_network"]),
+    Q("autocraft", "Autocrafting", [any_of("A pattern provider, block or flat", "ae2:{}", trees=["pattern_provider", "cable_pattern_provider"]), item("ae2:crafting_unit")], ["me_network"]),
 ]
 
 # ---------------------------------------------------------------- 9
@@ -424,7 +453,7 @@ DE = "draconicevolution"
 second_line("island_life", "cobblegen", False, 0, [
     ("stock_cobble", "A Wall of Cobble", [item("minecraft:cobblestone", 256)]),
     ("stock_gravel", "Gravel in Reserve", [item("minecraft:gravel", 128)]),
-    ("stock_logs", "Timber Stores", [item("minecraft:oak_log", 64)]),
+    ("stock_logs", "Timber Stores", [any_tag("Logs of any tree", LOGS, 64)]),
 ])
 second_line("ores_from_dust", "iron", False, 0, [
     ("bulk_iron", "Iron by the Stack", [item("minecraft:iron_ingot", 64)]),
@@ -531,12 +560,12 @@ c += [
 c = chapter("island_cold_athanor", "What the Fire Left", "minecraft:soul_campfire")
 c += [
     Q("cold_seal", "Under Seal", [stage("prestige_island_cold_athanor")], [], shape="hexagon", size=1.5),
-    Q("cold_stems", "Wood That Does Not Burn", [item("minecraft:crimson_stem", 16)], ["cold_seal"], secret=True),
-    Q("cold_tools", "Blackstone", [item("minecraft:stone_pickaxe"), item("minecraft:furnace")], ["cold_stems"], secret=True),
-    Q("cold_barrel", "A Red Barrel", [item("exdeorum:crimson_barrel")], ["cold_stems"], secret=True),
+    Q("cold_stems", "Wood That Does Not Burn", [any_of("Crimson or warped stems", "minecraft:{}_stem", 16, NETHER_TREES)], ["cold_seal"], secret=True),
+    Q("cold_tools", "Blackstone", [any_of("A stone pickaxe or better", "minecraft:{}_pickaxe", trees=["stone", "iron", "diamond", "netherite"]), item("minecraft:furnace")], ["cold_stems"], secret=True),
+    Q("cold_barrel", "A Red Barrel", [any_of("A crimson or warped barrel", "exdeorum:{}_barrel", trees=NETHER_TREES)], ["cold_stems"], secret=True),
     Q("cold_soil", "The First Soil", [item("minecraft:dirt", 4)], ["cold_barrel"], secret=True),
-    Q("cold_green", "Green Again", [item("minecraft:oak_log", 16)], ["cold_soil"], secret=True),
-    Q("cold_sieve", "Sifting the Ashes", [item("exdeorum:crimson_sieve")], ["cold_green"], secret=True),
+    Q("cold_green", "Green Again", [any_tag("Logs of any Overworld tree", LOGS, 16)], ["cold_soil"], secret=True),
+    Q("cold_sieve", "Sifting the Ashes", [any_of("A crimson or warped sieve", "exdeorum:{}_sieve", trees=NETHER_TREES)], ["cold_green"], secret=True),
     Q("cold_stores", "Stores for the Winter", [bale("minecraft:netherrack", 512, taken=True), bale("minecraft:nether_wart", 128, taken=True)],
       ["cold_sieve", "cold_tools"], shape="gear", size=2.0, secret=True),
 ]

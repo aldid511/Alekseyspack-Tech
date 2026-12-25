@@ -43,6 +43,13 @@ public final class TeamPrestige {
     public String island = "";
     public BlockPos home;
     public float homeYaw;
+    /** Where the island was first entered, kept as a fallback for a home that has lost its floor. */
+    public BlockPos start;
+    public float startYaw;
+    /** How often the team has deleted an island. */
+    public int deleted;
+    /** Members who were away or dead when it was deleted, and still have to be moved to the hub. */
+    public final Set<String> toMove = new LinkedHashSet<>();
     /** This run's dungeons by tier, from the first time its worldgate is used. Emptied by a prestige. */
     public final Map<Integer, Visit> dungeons = new TreeMap<>();
     /** Dungeons, by id, whose guardian fell in this run. They open the gate of the next tier. */
@@ -85,9 +92,15 @@ public final class TeamPrestige {
         t.put("finishedIslands", strings(finishedIslands));
         t.putBoolean("shopOpen", shopOpen);
         t.putString("island", island);
+        t.putInt("deleted", deleted);
+        t.put("toMove", strings(toMove));
         if (home != null) {
             t.putLong("home", home.asLong());
             t.putFloat("homeYaw", homeYaw);
+        }
+        if (start != null) {
+            t.putLong("start", start.asLong());
+            t.putFloat("startYaw", startYaw);
         }
         ListTag visits = new ListTag();
         dungeons.forEach((tier, visit) -> {
@@ -121,9 +134,15 @@ public final class TeamPrestige {
         read(t, "finishedIslands", p.finishedIslands);
         p.shopOpen = t.getBoolean("shopOpen");
         p.island = t.getString("island");
+        p.deleted = t.getInt("deleted");
+        read(t, "toMove", p.toMove);
         if (t.contains("home")) {
             p.home = BlockPos.of(t.getLong("home"));
             p.homeYaw = t.getFloat("homeYaw");
+        }
+        if (t.contains("start")) {
+            p.start = BlockPos.of(t.getLong("start"));
+            p.startYaw = t.getFloat("startYaw");
         }
         read(t, "fallen", p.fallen);
         ListTag visits = t.getList("dungeons", Tag.TAG_COMPOUND);

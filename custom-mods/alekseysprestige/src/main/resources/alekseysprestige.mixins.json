@@ -2,6 +2,8 @@
   "required": true,
   "package": "dev.aleksey.prestige.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["AbstractCookingRecipeMixin", "ShapedRecipeMixin", "ShapelessRecipeMixin"],
+  "mixins": ["AbstractCookingRecipeMixin", "BlockItemMixin", "BlockStateBaseMixin", "GadgetBuildMixin",
+    "GadgetItemsMixin", "LevelChunkMixin", "ShapedRecipeMixin", "ShapelessRecipeMixin", "WandExecutorMixin", "WandSourceMixin",
+    "WandSupplyMixin"],
   "injectors": {"defaultRequire": 1}
 }

@@ -1,0 +1,7 @@
+{
+  "name": "Carpets",
+  "id": "alekseyspack:carpets",
+  "includes": [
+    "#item:minecraft:wool_carpets"
+  ]
+}

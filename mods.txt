@@ -13,10 +13,14 @@ mr ferrite-core
 cf ftb-teams-forge
 cf ftb-chunks-forge
 cf ftb-quests-forge
+# Lets a quest take any tree's version of an item (scripts/quests/book.py, any_of)
+cf ftb-filter-system
+cf ftb-xmod-compat
 
 # Skyblock start
 cf skyblock-builder
 mr ex-deorum
+mr wooden-shears
 # Progression gating
 cf astages
 # Automation
@@ -28,6 +32,9 @@ mr mekanism-tools
 mr ae2
 mr pipez
 cf industrial-foregoing
+# Tiered cobblestone generators. Recipes are gated per tier: kubejs/server_scripts/cobblegen.js
+# License: the jar says MIT, the CurseForge page says All Rights Reserved
+cf haven-cobble-generators
 # Endgame: custom dimensions
 cf rftools-base
 cf rftools-power
@@ -81,3 +88,12 @@ mr theurgy
 mr irons-spells-n-spellbooks
 # Three big dungeons for the Dungeon Worldgates (docs/WORLDGATES.md). Non-commercial license: ask its author before the server sells anything
 mr l_enders-cataclysm
+# Crafting quality of life (EMI++ adds collapsible item groups to EMI; Balm and Puzzles Lib are libraries)
+mr emixx
+mr balm
+mr crafting-tweaks
+mr puzzles-lib
+mr visual-workbench
+mr polymorph
+# Middle click sorts chests and the inventory
+cf inventory-sorter

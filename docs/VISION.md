@@ -20,7 +20,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - New worlds start in the hub, and players pick their island at its gates.
 - Prestige points buy chapter keys, islands and lab recipes. Keys and islands are sold only at the moment of prestige; recipes are sold in the hub at any time.
 - A prestige wipes the player's items, XP, island EMC, learned EMC items and all quest progress. Keys and unspent points are kept, and so are unlocked islands, hub EMC and lab recipes.
-- There are no coins (2026-12-24). The hub has its own EMC, which is personal, starts at zero and never wipes, and a Transmutation Lab where the shop was. Quests make sets of recipes available, and players buy them with prestige points or a lot of hub EMC. The island's Transmutation Table refuses what the lab makes. Early recipes work from day one, late ones once the run reaches their chapter, and finale ingredients are never sold. See [LAB.md](LAB.md).
+- There are no coins (2026-12-24). The hub has its own EMC, which is personal, starts at zero and never wipes, and a Transmutation Lab where the shop was. Quests make sets of recipes available, and players buy them with prestige points or a lot of hub EMC. The island's Transmutation Table refuses what the lab makes, also after it was placed and broken; only expensive blocks need that (2026-12-25). Early recipes work from day one, late ones once the run reaches their chapter, and finale ingredients are never sold. See [LAB.md](LAB.md).
 - The prestige moment, in order: the screen fades out, with sound and story text; the Triumvirate judges the run, harshly and dismissively, based on how well it went, and each line waits for a press; the team is returned to the hub; the key shop opens. Once the shop is closed, it stays closed until the next prestige.
 
 **The lab window** (2026-12-24)
@@ -38,6 +38,9 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 
 **Islands**
 - Picking a starting island locks the other choices.
+- The Exile island quests have a check mark that starts that island after a confirmation (2026-12-25).
+- The island home can be moved to any spot on the team's own island, with `/sethome` or a button in the prestige window. A party's leader and officers can, a player alone always can, and no cheats are needed (2026-12-25).
+- A team can delete its island and pick again. The confirmation is harder: a wait or typing DELETE. It wipes what the team carries (inventory, ender chest, XP, island EMC) and keeps quests and points (2026-12-25).
 - The five current islands are open on a first run. Custom islands added later are locked behind the prestige point shop.
 - Each locked island has its own quest chapter and quest line.
 - Before unlocking an island, the player is told only the name of its chapter.
@@ -50,6 +53,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - Dungeon Worldgates lead to dungeons in a world of their own, one gate per dungeon in tiers, with a quest for each. There is nothing to mine there: mithril comes from the dungeons.
 - Kept after playing them (2026-12-24): Mangrove Hut, Pyromancer Tower, Evoker Fort, Ice Spider Den, Catacombs, Citadel. Taken out: Impaled Icebreaker, Mountain Tower, Ancient Battleground. No priest houses.
 - L_Ender's Cataclysm fills the open gates (2026-12-24): Ancient Factory, Frosted Prison, Acropolis. Its license is non-commercial, so its author has to agree before the server sells anything. See [WORLDGATES.md](WORLDGATES.md).
+- Every dungeon can be beaten solo and is easier in a group (2026-12-25). Gate I opens after the Nether, so its fight is balanced for enchanted diamond, not iron, and no witches spawn around the Mangrove Hut.
 - A failed dungeon is wiped, and the next visit gets a new one. It has failed when every player in it has died, before the boss or during the fight, or when the last player leaves during the fight (2026-12-25).
 - Players risk their gear: what they drop in a failed dungeon is gone with it (2026-12-25).
 - Everything can be done solo, and is easier in a group. Group content may come later (2026-12-25).
@@ -68,7 +72,15 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The style is Roman and alchemical, but futuristic and arcane, in purple.
 - The first chapter, The Terms, explains prestige to players. Update it whenever a prestige rule changes.
 - Players never see raw commands, category ids or stage ids.
+- A quest that asks for something made of wood takes any tree's version, such as any wooden barrel (2026-12-25). The two Cold Athanor station quests take crimson or warped.
+- The same goes for tools and parts, such as any hammer for Smash (2026-12-25). A quest about reaching a tier takes that tier or a better one.
 - There are extra chapters, including quality-of-life ones (storage, movement, building) with mods to match.
+- EMI stays the recipe viewer, with quality-of-life mods for it and for crafting where they serve the pack: EMI++, Crafting Tweaks, Visual Workbench and Polymorph, and Inventory Sorter for middle-click sorting (2026-12-25).
+
+**Debug worlds** (2026-12-25)
+- A "New debug world" button on the title screen makes a fresh world on the player's PC, from general presets. No world is shipped with the pack; Tech Test is gone.
+- Every release also has its own debug world setup for what changed, written during the release work.
+- Making one deletes older debug worlds and keeps the 2 newest. Other worlds, such as "Full playtest", are never touched.
 
 ## Not decided yet
 

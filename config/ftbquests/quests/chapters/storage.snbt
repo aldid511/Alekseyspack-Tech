@@ -74,8 +74,11 @@
 				{
 					id: "6F3006CC46CDF8BE"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:backpack)item(sophisticatedbackpacks:copper_backpack)item(sophisticatedbackpacks:iron_backpack)item(sophisticatedbackpacks:gold_backpack)item(sophisticatedbackpacks:diamond_backpack)item(sophisticatedbackpacks:netherite_backpack))"
+						}
 						count: 1
-						id: "sophisticatedbackpacks:backpack"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -106,8 +109,11 @@
 					count: 4L
 					id: "75BBFBAE83D15368"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(functionalstorage:oak_1)item(functionalstorage:spruce_1)item(functionalstorage:birch_1)item(functionalstorage:jungle_1)item(functionalstorage:acacia_1)item(functionalstorage:dark_oak_1)item(functionalstorage:mangrove_1)item(functionalstorage:cherry_1)item(functionalstorage:crimson_1)item(functionalstorage:warped_1))"
+						}
 						count: 1
-						id: "functionalstorage:oak_1"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -344,8 +350,11 @@
 				{
 					id: "720366A444F86ECB"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(ae2:terminal)item(ae2:crafting_terminal))"
+						}
 						count: 1
-						id: "ae2:terminal"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -399,8 +408,11 @@
 				{
 					id: "2F138929B48FCF13"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(ae2:pattern_provider)item(ae2:cable_pattern_provider))"
+						}
 						count: 1
-						id: "ae2:pattern_provider"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}

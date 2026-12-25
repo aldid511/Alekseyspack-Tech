@@ -1,0 +1,7 @@
+{
+  "name": "Trapdoors",
+  "id": "alekseyspack:trapdoors",
+  "includes": [
+    "#item:minecraft:trapdoors"
+  ]
+}
