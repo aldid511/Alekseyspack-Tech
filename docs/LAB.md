@@ -15,7 +15,11 @@ The Quartermaster's shop in the hub is a lab. Players learn sets of recipes ther
 ## Known limits
 
 - Lab items don't stack with ordinary ones.
-- Crafting tables and furnaces pass the mark on to what they make. Placing a block and picking it up again loses it, and so do most machines. Since a lab item never costs less than its EMC value, this can't make a profit, but it can teach the table an item early.
+- Crafting tables and furnaces pass the mark on to what they make. Most machines lose it.
+- A placed block keeps the mark if ProjectE values it at 256 EMC (one iron ingot) or more, however it is broken. That includes blocks placed, swapped or undone with a construction wand, and built with a building or exchanging gadget. Cheaper blocks lose it on purpose, so building blocks stack again (Aleksey, 2026-12-25: only expensive items need this).
+- Items ProjectE gives no value can't be learned anyway, mark or not. On 2026-12-25 that was the case for the Create, Mekanism and AE2 machines that were checked.
+- The mark still gets lost when a piston or a moving Create contraption moves the block, when the Cut and Paste Gadget moves it, when a Create Schematicannon or an RFTools Builder places it, and in liquids from buckets.
+- A lab item never costs less than its EMC value, so a lost mark can't make a profit, but it can teach the table an item early.
 
 ## Changing it
 
