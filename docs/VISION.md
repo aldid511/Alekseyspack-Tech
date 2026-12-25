@@ -67,6 +67,8 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - New players start with the quest book (2026-12-24). It is given again at the start of each run, since a prestige takes the inventory.
 - The Handbook holds two guide chapters, Comforts (quality of life) and Engines (automation). Their quests explain how things work, open once the item can be made, pay no Quintessence or prestige points, and give only small rewards that suit the item (2026-12-25).
 - The Sacrifice, where the Tithes are, sits between The Terms and Exile (2026-12-24).
+- The contents list has five sections, in this order (2026-12-25): **The Judgement** (The Terms, The Sacrifice: Tithes, The Two Letters), **The Great Work** (the main path, I to X), **The Handbook** (the guide chapters Comforts and Engines), **The Lesser Works** (optional crafts) and **Beyond the Hub** (dungeons and islands). Section names sound like the story, chapter names say what is inside, and only the main path is numbered.
+- The last quest of each main chapter also gives a few things from that chapter's mod (2026-12-25).
 - Turn-ins (2026-12-24): Tithes are items that must be crafted or processed and have no EMC. Dispensations only ever ask for items with no EMC. Turn-ins include fluids, which have no EMC either. Offerings are the only EMC and recipe checks; flip that only if balance needs it.
 - Theurgy needs explaining in the book (2026-12-24).
 - Every chapter has its own layout and a full pixel-art scene behind it.
