@@ -1,0 +1,7 @@
+{
+  "name": "Tipped arrows",
+  "id": "alekseyspack:tipped_arrows",
+  "includes": [
+    "item:minecraft:tipped_arrow"
+  ]
+}

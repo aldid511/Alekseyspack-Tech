@@ -1,0 +1,7 @@
+{
+  "name": "Rechiseled blocks",
+  "id": "alekseyspack:rechiseled_blocks",
+  "includes": [
+    "#item:alekseyspack:emi/rechiseled_blocks"
+  ]
+}

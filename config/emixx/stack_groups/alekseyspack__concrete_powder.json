@@ -1,0 +1,7 @@
+{
+  "name": "Concrete powder",
+  "id": "alekseyspack:concrete_powder",
+  "includes": [
+    "#item:c:concrete_powders"
+  ]
+}

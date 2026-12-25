@@ -1,0 +1,7 @@
+{
+  "name": "Spawn eggs",
+  "id": "alekseyspack:spawn_eggs",
+  "includes": [
+    "#item:alekseyspack:emi/spawn_eggs"
+  ]
+}

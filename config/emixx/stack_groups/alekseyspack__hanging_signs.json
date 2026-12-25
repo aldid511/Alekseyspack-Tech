@@ -1,0 +1,7 @@
+{
+  "name": "Hanging signs",
+  "id": "alekseyspack:hanging_signs",
+  "includes": [
+    "#item:minecraft:hanging_signs"
+  ]
+}

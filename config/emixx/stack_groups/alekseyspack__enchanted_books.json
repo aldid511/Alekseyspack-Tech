@@ -1,0 +1,7 @@
+{
+  "name": "Enchanted books",
+  "id": "alekseyspack:enchanted_books",
+  "includes": [
+    "item:minecraft:enchanted_book"
+  ]
+}

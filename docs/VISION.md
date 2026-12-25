@@ -75,6 +75,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - A quest that asks for something made of wood takes any tree's version, such as any wooden barrel (2026-12-25). The two Cold Athanor station quests take crimson or warped.
 - The same goes for tools and parts, such as any hammer for Smash (2026-12-25). A quest about reaching a tier takes that tier or a better one.
 - There are extra chapters, including quality-of-life ones (storage, movement, building) with mods to match.
+- EMI stays the recipe viewer, with quality-of-life mods for it and for crafting where they serve the pack: EMI++, Crafting Tweaks, Visual Workbench and Polymorph, and Inventory Sorter for middle-click sorting (2026-12-25).
 
 **Debug worlds** (2026-12-25)
 - A "New debug world" button on the title screen makes a fresh world on the player's PC, from general presets. No world is shipped with the pack; Tech Test is gone.

@@ -1,0 +1,7 @@
+{
+  "name": "Terracotta",
+  "id": "alekseyspack:terracotta",
+  "includes": [
+    "#item:minecraft:terracotta"
+  ]
+}
