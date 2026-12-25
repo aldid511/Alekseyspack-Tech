@@ -1,7 +1,0 @@
-{
-  "name": "Glazed terracotta",
-  "id": "alekseyspack:glazed_terracotta",
-  "includes": [
-    "#item:c:glazed_terracottas"
-  ]
-}
