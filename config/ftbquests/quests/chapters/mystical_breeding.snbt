@@ -128,8 +128,11 @@
 					count: 16L
 					id: "464DA4E282EFE8B3"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(agricraft:wooden_crop_sticks)item(agricraft:iron_crop_sticks)item(agricraft:obsidian_crop_sticks))"
+						}
 						count: 1
-						id: "agricraft:wooden_crop_sticks"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}

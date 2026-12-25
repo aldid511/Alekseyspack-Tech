@@ -360,8 +360,11 @@
 					count: 4L
 					id: "7B2E33A362E49A05"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(productivebees:bee_cage)item(productivebees:sturdy_bee_cage))"
+						}
 						count: 1
-						id: "productivebees:bee_cage"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}

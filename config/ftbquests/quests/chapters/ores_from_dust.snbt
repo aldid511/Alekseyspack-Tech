@@ -62,8 +62,11 @@
 				{
 					id: "6DD90944D0C298FC"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:flint_mesh)item(exdeorum:iron_mesh)item(exdeorum:diamond_mesh)item(exdeorum:netherite_mesh))"
+						}
 						count: 1
-						id: "exdeorum:flint_mesh"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -234,8 +237,11 @@
 				{
 					id: "4FBC28D181F64886"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:iron_mesh)item(exdeorum:diamond_mesh)item(exdeorum:netherite_mesh))"
+						}
 						count: 1
-						id: "exdeorum:iron_mesh"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -265,8 +271,11 @@
 				{
 					id: "37659172FFE90E9D"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:iron_hammer)item(exdeorum:diamond_hammer)item(exdeorum:netherite_hammer))"
+						}
 						count: 1
-						id: "exdeorum:iron_hammer"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}

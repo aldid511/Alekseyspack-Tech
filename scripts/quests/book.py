@@ -52,6 +52,12 @@ def any_of(label, pattern, count=1, trees=TREES):
     return dict(item(ids[0], count), label=label, filter="or(%s)" % "".join(f"item({i})" for i in ids), ids=ids)
 
 
+# Tools and parts that come in tiers: a quest takes its own tier or any better one unless it says otherwise.
+HAMMERS = ["wooden", "stone", "golden", "iron", "diamond", "netherite"]
+MESHES = ["string", "flint", "iron", "golden", "diamond", "netherite"]
+RODS = ["starter", "basic", "hardened", "blazing", "niotic", "spirited", "nitro"]
+
+
 def any_tag(label, tag, count=1):
     """Item task anything in an item tag completes. "id" is only the tag's everyday example."""
     return dict(item(tag[0], count), label=label, filter=f"item_tag({tag[1]})", ids=[tag[0]])
@@ -169,7 +175,7 @@ c = chapter("island_life", "1. Exile", f"{ED}:crook")
 c += [
     Q("welcome", "Well, Here We Are", [check()], shape="gear", size=2.0,
       rewards=[give("minecraft:bread", 8)]),
-    Q("crook", "Crook", [item(f"{ED}:crook")], ["welcome"]),
+    Q("crook", "Crook", [any_of("Any crook", f"{ED}:{{}}", trees=["crook", "bone_crook"])], ["welcome"]),
     Q("barrel", "Rot Barrel", [any_of("Any wooden barrel", f"{ED}:{{}}_barrel")], ["welcome"]),
     Q("dirt", "Room to Breathe", [item("minecraft:dirt", 32)], ["barrel"],
       rewards=[xp(2)]),
@@ -177,10 +183,10 @@ c += [
     Q("string", "String", [item("minecraft:string", 8)], ["silkworm"]),
     Q("cobble", "Cobble", [item("minecraft:cobblestone", 16)], ["sieve", "isle_old_school"], any_dep=True),
     Q("water_crucible", "Leaf Soup", [any_of("Any wooden crucible", f"{ED}:{{}}_crucible")], ["crook"]),
-    Q("hammer", "Smash", [item(f"{ED}:wooden_hammer")], ["cobble"]),
+    Q("hammer", "Smash", [any_of("Any hammer", f"{ED}:{{}}_hammer", trees=HAMMERS)], ["cobble"]),
     Q("gravel", "A Pile of Rubble", [item("minecraft:gravel", 32), item("minecraft:sand", 32), item(f"{ED}:dust", 16)], ["hammer"],
       rewards=[xp(3)]),
-    Q("sieve", "The Sieve", [any_of("Any wooden sieve", f"{ED}:{{}}_sieve"), item(f"{ED}:string_mesh")], ["string", "dirt"], shape="hexagon", size=1.5),
+    Q("sieve", "The Sieve", [any_of("Any wooden sieve", f"{ED}:{{}}_sieve"), any_of("Any mesh", f"{ED}:{{}}_mesh", trees=MESHES)], ["string", "dirt"], shape="hexagon", size=1.5),
     Q("porcelain", "Porcelain", [item(f"{ED}:porcelain_clay_ball", 8)], ["sieve", "gravel"]),
     Q("lava_crucible", "Hot Pot", [item(f"{ED}:porcelain_crucible")], ["porcelain"]),
     Q("cobblegen", "Infinite Rocks", [check()], ["lava_crucible", "water_crucible"], shape="diamond", rewards=[xp(5)]),
@@ -189,12 +195,12 @@ c += [
 # ---------------------------------------------------------------- 2
 c = chapter("ores_from_dust", "2. Sifting", f"{ED}:iron_ore_chunk")
 c += [
-    Q("flint_mesh", "Flint Mesh", [item(f"{ED}:flint_mesh")], ["sieve"], shape="hexagon"),
+    Q("flint_mesh", "Flint Mesh", [any_of("A flint mesh or better", f"{ED}:{{}}_mesh", trees=["flint", "iron", "diamond", "netherite"])], ["sieve"], shape="hexagon"),
     Q("iron", "Iron", [item(f"{ED}:iron_ore_chunk", 4), item("minecraft:iron_ingot", 8)], ["flint_mesh"], rewards=[xp(3)]),
     Q("copper", "Copper", [item(f"{ED}:copper_ore_chunk", 4), item("minecraft:copper_ingot", 8)], ["flint_mesh"]),
     Q("gold", "Gold", [item(f"{ED}:gold_ore_chunk", 4), item("minecraft:gold_ingot", 8)], ["flint_mesh"]),
-    Q("iron_mesh", "Iron Mesh", [item(f"{ED}:iron_mesh")], ["iron"], shape="hexagon"),
-    Q("stone_hammer", "A Hammer That Lasts", [item(f"{ED}:iron_hammer")], ["iron"]),
+    Q("iron_mesh", "Iron Mesh", [any_of("An iron mesh or better", f"{ED}:{{}}_mesh", trees=["iron", "diamond", "netherite"])], ["iron"], shape="hexagon"),
+    Q("stone_hammer", "A Hammer That Lasts", [any_of("An iron hammer or better", f"{ED}:{{}}_hammer", trees=["iron", "diamond", "netherite"])], ["iron"]),
     Q("redstone", "Redstone", [item("minecraft:redstone", 32)], ["iron_mesh"]),
     Q("diamond", "Shiny", [item("minecraft:diamond")], ["iron_mesh"], rewards=[xp(5)]),
     Q("prosperity", "Prosperity Shards", [item(f"{MA}:prosperity_shard", 4)], ["iron_mesh"]),
@@ -207,7 +213,7 @@ c = chapter("mystical_breeding", "3. Crop Sticks", f"{MA}:inferium_essence")
 c += [
     Q("inferium_essence", "Inferium", [item(f"{MA}:inferium_essence", 16)], ["sieve"], shape="hexagon", size=1.5),
     Q("inferium_seeds", "The Only Seed You Can Craft", [item(f"{MA}:inferium_seeds", 2)], ["inferium_essence"]),
-    Q("crop_sticks", "Crop Sticks", [item("agricraft:wooden_crop_sticks", 16)], ["inferium_essence"]),
+    Q("crop_sticks", "Crop Sticks", [any_of("Any crop sticks", "agricraft:{}_crop_sticks", 16, ["wooden", "iron", "obsidian"])], ["inferium_essence"]),
     Q("analyzer", "Know Your Seeds", [item("agricraft:seed_analyzer"), item("agricraft:journal")], ["crop_sticks"]),
     Q("first_cross", "The Elements", [item(f"{MA}:air_essence"), item(f"{MA}:earth_essence"),
                                       item(f"{MA}:water_essence"), item(f"{MA}:fire_essence")],
@@ -258,7 +264,7 @@ c += [
     Q("diamond_chicken", "Diamond", [chicken(301)], ["gold_chicken"], optional=True),
     Q("bees", "A Proper Hive", [any_of("Any advanced beehive", "productivebees:advanced_{}_beehive")], ["iron"], shape="hexagon",
       rewards=[give("minecraft:bee_spawn_egg", 2)]),
-    Q("bee_cage", "Bee Cages", [item("productivebees:bee_cage", 4)], ["bees"]),
+    Q("bee_cage", "Bee Cages", [any_of("Bee cages or sturdy bee cages", "productivebees:{}", 4, ["bee_cage", "sturdy_bee_cage"])], ["bees"]),
     Q("centrifuge", "Spin the Comb", [item("productivebees:centrifuge")], ["bees"]),
     Q("bee_breeding", "A Bee That Makes Iron", [comb("iron", 8)], ["bee_cage", "centrifuge"], shape="diamond", size=1.5),
     Q("redstone_bee", "Redstone", [comb("redstone", 8)], ["bee_breeding"], optional=True),
@@ -296,7 +302,7 @@ c += [
                          item(f"{MEK}:chemical_crystallizer")], ["injection"], shape="diamond", size=1.5, rewards=[xp(20)]),
     Q("energy_cube", "Battery", [item(f"{MEK}:basic_energy_cube")], ["casing"]),
     Q("gas_gen", "Burning Gas", [item("mekanismgenerators:gas_burning_generator")], ["energy_cube"], optional=True),
-    Q("powah_orb", "Energizing Orb", [item("powah:energizing_orb"), item("powah:energizing_rod_basic")], ["casing"]),
+    Q("powah_orb", "Energizing Orb", [item("powah:energizing_orb"), any_of("Any energizing rod", "powah:energizing_rod_{}", trees=RODS[1:] + RODS[:1])], ["casing"]),
     Q("powah_crystals", "Crystals", [item("powah:crystal_blazing"), item("powah:crystal_niotic")], ["powah_orb"]),
     Q("powah_reactor", "Powah Reactor", [item("powah:reactor_basic", 36)], ["powah_crystals"], optional=True),
     Q("fission", "Fission", [item("mekanismgenerators:fission_reactor_casing", 16)], ["five_x"], optional=True),
@@ -305,7 +311,8 @@ c += [
 # ---------------------------------------------------------------- 8
 c = chapter("storage", "7. The Lattice", "ae2:controller")
 c += [
-    Q("backpack", "Backpack", [item("sophisticatedbackpacks:backpack")], ["iron"], shape="hexagon"),
+    Q("backpack", "Backpack", [any_of("Any backpack", "sophisticatedbackpacks:{}", trees=["backpack"] + [
+        f"{m}_backpack" for m in ["copper", "iron", "gold", "diamond", "netherite"]])], ["iron"], shape="hexagon"),
     Q("drawers", "Drawers", [any_of("Any wooden drawers", "functionalstorage:{}_1", 4,
                                   [t for t in TREES if t != "bamboo"]), item("functionalstorage:storage_controller")], ["backpack"]),
     Q("pipez", "Pipes", [item("pipez:item_pipe", 16), item("pipez:energy_pipe", 16)], ["backpack"]),

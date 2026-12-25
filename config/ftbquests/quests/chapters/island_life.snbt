@@ -94,8 +94,11 @@
 				{
 					id: "7977AC6E030496CB"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:crook)item(exdeorum:bone_crook))"
+						}
 						count: 1
-						id: "exdeorum:crook"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -327,8 +330,11 @@
 				{
 					id: "0CBCC96146E52C14"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:wooden_hammer)item(exdeorum:stone_hammer)item(exdeorum:golden_hammer)item(exdeorum:iron_hammer)item(exdeorum:diamond_hammer)item(exdeorum:netherite_hammer))"
+						}
 						count: 1
-						id: "exdeorum:wooden_hammer"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -427,8 +433,11 @@
 				{
 					id: "5E02DC67E491C86D"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:string_mesh)item(exdeorum:flint_mesh)item(exdeorum:iron_mesh)item(exdeorum:golden_mesh)item(exdeorum:diamond_mesh)item(exdeorum:netherite_mesh))"
+						}
 						count: 1
-						id: "exdeorum:string_mesh"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
