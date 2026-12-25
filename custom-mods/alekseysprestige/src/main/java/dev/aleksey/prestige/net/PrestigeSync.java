@@ -2,6 +2,7 @@ package dev.aleksey.prestige.net;
 
 import dev.aleksey.prestige.AlekseysPrestige;
 import dev.aleksey.prestige.Catalogue;
+import dev.aleksey.prestige.MenuReturn;
 import dev.aleksey.prestige.PrestigeActions;
 import dev.aleksey.prestige.Teams;
 import dev.aleksey.prestige.client.ClientSetup;
@@ -49,6 +50,10 @@ public final class PrestigeSync {
         registrar.playToServer(LabActionPayload.TYPE, LabActionPayload.CODEC,
                 (payload, context) -> context.enqueueWork(() -> {
                     if (context.player() instanceof ServerPlayer player) handle(player, payload);
+                }));
+        registrar.playToServer(ReopenPayload.TYPE, ReopenPayload.CODEC,
+                (payload, context) -> context.enqueueWork(() -> {
+                    if (context.player() instanceof ServerPlayer player) MenuReturn.reopen(player, payload.containerId());
                 }));
         registrar.playToServer(ActionPayload.TYPE, ActionPayload.CODEC,
                 (payload, context) -> context.enqueueWork(() -> {
