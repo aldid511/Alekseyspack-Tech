@@ -1,0 +1,3 @@
+# Only the value the pack changes. Mekanism adds the rest.
+[mekasuit.energy_usage]
+	damage = 50000

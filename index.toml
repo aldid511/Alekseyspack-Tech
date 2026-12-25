@@ -1,12 +1,20 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/Mekanism/gear.toml"
+hash = "d2095ce3588624dfc2c8ffbd8b9249c60eaa119864e64aee63176fd4f6519e12"
+
+[[files]]
 file = "config/ProjectE/custom_emc.json"
 hash = "c0b98b379e9a6ffc82965ded46aa8d11fd346aafd75e36d6f8b4b0d729aad186"
 
 [[files]]
 file = "config/alekseysprestige/debug_worlds.json"
 hash = "b1ad63c8a3b330cab85f0e44a66480c8c34fa3dd83758c3d3089d5bbf4e93599"
+
+[[files]]
+file = "config/brandon3055/DraconicEvolution.cfg"
+hash = "f6fd7d584c83c4e166ab8b4b7b05f12193bc9fe39f89d2c2b53f2a88dff8558d"
 
 [[files]]
 file = "config/craftingtweaks-common.toml"

@@ -32,7 +32,7 @@ public final class BossTest {
     private static void log(String s) { LOG.info(" BT {}", s); }
     private static ItemStack item(String id) { return new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse(id))); }
     private static float hit(String type, Entity by, float amount) {
-        p.setHealth(p.getMaxHealth()); p.invulnerableTime = 0;
+        p.setHealth(p.getMaxHealth()); p.invulnerableTime = 0; p.removeAllEffects(); p.setAbsorptionAmount(0);
         var h = p.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(ResourceKey.create(Registries.DAMAGE_TYPE, ResourceLocation.parse(type)));
         p.hurt(new DamageSource(h, by), amount);
         return p.getMaxHealth() - p.getHealth();
@@ -55,7 +55,14 @@ public final class BossTest {
                 s.getPlayerList().placeNewPlayer(c, p, CommonListenerCookie.createInitial(g, false));
                 p.setGameMode(GameType.SURVIVAL);
             }
+            if (tick == 60) { // out of the hub, where nobody can be hurt
+                p.setItemSlot(EquipmentSlot.OFFHAND, ItemStack.EMPTY);
+                for (int x = -2; x <= 2; x++) for (int z = -2; z <= 2; z++) s.overworld().setBlockAndUpdate(new BlockPos(3000 + x, 99, 3000 + z), net.minecraft.world.level.block.Blocks.OBSIDIAN.defaultBlockState());
+                p.teleportTo(s.overworld(), 3000.5, 100, 3000.5, 0, 0);
+            }
+            if (p != null) { p.serverLevel().getChunkSource().move(p); p.doTick(); }
             if (tick == 140) {
+                log("at " + p.position() + " in " + p.level().dimension().location());
                 p.setHealth(20);
                 for (String id : new String[] {"minecraft:wither", "minecraft:ender_dragon", "draconicevolution:guardian_wither", "draconicevolution:draconic_guardian"}) {
                     try { log(id + " max health " + make(s, id).getMaxHealth()); } catch (Throwable t) { log(id + " " + t); } }
@@ -78,6 +85,7 @@ public final class BossTest {
                 if (tick == 155 + i * 10) log(chests[i] + " chest: max health " + p.getMaxHealth());
             }
             if (tick == 180) { p.setItemSlot(EquipmentSlot.CHEST, ItemStack.EMPTY); }
+            if (tick == 184) log("spot " + p.position());
             if (tick == 185) { p.getAttribute(Attributes.MAX_HEALTH).setBaseValue(1000); hits("bare", w); }
             if (tick == 190) for (var x : new Object[][] {{EquipmentSlot.HEAD, "helmet"}, {EquipmentSlot.CHEST, "bodyarmor"}, {EquipmentSlot.LEGS, "pants"}, {EquipmentSlot.FEET, "boots"}}) {
                 ItemStack st = item("mekanism:mekasuit_" + x[1]); var en = st.getCapability(Capabilities.EnergyStorage.ITEM);
@@ -85,6 +93,8 @@ public final class BossTest {
                 p.setItemSlot((EquipmentSlot) x[0], st);
             }
             if (tick == 195) hits("mekasuit", w);
+            if (tick == 196) { p.getAttribute(Attributes.MAX_HEALTH).setBaseValue(20); log("mekasuit on a normal player: max health " + p.getMaxHealth() + ", a 151 fireball takes " + hit("draconicevolution:guardian_projectile", null, 151) + ", the 150 charge takes " + hit("draconicevolution:guardian", null, 150));
+                for (EquipmentSlot e2 : new EquipmentSlot[] {EquipmentSlot.HEAD, EquipmentSlot.CHEST}) log(e2 + " energy left " + p.getItemBySlot(e2).getCapability(Capabilities.EnergyStorage.ITEM).getEnergyStored()); }
             if (tick == 372) log("wither after charging: " + w.getHealth() + " of " + w.getMaxHealth() + " charging " + w.getInvulnerableTicks());
             if (tick == 375) { w.discard();
                 var rm = s.getRecipeManager();

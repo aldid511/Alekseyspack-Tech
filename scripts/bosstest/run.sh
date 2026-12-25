@@ -22,6 +22,5 @@ echo "@@RESULT"; grep ' BT ' $L | sed 's/.* BT /BT /'; grep -A15 'BT FAIL' $L | 
 echo "@@KUBEJS"; grep -iE 'kubejs.*(error|failed|recipes)|suits|mekasuit|data_map' $L | cut -c1-400 | tail -20
 echo "@@TAIL"; tail -5 $L | cut -c1-300
 echo "@@CONFIGS"; find . -path ./mods -prune -o \( -name 'gear.toml' -o -name '*raconic*.cfg' -o -iname '*mekanism*' -path '*onfig*' \) -print
-cat config/brandon3055/DraconicEvolution.cfg | head -300
-sed -n '/mekasuit/,$p' $(find . -name gear.toml | head -1)
+grep -nE "guardian(Health|Shield|Crystal)|energyShieldChg|serverID" config/brandon3055/DraconicEvolution.cfg; wc -l config/brandon3055/DraconicEvolution.cfg; grep -nE "^.mekasuit|\sdamage = " config/Mekanism/gear.toml
 echo "@@END"
