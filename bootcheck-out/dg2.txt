@@ -1,4 +1,0 @@
-DG t=60 PASS closed list is empty after the restart
-DG t=140 PASS the fight goes on after the restart
-DG t=140 PASS fallen kept
-DG t=145 DONE
