@@ -1,0 +1,494 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "engines"
+	group: "5D2E5A14929FF016"
+	icon: {
+		id: "exdeorum:mechanical_sieve"
+	}
+	id: "477B30163C9B4D26"
+	images: [
+		{
+			height: 2.4d
+			image: "alekseyspack:textures/quests/engines_banner.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.23d
+			x: 0.0d
+			y: -2.3d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/engines_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.11d
+			x: -5.8d
+			y: 2.0d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/engines_label1.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.11d
+			x: 0.0d
+			y: 1.3d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/engines_label2.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.98d
+			x: 5.8d
+			y: 3.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"223452A0AD8DA2F3"
+			]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "7B881D7262B48D29"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "0E4A7178F1CAEC44"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7B881D7262B48D29"
+			]
+			id: "027CC354EA97492A"
+			rewards: [
+				{
+					count: 8
+					id: "10A3A4934B6D79AE"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "123815229E36ED56"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(havencobblegens:wooden_cobble_gen)item(havencobblegens:stone_cobble_gen)item(havencobblegens:iron_cobble_gen)item(havencobblegens:gold_cobble_gen)item(havencobblegens:diamond_cobble_gen)item(havencobblegens:emerald_cobble_gen)item(havencobblegens:netherite_cobble_gen))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"7B881D7262B48D29"
+				"4C01183E8773242E"
+			]
+			id: "4DD825D6E5664BC4"
+			rewards: [
+				{
+					count: 4
+					id: "24FF0DF373360815"
+					item: {
+						count: 1
+						id: "minecraft:barrel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "694396CB29AF57BB"
+					item: {
+						count: 1
+						id: "minecraft:hopper"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"027CC354EA97492A"
+				"4C01183E8773242E"
+			]
+			id: "608919DD81246D9D"
+			rewards: [
+				{
+					count: 64
+					id: "373A8EED3F09C8C4"
+					item: {
+						count: 1
+						id: "minecraft:stone_bricks"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "09EF9386D174054E"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(havencobblegens:iron_cobble_gen)item(havencobblegens:gold_cobble_gen)item(havencobblegens:diamond_cobble_gen)item(havencobblegens:emerald_cobble_gen)item(havencobblegens:netherite_cobble_gen))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 3.8d
+		}
+		{
+			dependencies: [
+				"7B881D7262B48D29"
+				"4C01183E8773242E"
+			]
+			id: "323443FD50B0BAC5"
+			rewards: [
+				{
+					count: 32
+					id: "00866C6E7E850392"
+					item: {
+						count: 1
+						id: "minecraft:charcoal"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7DACF1D24FED56B1"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(powah:furnator_starter)item(powah:furnator_basic)item(powah:furnator_hardened)item(powah:furnator_blazing)item(powah:furnator_niotic)item(powah:furnator_spirited)item(powah:furnator_nitro))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"323443FD50B0BAC5"
+				"34F5A843C1D23A0F"
+			]
+			id: "03524D8F80FB91F5"
+			rewards: [
+				{
+					count: 64
+					id: "5CFE3297CC3E4F95"
+					item: {
+						count: 1
+						id: "minecraft:gravel"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1A82295DC1A53AEE"
+					item: {
+						count: 1
+						id: "exdeorum:mechanical_sieve"
+					}
+					type: "item"
+				}
+			]
+			x: -1.4d
+			y: 4.6d
+		}
+		{
+			dependencies: [
+				"323443FD50B0BAC5"
+				"43774C7332FA09A6"
+			]
+			id: "39A3B3F073B69613"
+			rewards: [
+				{
+					count: 64
+					id: "42652117928C0797"
+					item: {
+						count: 1
+						id: "minecraft:cobblestone"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6F2C22A5540AB366"
+					item: {
+						count: 1
+						id: "exdeorum:mechanical_hammer"
+					}
+					type: "item"
+				}
+			]
+			x: 1.4d
+			y: 4.6d
+		}
+		{
+			dependencies: [
+				"4DD825D6E5664BC4"
+			]
+			id: "4C399CD03DD26C34"
+			rewards: [
+				{
+					count: 16
+					id: "0093FD4B15608AD0"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 16L
+					id: "623954D1779A0C97"
+					item: {
+						count: 1
+						id: "pipez:item_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "33D2F04DA7909AC8"
+					item: {
+						count: 1
+						id: "pipez:wrench"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"281963B7CBFEDD3A"
+			]
+			id: "4833650699D901C6"
+			rewards: [
+				{
+					count: 32
+					id: "708B7C16F6B6B564"
+					item: {
+						count: 1
+						id: "minecraft:wheat_seeds"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "27E39490323EB370"
+					item: {
+						count: 1
+						id: "chickens:breeder"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"2C678BDE14BDA99A"
+				"323443FD50B0BAC5"
+			]
+			id: "4D09D8358DBFAAF1"
+			rewards: [
+				{
+					count: 16
+					id: "0CFD44A67D713D55"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "76AD80CCB58202BB"
+					item: {
+						count: 1
+						id: "mysticalagriculture:harvester"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"608919DD81246D9D"
+				"078495D9254D900B"
+			]
+			id: "6F3B9384DE74D9E0"
+			rewards: [
+				{
+					count: 64
+					id: "194BB2D7C93B941B"
+					item: {
+						count: 1
+						id: "minecraft:andesite"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "050D0BD55135A3E9"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(havencobblegens:gold_cobble_gen)item(havencobblegens:diamond_cobble_gen)item(havencobblegens:emerald_cobble_gen)item(havencobblegens:netherite_cobble_gen))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 5.6d
+		}
+		{
+			dependencies: [
+				"6F3B9384DE74D9E0"
+				"348E1A34C8F66CED"
+			]
+			id: "361148A2EBCA4164"
+			rewards: [
+				{
+					count: 64
+					id: "4BB4CDDE8EAC0401"
+					item: {
+						count: 1
+						id: "minecraft:bricks"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "39DE4E1263107761"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(havencobblegens:diamond_cobble_gen)item(havencobblegens:emerald_cobble_gen)item(havencobblegens:netherite_cobble_gen))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 7.4d
+		}
+		{
+			dependencies: [
+				"361148A2EBCA4164"
+				"3054E52D93CA7854"
+			]
+			id: "7BBBF0D5FBBA37AB"
+			rewards: [
+				{
+					count: 32
+					id: "532C66A2BEA374FC"
+					item: {
+						count: 1
+						id: "minecraft:quartz_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2EA627C4D9C96FF0"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(havencobblegens:emerald_cobble_gen)item(havencobblegens:netherite_cobble_gen))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 9.2d
+		}
+		{
+			dependencies: [
+				"7BBBF0D5FBBA37AB"
+				"6C6175AC0DB7A24C"
+			]
+			id: "30CFC3CED892F1CA"
+			rewards: [
+				{
+					count: 64
+					id: "7BA4DA1833C49D58"
+					item: {
+						count: 1
+						id: "minecraft:deepslate_tiles"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "625578C3596F99A3"
+					item: {
+						count: 1
+						id: "havencobblegens:netherite_cobble_gen"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 11.0d
+		}
+	]
+}

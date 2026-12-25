@@ -141,7 +141,7 @@ SHAPE_BONUS = {"diamond": 3, "gear": 4}
 
 
 def essence_reward(chapter_index, q):
-    if q.key.startswith(("start_", "intro_")) or q.key == "welcome" or q.repeat:
+    if q.key.startswith(("start_", "intro_", "com_", "eng_")) or q.key == "welcome" or q.repeat:
         return 0
     if any(r["type"] == "essence" for r in q.rewards):
         return None  # set by hand
@@ -699,12 +699,12 @@ c += [
 MAIN = ["prologue", "sacrifice", "island_life", "ores_from_dust", "mystical_breeding", "create", "immersive_engineering", "mekanism",
         "storage", "beyond_the_wither", "new_worlds", "magnum_opus"]
 SIDE = ["theurgy", "worldgates", "resource_animals", "transmutation", "gear", "atelier", "verdict",
-        "island_cold_athanor", "island_broken_ring"]
+        "island_cold_athanor", "island_broken_ring", "comforts", "engines"]
 # The sections of the contents list, top to bottom.
 # Section names sound like the story, chapter names say what is inside, and only the main path is numbered.
 GROUPS = [("judgement", "The Judgement", ["prologue", "sacrifice", "verdict"]),
           ("work", "The Great Work", MAIN[2:]),
-          ("handbook", "The Handbook", []),  # the guide chapters
+          ("handbook", "The Handbook", ["comforts", "engines"]),  # the guide chapters, guides.py
           ("lesser", "The Lesser Works", ["resource_animals", "theurgy", "transmutation", "gear", "atelier"]),
           ("beyond", "Beyond the Hub", ["worldgates", "island_cold_athanor", "island_broken_ring"])]
 
@@ -741,8 +741,14 @@ c += [
     page("intro_ending", "How It Ends", ["intro_again"], "minecraft:ender_eye"),
 ]
 
+# ---------------------------------------------------------------- guides
+# After every other chapter, so hub EMC amounts don't move.
+import guides  # noqa: E402
+
 # ---------------------------------------------------------------- descriptions
 from text import DESC, STORY  # noqa: E402
+
+DESC.update(guides.DESC)
 
 for _f, _t, _i, _qs in CHAPTERS:
     for _q in _qs:
