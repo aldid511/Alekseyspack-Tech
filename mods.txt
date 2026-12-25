@@ -20,6 +20,7 @@ cf ftb-xmod-compat
 # Skyblock start
 cf skyblock-builder
 mr ex-deorum
+mr wooden-shears
 # Progression gating
 cf astages
 # Automation
