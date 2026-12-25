@@ -112,12 +112,6 @@ jobs:
           key: pack-${{ matrix.side }}-${{ hashFiles('mods/*.pw.toml') }}
       - name: Start the ${{ matrix.side }}
         run: bash scripts/gametest/${{ matrix.side }}.sh "$(ls /tmp/mod/*.jar | grep -v -- '-sources' | head -1)"
-      - uses: actions/upload-artifact@v4
-        if: always() && matrix.side == 'client'
-        with:
-          name: shots
-          path: /tmp/shots
-          retention-days: 1
 
   result:
     name: Game tests
