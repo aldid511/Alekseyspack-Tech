@@ -544,6 +544,15 @@
 					team_reward: true
 					type: "command"
 				}
+				{
+					count: 8
+					id: "68DE511C469F4B39"
+					item: {
+						count: 1
+						id: "exdeorum:cooked_silkworm"
+					}
+					type: "item"
+				}
 			]
 			shape: "diamond"
 			tasks: [

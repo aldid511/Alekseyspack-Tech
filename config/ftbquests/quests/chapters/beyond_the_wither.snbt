@@ -470,6 +470,15 @@
 					silent: true
 					type: "command"
 				}
+				{
+					count: 8
+					id: "234C742699D0AC72"
+					item: {
+						count: 1
+						id: "draconicevolution:infused_obsidian"
+					}
+					type: "item"
+				}
 			]
 			tasks: [
 				{

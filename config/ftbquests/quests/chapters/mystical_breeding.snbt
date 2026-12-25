@@ -593,6 +593,24 @@
 					team_reward: true
 					type: "command"
 				}
+				{
+					count: 8
+					id: "7FFC4EE97E2484F4"
+					item: {
+						count: 1
+						id: "mysticalagriculture:mystical_fertilizer"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "12D703523E34B3B4"
+					item: {
+						count: 1
+						id: "mysticalagriculture:soulstone_bricks"
+					}
+					type: "item"
+				}
 			]
 			shape: "diamond"
 			size: 1.5d

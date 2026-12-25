@@ -284,6 +284,23 @@
 					team_reward: true
 					type: "command"
 				}
+				{
+					count: 8
+					id: "4CDD6E32477B343A"
+					item: {
+						count: 1
+						id: "rftoolsbase:machine_base"
+					}
+					type: "item"
+				}
+				{
+					id: "4276A682498DA5A2"
+					item: {
+						count: 1
+						id: "rftoolsbase:smartwrench"
+					}
+					type: "item"
+				}
 			]
 			shape: "diamond"
 			size: 2.0d

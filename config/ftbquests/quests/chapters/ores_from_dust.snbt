@@ -349,6 +349,24 @@
 					team_reward: true
 					type: "command"
 				}
+				{
+					count: 4
+					id: "3C49C1F000BF1236"
+					item: {
+						count: 1
+						id: "exdeorum:compressed_gravel"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5D840038C84F20D6"
+					item: {
+						count: 1
+						id: "exdeorum:compressed_dust"
+					}
+					type: "item"
+				}
 			]
 			tasks: [
 				{

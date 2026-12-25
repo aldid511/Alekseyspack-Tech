@@ -531,6 +531,15 @@
 					team_reward: true
 					type: "command"
 				}
+				{
+					count: 2
+					id: "4898D5061FE5C073"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
 			]
 			shape: "gear"
 			size: 2.0d

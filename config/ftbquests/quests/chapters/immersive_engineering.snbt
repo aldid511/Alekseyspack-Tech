@@ -464,6 +464,24 @@
 					team_reward: true
 					type: "command"
 				}
+				{
+					count: 32
+					id: "7B9FB8D0E6B8786D"
+					item: {
+						count: 1
+						id: "immersiveengineering:concrete"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "02682B66BA1912B5"
+					item: {
+						count: 1
+						id: "immersiveengineering:steel_scaffolding_standard"
+					}
+					type: "item"
+				}
 			]
 			shape: "gear"
 			size: 1.5d

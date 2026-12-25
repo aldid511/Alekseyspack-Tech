@@ -32,6 +32,7 @@ class Q:
     secret: bool = False          # not shown until its dependencies are done
     line: int = 1                 # 2 = the chapter's second line
     max_dependents: int = 0  # >0: only this many of the quests behind this one can be completed; the rest lock
+    sendoff: list = field(default_factory=list)  # item gifts with their own reward ids, so adding one moves no other reward
 
 
 def item(id, count=1):
@@ -237,7 +238,7 @@ c += [
 c = chapter("create", "IV. The Athanor", f"{CR}:cogwheel")
 c += [
     Q("andesite_alloy", "Andesite Alloy", [item(f"{CR}:andesite_alloy", 16)], ["iron"], shape="hexagon"),
-    Q("water_wheel", "Make It Spin", [item(f"{CR}:water_wheel"), item(f"{CR}:shaft", 8), item(f"{CR}:cogwheel", 4)],
+    Q("water_wheel", "The Athanor Turns", [item(f"{CR}:water_wheel"), item(f"{CR}:shaft", 8), item(f"{CR}:cogwheel", 4)],
       ["andesite_alloy"]),
     Q("goggles", "Goggles", [item(f"{CR}:goggles")], ["water_wheel"], optional=True),
     Q("press", "Press", [item(f"{CR}:mechanical_press")], ["water_wheel"]),
@@ -298,7 +299,7 @@ c += [
     Q("enrichment", "Enrichment Chamber", [item(f"{MEK}:enrichment_chamber")], ["casing"]),
     Q("purification", "Purification Chamber", [item(f"{MEK}:purification_chamber")], ["enrichment"]),
     Q("injection", "Chemical Injection", [item(f"{MEK}:chemical_injection_chamber")], ["purification"]),
-    Q("five_x", "Five", [item(f"{MEK}:chemical_dissolution_chamber"), item(f"{MEK}:chemical_washer"),
+    Q("five_x", "Five for One", [item(f"{MEK}:chemical_dissolution_chamber"), item(f"{MEK}:chemical_washer"),
                          item(f"{MEK}:chemical_crystallizer")], ["injection"], shape="diamond", size=1.5, rewards=[xp(20)]),
     Q("energy_cube", "Battery", [any_of("Any energy cube", f"{MEK}:{{}}_energy_cube", trees=["basic", "advanced", "elite", "ultimate"])], ["casing"]),
     Q("gas_gen", "Burning Gas", [item("mekanismgenerators:gas_burning_generator")], ["energy_cube"], optional=True),
@@ -320,7 +321,7 @@ c += [
     Q("inscriber", "Inscriber", [item("ae2:inscriber")], ["certus"]),
     Q("processors", "Processors", [item("ae2:logic_processor"), item("ae2:calculation_processor"),
                                    item("ae2:engineering_processor")], ["inscriber"]),
-    Q("me_network", "ME System", [item("ae2:controller"), item("ae2:drive"), any_of("An ME terminal or crafting terminal", "ae2:{}", trees=["terminal", "crafting_terminal"])], ["processors"],
+    Q("me_network", "The Lattice Wakes", [item("ae2:controller"), item("ae2:drive"), any_of("An ME terminal or crafting terminal", "ae2:{}", trees=["terminal", "crafting_terminal"])], ["processors"],
       shape="diamond", size=1.5, rewards=[xp(15)]),
     Q("autocraft", "Autocrafting", [any_of("A pattern provider, block or flat", "ae2:{}", trees=["pattern_provider", "cable_pattern_provider"]), item("ae2:crafting_unit")], ["me_network"]),
 ]
@@ -352,7 +353,7 @@ c += [
 # ---------------------------------------------------------------- 11
 c = chapter("beyond_the_wither", "VIII. The Descent", "minecraft:nether_star")
 c += [
-    Q("nether", "The Nether", [dim("minecraft:the_nether")], ["me_network"], shape="hexagon"),
+    Q("nether", "The First Descent", [dim("minecraft:the_nether")], ["me_network"], shape="hexagon"),
     Q("blaze", "Blaze Rods", [item("minecraft:blaze_rod", 8)], ["nether"]),
     Q("wither_skulls", "Three Skulls", [item("minecraft:wither_skeleton_skull", 3)], ["nether"]),
     Q("wither", "The Wither", [kill("minecraft:wither")], ["wither_skulls", "blaze"], shape="diamond", size=2.0, rewards=[xp(30)]),
@@ -385,7 +386,7 @@ c += [
     Q("machine_frame", "Machine Frame", [item("rftoolsbase:machine_frame")], ["shards"]),
     Q("researcher", "Research", [item("rftoolsdim:researcher"), item("rftoolsdim:dimlet_workbench")], ["machine_frame"]),
     Q("dimlets", "Dimlets", [item("rftoolsdim:empty_dimlet", 16)], ["researcher"]),
-    Q("builder", "Dimension Builder", [item("rftoolsdim:dimension_builder")], ["dimlets", "wyvern_core"]),
+    Q("builder", "A Door of Our Own", [item("rftoolsdim:dimension_builder")], ["dimlets", "wyvern_core"]),
     Q("power", "Feeding It", [item("rftoolspower:dimensionalcell_advanced")], ["builder"]),
     Q("first_dim", "A World of Your Own", [item("rftoolsdim:realized_dimension_tab")], ["power"], shape="diamond", size=2.0, rewards=[xp(30)]),
     Q("ec_tables", "Extended Crafting", [item("extendedcrafting:black_iron_ingot", 8)], ["wither"], shape="hexagon"),
@@ -714,6 +715,25 @@ NEXT = {
     "arc_furnace": "The Refinery", "five_x": "The Lattice", "me_network": "The Descent",
     "wyvern_core": "Rifts", "first_dim": "Magnum Opus, once the Chaos Guardian falls",
 }
+
+# ---------------------------------------------------------------- send-offs
+# The last quest of each main chapter hands over a few things from that chapter's mod. Never something a quest
+# asks for (it would tick itself) or a part that skips a gate.
+SENDOFF = {
+    "cobblegen": [give("exdeorum:cooked_silkworm", 8)],
+    "diamond": [give("exdeorum:compressed_gravel", 4), give("exdeorum:compressed_dust", 4)],
+    "diamond_crop": [give(f"{MA}:mystical_fertilizer", 8), give(f"{MA}:soulstone_bricks", 32)],
+    "auto_sieve": [give(f"{CR}:builders_tea", 4), give(f"{CR}:framed_glass", 16)],
+    "arc_furnace": [give(f"{IE}:concrete", 32), give(f"{IE}:steel_scaffolding_standard", 16)],
+    "five_x": [give(f"{MEK}:structural_glass", 32)],
+    "me_network": [give("ae2:sky_stone_brick", 32), give("ae2:quartz_vibrant_glass", 16)],
+    "wyvern_core": [give("draconicevolution:infused_obsidian", 8)],
+    "first_dim": [give("rftoolsbase:machine_base", 8), give("rftoolsbase:smartwrench")],
+    "opus_ready": [give("minecraft:enchanted_golden_apple", 2)],
+}
+for _f, _t, _i, _qs in CHAPTERS:
+    for _q in _qs:
+        _q.sendoff = SENDOFF.get(_q.key, [])
 
 # ---------------------------------------------------------------- introduction
 # First in the book (MAIN), last in this list so hub EMC amounts don't move. It explains prestige and pays nothing.
