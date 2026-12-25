@@ -9,6 +9,28 @@ Quests missing from POS fall back to the automatic column layout.
 NAMES = {"keyed": "Dispensation", "open": "Offering", "sacrifice": "Tithes"}
 
 CHAPTERS = {
+    "comforts": {
+        "subtitle": "save your wrists",
+        "pos": {
+            "com_start": (0, 0),
+            "com_recipes": (-5, 2.4), "com_sort": (-3.4, 2.4), "com_grid": (-1.8, 2.4),
+            "com_home": (-5, 4), "com_twerk": (-3.4, 4), "com_map": (-1.8, 4),
+            "com_shears": (1.8, 2.4), "com_backpack": (3.6, 2.4), "com_upgrades": (5.4, 2.4), "com_ultimine": (1.8, 4),
+            "com_compressed_sieve": (-3, 6.8), "com_wand": (-1, 6.8), "com_elevator": (1, 6.8), "com_terminal": (3.2, 6.8),
+        },
+        "labels": [("From the start", -3.4, 1.2), ("Early on", 3.6, 1.2), ("After iron", 0, 5.6)],
+    },
+    "engines": {
+        "subtitle": "machines that click for you",
+        "pos": {
+            "eng_start": (0, 0),
+            "eng_cobble": (-4, 2), "eng_cobble_better": (-4, 3.8), "eng_cobble_gold": (-4, 5.6),
+            "eng_cobble_diamond": (-4, 7.4), "eng_cobble_emerald": (-4, 9.2), "eng_cobble_netherite": (-4, 11),
+            "eng_power": (0, 2.4), "eng_sieve": (-1.4, 4.6), "eng_hammer": (1.4, 4.6), "eng_harvester": (0, 6.6),
+            "eng_hopper": (4, 2), "eng_pipes": (4, 4), "eng_roost": (4, 6),
+        },
+        "labels": [("Rocks", -5.8, 2), ("Power", 0, 1.3), ("Moving things", 5.8, 3)],
+    },
     "prologue": {
         # the loop, clockwise: earn, prestige, spend, begin again
         "subtitle": "how prestige works",
