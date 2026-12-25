@@ -1,0 +1,3 @@
+# Lets compress and decompress work with no crafting grid open, such as inside a chest (items in your own inventory).
+[common]
+compressRequiresCraftingGrid = false
