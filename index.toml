@@ -14,7 +14,7 @@ hash = "b1ad63c8a3b330cab85f0e44a66480c8c34fa3dd83758c3d3089d5bbf4e93599"
 
 [[files]]
 file = "config/brandon3055/DraconicEvolution.cfg"
-hash = "f6fd7d584c83c4e166ab8b4b7b05f12193bc9fe39f89d2c2b53f2a88dff8558d"
+hash = "900dcf7caf991f602ec94c0f98ff8e8e4c7fc8e8ef4d1c3dde4c858554af2e7c"
 
 [[files]]
 file = "config/craftingtweaks-common.toml"
@@ -118,7 +118,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "ca7ebc383de9d550f37ae32be7b1a64d712a5e0ca6b1fd674285c35341105daa"
+hash = "8cf5b9171fd55d3a5b18351f18a5a3c00ba19a6fb9f876c9b7ad57792fc3c43c"
 
 [[files]]
 file = "config/iris.properties"
