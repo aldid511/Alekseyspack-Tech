@@ -6,6 +6,7 @@ source "$(dirname "$0")/common.sh"
 prepare "$1"
 cd "$GAME"
 cp "$ROOT/scripts/gametest/visit_hub.js" kubejs/server_scripts/
+cp "$ROOT/scripts/gametest/tmp_chest.js" kubejs/server_scripts/
 # Every release brings its own debug world: config/alekseysprestige/debug_worlds.json has to name this version.
 want="$(grep '^mod_version=' "$ROOT/custom-mods/alekseysprestige/gradle.properties" | cut -d= -f2)"
 got="$(python3 -c 'import json, sys; print(json.load(open(sys.argv[1]))["release"]["version"])' config/alekseysprestige/debug_worlds.json)"
@@ -42,6 +43,7 @@ alive "standing in the hub"
 for kept in "Debug newer" "Debug kept" "Full playtest"; do
   [ -e "saves/$kept/level.dat" ] || fail "Making a debug world deleted '$kept'"
 done
+grep -h CHEST logs/kubejs/server.log || true; cat config/craftingtweaks-common.toml
 check_log
 kill $PID 2>/dev/null || true
 pass "the game started, made the debug world and drew the hub."
