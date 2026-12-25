@@ -28,7 +28,8 @@ mr mekanism-tools
 mr ae2
 mr pipez
 cf industrial-foregoing
-# Tiered cobblestone generators. Recipes are gated per tier: kubejs/server_scripts/cobblegen.js. All Rights Reserved
+# Tiered cobblestone generators. Recipes are gated per tier: kubejs/server_scripts/cobblegen.js
+# License: the jar says MIT, the CurseForge page says All Rights Reserved
 cf haven-cobble-generators
 # Endgame: custom dimensions
 cf rftools-base
