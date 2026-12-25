@@ -6,7 +6,15 @@ hash = "c0b98b379e9a6ffc82965ded46aa8d11fd346aafd75e36d6f8b4b0d729aad186"
 
 [[files]]
 file = "config/alekseysprestige/debug_worlds.json"
-hash = "65d28fa5f92ab61107887a9d8c8702d50afc1189cd2e57634386f90223328b61"
+hash = "b1ad63c8a3b330cab85f0e44a66480c8c34fa3dd83758c3d3089d5bbf4e93599"
+
+[[files]]
+file = "config/craftingtweaks-common.toml"
+hash = "190b7d34e4b982b8675c624072e1ca8a1203c21e9e928fbc9f6851d6d4c72a21"
+
+[[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "97c3cea4129dddd51f7e0f3eb7fd80e3c915eb254a94a82fec2e3e2b7d1da3a5"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -1089,6 +1097,11 @@ hash = "6def98c2a0d2ace86775f7cb694a224a0359d857571962c38e622ca2c00c7911"
 metafile = true
 
 [[files]]
+file = "mods/controlling.pw.toml"
+hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
+metafile = true
+
+[[files]]
 file = "mods/crafting-tweaks.pw.toml"
 hash = "b63999aa63a273098f42e22d8d5018c8617b8e2babdffc752d9aad3eefaaa76d"
 metafile = true
@@ -1111,6 +1124,11 @@ metafile = true
 [[files]]
 file = "mods/curios.pw.toml"
 hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
+metafile = true
+
+[[files]]
+file = "mods/default-options.pw.toml"
+hash = "a6967d761dde867ccc1af53dc9f4e530eb9917a9cb21d0fc15708e8cd2c0f2ba"
 metafile = true
 
 [[files]]
@@ -1421,6 +1439,11 @@ metafile = true
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
 metafile = true
 
 [[files]]
