@@ -94,8 +94,11 @@
 				{
 					id: "7977AC6E030496CB"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:crook)item(exdeorum:bone_crook))"
+						}
 						count: 1
-						id: "exdeorum:crook"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -125,8 +128,11 @@
 				{
 					id: "1DD7E5705CD3E7E5"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:oak_barrel)item(exdeorum:spruce_barrel)item(exdeorum:birch_barrel)item(exdeorum:jungle_barrel)item(exdeorum:acacia_barrel)item(exdeorum:dark_oak_barrel)item(exdeorum:mangrove_barrel)item(exdeorum:cherry_barrel)item(exdeorum:bamboo_barrel)item(exdeorum:crimson_barrel)item(exdeorum:warped_barrel))"
+						}
 						count: 1
-						id: "exdeorum:oak_barrel"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -290,8 +296,11 @@
 				{
 					id: "54D135AC47B68709"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:oak_crucible)item(exdeorum:spruce_crucible)item(exdeorum:birch_crucible)item(exdeorum:jungle_crucible)item(exdeorum:acacia_crucible)item(exdeorum:dark_oak_crucible)item(exdeorum:mangrove_crucible)item(exdeorum:cherry_crucible)item(exdeorum:bamboo_crucible)item(exdeorum:crimson_crucible)item(exdeorum:warped_crucible))"
+						}
 						count: 1
-						id: "exdeorum:oak_crucible"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -321,8 +330,11 @@
 				{
 					id: "0CBCC96146E52C14"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:wooden_hammer)item(exdeorum:stone_hammer)item(exdeorum:golden_hammer)item(exdeorum:iron_hammer)item(exdeorum:diamond_hammer)item(exdeorum:netherite_hammer))"
+						}
 						count: 1
-						id: "exdeorum:wooden_hammer"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -410,16 +422,22 @@
 				{
 					id: "14920584DD325988"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:oak_sieve)item(exdeorum:spruce_sieve)item(exdeorum:birch_sieve)item(exdeorum:jungle_sieve)item(exdeorum:acacia_sieve)item(exdeorum:dark_oak_sieve)item(exdeorum:mangrove_sieve)item(exdeorum:cherry_sieve)item(exdeorum:bamboo_sieve)item(exdeorum:crimson_sieve)item(exdeorum:warped_sieve))"
+						}
 						count: 1
-						id: "exdeorum:oak_sieve"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
 				{
 					id: "5E02DC67E491C86D"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:string_mesh)item(exdeorum:flint_mesh)item(exdeorum:iron_mesh)item(exdeorum:golden_mesh)item(exdeorum:diamond_mesh)item(exdeorum:netherite_mesh))"
+						}
 						count: 1
-						id: "exdeorum:string_mesh"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -448,7 +466,7 @@
 			]
 			tasks: [
 				{
-					count: 8L
+					count: 7L
 					id: "5EBA715E05534841"
 					item: {
 						count: 1
@@ -623,8 +641,11 @@
 					count: 64L
 					id: "00D8F47F433BC9C1"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(minecraft:logs_that_burn)"
+						}
 						count: 1
-						id: "minecraft:oak_log"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
