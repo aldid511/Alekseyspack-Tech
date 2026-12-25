@@ -1,7 +1,0 @@
-{
-  "name": "Glass panes",
-  "id": "alekseyspack:glass_panes",
-  "includes": [
-    "#item:c:glass_panes"
-  ]
-}

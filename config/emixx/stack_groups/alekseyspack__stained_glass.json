@@ -1,7 +1,0 @@
-{
-  "name": "Stained glass",
-  "id": "alekseyspack:stained_glass",
-  "includes": [
-    "#item:c:glass_blocks"
-  ]
-}
