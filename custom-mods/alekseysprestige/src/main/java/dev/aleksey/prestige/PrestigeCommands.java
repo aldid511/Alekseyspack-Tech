@@ -76,7 +76,7 @@ public final class PrestigeCommands {
                             lab.known.clear();
                             lab.paid.clear();
                             Teams.of(player).ifPresent(PrestigeActions::changed);
-                            return done(ctx, "Your hub EMC and lab recipes are reset.");
+                            return done(ctx, "Your Quintessence and lab recipes are reset.");
                         }))
                 .then(Commands.literal("finale").requires(s -> s.hasPermission(2))
                         .executes(ctx -> {
@@ -141,7 +141,7 @@ public final class PrestigeCommands {
             ctx.getSource().sendFailure(Component.literal("Already paid in this run: " + quest));
             return 0;
         }
-        return done(ctx, "Paid " + amount + " hub EMC.");
+        return done(ctx, "Paid " + amount + " Quintessence.");
     }
 
     private static int done(CommandContext<CommandSourceStack> ctx, String message) {

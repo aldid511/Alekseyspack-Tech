@@ -192,7 +192,7 @@ STAGE_TITLES = {
 }
 DIMENSION_TITLES = {"minecraft:the_nether": "Enter the Nether", "minecraft:the_end": "Enter the End"}
 LAB = json.loads((ROOT / "kubejs/data/alekseysprestige/lab.json").read_text())
-LAB_QUESTS = ROOT / "kubejs/data/alekseysprestige/lab_quests.json"  # written here: the names of the quests lab.json uses
+LAB_QUESTS = ROOT / "kubejs/data/alekseysprestige/lab_quests.json"  # written here: id, name and chapter of the quests lab.json uses
 
 
 def lab_quests():
@@ -313,7 +313,10 @@ def check_lab():
             problems.append(f"tab {t}: needs 1 to 4 bundles")
     if problems:
         raise SystemExit("lab.json:\n  " + "\n  ".join(problems))
-    LAB_QUESTS.write_text(json.dumps({k: quests[k][2].title for k in sorted(lab_quests())}, indent=2, ensure_ascii=False) + "\n")
+    where = {q.key: (f, title) for f, title, _, qs in book.CHAPTERS for q in qs}
+    found = {k: {"id": qid(where[k][0], k), "title": quests[k][2].title, "chapter": where[k][1]}
+             for k in sorted(lab_quests())}
+    LAB_QUESTS.write_text(json.dumps(found, indent=2, ensure_ascii=False) + "\n")
 
 
 def reward_title(r):

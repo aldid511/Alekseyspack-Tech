@@ -9,7 +9,6 @@ import dev.aleksey.prestige.hub.Hub;
 import dev.aleksey.prestige.net.LabPayload;
 import dev.aleksey.prestige.net.PrestigeSync;
 import java.util.List;
-import java.util.stream.Collectors;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
@@ -149,8 +148,8 @@ public final class Lab {
         LabCatalogue catalogue = LabCatalogue.load(player.server);
         List<LabPayload.Bundle> bundles = catalogue.bundles().stream().map(b -> new LabPayload.Bundle(b.id(), b.tab(), b.name(), b.desc(),
                 b.points(), b.emc(), owns(mine, b),
-                available(mine, b) ? "" : b.opensWith().stream().map(catalogue::questName).collect(Collectors.joining(" / ")),
-                works(team, b) ? "" : catalogue.questName(b.worksFrom()),
+                available(mine, b) ? List.of() : b.opensWith().stream().map(catalogue::quest).toList(),
+                works(team, b) ? List.of() : List.of(catalogue.quest(b.worksFrom())),
                 b.goods().stream().map(g -> new LabPayload.Good(g.stack(), g.cost())).toList())).toList();
         List<LabPayload.Tab> tabs = catalogue.tabs().stream().map(t -> new LabPayload.Tab(t.id(), t.name(), t.icon())).toList();
         PacketDistributor.sendToPlayer(player, new LabPayload(open, catalogue.currency(), mine.balance, team.data().points,
