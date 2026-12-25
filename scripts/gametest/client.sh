@@ -38,6 +38,7 @@ wait_for 'Render thread.*\[CHAT\] gametest hub: ' 300 "the hub trip is over"
 grep -q 'gametest hub: true' "$LOG" || fail "/hub did not take the player to the hub"
 wait_for 'Render thread.*\[CHAT\] gametest end' 180 "the game still draws after a while in the hub"
 alive "standing in the hub"
+( set +e; source "$ROOT/.github/tmp-shots.sh" )
 [ ! -e "saves/Debug old" ] || fail "The oldest debug world was not deleted"
 for kept in "Debug newer" "Debug kept" "Full playtest"; do
   [ -e "saves/$kept/level.dat" ] || fail "Making a debug world deleted '$kept'"
