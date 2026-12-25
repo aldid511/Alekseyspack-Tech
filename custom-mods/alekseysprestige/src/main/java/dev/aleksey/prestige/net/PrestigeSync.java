@@ -32,12 +32,12 @@ public final class PrestigeSync {
             return new PrestigeSyncPayload.Entry(i.id(), open ? i.name() : i.chapter(), open ? i.desc() : "", i.price(), open);
         }).toList();
         PacketDistributor.sendToPlayer(player, new PrestigeSyncPayload(team.points, PrestigeData.get(player.server).lab(player.getUUID()).balance, team.runs, team.runPoints,
-                team.runQuests.size(), team.questsTotal, mine.canDecide(player), team.shopOpen, keys, islands));
+                team.runQuests.size(), team.questsTotal, mine.canDecide(player), team.shopOpen, team.home != null, keys, islands));
     }
 
     @SubscribeEvent
     public static void register(RegisterPayloadHandlersEvent event) {
-        var registrar = event.registrar("5");
+        var registrar = event.registrar("6");
         registrar.playToClient(PrestigeSyncPayload.TYPE, PrestigeSyncPayload.CODEC,
                 (payload, context) -> context.enqueueWork(() -> PrestigeState.update(payload)));
         registrar.playToClient(CutscenePayload.TYPE, CutscenePayload.CODEC,
@@ -72,6 +72,8 @@ public final class PrestigeSync {
             case BUY_ISLAND -> PrestigeActions.buy(player, true, payload.id());
             case CLOSE_SHOP -> PrestigeActions.closeShop(player);
             case CHOOSE_ISLAND -> PrestigeActions.chooseIsland(player, payload.id());
+            case DELETE_ISLAND -> PrestigeActions.deleteIsland(player);
+            case ASK_ISLAND -> PrestigeActions.askIsland(player, payload.id());
         }
     }
 }

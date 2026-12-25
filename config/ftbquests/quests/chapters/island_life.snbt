@@ -675,7 +675,7 @@
 			tasks: [
 				{
 					icon: {
-						id: "minecraft:tripwire_hook"
+						id: "alekseysprestige:island_tick"
 					}
 					id: "6B0BA9F6FCAB7659"
 					stage: "prestige_island_classic"
@@ -728,7 +728,7 @@
 			tasks: [
 				{
 					icon: {
-						id: "minecraft:tripwire_hook"
+						id: "alekseysprestige:island_tick"
 					}
 					id: "766583E18439EEBC"
 					stage: "prestige_island_pond"
@@ -781,7 +781,7 @@
 			tasks: [
 				{
 					icon: {
-						id: "minecraft:tripwire_hook"
+						id: "alekseysprestige:island_tick"
 					}
 					id: "0481B7E19AF2D70C"
 					stage: "prestige_island_old_school"
@@ -835,7 +835,7 @@
 			tasks: [
 				{
 					icon: {
-						id: "minecraft:tripwire_hook"
+						id: "alekseysprestige:island_tick"
 					}
 					id: "789B4B6E5E4D568D"
 					stage: "prestige_island_lone_tree"
@@ -889,7 +889,7 @@
 			tasks: [
 				{
 					icon: {
-						id: "minecraft:tripwire_hook"
+						id: "alekseysprestige:island_tick"
 					}
 					id: "242F476FD3CE119D"
 					stage: "prestige_island_sapling"

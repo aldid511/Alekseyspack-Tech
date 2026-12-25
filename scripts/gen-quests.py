@@ -186,7 +186,7 @@ def chapter_art(filename, title, spec, pos, main_keys):
 # Task titles that would otherwise show a raw stage or dimension id.
 STAGE_TITLES = {
     "prestige_key_": f"Buy this {hand_layout.NAMES['keyed']}'s key from the Triumvirate",
-    "prestige_island_": "Start a run on this island",
+    "prestige_island_": "Click to start your run here",
     "prestige_ending_": "Hear the envoy's verdict",
     "prestige_endless": "Finish the Great Work",
 }
@@ -408,7 +408,8 @@ def build(known_ids):
                     task["stage"] = t["stage"]
                     task["team_stage"] = True
                     lang[f"task.{task['id']}.title"] = next(v for k, v in STAGE_TITLES.items() if t["stage"].startswith(k))
-                    task["icon"] = {"id": "minecraft:tripwire_hook"}
+                    task["icon"] = {"id": "alekseysprestige:island_tick" if t["stage"].startswith("prestige_island_")
+                                    else "minecraft:tripwire_hook"}
                 elif t["type"] == "dimension":
                     task["dimension"] = t["dimension"]
                     lang[f"task.{task['id']}.title"] = DIMENSION_TITLES[t["dimension"]]

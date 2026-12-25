@@ -11,9 +11,10 @@ import net.neoforged.neoforge.network.PacketDistributor;
 /** The prestige window: the team's points, how the run is going, and the Prestige button, which asks twice. */
 public class PrestigeScreen extends Screen {
     private static final int PW = 230;
-    private static final int PH = 206;
+    private static final int PH = 228;
 
     private Button button;
+    private Button delete;
     private boolean sure;
 
     public PrestigeScreen() {
@@ -24,7 +25,9 @@ public class PrestigeScreen extends Screen {
     protected void init() {
         int px = (width - PW) / 2;
         int py = (height - PH) / 2;
-        button = addRenderableWidget(new PrestigeUi.GoldButton(font, px + 10, py + PH - 30, PW - 20, 20, Component.empty(), b -> press()));
+        button = addRenderableWidget(new PrestigeUi.GoldButton(font, px + 10, py + PH - 52, PW - 20, 20, Component.empty(), b -> press()));
+        delete = addRenderableWidget(new PrestigeUi.GoldButton(font, px + 50, py + PH - 26, PW - 100, 18,
+                Component.translatable("gui.alekseysprestige.delete_island"), b -> minecraft.setScreen(new DeleteIslandScreen())));
         refresh();
     }
 
@@ -35,6 +38,7 @@ public class PrestigeScreen extends Screen {
 
     private void refresh() {
         PrestigeSyncPayload s = PrestigeState.get();
+        delete.active = s.canDecide() && s.hasIsland() && !s.shopOpen();
         button.active = s.canDecide() && (s.shopOpen() || s.runPoints() > 0);
         button.setMessage(Component.translatable("gui.alekseysprestige." + (s.shopOpen() ? "open_shop" : sure ? "button_sure" : "button")));
     }
