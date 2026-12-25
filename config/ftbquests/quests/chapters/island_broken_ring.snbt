@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "island_broken_ring"
-	group: "36F185B41FF85CF7"
+	group: "14CBC7AA17989EC4"
 	icon: {
 		id: "minecraft:candle"
 	}
@@ -27,7 +27,7 @@
 			y: -6.5d
 		}
 	]
-	order_index: 1
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{

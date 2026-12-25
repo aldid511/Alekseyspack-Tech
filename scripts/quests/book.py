@@ -171,7 +171,7 @@ def chapter(filename, title, icon):
 
 
 # ---------------------------------------------------------------- 1
-c = chapter("island_life", "1. Exile", f"{ED}:crook")
+c = chapter("island_life", "I. Exile", f"{ED}:crook")
 c += [
     Q("welcome", "Well, Here We Are", [check()], shape="gear", size=2.0,
       rewards=[give("minecraft:bread", 8)]),
@@ -193,7 +193,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 2
-c = chapter("ores_from_dust", "2. Sifting", f"{ED}:iron_ore_chunk")
+c = chapter("ores_from_dust", "II. Ore from Dust", f"{ED}:iron_ore_chunk")
 c += [
     Q("flint_mesh", "Flint Mesh", [any_of("A flint mesh or better", f"{ED}:{{}}_mesh", trees=["flint", "iron", "diamond", "netherite"])], ["sieve"], shape="hexagon"),
     Q("iron", "Iron", [item(f"{ED}:iron_ore_chunk", 4), item("minecraft:iron_ingot", 8)], ["flint_mesh"], rewards=[xp(3)]),
@@ -209,7 +209,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 3
-c = chapter("mystical_breeding", "3. Crop Sticks", f"{MA}:inferium_essence")
+c = chapter("mystical_breeding", "III. The Living Seed", f"{MA}:inferium_essence")
 c += [
     Q("inferium_essence", "Inferium", [item(f"{MA}:inferium_essence", 16)], ["sieve"], shape="hexagon", size=1.5),
     Q("inferium_seeds", "The Only Seed You Can Craft", [item(f"{MA}:inferium_seeds", 2)], ["inferium_essence"]),
@@ -234,7 +234,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 4
-c = chapter("create", "4. The Athanor", f"{CR}:cogwheel")
+c = chapter("create", "IV. The Athanor", f"{CR}:cogwheel")
 c += [
     Q("andesite_alloy", "Andesite Alloy", [item(f"{CR}:andesite_alloy", 16)], ["iron"], shape="hexagon"),
     Q("water_wheel", "Make It Spin", [item(f"{CR}:water_wheel"), item(f"{CR}:shaft", 8), item(f"{CR}:cogwheel", 4)],
@@ -272,7 +272,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 6
-c = chapter("immersive_engineering", "5. The Foundry", f"{IE}:hammer")
+c = chapter("immersive_engineering", "V. The Foundry", f"{IE}:hammer")
 c += [
     Q("manual", "Read the Manual", [item(f"{IE}:manual")], ["auto_sieve"], shape="hexagon"),
     Q("hammer_ie", "Engineer's Hammer", [item(f"{IE}:hammer")], ["manual"]),
@@ -291,7 +291,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 7
-c = chapter("mekanism", "6. The Refinery", f"{MEK}:steel_casing")
+c = chapter("mekanism", "VI. The Refinery", f"{MEK}:steel_casing")
 c += [
     Q("osmium", "Osmium", [item(f"{MEK}:ingot_osmium", 16)], ["arc_furnace"], shape="hexagon"),
     Q("casing", "Steel Casing", [item(f"{MEK}:steel_casing")], ["osmium"]),
@@ -309,7 +309,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 8
-c = chapter("storage", "7. The Lattice", "ae2:controller")
+c = chapter("storage", "VII. The Lattice", "ae2:controller")
 c += [
     Q("backpack", "Backpack", [any_of("Any backpack", "sophisticatedbackpacks:{}", trees=["backpack"] + [
         f"{m}_backpack" for m in ["copper", "iron", "gold", "diamond", "netherite"]])], ["iron"], shape="hexagon"),
@@ -326,7 +326,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 9
-c = chapter("gear", "Movement", "angelring:angel_ring")
+c = chapter("gear", "Wings and Wands", "angelring:angel_ring")
 c += [
     Q("jetpack", "Jetpack", [item("ironjetpacks:strap"), item("ironjetpacks:basic_coil")], ["steel"], shape="hexagon"),
     Q("angel_ring", "Angel Ring", [item("angelring:angel_ring")], ["jetpack"], shape="diamond", size=1.5, rewards=[xp(10)]),
@@ -350,7 +350,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 11
-c = chapter("beyond_the_wither", "8. The Descent", "minecraft:nether_star")
+c = chapter("beyond_the_wither", "VIII. The Descent", "minecraft:nether_star")
 c += [
     Q("nether", "The Nether", [dim("minecraft:the_nether")], ["me_network"], shape="hexagon"),
     Q("blaze", "Blaze Rods", [item("minecraft:blaze_rod", 8)], ["nether"]),
@@ -379,7 +379,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 12
-c = chapter("new_worlds", "9. Rifts", "rftoolsdim:dimension_builder")
+c = chapter("new_worlds", "IX. Rifts", "rftoolsdim:dimension_builder")
 c += [
     Q("shards", "Dimensional Shards", [item("rftoolsbase:dimensionalshard", 16)], ["me_network", "wither"], shape="hexagon"),
     Q("machine_frame", "Machine Frame", [item("rftoolsbase:machine_frame")], ["shards"]),
@@ -400,7 +400,7 @@ c += [
 
 # ---------------------------------------------------------------- 13
 # What the Creative Energy Cell is made of. The cell itself stays in chapter 12 so its quest id is unchanged.
-c = chapter("magnum_opus", "10. Magnum Opus", "extendedcrafting:the_ultimate_catalyst")
+c = chapter("magnum_opus", "X. Magnum Opus", "extendedcrafting:the_ultimate_catalyst")
 c += [
     Q("opus_begin", "The Great Work", [check()], ["first_dim", "chaos"], shape="hexagon", size=1.5),
     Q("opus_table", "A Table Big Enough", [item("extendedcrafting:ultimate_table")], ["opus_begin"], shape="diamond"),
@@ -695,16 +695,22 @@ c += [
 ]
 
 # ---------------------------------------------------------------- book order
-# The Sacrifice (the Tithes) right after The Terms so it is easy to find, then the main story in play order, then the folders. (CHAPTERS keeps its old order so the
-# automatic hub EMC doesn't move.)
+# MAIN and SIDE are play order: gen-quests uses them to decide which chapter asks for an item first. GROUPS is only the contents list.
 MAIN = ["prologue", "sacrifice", "island_life", "ores_from_dust", "mystical_breeding", "create", "immersive_engineering", "mekanism",
         "storage", "beyond_the_wither", "new_worlds", "magnum_opus"]
-GROUPS = [("side", "Side Works", ["theurgy", "worldgates", "resource_animals", "transmutation", "gear", "atelier", "verdict"]),
-          ("isles", "Island Chronicles", ["island_cold_athanor", "island_broken_ring"])]
+SIDE = ["theurgy", "worldgates", "resource_animals", "transmutation", "gear", "atelier", "verdict",
+        "island_cold_athanor", "island_broken_ring"]
+# The sections of the contents list, top to bottom.
+# Section names sound like the story, chapter names say what is inside, and only the main path is numbered.
+GROUPS = [("judgement", "The Judgement", ["prologue", "sacrifice", "verdict"]),
+          ("work", "The Great Work", MAIN[2:]),
+          ("handbook", "The Handbook", []),  # the guide chapters
+          ("lesser", "The Lesser Works", ["resource_animals", "theurgy", "transmutation", "gear", "atelier"]),
+          ("beyond", "Beyond the Hub", ["worldgates", "island_cold_athanor", "island_broken_ring"])]
 
 # The quest that hands the player on to the next main chapter.
 NEXT = {
-    "cobblegen": "Sifting", "diamond": "Crop Sticks", "diamond_crop": "The Athanor", "auto_sieve": "The Foundry",
+    "cobblegen": "Ore from Dust", "diamond": "The Living Seed", "diamond_crop": "The Athanor", "auto_sieve": "The Foundry",
     "arc_furnace": "The Refinery", "five_x": "The Lattice", "me_network": "The Descent",
     "wyvern_core": "Rifts", "first_dim": "Magnum Opus, once the Chaos Guardian falls",
 }

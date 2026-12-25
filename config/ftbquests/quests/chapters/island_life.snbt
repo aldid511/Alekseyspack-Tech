@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "island_life"
-	group: ""
+	group: "075D184D76E55EEE"
 	icon: {
 		id: "exdeorum:crook"
 	}
@@ -45,7 +45,7 @@
 			y: -1.6d
 		}
 	]
-	order_index: 2
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{

@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "immersive_engineering"
-	group: ""
+	group: "075D184D76E55EEE"
 	icon: {
 		id: "immersiveengineering:hammer"
 	}
@@ -36,7 +36,7 @@
 			y: -0.8d
 		}
 	]
-	order_index: 6
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{

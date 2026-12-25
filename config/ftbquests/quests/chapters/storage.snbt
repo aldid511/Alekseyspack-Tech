@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "storage"
-	group: ""
+	group: "075D184D76E55EEE"
 	icon: {
 		id: "ae2:controller"
 	}
@@ -36,7 +36,7 @@
 			y: -2.0d
 		}
 	]
-	order_index: 8
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
