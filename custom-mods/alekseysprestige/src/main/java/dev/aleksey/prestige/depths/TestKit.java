@@ -18,18 +18,18 @@ import net.minecraft.world.item.enchantment.Enchantments;
 import net.neoforged.neoforge.items.ItemHandlerHelper;
 
 /**
- * /testkit &lt;tier&gt;: the least gear that should beat a dungeon's guardian, and the trip there. The kits are a guess from
+ * /testkit &lt;tier&gt;: gear that should beat a dungeon's guardian, and the trip there. The kits are a guess from
  * the guardians' health and damage. Nothing the player has is replaced.
  */
 public final class TestKit {
-    private enum Kit { IRON, DIAMOND, NETHERITE }
+    private enum Kit { DIAMOND, NETHERITE }
 
     private TestKit() {}
 
     private static Kit kitFor(Dungeon dungeon) {
         return switch (dungeon) {
-            case MANGROVE_HUT, PYROMANCER_TOWER -> Kit.IRON;            // 60 health, 3 damage and spells
-            case EVOKER_FORT, ICE_SPIDER_DEN -> Kit.DIAMOND;            // 50 to 60 health, up to 10 damage, several at once
+            // Gate I opens after the Nether, so no kit is below enchanted diamond.
+            case MANGROVE_HUT, PYROMANCER_TOWER, EVOKER_FORT, ICE_SPIDER_DEN -> Kit.DIAMOND;  // 50 to 60 health, spells, crowds
             case CATACOMBS, ANCIENT_FACTORY, FROSTED_PRISON, ACROPOLIS, CITADEL -> Kit.NETHERITE;  // 390 to 1000 health
         };
     }
@@ -47,11 +47,7 @@ public final class TestKit {
     private static List<ItemStack> kit(ServerPlayer player, Dungeon dungeon) {
         List<ItemStack> kit = new ArrayList<>();
         Kit level = kitFor(dungeon);
-        if (level == Kit.IRON) {
-            armor(player, kit, 0, Items.IRON_HELMET, Items.IRON_CHESTPLATE, Items.IRON_LEGGINGS, Items.IRON_BOOTS);
-            kit.add(with(player, Items.IRON_SWORD, Map.of()));
-            kit.add(with(player, Items.BOW, Map.of()));
-        } else if (level == Kit.DIAMOND) {
+        if (level == Kit.DIAMOND) {
             armor(player, kit, 2, Items.DIAMOND_HELMET, Items.DIAMOND_CHESTPLATE, Items.DIAMOND_LEGGINGS, Items.DIAMOND_BOOTS);
             kit.add(with(player, Items.DIAMOND_SWORD, Map.of(Enchantments.SHARPNESS, 3)));
             kit.add(with(player, Items.BOW, Map.of(Enchantments.POWER, 3)));
