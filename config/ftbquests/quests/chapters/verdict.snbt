@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "verdict"
-	group: "097503D344895135"
+	group: "2F75CD5C263266A9"
 	icon: {
 		id: "minecraft:writable_book"
 	}
@@ -45,7 +45,7 @@
 			y: -5.6d
 		}
 	]
-	order_index: 6
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{

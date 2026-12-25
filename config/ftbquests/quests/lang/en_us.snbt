@@ -1,27 +1,30 @@
 {
 	chapter.06C17FAC00190D88.title: "The Hermetic Art"
-	chapter.092D47EA7BBF4EA1.title: "3. Crop Sticks"
-	chapter.0E77E388D0A9F0D1.title: "7. The Lattice"
-	chapter.10138904D2605D92.title: "6. The Refinery"
+	chapter.092D47EA7BBF4EA1.title: "III. The Living Seed"
+	chapter.0E77E388D0A9F0D1.title: "VII. The Lattice"
+	chapter.10138904D2605D92.title: "VI. The Refinery"
 	chapter.140D6D56B9922BE6.title: "Living Stock"
 	chapter.196FFD5A84A1E07E.title: "The Terms"
 	chapter.1D0E41FC5C3BECC1.title: "The Sacrifice: Tithes"
-	chapter.1E8B8B9F5C68C68A.title: "1. Exile"
+	chapter.1E8B8B9F5C68C68A.title: "I. Exile"
 	chapter.1FD4041F4511584D.title: "The Worldgates"
 	chapter.2116E36648747DD2.title: "Transmutation"
 	chapter.2185B56913185F49.title: "Nine Small Flames"
-	chapter.22342087C3E31DF2.title: "4. The Athanor"
+	chapter.22342087C3E31DF2.title: "IV. The Athanor"
 	chapter.416E1D1677E9D70F.title: "The Atelier"
-	chapter.459194B83D1E22FC.title: "Movement"
-	chapter.46241502AD047BC9.title: "5. The Foundry"
+	chapter.459194B83D1E22FC.title: "Wings and Wands"
+	chapter.46241502AD047BC9.title: "V. The Foundry"
 	chapter.4B8567D19524A457.title: "What the Fire Left"
-	chapter.50BF388EADAD05A2.title: "8. The Descent"
+	chapter.50BF388EADAD05A2.title: "VIII. The Descent"
 	chapter.5870976EE347C702.title: "The Two Letters"
-	chapter.714FF253FC6E3556.title: "9. Rifts"
-	chapter.725BF27F58EB4992.title: "10. Magnum Opus"
-	chapter.7A368C212343BD20.title: "2. Sifting"
-	chapter_group.097503D344895135.title: "Side Works"
-	chapter_group.36F185B41FF85CF7.title: "Island Chronicles"
+	chapter.714FF253FC6E3556.title: "IX. Rifts"
+	chapter.725BF27F58EB4992.title: "X. Magnum Opus"
+	chapter.7A368C212343BD20.title: "II. Ore from Dust"
+	chapter_group.075D184D76E55EEE.title: "The Great Work"
+	chapter_group.14CBC7AA17989EC4.title: "Beyond the Hub"
+	chapter_group.2F75CD5C263266A9.title: "The Judgement"
+	chapter_group.433F6D494EE98F34.title: "The Lesser Works"
+	chapter_group.5D2E5A14929FF016.title: "The Handbook"
 	file.0000000000000001.title: "Alekseyspack: Skyblock"
 	quest.00375F87DBA63184.quest_desc: [
 		"It does not run out. Your blocks will."
@@ -191,7 +194,7 @@
 		""
 		"The Nether here is mostly empty space, but fortresses still float out there somewhere."
 	]
-	quest.088215DD3C16256C.title: "The Nether"
+	quest.088215DD3C16256C.title: "The First Descent"
 	quest.099AE462746B219C.quest_desc: [
 		"The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige."
 	]
@@ -361,7 +364,7 @@
 		""
 		"&6Next: The Lattice.&r"
 	]
-	quest.1395D414C52007AE.title: "Five"
+	quest.1395D414C52007AE.title: "Five for One"
 	quest.140C10085D64876D.quest_desc: [
 		"Fire, stored for later."
 		""
@@ -611,7 +614,7 @@
 		""
 		"You've got water and you've got lava. You know what to do. Click the checkmark when the rocks keep coming."
 		""
-		"&6Next: Sifting.&r"
+		"&6Next: Ore from Dust.&r"
 	]
 	quest.223452A0AD8DA2F3.title: "Infinite Rocks"
 	quest.2290EFAF1F644A1A.quest_desc: [
@@ -1216,7 +1219,7 @@
 		""
 		"Water makes it spin, shafts and cogs carry the spin. Ponder (hold W) shows you how."
 	]
-	quest.4A558E349A316F4E.title: "Make It Spin"
+	quest.4A558E349A316F4E.title: "The Athanor Turns"
 	quest.4A69185969BDB2AE.quest_desc: [
 		"Doubles your ore. Also crushes your spirit if you build it wrong."
 		""
@@ -1326,7 +1329,7 @@
 		""
 		"&6Next: The Descent.&r"
 	]
-	quest.4D1D4E206C50F7C4.title: "ME System"
+	quest.4D1D4E206C50F7C4.title: "The Lattice Wakes"
 	quest.4D84340C545B9000.quest_desc: [
 		"You have a cobble generator. Use it. Hold 256 at once to finish."
 	]
@@ -1522,7 +1525,7 @@
 		""
 		"Keep sifting. It'll show up."
 		""
-		"&6Next: Crop Sticks.&r"
+		"&6Next: The Living Seed.&r"
 	]
 	quest.5D98E4F8A6EEA310.title: "Shiny"
 	quest.5DDFADC84C2BCE64.quest_desc: [
@@ -1560,7 +1563,7 @@
 		""
 		"Feed it dimlets and a lot of patience."
 	]
-	quest.5FE477F1F1098F1D.title: "Dimension Builder"
+	quest.5FE477F1F1098F1D.title: "A Door of Our Own"
 	quest.600BCFCF026C422D.quest_desc: [
 		"Inferium, but greener and better."
 		""

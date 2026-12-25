@@ -267,7 +267,7 @@ def check_lab():
     """The rules for lab.json: real quests, a window that fits, no finale goods, nothing a paying quest wants too early."""
     quests = {q.key: (order, c[1], q) for order, c in enumerate(book.CHAPTERS) for q in c[3]}
     # By progress, not by place in the book: the Tithes span the whole run, so they count after the story.
-    main = {f: n for n, f in enumerate([f for f in book.MAIN if f != "sacrifice"] + ["sacrifice"] + [f for g in book.GROUPS for f in g[2]])}
+    main = {f: n for n, f in enumerate([f for f in book.MAIN if f != "sacrifice"] + ["sacrifice"] + book.SIDE)}
     problems = [f"unknown quest {k}" for k in lab_quests() if k not in quests]
     never = {e["id"] for e in json.loads((ROOT / "config/ProjectE/custom_emc.json").read_text())["entries"]}
     never |= {t["id"] for q in ("creative", "ultimate") for t in quests[q][2].tasks if t["type"] == "item"}
@@ -364,11 +364,11 @@ def build(known_ids):
     chapter_lang = {}
     for order, (filename, title, icon, quests) in enumerate(book.CHAPTERS):
         cid = qid("chapter", filename)
-        group, place = "", book.MAIN.index(filename) if filename in book.MAIN else None
+        group, place = "", None
         for key, _, members in book.GROUPS:
             if filename in members:
                 group, place = qid("group", key), members.index(filename)
-        assert place is not None, f"{filename}: not listed in book.MAIN or book.GROUPS"
+        assert place is not None, f"{filename}: not listed in book.GROUPS"
         chapter_lang[f"chapter.{cid}.title"] = title
         pos = layout(quests)
         spec = hand_layout.CHAPTERS.get(filename, {})
@@ -427,10 +427,11 @@ def build(known_ids):
                 [{"type": "command", "command": "/prestige award %d %s.%s" % (points, filename, q.key), "shared": True}] if points else []) + (
                 [{"type": "command", "command": "/prestige award %d" % book.REPEAT_POINTS[q.key], "shared": True}] if q.key in book.REPEAT_POINTS else []) + (
                 [{"type": "command", "command": "/prestige reach %s" % q.key, "shared": True, "icon": "minecraft:enchanted_book"}] if q.key in lab else [])
-            for n, r in enumerate(q.rewards + extra):
+            numbered = [("reward", n, r) for n, r in enumerate(q.rewards + extra)] + [("sendoff", n, r) for n, r in enumerate(q.sendoff)]
+            for kind, n, r in numbered:
                 if r["type"] == "essence":  # each player's own, once per run
                     r = {"type": "command", "command": "/prestige essence %d %s.%s" % (r["amount"], filename, q.key), "icon": "minecraft:experience_bottle"}
-                rew = {"id": qid(filename, q.key, "reward", str(n)), "type": r["type"]}
+                rew = {"id": qid(filename, q.key, kind, str(n)), "type": r["type"]}
                 if r["type"] == "item":
                     rew["item"] = item_stack(check_id(r["id"]))
                     if r["count"] > 1:
