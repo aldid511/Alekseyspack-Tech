@@ -5,6 +5,158 @@ file = "config/ProjectE/custom_emc.json"
 hash = "c0b98b379e9a6ffc82965ded46aa8d11fd346aafd75e36d6f8b4b0d729aad186"
 
 [[files]]
+file = "config/emixx/stack_groups/alekseyspack__banners.json"
+hash = "7dbc7849c280ccc937a000c98c7f301e330c50b820109c2713ad0f6b72521b1f"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__beds.json"
+hash = "88f23a34a3839b9898fdccfa7f07b9f276ec158d7b8d0c13f52d94934adbaea1"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__boats.json"
+hash = "85de71c099ea588e4004acb634f799296a3466cf8d20cd76280b7b9ff2f366ec"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__buttons.json"
+hash = "f6acf71caab08bd7ddcd79d77c7edf3709ecb04bd136e07e1633e46d1acb6302"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__candles.json"
+hash = "f85a796297098158e93170d2b23016e8de5a9862670a8f77d42403a6cf43a53d"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__carpets.json"
+hash = "b4c54deed3fd21e3a55b9c1eb5f22765211d3608ada73a3cdc59d43b07b0f0df"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__concrete.json"
+hash = "77275e259bfb19df9ce3f939de4f9fd73b6051ac3d06f46198190649f4c11cc5"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__concrete_powder.json"
+hash = "9f6fc3099c98ecb1390887c411e93fa85846b95a368f9340f5a347da9ed5e376"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__crop_essences.json"
+hash = "c378b2d8f9b15027e7d6cfb2286e244fb4137bf439a4b6b9ff638cdd26cc3ba5"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__crop_seeds.json"
+hash = "32a302734edc6071c5ed6ebe4f1181283b821ca1789ad24d6a3a5988cf1e524c"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__doors.json"
+hash = "af39969bd0bd4400306b04e390d2d997cfabf088cf6f628e9017405539253b27"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__dyes.json"
+hash = "525892617ae7fbf489ed1eebc18538fa4f5f390b9da2ec0f20b8a143ee685db3"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__enchanted_books.json"
+hash = "02b0c2085ce3d49adc1f8e24525ebb550548a69d64d1773640ac927b56d74425"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__fence_gates.json"
+hash = "6357fa58dbc519593d6651a174488f8ffef5dc807718ebad1133502814eb0ec9"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__fences.json"
+hash = "4d1618eceaffed2802600e2ec601bbe802bf2d296c0bdc48fad9277cc22e006a"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__framed_blocks.json"
+hash = "27eb8be5a7b9fe26b4f41a3f231f37fd89438881c48bdf7b36f0644ea8f5e1aa"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__glass_panes.json"
+hash = "803704e465e48fd2f2f081eab4048e6d6bbba2113bb6f9b9b9fa174111962726"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__glazed_terracotta.json"
+hash = "d8cc18588b25e5e72569e0a083dbe52cecd219af472d805ba3ec1839f01b3b96"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__hanging_signs.json"
+hash = "e6e98f6e824ac3e108cf0905bded5a9df2ab14bc603e52a3b8b68765f4ef547a"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__leaves.json"
+hash = "3c180d9c1528764dd3d5bb0dce33eab865228d423c19861723a6c1b6ec9aaf80"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__lingering_potions.json"
+hash = "f45d267c25edde789dcd2a10f9dfef67daaab3c105f61f65544ce8497145314f"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__logs.json"
+hash = "3263328ba6cc070f721c2c2889cc0ee32af4b07abc9628c03e165b36d01f940b"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__planks.json"
+hash = "4af6865063bfe8556e797e0487fc238a77537d8e57c3eac9b1fed7fe72217676"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__potions.json"
+hash = "3b8cd94f101472218872de3ee616d84ad21c715bfbf29f75d2ff3d21f98641c9"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__rechiseled_blocks.json"
+hash = "c5e1fe970e7434b0cedd73da9bf7beb32ed2627d21024b7ea70a81bcd81019d1"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__saplings.json"
+hash = "cb7514ca5dce6604db7ff67b077680fec9ce1bd43da0c058f8ae5b165129002f"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__shulker_boxes.json"
+hash = "b3b7316d69070bedf210e8c122ce2f6e68546fe7a125f4efc9765cdab95bfd23"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__signs.json"
+hash = "7065f50b54c9f5265a22f5010fe3baf8c8297d8c803d7bb1e954e3fd8f24acd0"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__slabs.json"
+hash = "61279010f9fd87a5770003ddaa147388c72c8de19c6e4ee3b3f2d5bb98f00bb1"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__spawn_eggs.json"
+hash = "9b5bb197d5f4c59d65acd87265640200d58f276dd7b3e00593fcc1052a1a5678"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__splash_potions.json"
+hash = "5a4a7dddf3ffd01c9f25780036b7333f8d5ce140c950e0e853c80447ee284a33"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__stained_glass.json"
+hash = "1f1a5a1c3e3019aad32fd7f05e3aec4bbc0d9c04d8d84f8492a5d4c76f9172ff"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__stairs.json"
+hash = "b3ed120d588ecadcc60f019b9134e747bb13ee514356bbf98ec96a27ae6ce805"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__terracotta.json"
+hash = "fce64b322408db448993f2a48a74c65aa633ccdd6b938f3681395a2f666f1e0d"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__tipped_arrows.json"
+hash = "f1ddab294955330576b0439db80864aebc7c8c954884a5e8b957582b87c4e896"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__trapdoors.json"
+hash = "ce8cbd8fee112d35e3dacd65c9ea25e20a95f63cb5b5db239f2334689c14949a"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__walls.json"
+hash = "820d8c75c1d108af099afa5b490890deb6be5a42bd608bd95a90181e3787b7e9"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__wool.json"
+hash = "6ee729f9b0b1f101c535f2908b4f2a45542d3bab85aa45db668974bede294d32"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "9d172b7b6ce5e3b90553cb801af88f016889977960539b73d2beb45e3f23a14e"
 
@@ -964,6 +1116,10 @@ hash = "c08d3b45beebf7f75e8e435efc3d160f0db1913b0288e765122c255e1415d3a4"
 [[files]]
 file = "kubejs/server_scripts/emc.js"
 hash = "f6d04ad73ba9c20aeffe340c9c8a8385b562e9c694be4d67b566dfeff74d9411"
+
+[[files]]
+file = "kubejs/server_scripts/emi_groups.js"
+hash = "409cc80ebae63a5dc63e82fc6b345e806a76fa9a2cf3c128f13afc5f001af2a0"
 
 [[files]]
 file = "kubejs/server_scripts/end_teleport.js"
