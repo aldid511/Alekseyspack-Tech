@@ -24,7 +24,7 @@ for folder, name, created in [('Debug old', 'Debug old', 1), ('Debug newer', 'De
             json.dump({'folder': folder, 'created': created, 'done': True}, marker)
 P
 printf '%s\n' onboardAccessibility:false narrator:0 renderDistance:6 simulationDistance:5 maxFps:30 \
-  pauseOnLostFocus:false fullscreen:false tutorialStep:none joinedFirstServer:true key_key.craftingtweaks.compress_stack:key.keyboard.j key_key.inventory:key.keyboard.tab > options.txt
+  pauseOnLostFocus:false fullscreen:false tutorialStep:none joinedFirstServer:true version:3955 key_key.craftingtweaks.compress_stack:key.keyboard.j key_key.inventory:key.keyboard.tab > options.txt
 export DISPLAY=:99
 Xvfb :99 -screen 0 1280x720x24 > /dev/null 2>&1 &
 XVFB=$!
