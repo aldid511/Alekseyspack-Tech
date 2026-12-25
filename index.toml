@@ -1119,7 +1119,7 @@ hash = "f6d04ad73ba9c20aeffe340c9c8a8385b562e9c694be4d67b566dfeff74d9411"
 
 [[files]]
 file = "kubejs/server_scripts/emi_groups.js"
-hash = "409cc80ebae63a5dc63e82fc6b345e806a76fa9a2cf3c128f13afc5f001af2a0"
+hash = "decb62c543eb105bc13a18eb702f6f4bfc024f982d82e5bb927c4d66736296c3"
 
 [[files]]
 file = "kubejs/server_scripts/end_teleport.js"
