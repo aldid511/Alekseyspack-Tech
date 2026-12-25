@@ -1,192 +1,59 @@
-== com.github.L_Ender.cataclysm.entity.AnimationMonster.BossMonsters.The_Harbinger_Entity
-  <init>: 2 2 2 2 2 2 getDisplayName BossEvent$BossBarColor.RED 1 4 0 160 300 10 0 CMCommonConfig$Harbinger.healthMultiplier CMCommonConfig$Harbinger.attackMultiplier setConfigattribute
-  registerGoals: 0 GoalSelector.addGoal 1 DEATHLASER_ANIMATION GoalSelector.addGoal 1 CHARGE_ANIMATION GoalSelector.addGoal 1 LAUNCH_ANIAMATION GoalSelector.addGoal 1 MISSILE_FIRE_ANIAMATION GoalSelector.addGoal 1 MISSILE_FIRE_FAST_ANIAMATION GoalSelector.addGoal 1 STUN_ANIAMATION GoalSelector.addGoal 2 1 40 20.0f GoalSelector.addGoal 5 1 GoalSelector.addGoal 6 class net/minecraft/world/entity/player/Player 8.0f GoalSelector.addGoal 7 GoalSelector.addGoal 1 0 GoalSelector.addGoal 2 class net/minecraft/world/entity/LivingEntity 0 0 0 LIVING_ENTITY_SELECTOR GoalSelector.addGoal
-  DamageCap: CMCommonConfig$Harbinger.damageCap
-  hurt: DamageSource.getEntity 0 0 3 20 getAnimation STUN_ANIAMATION getAnimation DEATHLASER_ANIMATION CMDamageTypes.EMP DamageSource.is AnimationHandler.INSTANCE STUN_ANIAMATION AnimationHandler.sendAnimationMessage isPowered DamageSource.getDirectEntity 0 0 DamageTypeTags.BYPASSES_INVULNERABILITY DamageSource.is 0 LLibrary_Boss_Monster.hurt
-== com.github.L_Ender.cataclysm.entity.InternalAnimationMonster.IABossMonsters.Maledictus.Maledictus_Entity
-  <init>: 0 0 0 0 0 0 0 0 getDisplayName BossEvent$BossBarColor.GREEN 1 9 Component.translatable BossEvent$BossBarColor.GREEN 0 10 500 PathType.UNPASSABLE_RAIL 0 setPathfindingMalus PathType.WATER -1.0f setPathfindingMalus CMCommonConfig$Maledictus.healthMultiplier CMCommonConfig$Maledictus.attackMultiplier setConfigattribute
-  registerGoals: 5 1 80 GoalSelector.addGoal 7 class net/minecraft/world/entity/player/Player 8.0f GoalSelector.addGoal 8 GoalSelector.addGoal 1 0 GoalSelector.addGoal 2 class net/minecraft/world/entity/player/Player 1 GoalSelector.addGoal 3 0 1 GoalSelector.addGoal 1 0 18 0 68 15 23 29 15 29 6.5f 0 0 24.0f GoalSelector.addGoal 1 0 27 0 50 22 3.5f GoalSelector.addGoal 1 0 28 29 26 24 9.0f 3 3 25.0f GoalSelector.addGoal 1 29 29 30 15 0 3 3 GoalSelector.addGoal 0 30 30 0 30 0 GoalSelector.addGoal 0 31 31 32 60 0 30 3 3 2.0d GoalSelector.addGoal 1 32 32 33 100 0 3 3 GoalSelector.addGoal 0 33 33 0 35 0 3 0 GoalSelector.addGoal 1 0 19 20 27 10 6.0f GoalSelector.addGoal 1 0 22 0 60 16 3.0f 32.0f GoalSelector.addGoal 1 0 23 0 60 16 3.0f 32.0f GoalSelector.addGoal 0 20 20 0 13 0 GoalSelector.addGoal 0 21 21 0 45 8 GoalSelector.addGoal 1 0 1 0 44 25 6.5f 35.0f 20.0f GoalSelector.addGoal 1 0 2 0 45 29 8.0f 35.0f 29 16.0f GoalSelector.addGoal 1 0 3 4 68 50 40.0f 50 35.0f GoalSelector.addGoal 1 4 4 5 100 100 1 0 GoalSelector.addGoal 0 5 5 0 27 0 0 0 GoalSelector.addGoal 1 0 7 0 66 28 4.5f GoalSelector.addGoal 1 0 8 9 100 100 30.0f 56 0 0 17.0f 0.125d GoalSelector.addGoal 0 9 9 0 27 0 0 0 GoalSelector.addGoal 1 0 24 25 100 100 30.0f 51 2 2 17.0f 0.145d GoalSelector.addGoal 0 25 25 0 75 0 2 0 GoalSelector.addGoal 1 0 26 0 73 43 13.0f GoalSelector.addGoal 1 0 10 0 15 15 4.5f GoalSelector.addGoal 0 11 11 0 65 18 31 24 33 2 0 0 GoalSelector.addGoal 0 12 12 0 55 18 31 24 0 2 0 1 GoalSelector.addGoal 1 0 19 30 24 4.5f 13.0f 2 0 18.0f GoalSelector.addGoal 0 15 15 0 55 10 25 16 27 2 0 2 GoalSelector.addGoal 0 16 16 0 40 10 25 16 0 2 0 2 GoalSelector.addGoal 0 17 17 0 58 10 28 16 30 2 0 3 GoalSelector.addGoal
-  hurt: getAttackState 31 getAttackState 32 getAttackState 33 DamageTypeTags.BYPASSES_INVULNERABILITY DamageSource.is 0 20 IABoss_monster.hurt
-  DamageCap: CMCommonConfig$Maledictus.damageCap
-  finalizeSpawn: IABoss_monster.finalizeSpawn
-  isHalfHealth: getHealth getMaxHealth 0.5f 1 0
-  isQuarterHealth: getHealth getMaxHealth 0.25f 1 0
-== com.github.L_Ender.cataclysm.entity.InternalAnimationMonster.IABossMonsters.Scylla.Scylla_Entity
-  <init>: 0 0 0 160 0 0 0 0 0 0 0 getDisplayName BossEvent$BossBarColor.BLUE 1 12 500 PathType.UNPASSABLE_RAIL 0 setPathfindingMalus PathType.WATER -1.0f setPathfindingMalus CMCommonConfig$Scylla.healthMultiplier CMCommonConfig$Scylla.attackMultiplier setConfigattribute
-  registerGoals: 5 1 80 GoalSelector.addGoal 7 class net/minecraft/world/entity/player/Player 8.0f GoalSelector.addGoal 8 GoalSelector.addGoal 1 0 GoalSelector.addGoal 4 0 1 GoalSelector.addGoal 2 class net/minecraft/world/entity/player/Player 1 GoalSelector.addGoal 0 0 21 0 55 1 0.6666667f GoalSelector.addGoal 0 0 22 0 68 2 0.33333334f GoalSelector.addGoal 3 0 6.75f 38.0f GoalSelector.addGoal 3 0 5 0 44 14 3.75f GoalSelector.addGoal 3 0 26 0 75 5 6.0f 45.0f GoalSelector.addGoal 3 0 7.0f 25.0f 28 16.0f GoalSelector.addGoal 3 0 13 0 90 25 6.0f 22.0f 12.0f GoalSelector.addGoal 1 23 23 24 0 0 GoalSelector.addGoal 0 24 24 0 40 0 GoalSelector.addGoal 2 14 14 0 23 10 GoalSelector.addGoal 2 27 27 0 35 7 GoalSelector.addGoal 3 0 6 0 16 16 3.0f 28.0f GoalSelector.addGoal 3 0 7 0 87 56 4.4f GoalSelector.addGoal 3 0 8 0 65 35 15.0f GoalSelector.addGoal 3 0 20 0 50 17 15.0f GoalSelector.addGoal 3 0 25 0 130 0 8.0f 15.0f 30.0f GoalSelector.addGoal 3 0 9 0 150 55 15.0f 16.0f GoalSelector.addGoal 3 0 15 16 70 70 40.0f 47 27.0f GoalSelector.addGoal 3 16 16 17 44 43 GoalSelector.addGoal 2 17 17 0 23 0 GoalSelector.addGoal 3 0 18 0 85 16 16.0f 26 54 13 20.0f GoalSelector.addGoal 2 19 19 0 15 15 GoalSelector.addGoal
-  hurt: DamageTypeTags.BYPASSES_INVULNERABILITY DamageSource.is canBlockFaceSource level CanParryState getParryCount 18 25 setParryCount SoundEvents.ZOMBIE_ATTACK_IRON_DOOR 1 0.8f playSound level 11 Level.broadcastEntityEvent 0 RandomSource.nextFloat 100.0f getParryCount 1 5 25 setParryCount SoundEvents.ZOMBIE_ATTACK_IRON_DOOR 1 0.8f playSound level 11 Level.broadcastEntityEvent 0 getAttackState 19 11 1 SoundEvents.ZOMBIE_ATTACK_IRON_DOOR 1 0.8f playSound level 11 Level.broadcastEntityEvent 0 getAttackState 21 getAttackState 22 0 isSleep 0 20 IABoss_monster.hurt canBlockFaceSource getParryCount 18 getParryCount DamageTypeTags.IS_PROJECTILE DamageSource.is 2 1 setParryCount
-  DamageCap: CMCommonConfig$Scylla.damageCap
-  finalizeSpawn: MobSpawnType.COMMAND MobSpawnType.SPAWN_EGG MobSpawnType.isSpawner MobSpawnType.DISPENSER 1 setAct IABoss_monster.finalizeSpawn
-== io.redspace.ironsspellbooks.entity.mobs.dead_king_boss.DeadKingBoss
-  <init>: EntityRegistry.DEAD_KING DeferredHolder.get setPersistenceRequired
-  <init>: 139 RawAnimation.begin RawAnimation.thenPlay RawAnimation.begin RawAnimation.thenPlay RawAnimation.begin RawAnimation.thenPlay 0 0 setPersistenceRequired 60 createLookControl createMoveControl createBossEvent
-  registerGoals: setFirstPhaseGoals 1 0 GoalSelector.addGoal 2 class net/minecraft/world/entity/player/Player 1 GoalSelector.addGoal 3 class net/minecraft/world/entity/animal/IronGolem 1 GoalSelector.addGoal 4 class net/minecraft/world/entity/npc/Villager 1 GoalSelector.addGoal 5 class net/minecraft/world/entity/monster/AbstractIllager 1 GoalSelector.addGoal 6 class io/redspace/ironsspellbooks/entity/mobs/wizards/fire_boss/FireBossEntity 1 GoalSelector.addGoal
-  finalizeSpawn: Utils.random populateDefaultEquipmentSlots AttributeRegistry.MAX_MANA getAttribute MANA_MODIFIER AttributeInstance.addOrReplacePermanentModifier ServerLevelAccessor.players List.stream Stream.filter Stream.toList List.size BossLootHandler.setParticipantsFromPlayers 0 1 Math.max 0.4d 0.1d ServerConfigs.DEAD_KING_ADDITIONAL_HEALTH ModConfigSpec$ConfigValue.get Double.doubleValue ServerConfigs.DEAD_KING_ADDITIONAL_ATTACK_DAMAGE ModConfigSpec$ConfigValue.get Double.doubleValue ServerConfigs.DEAD_KING_ADDITIONAL_SPELL_POWER ModConfigSpec$ConfigValue.get Double.doubleValue 0 Attributes.MAX_HEALTH getAttribute IronsSpellbooks.id AttributeModifier$Operation.ADD_VALUE AttributeInstance.addPermanentModifier 0 Attributes.MAX_HEALTH getAttribute IronsSpellbooks.id AttributeModifier$Operation.ADD_MULTIPLIED_TOTAL AttributeInstance.addPermanentModifier 0 Attributes.ATTACK_DAMAGE getAttribute IronsSpellbooks.id AttributeModifier$Operation.ADD_VALUE AttributeInstance.addPermanentModifier 0 AttributeRegistry.SPELL_POWER getAttribute IronsSpellbooks.id AttributeModifier$Operation.ADD_VALUE AttributeInstance.addPermanentModifier getMaxHealth setHealth
-  populateDefaultEquipmentSlots: EquipmentSlot.OFFHAND ItemRegistry.BLOOD_STAFF DeferredHolder.get setItemSlot EquipmentSlot.OFFHAND 0 setDropChance
-  isInvertedHealAndHarm: 1
-  hurt: Level.damageSources DamageSources.lava 0 DamageTypes.IN_WALL DamageSource.is Utils.doMobBreakSuffocatingBlocks 40 DamageSource.getEntity Entity.distanceTo 1 0.5f 8.0f 16.0f Mth.clampedLerp AbstractSpellCastingMob.hurt
-  prepareAttributes: LivingEntity.createLivingAttributes Attributes.ATTACK_DAMAGE 10.0d AttributeSupplier$Builder.add AttributeRegistry.SPELL_POWER 1.15d AttributeSupplier$Builder.add Attributes.ARMOR 15.0d AttributeSupplier$Builder.add AttributeRegistry.SPELL_RESIST 1 AttributeSupplier$Builder.add Attributes.MAX_HEALTH 500.0d AttributeSupplier$Builder.add Attributes.KNOCKBACK_RESISTANCE 0.8d AttributeSupplier$Builder.add Attributes.ATTACK_KNOCKBACK 0.6d AttributeSupplier$Builder.add Attributes.ENTITY_INTERACTION_RANGE 4.0d AttributeSupplier$Builder.add Attributes.FOLLOW_RANGE 32.0d AttributeSupplier$Builder.add Attributes.FLYING_SPEED 0.325d AttributeSupplier$Builder.add Attributes.MOVEMENT_SPEED 0.155d AttributeSupplier$Builder.add
-  doHurtTarget: getX getY getZ SoundRegistry.DEAD_KING_HIT DeferredHolder.get SoundSource.HOSTILE 1 1 Level.playSound AbstractSpellCastingMob.doHurtTarget
-== io.redspace.ironsspellbooks.entity.mobs.ice_spider.IceSpiderEntity
-  <init>: 4 0 Vec3.ZERO 1 Vec3.ZERO 2 Vec3.ZERO 3 Vec3.ZERO Vec3.ZERO Vec3.ZERO 0 1 3 0 TORSO_OFFSET 0 0 16.0d Vec3.add 1.2f 0.8f 1 TORSO_OFFSET 0.75f 0.75f 2 TORSO_OFFSET 0 0 -20.0d Vec3.add 1.75f 1.5f ENTITY_COUNTER 1 AtomicInteger.getAndAdd 1 setId createMoveControl 0 setSatiation
-  <init>: EntityRegistry.ICE_SPIDER DeferredHolder.get
-  prepareAttributes: LivingEntity.createLivingAttributes Attributes.ATTACK_KNOCKBACK 1 AttributeSupplier$Builder.add Attributes.ATTACK_DAMAGE 8.0d AttributeSupplier$Builder.add Attributes.MAX_HEALTH 50.0d AttributeSupplier$Builder.add Attributes.ARMOR 20.0d AttributeSupplier$Builder.add Attributes.KNOCKBACK_RESISTANCE 0.6d AttributeSupplier$Builder.add Attributes.FOLLOW_RANGE 32.0d AttributeSupplier$Builder.add Attributes.ENTITY_INTERACTION_RANGE 4.0d AttributeSupplier$Builder.add Attributes.STEP_HEIGHT 1.5d AttributeSupplier$Builder.add Attributes.MOVEMENT_SPEED 0.35d AttributeSupplier$Builder.add
-  registerGoals: 1 GoalSelector.addGoal 1 GoalSelector.addGoal 1.1d 0 40 22 AttackAnimationData$Builder.length 1 0 14 0 0 1 AttackAnimationData$Builder.attacks 20 AttackAnimationData$Builder.length 1 0 12 0 0 1 AttackAnimationData$Builder.attacks 14 AttackAnimationData$Builder.length 1 0 10 0 0.1d -1.0d 0 0 1 AttackAnimationData$Builder.attacks List.of IceSpiderAttackGoal.setMoveset 1 1 GenericAnimatedWarlockAttackGoal.setMeleeBias SpellRegistry.SNOWBALL_SPELL Supplier.get SpellRegistry.ICE_SPIKES_SPELL Supplier.get List.of List.of List.of List.of WarlockAttackGoal.setSpells 0.75f 0.75f WarlockAttackGoal.setSpellQuality 2 GoalSelector.addGoal 3 class net/minecraft/world/entity/player/Player 32.0f 0.08f GoalSelector.addGoal 7 0.7d GoalSelector.addGoal 8 GoalSelector.addGoal 1 1 0 class io/redspace/ironsspellbooks/entity/mobs/ice_spider/IceSpiderEntity GoalSelector.addGoal 2 class net/minecraft/world/entity/LivingEntity 1 GoalSelector.addGoal 3 class net/minecraft/world/entity/LivingEntity 1 GoalSelector.addGoal
-  hurt: hurt
+== io.redspace.ironsspellbooks.entity.mobs.goals.AlchemistAttackGoal
+  <init>: 2
+  setSpellQuality: WizardAttackGoal.setSpellQuality
+  setSpellQuality: setSpellQuality
+== io.redspace.ironsspellbooks.entity.mobs.goals.WarlockAttackGoal
+  <init>: m1 PathfinderMob.getRandom 80 200 RandomSource.nextIntBetweenInclusive 0.25f 0.75f 0
+  tick: WizardAttackGoal.tick 1 0 PathfinderMob.getRandom RandomSource.nextFloat meleeBias 1 0 PathfinderMob.getRandom 60 120 RandomSource.nextIntBetweenInclusive
+  handleAttackLogic: meleeRange IMagicEntity.isCasting WizardAttackGoal.handleAttackLogic 1 InteractionHand.MAIN_HAND PathfinderMob.swing doMeleeAction
+  setSpellQuality: WizardAttackGoal.setSpellQuality
+  setSpellQuality: setSpellQuality
+== io.redspace.ironsspellbooks.entity.mobs.goals.WizardAttackGoal
+  <init>: 0 0 m1 SpellRegistry.none 0.1f 0.4f Goal$Flag.MOVE Goal$Flag.LOOK Goal$Flag.TARGET EnumSet.of setFlags Object.getClass Class.getSimpleName 20.0f 1
+  setDrinksPotions: 1
+  tick: LivingEntity.getX LivingEntity.getY LivingEntity.getZ PathfinderMob.distanceToSqr PathfinderMob.getSensing Sensing.hasLineOfSight 1 1 doMovement PathfinderMob.getLastHurtByMobTimestamp 1 0.6f 0 Mth.lerp 1 handleAttackLogic 1
+  handleAttackLogic: -50 1 resetSpellAttackTimer IMagicEntity.isCasting IMagicEntity.isDrinkingPotion doSpellAction resetSpellAttackTimer IMagicEntity.isCasting MagicData.getPlayerMagicData MagicData.getCastingSpell LivingEntity.isDeadOrDying SpellData.getSpell SpellData.getLevel AbstractSpell.shouldAIStopCasting IMagicEntity.cancelCast
 == io.redspace.ironsspellbooks.entity.mobs.wizards.alchemist.ApothecaristEntity
-  <init>: 25
-  registerGoals: 0 GoalSelector.addGoal 1 GoalSelector.addGoal 2 1.25d 30 70 12.0f 0.5f SpellRegistry.FANG_STRIKE_SPELL Supplier.get SpellRegistry.FANG_STRIKE_SPELL Supplier.get SpellRegistry.ACID_ORB_SPELL Supplier.get SpellRegistry.POISON_BREATH_SPELL Supplier.get SpellRegistry.STOMP_SPELL Supplier.get SpellRegistry.POISON_ARROW_SPELL Supplier.get List.of SpellRegistry.ROOT_SPELL Supplier.get List.of List.of SpellRegistry.OAKSKIN_SPELL Supplier.get SpellRegistry.STOMP_SPELL Supplier.get List.of AlchemistAttackGoal.setSpells AlchemistAttackGoal.setDrinksPotions SpellRegistry.FIREFLY_SWARM_SPELL Supplier.get 80 200 4 6 WizardAttackGoal.setSingleUseSpell 0.25f 0.6f WizardAttackGoal.setSpellQuality GoalSelector.addGoal 3 30.0f 0.75d GoalSelector.addGoal 8 class net/minecraft/world/entity/player/Player 8.0f GoalSelector.addGoal 10 GoalSelector.addGoal 1 0 GoalSelector.addGoal 2 class net/minecraft/world/entity/monster/piglin/AbstractPiglin 1 GoalSelector.addGoal 3 class net/minecraft/world/entity/player/Player 10 1 0 GoalSelector.addGoal 5 0 GoalSelector.addGoal
-  finalizeSpawn: Utils.random populateDefaultEquipmentSlots NeutralWizard.finalizeSpawn
-  populateDefaultEquipmentSlots: EquipmentSlot.CHEST ItemRegistry.PLAGUED_CHESTPLATE DeferredHolder.get setItemSlot EquipmentSlot.CHEST 0 setDropChance
-  hurt: DamageTypes.INDIRECT_MAGIC DamageSource.is DamageSource.getEntity 0 NeutralWizard.hurt
-  prepareAttributes: LivingEntity.createLivingAttributes Attributes.ATTACK_DAMAGE 3.0d AttributeSupplier$Builder.add Attributes.ATTACK_KNOCKBACK 0 AttributeSupplier$Builder.add Attributes.MAX_HEALTH 60.0d AttributeSupplier$Builder.add Attributes.FOLLOW_RANGE 24.0d AttributeSupplier$Builder.add Attributes.MOVEMENT_SPEED 0.25d AttributeSupplier$Builder.add
-== io.redspace.ironsspellbooks.entity.mobs.wizards.archevoker.ArchevokerEntity
-  <init>: 25
-  registerGoals: 0 GoalSelector.addGoal 1 SpellRegistry.SUMMON_VEX_SPELL Supplier.get 1 3 100 260 1 GoalSelector.addGoal 1 GoalSelector.addGoal 2 1.5d 30 80 SpellRegistry.FANG_STRIKE_SPELL Supplier.get SpellRegistry.FIRECRACKER_SPELL Supplier.get List.of SpellRegistry.FANG_WARD_SPELL Supplier.get SpellRegistry.SHIELD_SPELL Supplier.get List.of List.of List.of WizardAttackGoal.setSpells 0.4f 0.6f WizardAttackGoal.setSpellQuality SpellRegistry.INVISIBILITY_SPELL Supplier.get 40 80 5 5 WizardAttackGoal.setSingleUseSpell WizardAttackGoal.setDrinksPotions GoalSelector.addGoal 3 30.0f 0.75d GoalSelector.addGoal 8 class net/minecraft/world/entity/player/Player 8.0f GoalSelector.addGoal 10 GoalSelector.addGoal 1 0 GoalSelector.addGoal 2 class net/minecraft/world/entity/player/Player 1 GoalSelector.addGoal
-  finalizeSpawn: Utils.random populateDefaultEquipmentSlots AbstractSpellCastingMob.finalizeSpawn
-  populateDefaultEquipmentSlots: EquipmentSlot.HEAD ItemRegistry.ARCHEVOKER_HELMET DeferredHolder.get setItemSlot EquipmentSlot.CHEST ItemRegistry.ARCHEVOKER_CHESTPLATE DeferredHolder.get setItemSlot EquipmentSlot.HEAD 0 setDropChance EquipmentSlot.CHEST 0 setDropChance
-  prepareAttributes: LivingEntity.createLivingAttributes Attributes.ATTACK_DAMAGE 3.0d AttributeSupplier$Builder.add Attributes.ATTACK_KNOCKBACK 0 AttributeSupplier$Builder.add Attributes.MAX_HEALTH 60.0d AttributeSupplier$Builder.add Attributes.FOLLOW_RANGE 24.0d AttributeSupplier$Builder.add AttributeRegistry.CAST_TIME_REDUCTION 1.5d AttributeSupplier$Builder.add Attributes.MOVEMENT_SPEED 0.25d AttributeSupplier$Builder.add
+  tick: NeutralWizard.tick 1
+== io.redspace.ironsspellbooks.entity.mobs.wizards.cursed_armor_stand.CursedArmorStandEntity
+  tick: AbstractSpellCastingMob.tick 1 1 1 1
 == io.redspace.ironsspellbooks.entity.mobs.wizards.fire_boss.FireBossEntity
-  <init>: Vec3.ZERO 0 25 createLookControl createMoveControl createBossEvent
-  registerGoals: 1 GoalSelector.addGoal 1.5d 50 75 60 AttackAnimationData$Builder.length 4 0 15 0 0 0.25d 0 1 1 35 2 36 0 0 0.75d 0 0 3 42 0 0 0 AttackAnimationData$Builder.attacks 40 AttackAnimationData$Builder.length 2 AttackAnimationData$Builder.rangeMultiplier 1 0 20 0 0.3d -2.0d 0 1 AttackAnimationData$Builder.attacks 62 AttackAnimationData$Builder.length 2 AttackAnimationData$Builder.rangeMultiplier 3 0 18 0 0 0.45d 0 1 1 30 0 0 0.45d 0 0 2 50 0 0.1d 1.25d 0 0.3d 0.8d 0 0 AttackAnimationData$Builder.attacks 45 AttackAnimationData$Builder.length AttackAnimationData$Builder.cancellable 3.0f AttackAnimationData$Builder.rangeMultiplier 2 0 20 0 1 0 0 1.15d 0.1d 1 0 1 35 0 0 -0.2d 0 0 0.5d 0 0 AttackAnimationData$Builder.attacks 60 AttackAnimationData$Builder.length 2 0 22 0 0 0.5d 0 -0.2d 0 1 1 1 40 0 0.1d 0.8d 0 0 AttackAnimationData$Builder.attacks 45 AttackAnimationData$Builder.length 0.25f AttackAnimationData$Builder.area 3.0f AttackAnimationData$Builder.rangeMultiplier 2 0 14 0 0.1d 1.25d 0 0.1d 0.8d 0 1 1 30 0 0.1d 1.85d 0 0.3d 0.8d 0 0 AttackAnimationData$Builder.attacks 90 AttackAnimationData$Builder.length 0.25f AttackAnimationData$Builder.area 3.0f AttackAnimationData$Builder.rangeMultiplier 7 0 20 0 0.1d 0.4d 0 0.1d 0.1d 0 1 1 30 35 2 36 0 0.1d 1 0 0 3 42 0 0 0.8d 4 52 0 0.15d 1.75d 5 61 0 0 0.800000011920929d 0 -0.2d 0 1 1 6 74 0 0.1d 0.8d 0 0 AttackAnimationData$Builder.attacks List.of FireBossAttackGoal.setMoveset 1 GenericAnimatedWarlockAttackGoal.setComboChance 10 30 GenericAnimatedWarlockAttackGoal.setMeleeAttackInverval 1 1 WarlockAttackGoal.setMeleeBias SpellRegistry.FIRE_ARROW_SPELL Supplier.get SpellRegistry.FIRE_ARROW_SPELL Supplier.get SpellRegistry.SCORCH_SPELL Supplier.get List.of List.of List.of List.of WarlockAttackGoal.setSpells 2 GoalSelector.addGoal 2 Goa
-  triggerHalfHealthAttack: 1 235 castComplete FireBossAttackGoal.stopMeleeAction 200 2 serverTriggerEvent serverTriggerAnimation SoundRegistry.BOSS_STANCE_BREAK DeferredHolder.get 5.0f 2 playSound
-  stopHalfHealthAttack: 0 0 setNoGravity 3 serverTriggerEvent
-  isHalfHealthAttacking: 1 0
-  finalizeSpawn: AbstractSpellCastingMob.finalizeSpawn Utils.random populateDefaultEquipmentSlots 0 setLeftHanded AttributeRegistry.MAX_MANA getAttribute MANA_MODIFIER AttributeInstance.addOrReplacePermanentModifier ServerLevelAccessor.players List.stream Stream.filter Stream.toList List.size BossLootHandler.setParticipantsFromPlayers 0 1 Math.max 0.4d 0.1d ServerConfigs.TYROS_ADDITIONAL_HEALTH ModConfigSpec$ConfigValue.get Double.doubleValue ServerConfigs.TYROS_ADDITIONAL_ATTACK_DAMAGE ModConfigSpec$ConfigValue.get Double.doubleValue ServerConfigs.TYROS_ADDITIONAL_SPELL_POWER ModConfigSpec$ConfigValue.get Double.doubleValue 0 Attributes.MAX_HEALTH getAttribute IronsSpellbooks.id AttributeModifier$Operation.ADD_VALUE AttributeInstance.addPermanentModifier 0 Attributes.MAX_HEALTH getAttribute IronsSpellbooks.id AttributeModifier$Operation.ADD_MULTIPLIED_TOTAL AttributeInstance.addPermanentModifier 0 Attributes.ATTACK_DAMAGE getAttribute IronsSpellbooks.id AttributeModifier$Operation.ADD_VALUE AttributeInstance.addPermanentModifier 0 AttributeRegistry.SPELL_POWER getAttribute IronsSpellbooks.id AttributeModifier$Operation.ADD_VALUE AttributeInstance.addPermanentModifier getMaxHealth setHealth
-  populateDefaultEquipmentSlots: EquipmentSlot.MAINHAND isSoulMode ItemRegistry.HELLRAZOR ItemRegistry.DECREPIT_SCYTHE setItemSlot EquipmentSlot.MAINHAND 0 setDropChance
-  doHurtTarget: AbstractSpellCastingMob.doHurtTarget 2 Entity.igniteForSeconds 1 0
-  handleHalfHealthSequence: GoalSelector.tick getTarget getTarget LookControl.setLookAt LookControl.tick getMaxHealth 0.1f getBoundingBox AABB.getCenter 10.0f 0 PacketDistributor.sendToPlayersTrackingEntity isSoulMode 10.0f getHealth getMaxHealth 0.33f 1 Math.min Math.max setHealth stopHalfHealthAttack 235 getDeltaMovement 0.1d 1 0.1d Vec3.multiply setDeltaMovement 11 0 0.75d 0 setDeltaMovement 11 230 31 1 setNoGravity 5 8 position position 0 1 0 Vec3.subtract ClipContext$Fluid.NONE Utils.raycastForBlock BlockHitResult.getLocation 0 getY -0.02d 0.02d 0 push position 0 getBoundingBox AABB.getYsize 1.25d 0 Vec3.add ParticleHelper.FIRE_EMITTER 1 0.1d 0.1d 0.1d 0.03d 1 MagicManager.spawnParticles 10 235.0f 0.5f 1.8f Mth.lerp SoundRegistry.SCORCH_PREPARE DeferredHolder.get 2 playSound 230 0 setNoGravity Attributes.ATTACK_DAMAGE getAttributeValue 12.0d MagicFireball.setDamage 30.0f MagicFireball.setExplosionRadius position 0 MagicFireball.getBbHeight 2 0 Vec3.subtract 0 getBoundingBox AABB.getYsize 1.25d 0 Vec3.add getTarget getForward getTarget LivingEntity.position Vec3.subtract Vec3.normalize MagicFireball.setPos MagicFireball.shoot Level.addFreshEntity SoundRegistry.FIRE_BOSS_FIREBALL DeferredHolder.get 4.0f 1 playSound
-  prepareAttributes: LivingEntity.createLivingAttributes Attributes.ATTACK_DAMAGE 10.0d AttributeSupplier$Builder.add AttributeRegistry.SPELL_POWER 1.25d AttributeSupplier$Builder.add Attributes.ARMOR 15.0d AttributeSupplier$Builder.add AttributeRegistry.SPELL_RESIST 1.25d AttributeSupplier$Builder.add AttributeRegistry.FIRE_MAGIC_RESIST 1.5d AttributeSupplier$Builder.add Attributes.MAX_HEALTH 1000.0d AttributeSupplier$Builder.add Attributes.KNOCKBACK_RESISTANCE 0.8d AttributeSupplier$Builder.add Attributes.ATTACK_KNOCKBACK 0.6d AttributeSupplier$Builder.add Attributes.FOLLOW_RANGE 48.0d AttributeSupplier$Builder.add Attributes.SCALE 1.75d AttributeSupplier$Builder.add Attributes.GRAVITY 0.03d AttributeSupplier$Builder.add Attributes.ENTITY_INTERACTION_RANGE 3.0d AttributeSupplier$Builder.add Attributes.STEP_HEIGHT 1 AttributeSupplier$Builder.add Attributes.MOVEMENT_SPEED 0.21d AttributeSupplier$Builder.add
-  hurt: 0 isAggressive isImmobile DamageSource.getEntity DamageTypeTags.BYPASSES_INVULNERABILITY DamageSource.is 1 0 FireBossAttackGoal.isActing DamageSource.getSourcePosition DamageSource.getSourcePosition position Vec3.subtract Vec3.normalize getForward Vec3.dot 0.35d 1 0 RandomSource.nextFloat 0.5d serverTriggerAnimation procSpectralDagger 100 SoundRegistry.FIRE_DAGGER_PARRY DeferredHolder.get playSound 0 isStanceBroken 0.4f isSoulMode 0.5f isHalfHealthAttacking 0.8f getMaxHealth 0.025f 0.3f DamageTypes.IN_WALL DamageSource.is Utils.doMobBreakSuffocatingBlocks 40 AbstractSpellCastingMob.hurt
-== io.redspace.ironsspellbooks.entity.mobs.wizards.pyromancer.PyromancerEntity
-  <init>: 25
-  registerGoals: 0 GoalSelector.addGoal 1 GoalSelector.addGoal 2 1.25d 25 50 SpellRegistry.FIREBOLT_SPELL Supplier.get SpellRegistry.FIREBOLT_SPELL Supplier.get SpellRegistry.FIREBOLT_SPELL Supplier.get SpellRegistry.FIRE_BREATH_SPELL Supplier.get SpellRegistry.BLAZE_STORM_SPELL Supplier.get List.of List.of SpellRegistry.BURNING_DASH_SPELL Supplier.get List.of List.of WizardAttackGoal.setSpells WizardAttackGoal.setDrinksPotions SpellRegistry.MAGMA_BOMB_SPELL Supplier.get 80 200 4 6 WizardAttackGoal.setSingleUseSpell GoalSelector.addGoal 3 30.0f 0.75d GoalSelector.addGoal 8 class net/minecraft/world/entity/player/Player 8.0f GoalSelector.addGoal 10 GoalSelector.addGoal 1 0 GoalSelector.addGoal 3 class net/minecraft/world/entity/player/Player 10 1 0 GoalSelector.addGoal 5 0 GoalSelector.addGoal
-  finalizeSpawn: Utils.random populateDefaultEquipmentSlots NeutralWizard.finalizeSpawn
-  populateDefaultEquipmentSlots: EquipmentSlot.HEAD ItemRegistry.PYROMANCER_HELMET DeferredHolder.get setItemSlot EquipmentSlot.CHEST ItemRegistry.PYROMANCER_CHESTPLATE DeferredHolder.get setItemSlot EquipmentSlot.HEAD 0 setDropChance EquipmentSlot.CHEST 0 setDropChance
-  prepareAttributes: LivingEntity.createLivingAttributes Attributes.ATTACK_DAMAGE 3.0d AttributeSupplier$Builder.add Attributes.ATTACK_KNOCKBACK 0 AttributeSupplier$Builder.add Attributes.MAX_HEALTH 60.0d AttributeSupplier$Builder.add Attributes.FOLLOW_RANGE 24.0d AttributeSupplier$Builder.add Attributes.MOVEMENT_SPEED 0.25d AttributeSupplier$Builder.add
-== spell AcidOrbSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.COMMON DefaultConfig.setMinRarity SchoolRegistry.NATURE_RESOURCE DefaultConfig.setSchoolResource 8 DefaultConfig.setMaxLevel 15.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 10 1 0 15 40
-  getRadius: getSpellPower 3.0f
-== spell BlazeStormSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.COMMON DefaultConfig.setMinRarity SchoolRegistry.FIRE_RESOURCE DefaultConfig.setSchoolResource 10 DefaultConfig.setMaxLevel 20.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 1 5 1 55 5
-  getDamage: getSpellPower 0.4f
-  getDamageSource: AbstractSpell.getDamageSource 40 SpellDamageSource.setFireTicks 0 SpellDamageSource.setIFrames
-== spell BurningDashSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.COMMON DefaultConfig.setMinRarity SchoolRegistry.FIRE_RESOURCE DefaultConfig.setSchoolResource 10 DefaultConfig.setMaxLevel 10.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 2 1 1 0 20
-  getDamageSource: AbstractSpell.getDamageSource 80 SpellDamageSource.setFireTicks
-  getDamage: 5.0f getSpellPower
-== spell FangStrikeSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.COMMON DefaultConfig.setMinRarity SchoolRegistry.EVOCATION_RESOURCE DefaultConfig.setSchoolResource 10 DefaultConfig.setMaxLevel 5.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 3 6 1 15 30
-  getDamage: getSpellPower
-== spell FangWardSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.COMMON DefaultConfig.setMinRarity SchoolRegistry.EVOCATION_RESOURCE DefaultConfig.setSchoolResource 8 DefaultConfig.setMaxLevel 15.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 5 8 1 15 45
-  getDamage: getSpellPower
-== spell FireboltSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.COMMON DefaultConfig.setMinRarity SchoolRegistry.FIRE_RESOURCE DefaultConfig.setSchoolResource 10 DefaultConfig.setMaxLevel 1 DefaultConfig.setCooldownSeconds DefaultConfig.build 2 12 1 0 10
-  getDamageSource: AbstractSpell.getDamageSource 60 SpellDamageSource.setFireTicks
-  getDamage: getSpellPower 0.5f
-== spell FirecrackerSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.COMMON DefaultConfig.setMinRarity SchoolRegistry.EVOCATION_RESOURCE DefaultConfig.setSchoolResource 10 DefaultConfig.setMaxLevel 1.5d DefaultConfig.setCooldownSeconds DefaultConfig.build 2 4 1 0 20
-  getDamage: getSpellPower
-== spell FireflySwarmSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.UNCOMMON DefaultConfig.setMinRarity SchoolRegistry.NATURE_RESOURCE DefaultConfig.setSchoolResource 10 DefaultConfig.setMaxLevel 20.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 10 6 1 30 40
-  getDamage: getSpellPower 3.0f
-== spell FireArrowSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.RARE DefaultConfig.setMinRarity SchoolRegistry.FIRE_RESOURCE DefaultConfig.setSchoolResource 10 DefaultConfig.setMaxLevel 8.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 5 11 1 20 40
-  getDamage: getSpellPower
-  getRadius: 3.0f
-== spell FireBreathSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.COMMON DefaultConfig.setMinRarity SchoolRegistry.FIRE_RESOURCE DefaultConfig.setSchoolResource 10 DefaultConfig.setMaxLevel 12.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 1 0 1 100 5
-  getDamage: 1 getSpellPower 0.75f
-  getDamageSource: AbstractSpell.getDamageSource 80 SpellDamageSource.setFireTicks
-== spell IceSpikesSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.COMMON DefaultConfig.setMinRarity SchoolRegistry.ICE_RESOURCE DefaultConfig.setSchoolResource 10 DefaultConfig.setMaxLevel 15.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 10 12 1 0 30
-  getDamage: getSpellPower
-== spell InvisibilitySpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.RARE DefaultConfig.setMinRarity SchoolRegistry.EVOCATION_RESOURCE DefaultConfig.setSchoolResource 6 DefaultConfig.setMaxLevel 45.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 8 10 5 40 35
-== spell MagmaBombSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.UNCOMMON DefaultConfig.setMinRarity SchoolRegistry.FIRE_RESOURCE DefaultConfig.setSchoolResource 8 DefaultConfig.setMaxLevel 12.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 5 8 3 20 30
-  getRadius: 3.0f getEntityPowerMultiplier
-  getDamage: getEntityPowerMultiplier
-  getAoeDamage: 1 getSpellPower 0.1f
-== spell OakskinSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.COMMON DefaultConfig.setMinRarity SchoolRegistry.NATURE_RESOURCE DefaultConfig.setSchoolResource 8 DefaultConfig.setMaxLevel 90.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 10 20 3 0 25
-== spell PoisonArrowSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.COMMON DefaultConfig.setMinRarity SchoolRegistry.NATURE_RESOURCE DefaultConfig.setSchoolResource 10 DefaultConfig.setMaxLevel 15.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 5 5 1 20 40
-== spell PoisonBreathSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.COMMON DefaultConfig.setMinRarity SchoolRegistry.NATURE_RESOURCE DefaultConfig.setSchoolResource 10 DefaultConfig.setMaxLevel 12.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 1 0 1 100 5
-  getDamage: 1 getSpellPower 0.75f
-== spell RootSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.UNCOMMON DefaultConfig.setMinRarity SchoolRegistry.NATURE_RESOURCE DefaultConfig.setSchoolResource 10 DefaultConfig.setMaxLevel 35.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 3 5 1 50 45
-== spell ScorchSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.UNCOMMON DefaultConfig.setMinRarity SchoolRegistry.FIRE_RESOURCE DefaultConfig.setSchoolResource 10 DefaultConfig.setMaxLevel 12.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 5 8 1 20 50
-  getDamageSource: AbstractSpell.getDamageSource 60 SpellDamageSource.setFireTicks
-  getDamage: getSpellPower
-  getRadius: 2.5f
-== spell ShieldSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.COMMON DefaultConfig.setMinRarity SchoolRegistry.EVOCATION_RESOURCE DefaultConfig.setSchoolResource 10 DefaultConfig.setMaxLevel 8.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 5 5 10 35 0
-== spell SnowballSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.UNCOMMON DefaultConfig.setMinRarity SchoolRegistry.ICE_RESOURCE DefaultConfig.setSchoolResource 5 DefaultConfig.setMaxLevel 12.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 2 8 3 20 40
-  getRadius: 3.5f 0.5f
-== spell StompSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.UNCOMMON DefaultConfig.setMinRarity SchoolRegistry.NATURE_RESOURCE DefaultConfig.setSchoolResource 5 DefaultConfig.setMaxLevel 16.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 10 8 2 10 50
-  getDamage: getSpellPower
-== spell SummonVexSpell
-  <init>: ResourceLocation.fromNamespaceAndPath SpellRarity.RARE DefaultConfig.setMinRarity SchoolRegistry.EVOCATION_RESOURCE DefaultConfig.setSchoolResource 5 DefaultConfig.setMaxLevel 150.0d DefaultConfig.setCooldownSeconds DefaultConfig.build 10 1 0 20 50
-  getSummonCount: 2
-== mob io.redspace.ironsspellbooks.entity.mobs.MagehunterVindicator
+  tick: AbstractSpellCastingMob.tick getMaxHealth getHealth ExtendedServerBossEvent.setProgress getSpectralDaggerTime getSpectralDaggerTime DATA_DAGGER_TIME Mth.sign SynchedEntityData.set 1 isSpawning 1 handleSpawnSequence 1 spawnKnight 0 spawnKnight isDespawning 1 deathParticles getTarget 0 setDespawning 160 doForcedDespawned isDeadOrDying 0 3 Math.max isHalfHealthAttacking 1 handleHalfHealthSequence isStanceBroken 1 handleStanceBreakSequence isSoulMode isSpawning soulParticles 1 1
+== io.redspace.ironsspellbooks.entity.mobs.abstract_spell_casting_mob.AbstractSpellCastingMob
+  startDrinkingPotion: 1 setDrinkingPotion 35 Attributes.MOVEMENT_SPEED getAttribute SPEED_MODIFIER_DRINKING AttributeInstance.removeModifier SPEED_MODIFIER_DRINKING AttributeInstance.addTransientModifier
+  finishDrinkingPotion: 0 setDrinkingPotion 10.0f getMaxHealth 10.0f Math.max getMaxHealth 4.0f Math.min heal Attributes.MOVEMENT_SPEED getAttribute SPEED_MODIFIER_DRINKING AttributeInstance.removeModifier isSilent getX getY getZ SoundEvents.WITCH_DRINK getSoundSource 1 0.8f RandomSource.nextFloat 0.4f Level.playSound
+  customServerAiStep: PathfinderMob.customServerAiStep 0 MagicData.getSyncedData SyncedSpellData.getCastingSpellId SpellRegistry.getSpell SyncedSpellData.getCastingSpellLevel initiateCastSpell isDrinkingPotion 1 finishDrinkingPotion 4 isSilent getX getY getZ SoundEvents.GENERIC_DRINK getSoundSource 1 Utils.random RandomSource.nextFloat 0.1f 0.9f Level.playSound MagicData.handleCastDuration MagicData.isCasting SpellData.getSpell SpellData.getLevel AbstractSpell.onServerCastTick getTarget forceLookAtTarget MagicData.getCastDurationRemaining SpellData.getSpell AbstractSpell.getCastType CastType.LONG SpellData.getSpell AbstractSpell.getCastType CastType.INSTANT SpellData.getSpell SpellData.getLevel CastSource.MOB AbstractSpell.onCast castComplete SpellData.getSpell AbstractSpell.getCastType CastType.CONTINUOUS MagicData.getCastDurationRemaining 1 10 SpellData.getSpell SpellData.getLevel CastSource.MOB AbstractSpell.onCast
+== io.redspace.ironsspellbooks.item.armor.ArchevokerArmorItem
+  <init>: ArmorMaterialRegistry.SCHOOL AttributeRegistry.EVOCATION_SPELL_POWER schoolAttributes
+== io.redspace.ironsspellbooks.item.armor.PlaguedArmorItem
+  <init>: ArmorMaterialRegistry.SCHOOL AttributeRegistry.NATURE_SPELL_POWER schoolAttributes
+== io.redspace.ironsspellbooks.item.armor.PyromancerArmorItem
+  <init>: ArmorMaterialRegistry.SCHOOL AttributeRegistry.FIRE_SPELL_POWER schoolAttributes
+== config com.github.L_Ender.cataclysm.config.CMCommonConfig$Harbinger
 
-== mob io.redspace.ironsspellbooks.entity.mobs.SummonedHorse
-  prepareAttributes: LivingEntity.createLivingAttributes Attributes.MAX_HEALTH 15.0d AttributeSupplier$Builder.add Attributes.JUMP_STRENGTH 1 AttributeSupplier$Builder.add Attributes.FOLLOW_RANGE 32.0d AttributeSupplier$Builder.add Attributes.MOVEMENT_SPEED 0.35d AttributeSupplier$Builder.add
-== mob io.redspace.ironsspellbooks.entity.mobs.SummonedPolarBear
-  createAttributes: Mob.createMobAttributes Attributes.MAX_HEALTH 30.0d AttributeSupplier$Builder.add Attributes.FOLLOW_RANGE 20.0d AttributeSupplier$Builder.add Attributes.MOVEMENT_SPEED 0.3d AttributeSupplier$Builder.add Attributes.STEP_HEIGHT 1 AttributeSupplier$Builder.add Attributes.ATTACK_DAMAGE 6.0d AttributeSupplier$Builder.add
-== mob io.redspace.ironsspellbooks.entity.mobs.SummonedSkeleton
+== config com.github.L_Ender.cataclysm.config.CMCommonConfig$Maledictus
 
-== mob io.redspace.ironsspellbooks.entity.mobs.SummonedVex
+== config com.github.L_Ender.cataclysm.config.CMCommonConfig$Scylla
 
-== mob io.redspace.ironsspellbooks.entity.mobs.SummonedZombie
-
-== mob io.redspace.ironsspellbooks.entity.mobs.keeper.GeoKeeperGhostLayer
-
-== mob io.redspace.ironsspellbooks.entity.mobs.keeper.KeeperAnimatedWarlockAttackGoal
-
-== mob io.redspace.ironsspellbooks.entity.mobs.keeper.KeeperEntity
-  prepareAttributes: Monster.createMonsterAttributes Attributes.ATTACK_DAMAGE 10.0d AttributeSupplier$Builder.add Attributes.MAX_HEALTH 60.0d AttributeSupplier$Builder.add Attributes.FOLLOW_RANGE 25.0d AttributeSupplier$Builder.add Attributes.KNOCKBACK_RESISTANCE 0.8d AttributeSupplier$Builder.add Attributes.ATTACK_KNOCKBACK 2.0d AttributeSupplier$Builder.add Attributes.STEP_HEIGHT 1 AttributeSupplier$Builder.add Attributes.ENTITY_INTERACTION_RANGE 3.5d AttributeSupplier$Builder.add Attributes.MOVEMENT_SPEED 0.19d AttributeSupplier$Builder.add
-== mob io.redspace.ironsspellbooks.entity.mobs.keeper.KeeperModel
-
-== mob io.redspace.ironsspellbooks.entity.mobs.keeper.KeeperRenderer
-
-== mob io.redspace.ironsspellbooks.entity.mobs.necromancer.NecromancerEntity
-  prepareAttributes: LivingEntity.createLivingAttributes Attributes.ATTACK_DAMAGE 3.0d AttributeSupplier$Builder.add Attributes.ATTACK_KNOCKBACK 0 AttributeSupplier$Builder.add Attributes.MAX_HEALTH 25.0d AttributeSupplier$Builder.add Attributes.FOLLOW_RANGE 25.0d AttributeSupplier$Builder.add AttributeRegistry.SPELL_POWER 0.75d AttributeSupplier$Builder.add Attributes.MOVEMENT_SPEED 0.25d AttributeSupplier$Builder.add
-== mob io.redspace.ironsspellbooks.entity.mobs.necromancer.NecromancerModel
-
-== mob io.redspace.ironsspellbooks.entity.mobs.necromancer.NecromancerRenderer
-
-== mob io.redspace.ironsspellbooks.entity.mobs.raise_dead_summons.SummonedSkeletonModel
-
-== mob io.redspace.ironsspellbooks.entity.mobs.raise_dead_summons.SummonedSkeletonMultiRenderer
-
-== mob io.redspace.ironsspellbooks.entity.mobs.raise_dead_summons.SummonedZombieModel
-
-== mob io.redspace.ironsspellbooks.entity.mobs.raise_dead_summons.SummonedZombieMultiRenderer
-
-== mob io.redspace.ironsspellbooks.entity.mobs.wizards.cryomancer.CryomancerEntity
-  prepareAttributes: LivingEntity.createLivingAttributes Attributes.ATTACK_DAMAGE 3.0d AttributeSupplier$Builder.add Attributes.ATTACK_KNOCKBACK 0 AttributeSupplier$Builder.add Attributes.MAX_HEALTH 60.0d AttributeSupplier$Builder.add Attributes.FOLLOW_RANGE 24.0d AttributeSupplier$Builder.add Attributes.MOVEMENT_SPEED 0.25d AttributeSupplier$Builder.add
-== mob io.redspace.ironsspellbooks.entity.mobs.wizards.cryomancer.CryomancerModel
-
-== mob io.redspace.ironsspellbooks.entity.mobs.wizards.cryomancer.CryomancerRenderer
-
-== mob io.redspace.ironsspellbooks.entity.mobs.wizards.cultist.CultistEntity
-  prepareAttributes: LivingEntity.createLivingAttributes Attributes.ATTACK_DAMAGE 3.0d AttributeSupplier$Builder.add Attributes.ATTACK_KNOCKBACK 0 AttributeSupplier$Builder.add Attributes.MAX_HEALTH 60.0d AttributeSupplier$Builder.add Attributes.FOLLOW_RANGE 24.0d AttributeSupplier$Builder.add Attributes.ENTITY_INTERACTION_RANGE 3.0d AttributeSupplier$Builder.add Attributes.MOVEMENT_SPEED 0.25d AttributeSupplier$Builder.add
-== config com.github.L_Ender.cataclysm.config.CMCommonConfig
-== config com.github.L_Ender.cataclysm.config.CommonConfig
-== structure mangrove_hut (1 files) {'entity irons_spellbooks:apothecarist': 1}
-== structure pyromancer_tower (37 files) {'entity irons_spellbooks:pyromancer': 1}
-== structure evoker_fort (28 files) {'entity minecraft:iron_golem': 1, 'entity minecraft:ravager': 2, 'entity minecraft:evoker': 1, 'entity minecraft:pillager': 1, 'entity irons_spellbooks:magehunter_vindicator': 1, 'entity irons_spellbooks:archevoker': 1, 'spawner minecraft:mob_spawner minecraft:vex': 1}
-== structure ice_spider_den (51 files) {'spawner minecraft:bow minecraft:chainmail_chestplate minecraft:chainmail_helmet minecraft:diamond_sword minecraft:stray minecraft:trial_spawner': 2}
-== structure catacombs (40 files) {'spawner minecraft:cave_spider minecraft:mob_spawner': 2, 'spawner minecraft:mob_spawner minecraft:spider': 1, 'spawner irons_spellbooks:catacombs_zombie minecraft:mob_spawner': 12, 'spawner minecraft:iron_sword minecraft:mob_spawner minecraft:skeleton': 2, 'spawner irons_spellbooks:catacombs_zombie minecraft:trial_spawner': 5, 'spawner irons_spellbooks:necromancer minecraft:mob_spawner': 1, 'spawner minecraft:mob_spawner minecraft:skeleton': 1, 'spawner minecraft:iron_axe minecraft:mob_spawner minecraft:skeleton': 2}
-== structure citadel (35 files) {'spawner irons_spellbooks:citadel_keeper minecraft:trial_spawner': 3}
-== structure ancient_factory (12 files) {}
-== structure frosted_prison (24 files) {}
-== structure acropolis (32 files) {}
-== structure citadel (18 files) {}
+== attributes com.github.L_Ender.cataclysm.entity.AnimationMonster.BossMonsters.The_Harbinger_Entity
+MAX_HEALTH:Lnet/minecraft/core/Holder; double 390.0d MOVEMENT_SPEED:Lnet/minecraft/core/Holder; double 0.6000000238418579d ATTACK_DAMAGE:Lnet/minecraft/core/Holder; double 9.0d FLYING_SPEED:Lnet/minecraft/core/Holder; double 0.6000000238418579d FOLLOW_RANGE:Lnet/minecraft/core/Holder; double 40.0d KNOCKBACK_RESISTANCE:Lnet/minecraft/core/Holder; double 0.5d ARMOR:Lnet/minecraft/core/Holder; double 12.0d
+== attributes com.github.L_Ender.cataclysm.entity.InternalAnimationMonster.IABossMonsters.Maledictus.Maledictus_Entity
+FOLLOW_RANGE:Lnet/minecraft/core/Holder; double 50.0d MOVEMENT_SPEED:Lnet/minecraft/core/Holder; double 0.33000001311302185d ATTACK_DAMAGE:Lnet/minecraft/core/Holder; double 13.0d MAX_HEALTH:Lnet/minecraft/core/Holder; double 420.0d ARMOR:Lnet/minecraft/core/Holder; double 10.0d STEP_HEIGHT:Lnet/minecraft/core/Holder; double 1.25d KNOCKBACK_RESISTANCE:Lnet/minecraft/core/Holder; 1
+== attributes com.github.L_Ender.cataclysm.entity.InternalAnimationMonster.IABossMonsters.Scylla.Scylla_Entity
+FOLLOW_RANGE:Lnet/minecraft/core/Holder; double 50.0d MOVEMENT_SPEED:Lnet/minecraft/core/Holder; double 0.3100000023841858d ATTACK_DAMAGE:Lnet/minecraft/core/Holder; double 18.0d MAX_HEALTH:Lnet/minecraft/core/Holder; double 390.0d ARMOR:Lnet/minecraft/core/Holder; double 12.0d STEP_HEIGHT:Lnet/minecraft/core/Holder; double 1.75d KNOCKBACK_RESISTANCE:Lnet/minecraft/core/Holder; 1
+== data data/irons_spellbooks/damage_type/blood_magic.json {"exhaustion":0.0,"message_id":"blood_magic","scaling":"when_caused_by_living_non_player"}
+== data data/irons_spellbooks/damage_type/eldritch_magic.json {"exhaustion":0.0,"message_id":"eldritch_magic","scaling":"when_caused_by_living_non_player"}
+== data data/irons_spellbooks/damage_type/ender_magic.json {"exhaustion":0.0,"message_id":"ender_magic","scaling":"when_caused_by_living_non_player"}
+== data data/irons_spellbooks/damage_type/evocation_magic.json {"exhaustion":0.0,"message_id":"evocation_magic","scaling":"when_caused_by_living_non_player"}
+== data data/irons_spellbooks/damage_type/fire_magic.json {"exhaustion":0.0,"message_id":"fire_magic","scaling":"when_caused_by_living_non_player"}
+== data data/irons_spellbooks/damage_type/holy_magic.json {"exhaustion":0.0,"message_id":"holy_magic","scaling":"when_caused_by_living_non_player"}
+== data data/irons_spellbooks/damage_type/ice_magic.json {"exhaustion":0.0,"message_id":"ice_magic","scaling":"when_caused_by_living_non_player"}
+== data data/irons_spellbooks/damage_type/lightning_magic.json {"exhaustion":0.0,"message_id":"lightning_magic","scaling":"when_caused_by_living_non_player"}
+== data data/irons_spellbooks/damage_type/nature_magic.json {"exhaustion":0.0,"message_id":"nature_magic","scaling":"when_caused_by_living_non_player"}
+== data data/cataclysm/damage_type/deathlaser.json {"exhaustion":0.1,"message_id":"cataclysm.deathlaser","scaling":"when_caused_by_living_non_player"}
+== data data/cataclysm/damage_type/laser.json {"exhaustion":0.1,"message_id":"cataclysm.laser","scaling":"when_caused_by_living_non_player"}
+== data data/cataclysm/damage_type/maledictio_magicae.json {"exhaustion":0.1,"message_id":"cataclysm.maledictio_magicae","scaling":"when_caused_by_living_non_player"}
+== tag l_enders-cataclysm bypasses_armor.json {"replace":false,"values":["cataclysm:deathlaser","cataclysm:emp","cataclysm:abyssal_burn","cataclysm:maledictio_magicae","cataclysm:lightning","cataclysm:flame_strike"]}
+== tag l_enders-cataclysm bypasses_cooldown.json {"replace":false,"values":["cataclysm:shredder","cataclysm:sword_dance","cataclysm:maledictio_sagitta","cataclysm:penetrate"]}
+== tag l_enders-cataclysm bypasses_enchantments.json {"replace":false,"values":["cataclysm:maledictio_anima","cataclysm:flame_strike"]}
+== tag l_enders-cataclysm bypasses_shield.json {"replace":false,"values":["cataclysm:maledictio","cataclysm:maledictio_magicae","cataclysm:maledictio_anima","cataclysm:lightning","cataclysm:storm_bringer","cataclysm:flame_strike"]}
