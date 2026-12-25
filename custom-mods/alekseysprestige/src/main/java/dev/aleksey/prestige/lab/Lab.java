@@ -9,6 +9,7 @@ import dev.aleksey.prestige.hub.Hub;
 import dev.aleksey.prestige.net.LabPayload;
 import dev.aleksey.prestige.net.PrestigeSync;
 import java.util.List;
+import java.util.stream.Collectors;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
