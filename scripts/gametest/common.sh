@@ -27,6 +27,7 @@ fail() {
 }
 
 pass() {
+  grep -E "Any variant|collapsible|Collapsible|\[EMI\]|/ERROR\].*(emi|kubejs)" "$LOG" | cut -c1-300 | head -80 || true
   echo "PASS: $*"
   [ -z "${GITHUB_STEP_SUMMARY:-}" ] || echo "**Passed:** $*" >> "$GITHUB_STEP_SUMMARY"
 }
