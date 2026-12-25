@@ -88,3 +88,5 @@ mr crafting-tweaks
 mr puzzles-lib
 mr visual-workbench
 mr polymorph
+# Middle click sorts chests and the inventory
+cf inventory-sorter
