@@ -22,6 +22,13 @@ repositories {
         url = 'https://api.modrinth.com/maven'
         content { includeGroup 'maven.modrinth' }
     }
+    // The download links the pack itself uses, for versions Modrinth's maven doesn't have: project id, file name, version id.
+    ivy {
+        url = 'https://cdn.modrinth.com/data'
+        patternLayout { artifact '[organisation]/versions/[revision]/[module].[ext]' }
+        metadataSources { artifact() }
+        content { includeGroup 'zj6ZBpmY' }
+    }
 }
 
 // Only the API is used, and the pack ships these mods. Same versions as mods/*.pw.toml.
@@ -32,6 +39,7 @@ dependencies {
     compileOnly('maven.modrinth:fRiHVvU7:5sIPA1To') { transitive = false }             // EMI 1.1.24
     compileOnly('maven.modrinth:WP0FLyzv:NOZ1Zbbu') { transitive = false }             // Ex Deorum 3.12
     compileOnly('curse.maven:projecte-226410:6611984') { transitive = false }          // project and file id, 1.1.0
+    compileOnly('zj6ZBpmY:reconstructedwands-neoforge-1.21.1-2.0.1:zvyv789W')          // RE:Constructed Wands 2.0.1
     compileOnly('maven.modrinth:s8yzno9t:5Oubeti2') { transitive = false }             // TeamProjectE Reborn 1.1.0
 }
 

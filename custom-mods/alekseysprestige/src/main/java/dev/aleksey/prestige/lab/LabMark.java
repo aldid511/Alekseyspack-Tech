@@ -14,8 +14,8 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 /**
  * The mark on items made in the lab. ProjectE gives a marked item no EMC (see {@link LabMarkProcessor}), so it can't be
- * learned, burned or condensed on an island. Crafting and smelting pass the mark on; machines of other mods and placing
- * a block lose it.
+ * learned, burned or condensed on an island. Crafting and smelting pass the mark on, and {@link PlacedMarks} keeps it on
+ * placed blocks; machines of other mods lose it.
  */
 public final class LabMark {
     private static final DeferredRegister.DataComponents COMPONENTS =
@@ -36,6 +36,15 @@ public final class LabMark {
 
     public static boolean isMarked(ItemStack stack) {
         return stack.has(MADE_IN_LAB.get());
+    }
+
+    /** For tools that only use plain items: the lab's mark alone doesn't make an item special. */
+    public static boolean sameExceptMark(ItemStack stack, ItemStack plain) {
+        if (isMarked(stack)) {
+            stack = stack.copy();
+            stack.remove(MADE_IN_LAB.get());
+        }
+        return ItemStack.isSameItemSameComponents(stack, plain);
     }
 
     /** Marks what a recipe makes if anything marked goes into it. */
