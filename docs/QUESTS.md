@@ -15,20 +15,22 @@ Renaming a key or a chapter file name gives the quest a new id and players lose 
 ## Chapters
 Main story, in play order (`MAIN` in `book.py`). The Terms comes first, then The Sacrifice (the Tithes), then:
 
-1. Exile: Ex Deorum basics, sieve, crucibles, cobble generator, the island quests
-2. Sifting: meshes, ore chunks, diamonds, prosperity shards
-3. Crop Sticks: inferium, crop sticks, analyzer, the crop tree up to diamond
-4. The Athanor: Create
-5. The Foundry: Immersive Engineering
-6. The Refinery: Mekanism 5x ore processing, Powah
-7. The Lattice: backpacks, drawers, pipes, AE2
-8. The Descent: Wither, Dragon, Draconic Evolution, Chaos Guardian
-9. Rifts: RFTools Dimensions, Extended Crafting, the Creative Energy Cell
-10. Magnum Opus: everything the Creative Energy Cell is made of
+- I. Exile: Ex Deorum basics, sieve, crucibles, cobble generator, the island quests
+- II. Ore from Dust: meshes, ore chunks, diamonds, prosperity shards
+- III. The Living Seed: inferium, crop sticks, analyzer, the crop tree up to diamond
+- IV. The Athanor: Create
+- V. The Foundry: Immersive Engineering
+- VI. The Refinery: Mekanism 5x ore processing, Powah
+- VII. The Lattice: backpacks, drawers, pipes, AE2
+- VIII. The Descent: Wither, Dragon, Draconic Evolution, Chaos Guardian
+- IX. Rifts: RFTools Dimensions, Extended Crafting, the Creative Energy Cell
+- X. Magnum Opus: everything the Creative Energy Cell is made of
 
-- The Terms: explains prestige. The Sacrifice: Tithes, the turn-ins that pay prestige points.
-- Side Works: The Hermetic Art (Theurgy), The Worldgates (dungeons), Living Stock (chickens and bees), Transmutation (ProjectE), Movement (jetpacks, Angel Ring, Building Gadgets, MekaSuit), The Atelier (Rechiseled, building wands, RFTools Builder), The Two Letters.
-- Island Chronicles: What the Fire Left (Cold Athanor), Nine Small Flames (Broken Ring).
+- The Judgement: The Terms, The Sacrifice: Tithes, The Two Letters.
+- The Great Work: the ten numbered chapters above.
+- The Handbook: the guide chapters (Comforts, Engines).
+- The Lesser Works: Living Stock (chickens and bees), The Hermetic Art (Theurgy), Transmutation (ProjectE), Wings and Wands (jetpacks, Angel Ring, Building Gadgets, MekaSuit), The Atelier (Rechiseled, building wands, RFTools Builder).
+- Beyond the Hub: The Worldgates (dungeons), What the Fire Left (Cold Athanor), Nine Small Flames (Broken Ring).
 
 `worldgates` (The Worldgates) is a side chapter: nine dungeons, each quest giving the gate to the next (docs/WORLDGATES.md).
 
