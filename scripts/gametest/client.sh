@@ -6,7 +6,6 @@ source "$(dirname "$0")/common.sh"
 prepare "$1"
 cd "$GAME"
 cp "$ROOT/scripts/gametest/visit_hub.js" kubejs/server_scripts/
-mkdir -p kubejs/client_scripts; cp "$ROOT/scripts/gametest/tmp_keydump.js" kubejs/client_scripts/
 # Every release brings its own debug world: config/alekseysprestige/debug_worlds.json has to name this version.
 want="$(grep '^mod_version=' "$ROOT/custom-mods/alekseysprestige/gradle.properties" | cut -d= -f2)"
 got="$(python3 -c 'import json, sys; print(json.load(open(sys.argv[1]))["release"]["version"])' config/alekseysprestige/debug_worlds.json)"
@@ -24,7 +23,7 @@ for folder, name, created in [('Debug old', 'Debug old', 1), ('Debug newer', 'De
             json.dump({'folder': folder, 'created': created, 'done': True}, marker)
 P
 printf '%s\n' onboardAccessibility:false narrator:0 renderDistance:6 simulationDistance:5 maxFps:30 \
-  pauseOnLostFocus:false fullscreen:false tutorialStep:none joinedFirstServer:true version:3955 key_key.craftingtweaks.compress_stack:key.keyboard.j key_key.inventory:key.keyboard.tab > options.txt
+  pauseOnLostFocus:false fullscreen:false tutorialStep:none joinedFirstServer:true > options.txt
 export DISPLAY=:99
 Xvfb :99 -screen 0 1280x720x24 > /dev/null 2>&1 &
 XVFB=$!
@@ -43,7 +42,6 @@ alive "standing in the hub"
 for kept in "Debug newer" "Debug kept" "Full playtest"; do
   [ -e "saves/$kept/level.dat" ] || fail "Making a debug world deleted '$kept'"
 done
-grep -h KEYDUMP logs/kubejs/client.log || true; grep -E "^key_.*(crafting|inventory)" options.txt; cat knownkeys.txt config/defaultoptions/knownkeys.txt 2>/dev/null | grep -c . || true
 check_log
 kill $PID 2>/dev/null || true
 pass "the game started, made the debug world and drew the hub."
