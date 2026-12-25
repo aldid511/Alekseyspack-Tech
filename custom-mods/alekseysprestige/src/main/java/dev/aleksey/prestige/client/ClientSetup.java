@@ -71,6 +71,7 @@ public final class ClientSetup {
         public static void onTick(ClientTickEvent.Post event) {
             Minecraft mc = Minecraft.getInstance();
             if (mc.player == null) return;
+            LabScreen.tick(mc);
             // Changing dimension or a menu the server closes can take the cutscene off the screen.
             if (CutsceneScreen.isRunning() && mc.screen == null) mc.setScreen(new CutsceneScreen());
             while (OPEN_KEY.consumeClick()) {
@@ -82,6 +83,7 @@ public final class ClientSetup {
         public static void onLogout(ClientPlayerNetworkEvent.LoggingOut event) {
             PrestigeState.clear();
             CutsceneScreen.stop();
+            LabScreen.forget();
         }
 
         @SubscribeEvent

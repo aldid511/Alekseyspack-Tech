@@ -15,9 +15,12 @@ public record LabPayload(boolean open, String currency, long balance, long point
 
     public record Tab(String id, String name, ItemStack icon) {}
 
-    /** opensWith and worksFrom name the quest that is still missing, or are empty. */
+    /** A quest the window links to: its id in the quest book, its name and its chapter's name. */
+    public record Quest(String id, String title, String chapter) {}
+
+    /** opensWith and worksFrom are the quests that are still missing, or are empty. worksFrom holds at most one. */
     public record Bundle(String id, String tab, String name, String desc, int points, long emc, boolean owned,
-                         String opensWith, String worksFrom, List<Good> goods) {}
+                         List<Quest> opensWith, List<Quest> worksFrom, List<Good> goods) {}
 
     public record Good(ItemStack stack, long cost) {}
 
@@ -42,8 +45,8 @@ public record LabPayload(boolean open, String currency, long balance, long point
             buf.writeVarInt(b.points);
             buf.writeVarLong(b.emc);
             buf.writeBoolean(b.owned);
-            buf.writeUtf(b.opensWith);
-            buf.writeUtf(b.worksFrom);
+            writeQuests(buf, b.opensWith);
+            writeQuests(buf, b.worksFrom);
             buf.writeVarInt(b.goods.size());
             for (Good g : b.goods) {
                 ItemStack.OPTIONAL_STREAM_CODEC.encode(buf, g.stack);
@@ -56,8 +59,21 @@ public record LabPayload(boolean open, String currency, long balance, long point
         return new LabPayload(buf.readBoolean(), buf.readUtf(), buf.readVarLong(), buf.readVarLong(), buf.readBoolean(),
                 list(buf, () -> new Tab(buf.readUtf(), buf.readUtf(), ItemStack.OPTIONAL_STREAM_CODEC.decode(buf))),
                 list(buf, () -> new Bundle(buf.readUtf(), buf.readUtf(), buf.readUtf(), buf.readUtf(), buf.readVarInt(), buf.readVarLong(),
-                        buf.readBoolean(), buf.readUtf(), buf.readUtf(),
+                        buf.readBoolean(), readQuests(buf), readQuests(buf),
                         list(buf, () -> new Good(ItemStack.OPTIONAL_STREAM_CODEC.decode(buf), buf.readVarLong())))));
+    }
+
+    private static void writeQuests(RegistryFriendlyByteBuf buf, List<Quest> quests) {
+        buf.writeVarInt(quests.size());
+        for (Quest q : quests) {
+            buf.writeUtf(q.id);
+            buf.writeUtf(q.title);
+            buf.writeUtf(q.chapter);
+        }
+    }
+
+    private static List<Quest> readQuests(RegistryFriendlyByteBuf buf) {
+        return list(buf, () -> new Quest(buf.readUtf(), buf.readUtf(), buf.readUtf()));
     }
 
     private static <T> List<T> list(RegistryFriendlyByteBuf buf, java.util.function.Supplier<T> one) {
