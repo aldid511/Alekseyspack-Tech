@@ -632,7 +632,10 @@ DESC.update({
     "gate_begin": "A portal that fits in your pocket. The Concordance would like a word.\n\n"
                   "Click the checkmark for your first Dungeon Worldgate. Set it down with two free blocks above it and walk into the light. "
                   "Break it to take it along.\n\n"
-                  "You also get a Hub Recall. Right-click it and three seconds later you're in the hub, wherever you were.",
+                  "You also get an Island Recall. Right-click it, survive three seconds, and you're home.\n\n"
+                  "Your gear is at stake. Until you fight a guardian you can come and go through the gold gate. The first hit shuts the gates: "
+                  "whoever dies or leaves stays out until the fight is over. If everyone inside dies, the dungeon is gone with all they dropped, "
+                  "and the gate leads to a new one.",
     "gate_hut": "A nice little cottage. Something is boiling.\n\n"
                 "The apothecarist doesn't mind visitors until you start a fight. Start a fight.\n\n"
                 "There are no ores out here, so leave the pickaxe at home. What's worth having is in the chests. A gold gate where you land leads back.",
@@ -648,7 +651,7 @@ DESC.update({
     "gate_factory": "Everyone left. The machines were not told.\n\n"
                     "Bring a nether star: the Harbinger stands asleep in the far hall until you right-click it with one. "
                     "Watch the floor for shock plates on the way.\n\n"
-                    "The walls don't break in here, so keep the Hub Recall at hand.",
+                    "The walls don't break in here, so keep the Island Recall at hand.",
     "gate_prison": "A whole mountain, for one inmate.\n\n"
                    "His cell is at the bottom, behind the Door of Seal. The Aptrgangr, the big ones, carry strange keys that open it. "
                    "Touch the tombstone behind the door when you're ready.",

@@ -15,7 +15,6 @@ import java.util.UUID;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
@@ -39,7 +38,6 @@ import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.neoforge.event.entity.living.LivingDeathEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -51,7 +49,7 @@ import org.slf4j.LoggerFactory;
 /**
  * The Depths: a world of its own with no ores, where Iron's Spells' dungeons stand. Nobody finds them on foot: each
  * Dungeon Worldgate leads straight to the dungeon of its tier. A team gets dungeons of its own, and new ones after a
- * prestige, so the world never has to be deleted for them to be unlooted.
+ * prestige or a failure (see Fights), so the world never has to be deleted for them to be unlooted.
  */
 @EventBusSubscriber(modid = AlekseysPrestige.MODID)
 public final class Depths {
@@ -151,11 +149,10 @@ public final class Depths {
             tell(player, "depths_missing");
             return;
         }
-        Map<Integer, TeamPrestige.Visit> visits = mine.data().dungeons;
         // A gate left over from an earlier run, or borrowed from another team, can't skip ahead.
-        TeamPrestige.Visit before = visits.get(dungeon.tier() - 1);
-        if (dungeon.tier() > 1 && (before == null || !before.done) && !player.isCreative()) {
-            tell(player, "worldgate_locked", Component.translatable(Dungeon.ofTier(dungeon.tier() - 1).orElseThrow().nameKey()));
+        Dungeon before = Dungeon.ofTier(dungeon.tier() - 1).orElse(null);
+        if (before != null && !mine.data().fallen.contains(before.id()) && !player.isCreative()) {
+            tell(player, "worldgate_locked", Component.translatable(before.nameKey()));
             return;
         }
         BlockPos step = gate.relative(front);
@@ -168,12 +165,11 @@ public final class Depths {
         Teams.Mine mine = Teams.of(player).orElse(null);
         if (mine == null) return;
         TeamPrestige.Visit old = mine.data().dungeons.get(dungeon.tier());
-        boolean done = old != null && old.done;
-        if (done) mine.data().dungeons.remove(dungeon.tier());
+        if (old != null && old.done) {
+            mine.data().dungeons.remove(dungeon.tier());
+            Fights.close(player.server, old);
+        }
         travel(player, mine, dungeon, player.blockPosition(), player.getYRot());
-        TeamPrestige.Visit now = mine.data().dungeons.get(dungeon.tier());
-        if (done && now != null) now.done = true;       // the next gate stays open
-        else if (done) mine.data().dungeons.put(dungeon.tier(), old);
     }
 
     /** Takes them there, and remembers the way back. The first visit of a run picks the dungeon. */
@@ -185,6 +181,10 @@ public final class Depths {
         }
         Map<Integer, TeamPrestige.Visit> visits = mine.data().dungeons;
         TeamPrestige.Visit visit = visits.get(dungeon.tier());
+        if (visit != null && visit.isFight()) {
+            tell(player, "fight_locked", Component.translatable(dungeon.nameKey()));
+            return;
+        }
         if (visit == null) {
             PrestigeData data = PrestigeData.get(player.server);
             try {
@@ -220,12 +220,16 @@ public final class Depths {
         player.getPersistentData().put(Player.PERSISTED_NBT_TAG, kept);
     }
 
-    /** Back to the gate they came through, or to the hub when there is none. */
+    /** Back to the gate they came through, or home when there is none. */
     private static void leave(ServerPlayer player) {
+        if (Fights.isFighting(player)) {
+            tell(player, "fight_no_way_back");
+            return;
+        }
         CompoundTag from = player.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG).getCompound(FROM);
         ServerLevel level = from.isEmpty() ? null : player.server.getLevel(
                 ResourceKey.create(Registries.DIMENSION, ResourceLocation.parse(from.getString("dimension"))));
-        if (level == null) PrestigeActions.visitHub(player);
+        if (level == null) PrestigeActions.sendHome(player);
         else go(player, level, BlockPos.of(from.getLong("pos")), from.getFloat("yaw"));
     }
 
@@ -256,6 +260,8 @@ public final class Depths {
             tell(player, "worldgate_new", numeral(tier), name);
         } else if (visit.done) {
             tell(player, "worldgate_done", numeral(tier), name);
+        } else if (visit.isFight()) {
+            tell(player, "fight_locked", name);
         } else if (!player.isShiftKeyDown()) {
             tell(player, "worldgate_open", numeral(tier), name);
         } else {
@@ -264,7 +270,7 @@ public final class Depths {
                 tell(player, "worldgate_wait", left / 1200 + 1);
             } else {
                 mine.data().dungeons.remove(tier);
-                PrestigeData.get(player.server).setDirty();
+                Fights.close(player.server, visit);
                 tell(player, "worldgate_swapped", name);
             }
         }
@@ -272,22 +278,6 @@ public final class Depths {
 
     public static String numeral(int tier) {
         return new String[] {"", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"}[tier];
-    }
-
-    // ---- finishing one ----
-
-    @SubscribeEvent
-    public static void onDeath(LivingDeathEvent event) {
-        if (event.getEntity().level().dimension() != LEVEL || !(event.getSource().getEntity() instanceof ServerPlayer player)) return;
-        ResourceLocation fallen = BuiltInRegistries.ENTITY_TYPE.getKey(event.getEntity().getType());
-        Teams.of(player).ifPresent(mine -> {
-            for (Dungeon dungeon : Dungeon.values()) {
-                TeamPrestige.Visit visit = mine.data().dungeons.get(dungeon.tier());
-                if (visit == null || visit.done || !dungeon.guardian.equals(fallen)) continue;
-                visit.done = true;
-                PrestigeData.get(player.server).setDirty();
-            }
-        });
     }
 
     @SubscribeEvent

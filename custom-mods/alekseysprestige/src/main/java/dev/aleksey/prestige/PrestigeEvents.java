@@ -1,6 +1,7 @@
 package dev.aleksey.prestige;
 
 import dev.aleksey.prestige.data.PrestigeData;
+import dev.aleksey.prestige.depths.Recall;
 import dev.aleksey.prestige.hub.Hub;
 import dev.aleksey.prestige.lab.Lab;
 import dev.aleksey.prestige.net.OpenScreenPayload;
@@ -65,6 +66,7 @@ public final class PrestigeEvents {
     @SubscribeEvent
     public static void onStopped(ServerStoppedEvent event) {
         TASKS.clear();
+        Recall.clear();
     }
 
     @SubscribeEvent
