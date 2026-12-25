@@ -72,6 +72,7 @@ public final class PrestigeSync {
             case BUY_ISLAND -> PrestigeActions.buy(player, true, payload.id());
             case CLOSE_SHOP -> PrestigeActions.closeShop(player);
             case CHOOSE_ISLAND -> PrestigeActions.chooseIsland(player, payload.id());
+            case ASK_ISLAND -> PrestigeActions.askIsland(player, payload.id());
         }
     }
 }

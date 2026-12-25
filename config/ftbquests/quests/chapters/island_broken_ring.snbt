@@ -50,7 +50,7 @@
 			tasks: [
 				{
 					icon: {
-						id: "minecraft:tripwire_hook"
+						id: "alekseysprestige:island_tick"
 					}
 					id: "136A02957CB3FF43"
 					stage: "prestige_island_broken_ring"

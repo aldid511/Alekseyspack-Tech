@@ -30,15 +30,15 @@ hash = "e0a2f5121b7a67fd56ce4c9d9420ee2db6254defe5b542e2def97a8e07b9a1c3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_broken_ring.snbt"
-hash = "3521a3e4bb6ee4389d75481c4491849abe778d725873a2092b4f4f02833098c8"
+hash = "bb3b970f7105906e722b0ffec1ab571d8c7ae457d79b272fcba56b7508d8211b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_cold_athanor.snbt"
-hash = "ce5f47606b7d851e09ec9316ac31975174c8c02052069c25a6fb8757e76b8a9d"
+hash = "b1f022f2b6be30b497589649da1161d7c9ccd02887239e885fb6ed44277505aa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_life.snbt"
-hash = "588df166d24cae6e1ce17a9e7c788b47d8488de54250402d5739101ba4efb5d1"
+hash = "3704e4c7db86a033d143fb09522dccfab702023f85031ac54a4db56f98c82d7d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magnum_opus.snbt"
@@ -98,7 +98,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "387e8a6adc46b1812399698d81a6abe99ba3fbd9dc46a9ddddd77e769d6416e3"
+hash = "5ec208dc556e5f943d03b027221f8cba57e3598ce6896289048ccfe1a639544d"
 
 [[files]]
 file = "config/iris.properties"

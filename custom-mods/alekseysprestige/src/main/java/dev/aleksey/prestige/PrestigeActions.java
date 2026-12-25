@@ -288,6 +288,27 @@ public final class PrestigeActions {
         }
     }
 
+    /** A click on an island's quest: asks "begin here?" if this player can start it now, and otherwise says why not. */
+    public static void askIsland(ServerPlayer player, String id) {
+        Teams.Mine mine = Teams.of(player).orElse(null);
+        Catalogue.Island island = Catalogue.load(player.server).island(id).orElse(null);
+        if (mine == null || island == null) return;
+        TeamPrestige team = mine.data();
+        if (team.home != null) {
+            tell(player, "have_island");
+        } else if (team.shopOpen) {
+            tell(player, "wait_shop");
+        } else if (!mine.canDecide(player)) {
+            tell(player, "wait_island");
+        } else if (!Hub.contains(player)) {
+            tell(player, "island_from_hub");
+        } else if (!isOpen(player.server, island)) {
+            tell(player, "sealed", island.chapter());
+        } else {
+            PacketDistributor.sendToPlayer(player, new OpenScreenPayload(OpenScreenPayload.ISLANDS, id));
+        }
+    }
+
     public static void chooseIsland(ServerPlayer player, String id) {
         Teams.Mine mine = Teams.of(player).orElse(null);
         if (mine == null || !Hub.contains(player)) return;

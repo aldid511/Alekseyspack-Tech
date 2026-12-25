@@ -24,6 +24,7 @@ public class AlekseysPrestige {
         Orrery.register(modBus);
         LabMark.register(modBus);
         Depths.register(modBus);
+        IslandTick.register(modBus);
         // Everything else registers itself through @EventBusSubscriber classes.
     }
 
