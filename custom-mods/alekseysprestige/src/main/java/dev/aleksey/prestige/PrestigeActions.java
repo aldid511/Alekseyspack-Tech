@@ -164,6 +164,7 @@ public final class PrestigeActions {
 
         data.lab(player.getUUID()).paid.clear();     // quests pay hub EMC again in the new run
         wipe(player);
+        player.removeTag("end_access");         // from the Twelve Eyes quest, which is reset too
         if (mine.data().home == null) {
             toHub(player, true);
         } else {
@@ -192,7 +193,6 @@ public final class PrestigeActions {
         player.clearFire();
         player.setHealth(player.getMaxHealth());
         player.getFoodData().setFoodLevel(20);
-        player.removeTag("end_access");         // from the Twelve Eyes quest, which is reset too
         giveQuestBook(player);                  // went with the inventory
     }
 
