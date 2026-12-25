@@ -1,7 +1,0 @@
-{
-  "name": "Dyes",
-  "id": "alekseyspack:dyes",
-  "includes": [
-    "#item:c:dyes"
-  ]
-}

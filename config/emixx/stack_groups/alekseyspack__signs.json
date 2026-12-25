@@ -1,7 +1,0 @@
-{
-  "name": "Signs",
-  "id": "alekseyspack:signs",
-  "includes": [
-    "#item:minecraft:signs"
-  ]
-}
