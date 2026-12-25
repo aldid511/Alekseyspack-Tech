@@ -3,8 +3,8 @@
 // Plain ES5 style on purpose (see progression.js).
 
 ServerEvents.recipes(function (event) {
-  var W = 'minecraft:water_bucket'
-  var L = 'minecraft:lava_bucket'
+  var W = '#c:buckets/water'
+  var L = '#c:buckets/lava'
 
   // Each generator has an upgrade item that turns the tier below into it in place, so both need the same part.
   function gate(tier, below, upgrade, material, part) {
