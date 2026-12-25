@@ -17,6 +17,11 @@ file = "config/defaultoptions/keybindings.txt"
 hash = "97c3cea4129dddd51f7e0f3eb7fd80e3c915eb254a94a82fec2e3e2b7d1da3a5"
 
 [[files]]
+file = "config/emi.css"
+hash = "775264a5da9539b1f16bd6fec0e080adbe303ad9a7ea3026c7016187db4d46f3"
+preserve = true
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "9d172b7b6ce5e3b90553cb801af88f016889977960539b73d2beb45e3f23a14e"
 
