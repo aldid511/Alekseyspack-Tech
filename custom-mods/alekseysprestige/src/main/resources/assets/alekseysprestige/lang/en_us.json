@@ -73,7 +73,7 @@
   "msg.alekseysprestige.home_no_footing": "Stand on solid ground first.",
   "msg.alekseysprestige.home_gone": "The floor at your home is gone, so you're at the island's starting spot.",
   "gui.alekseysprestige.delete_warning": "Your team loses this island and everything built or stored on it. It also wipes everyone's inventory, ender chest, XP and island EMC. It can't be undone. Quests and points stay, and you pick a new island in the hub.",
-  "gui.alekseysprestige.delete_type": "Type DELETE",
+  "gui.alekseysprestige.delete_type": "Type \"Delete\" (capital D)",
   "gui.alekseysprestige.delete_wait": "Wait %s",
   "gui.alekseysprestige.delete_yes": "Delete",
   "gui.alekseysprestige.delete_no": "Keep it",

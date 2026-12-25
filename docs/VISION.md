@@ -40,7 +40,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - Picking a starting island locks the other choices.
 - The Exile island quests have a check mark that starts that island after a confirmation (2026-12-25).
 - The island home can be moved to any spot on the team's own island, with `/sethome` or a button in the prestige window. A party's leader and officers can, a player alone always can, and no cheats are needed (2026-12-25).
-- A team can delete its island and pick again. The confirmation is harder: a wait or typing DELETE. It wipes what the team carries (inventory, ender chest, XP, island EMC) and keeps quests and points (2026-12-25).
+- A team can delete its island and pick again. The confirmation is harder: a wait and typing "Delete", case sensitive. It wipes what the team carries (inventory, ender chest, XP, island EMC) and keeps quests and points (2026-12-25).
 - The five current islands are open on a first run. Custom islands added later are locked behind the prestige point shop.
 - Each locked island has its own quest chapter and quest line.
 - Before unlocking an island, the player is told only the name of its chapter.
