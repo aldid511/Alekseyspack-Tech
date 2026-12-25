@@ -1152,6 +1152,11 @@ hash = "cb5afa366b1d8c4af21f1486b4615466eb4813c3deec9231fc79d97a34fbb4dc"
 metafile = true
 
 [[files]]
+file = "mods/ftb-xmod-compat.pw.toml"
+hash = "a5d8d95f1b4cf8420e7e44ba3f607db4b2de41c8bde6084fc28cf3ad1552fcd2"
+metafile = true
+
+[[files]]
 file = "mods/functional-storage.pw.toml"
 hash = "55c21e0159f5509b84d1e1fa42c2e478a3600c43007ede829cad5839aaa1b8da"
 metafile = true
