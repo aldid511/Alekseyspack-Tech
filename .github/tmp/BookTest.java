@@ -60,14 +60,19 @@ public final class BookTest {
                 p.getInventory().clearContent();
                 p.serverLevel().setBlockAndUpdate(pos.below(), Blocks.STONE.defaultBlockState());
                 p.serverLevel().setBlockAndUpdate(pos, Blocks.AIR.defaultBlockState());
-                if (!c[1].equals("none") && !c[1].equals("inventory")) {
-                    p.serverLevel().setBlockAndUpdate(pos, (c[1].equals("chest") ? Blocks.CHEST : Blocks.CRAFTING_TABLE).defaultBlockState());
+                if (c[1].equals("table")) {
+                    p.getInventory().setItem(p.getInventory().selected, new ItemStack(Items.CRAFTING_TABLE));
+                } else if (c[1].equals("chest")) {
+                    p.serverLevel().setBlockAndUpdate(pos, Blocks.CHEST.defaultBlockState());
                 }
             });
+        } else if (step == 20 && c[1].equals("table")) {
+            say(at + " place " + mc.gameMode.useItemOn(mc.player, InteractionHand.MAIN_HAND,
+                    new BlockHitResult(Vec3.atCenterOf(pos.below()).add(0, 0.5, 0), Direction.UP, pos.below(), false)));
         } else if (step == 30) {
             if (c[1].equals("inventory")) mc.setScreen(new InventoryScreen(mc.player));
-            else if (!c[1].equals("none")) mc.gameMode.useItemOn(mc.player, InteractionHand.MAIN_HAND,
-                    new BlockHitResult(Vec3.atCenterOf(pos), Direction.UP, pos, false));
+            else if (!c[1].equals("none")) say(at + " used " + mc.gameMode.useItemOn(mc.player, InteractionHand.MAIN_HAND,
+                    new BlockHitResult(Vec3.atCenterOf(pos), Direction.UP, pos, false)) + " entity=" + mc.level.getBlockEntity(pos));
             say(at + " use at " + pos + " block=" + mc.level.getBlockState(pos).getBlock() + " hand=" + mc.player.getMainHandItem() + " sneak=" + mc.player.isShiftKeyDown());
         } else if (step == 34 || step == 45) {
             say(at + " t" + step + " " + name(mc) + " client=" + mc.player.containerMenu.getClass().getSimpleName());
