@@ -1,0 +1,17 @@
+name: tmp javap
+on:
+  push:
+    branches: [claude/project-thread-7c2p22]
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for m in library quests; do
+            curl -sfLo $m.jar https://maven.ftb.dev/releases/dev/ftb/mods/ftb-$m-neoforge/2101.1.41/ftb-$m-neoforge-2101.1.41.jar
+          done
+          curl -sfLo xmod.jar https://mediafilez.forgecdn.net/files/10118/842/ftb-xmod-compat-neoforge-21.1.15.jar || true
+          unzip -l library.jar | grep -iE "sidebar" | awk '{print $4}'
+          p=dev.ftb.mods.ftblibrary
+          for c in $(unzip -l library.jar | awk '{print $4}' | grep -E "Sidebar[A-Za-z]*(Button|Manager|Group)[A-Za-z$]*\.class" | sed 's/.class//; s#/#.#g'); do echo "=== $c"; javap -c -p -cp library.jar "$c"; done
+          unzip -o -q quests.jar 'assets/*sidebar*' -d q || true; find q -type f | while read f; do echo "== $f"; cat "$f"; done
