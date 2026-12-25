@@ -4,6 +4,7 @@ import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import dev.aleksey.prestige.AlekseysPrestige;
+import dev.aleksey.prestige.net.LabPayload.Quest;
 import java.io.Reader;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -20,9 +21,9 @@ import org.slf4j.LoggerFactory;
 
 /**
  * What the lab teaches and makes, read from data/alekseysprestige/lab.json, which the pack ships in kubejs/data/.
- * The names of the quests it mentions come from lab_quests.json, which scripts/gen-quests.py writes.
+ * The quests it mentions are described in lab_quests.json, which scripts/gen-quests.py writes.
  */
-public record LabCatalogue(String currency, List<Tab> tabs, List<Bundle> bundles, Map<String, String> quests) {
+public record LabCatalogue(String currency, List<Tab> tabs, List<Bundle> bundles, Map<String, Quest> quests) {
     private static final Logger LOGGER = LoggerFactory.getLogger(AlekseysPrestige.MODID);
 
     public record Tab(String id, String name, ItemStack icon) {}
@@ -31,7 +32,7 @@ public record LabCatalogue(String currency, List<Tab> tabs, List<Bundle> bundles
      * @param opensWith any one of these quests, in any run, makes the bundle available; empty means it always is
      * @param worksFrom the quest the team must have finished in this run before the recipes work, or empty
      * @param points    price in prestige points, 0 if they don't buy it
-     * @param emc       price in hub EMC, 0 if it doesn't buy it; with both 0 everyone has the bundle
+     * @param emc       price in Quintessence, 0 if it doesn't buy it; with both 0 everyone has the bundle
      */
     public record Bundle(String id, String tab, String name, String desc, List<String> opensWith, String worksFrom,
                          int points, long emc, List<Good> goods) {
@@ -46,15 +47,15 @@ public record LabCatalogue(String currency, List<Tab> tabs, List<Bundle> bundles
         return bundles.stream().filter(b -> b.id().equals(id)).findFirst();
     }
 
-    public String questName(String id) {
-        return quests.getOrDefault(id, id);
+    public Quest quest(String key) {
+        return quests.getOrDefault(key, new Quest("", key, ""));
     }
 
     public static LabCatalogue load(MinecraftServer server) {
         List<Tab> tabs = new ArrayList<>();
         List<Bundle> bundles = new ArrayList<>();
-        Map<String, String> quests = new HashMap<>();
-        String currency = "Hub EMC";
+        Map<String, Quest> quests = new HashMap<>();
+        String currency = "Quintessence";
         try {
             JsonObject root = read(server, "lab.json");
             currency = root.get("currency").getAsString();
@@ -63,7 +64,10 @@ public record LabCatalogue(String currency, List<Tab> tabs, List<Bundle> bundles
                 tabs.add(new Tab(o.get("id").getAsString(), o.get("name").getAsString(), stack(o.get("icon").getAsString(), 1)));
             }
             for (JsonElement e : root.getAsJsonArray("bundles")) bundles.add(bundle(e.getAsJsonObject()));
-            read(server, "lab_quests.json").entrySet().forEach(e -> quests.put(e.getKey(), e.getValue().getAsString()));
+            read(server, "lab_quests.json").entrySet().forEach(e -> {
+                JsonObject q = e.getValue().getAsJsonObject();
+                quests.put(e.getKey(), new Quest(q.get("id").getAsString(), q.get("title").getAsString(), q.get("chapter").getAsString()));
+            });
         } catch (Exception e) {
             LOGGER.error("Could not read the lab's recipes", e);
         }

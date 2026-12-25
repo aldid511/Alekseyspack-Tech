@@ -98,7 +98,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4660315746c277578b9b2afa6f673dac8d68072c949da2bb16837d745e73dea9"
+hash = "387e8a6adc46b1812399698d81a6abe99ba3fbd9dc46a9ddddd77e769d6416e3"
 
 [[files]]
 file = "config/iris.properties"
@@ -955,7 +955,7 @@ hash = "0529e1da00d13708d457298054ec1cbea44bc65247177b7c1d0a331c625df18e"
 
 [[files]]
 file = "kubejs/data/alekseysprestige/lab_quests.json"
-hash = "aa356ee3a74246089789c117d9b0dfa0c11d74480882aa02e5b3da73e947abf2"
+hash = "cefb33d7d6822360d6ceff1d06295ac683695bf37b408e80dc73ca4a9a1f0fcb"
 
 [[files]]
 file = "kubejs/data/alekseysprestige/prestige_shop.json"

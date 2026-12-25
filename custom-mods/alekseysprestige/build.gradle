@@ -28,6 +28,8 @@ repositories {
 dependencies {
     compileOnly('dev.ftb.mods:ftb-teams-neoforge:2101.1.12') { transitive = false }
     compileOnly('dev.ftb.mods:ftb-library-neoforge:2101.1.41') { transitive = false }
+    compileOnly('dev.ftb.mods:ftb-quests-neoforge:2101.1.41') { transitive = false }
+    compileOnly('maven.modrinth:fRiHVvU7:5sIPA1To') { transitive = false }             // EMI 1.1.24
     compileOnly('curse.maven:projecte-226410:6611984') { transitive = false }          // project and file id, 1.1.0
     compileOnly('maven.modrinth:s8yzno9t:5Oubeti2') { transitive = false }             // TeamProjectE Reborn 1.1.0
 }

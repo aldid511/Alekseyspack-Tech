@@ -2,7 +2,9 @@ package dev.aleksey.prestige.data;
 
 import dev.aleksey.prestige.lab.LabPlayer;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.Map;
+import java.util.Set;
 import java.util.UUID;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
@@ -32,6 +34,8 @@ public final class PrestigeData extends SavedData {
     public int islandCounter;
     /** Number of dungeons given out so far, over all teams, so no two gates ever lead to the same one. */
     public int dungeonCounter;
+    /** Squares of dungeons nobody can go back to. Their files are deleted when the server starts. */
+    public final Set<Long> closedDungeons = new HashSet<>();
     /** Checksum of the hub structure standing in this world, 0 if there is none. */
     public long hubChecksum;
     /** True in worlds created with this version: new players start in the hub. */
@@ -57,6 +61,7 @@ public final class PrestigeData extends SavedData {
         PrestigeData data = new PrestigeData();
         data.islandCounter = tag.getInt("islandCounter");
         data.dungeonCounter = tag.getInt("dungeonCounter");
+        for (long cell : tag.getLongArray("closedDungeons")) data.closedDungeons.add(cell);
         data.hubChecksum = tag.getLong("hubChecksum");
         data.startInHub = tag.getBoolean("startInHub");
         ListTag teams = tag.getList("teams", Tag.TAG_COMPOUND);
@@ -119,6 +124,7 @@ public final class PrestigeData extends SavedData {
         tag.put("movedTo", movedList);
         tag.putInt("islandCounter", islandCounter);
         tag.putInt("dungeonCounter", dungeonCounter);
+        tag.putLongArray("closedDungeons", closedDungeons.stream().mapToLong(Long::longValue).toArray());
         tag.putLong("hubChecksum", hubChecksum);
         tag.putBoolean("startInHub", startInHub);
         return tag;

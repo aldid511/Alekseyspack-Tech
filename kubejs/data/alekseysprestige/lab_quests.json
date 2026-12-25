@@ -1,46 +1,222 @@
 {
-  "andesite_alloy": "Andesite Alloy",
-  "arc_furnace": "Arc Furnace",
-  "archive_logic": "Sixty Four Thoughts",
-  "auto_sieve": "Hands Off",
-  "autocraft": "Autocrafting",
-  "backpack": "Backpack",
-  "bees": "A Proper Hive",
-  "casing": "Steel Casing",
-  "chickens": "A Place to Roost",
-  "cobblegen": "Infinite Rocks",
-  "cold_stores": "Stores for the Winter",
-  "diamond": "Shiny",
-  "diamond_crop": "Diamonds, Farmed",
-  "dimlets": "Dimlets",
-  "draconium_core": "Draconium Core",
-  "dragon": "The Dragon",
-  "end": "The End",
-  "five_x": "Five",
-  "hall_light": "Light for a Hall",
-  "iron": "Iron",
-  "levy_blocks": "Frames of the Foundry",
-  "lone_apples": "Fruit of One Tree",
-  "me_network": "ME System",
-  "nether": "The Nether",
-  "offer_circuits": "Tithe of Thought",
-  "offer_draconium": "Tithe of Dragon Metal",
-  "offer_shards": "Tithe of Other Worlds",
-  "offer_steel": "Tithe of Steel",
-  "offer_stone": "Tithe of Stone",
-  "phil_stone": "The Stone",
-  "processors": "Processors",
-  "prudentium": "Prudentium",
-  "quarry_builder": "Let It Build Itself",
-  "rift_crystaltine": "Crystaltine Stores",
-  "ring_whole": "Nine Flames Lit",
-  "sapling_green": "A Forest",
-  "shop_precision": "Eight Mechanisms",
-  "steam": "Steam",
-  "steel": "Steel",
-  "tally_treats": "Treats",
-  "tithe_iron": "Harvested Iron",
-  "vat_alloy": "Infused Alloy",
-  "war_cores": "Cores for the War",
-  "zinc": "Brass"
+  "andesite_alloy": {
+    "id": "078495D9254D900B",
+    "title": "Andesite Alloy",
+    "chapter": "4. The Athanor"
+  },
+  "arc_furnace": {
+    "id": "4B3357330892FEBF",
+    "title": "Arc Furnace",
+    "chapter": "5. The Foundry"
+  },
+  "archive_logic": {
+    "id": "0D0D09DAC51D939B",
+    "title": "Sixty Four Thoughts",
+    "chapter": "7. The Lattice"
+  },
+  "auto_sieve": {
+    "id": "148D26D6A6418165",
+    "title": "Hands Off",
+    "chapter": "4. The Athanor"
+  },
+  "autocraft": {
+    "id": "26BC43AC28354B3D",
+    "title": "Autocrafting",
+    "chapter": "7. The Lattice"
+  },
+  "backpack": {
+    "id": "54DE44FFAE0A9DDE",
+    "title": "Backpack",
+    "chapter": "7. The Lattice"
+  },
+  "bees": {
+    "id": "519B0BE445D0FC9E",
+    "title": "A Proper Hive",
+    "chapter": "Living Stock"
+  },
+  "casing": {
+    "id": "3054E52D93CA7854",
+    "title": "Steel Casing",
+    "chapter": "6. The Refinery"
+  },
+  "chickens": {
+    "id": "281963B7CBFEDD3A",
+    "title": "A Place to Roost",
+    "chapter": "Living Stock"
+  },
+  "cobblegen": {
+    "id": "223452A0AD8DA2F3",
+    "title": "Infinite Rocks",
+    "chapter": "1. Exile"
+  },
+  "cold_stores": {
+    "id": "7C98B9DB3F1B8622",
+    "title": "Stores for the Winter",
+    "chapter": "What the Fire Left"
+  },
+  "diamond": {
+    "id": "5D98E4F8A6EEA310",
+    "title": "Shiny",
+    "chapter": "2. Sifting"
+  },
+  "diamond_crop": {
+    "id": "3DCBDB08B90C2321",
+    "title": "Diamonds, Farmed",
+    "chapter": "3. Crop Sticks"
+  },
+  "dimlets": {
+    "id": "4F3C75DD6E1D3124",
+    "title": "Dimlets",
+    "chapter": "9. Rifts"
+  },
+  "draconium_core": {
+    "id": "2F6D276D36B4BF4E",
+    "title": "Draconium Core",
+    "chapter": "8. The Descent"
+  },
+  "dragon": {
+    "id": "0F33ADE6B8C5ED5A",
+    "title": "The Dragon",
+    "chapter": "8. The Descent"
+  },
+  "end": {
+    "id": "796511A11EE85F17",
+    "title": "The End",
+    "chapter": "8. The Descent"
+  },
+  "five_x": {
+    "id": "1395D414C52007AE",
+    "title": "Five",
+    "chapter": "6. The Refinery"
+  },
+  "hall_light": {
+    "id": "038AF2DD37301DD9",
+    "title": "Light for a Hall",
+    "chapter": "The Atelier"
+  },
+  "iron": {
+    "id": "4C01183E8773242E",
+    "title": "Iron",
+    "chapter": "2. Sifting"
+  },
+  "levy_blocks": {
+    "id": "07521CA5E055F7FB",
+    "title": "Frames of the Foundry",
+    "chapter": "5. The Foundry"
+  },
+  "lone_apples": {
+    "id": "1A8496088E00668B",
+    "title": "Fruit of One Tree",
+    "chapter": "1. Exile"
+  },
+  "me_network": {
+    "id": "4D1D4E206C50F7C4",
+    "title": "ME System",
+    "chapter": "7. The Lattice"
+  },
+  "nether": {
+    "id": "088215DD3C16256C",
+    "title": "The Nether",
+    "chapter": "8. The Descent"
+  },
+  "offer_circuits": {
+    "id": "0396FEBDC50B20B3",
+    "title": "Tithe of Thought",
+    "chapter": "The Sacrifice: Tithes"
+  },
+  "offer_draconium": {
+    "id": "3E83634E66DDECC4",
+    "title": "Tithe of Dragon Metal",
+    "chapter": "The Sacrifice: Tithes"
+  },
+  "offer_shards": {
+    "id": "2B7868D18A5DF9D0",
+    "title": "Tithe of Other Worlds",
+    "chapter": "The Sacrifice: Tithes"
+  },
+  "offer_steel": {
+    "id": "7282F25FB1CD05E3",
+    "title": "Tithe of Steel",
+    "chapter": "The Sacrifice: Tithes"
+  },
+  "offer_stone": {
+    "id": "13914A683B89F16E",
+    "title": "Tithe of Stone",
+    "chapter": "The Sacrifice: Tithes"
+  },
+  "phil_stone": {
+    "id": "5F75C4B9069ACCCB",
+    "title": "The Stone",
+    "chapter": "Transmutation"
+  },
+  "processors": {
+    "id": "6C6175AC0DB7A24C",
+    "title": "Processors",
+    "chapter": "7. The Lattice"
+  },
+  "prudentium": {
+    "id": "600BCFCF026C422D",
+    "title": "Prudentium",
+    "chapter": "3. Crop Sticks"
+  },
+  "quarry_builder": {
+    "id": "190F65F7F67CD23E",
+    "title": "Let It Build Itself",
+    "chapter": "The Atelier"
+  },
+  "rift_crystaltine": {
+    "id": "3DCFE55AA1A2A325",
+    "title": "Crystaltine Stores",
+    "chapter": "9. Rifts"
+  },
+  "ring_whole": {
+    "id": "071C3756E6A25B23",
+    "title": "Nine Flames Lit",
+    "chapter": "Nine Small Flames"
+  },
+  "sapling_green": {
+    "id": "2B865C021EE7CBB0",
+    "title": "A Forest",
+    "chapter": "1. Exile"
+  },
+  "shop_precision": {
+    "id": "4979167A7D694096",
+    "title": "Eight Mechanisms",
+    "chapter": "4. The Athanor"
+  },
+  "steam": {
+    "id": "1E310B523930CF1F",
+    "title": "Steam",
+    "chapter": "4. The Athanor"
+  },
+  "steel": {
+    "id": "348E1A34C8F66CED",
+    "title": "Steel",
+    "chapter": "5. The Foundry"
+  },
+  "tally_treats": {
+    "id": "4C677428FCBDC141",
+    "title": "Treats",
+    "chapter": "Living Stock"
+  },
+  "tithe_iron": {
+    "id": "0AC688C788338AB5",
+    "title": "Harvested Iron",
+    "chapter": "3. Crop Sticks"
+  },
+  "vat_alloy": {
+    "id": "7EA61521DDA45455",
+    "title": "Infused Alloy",
+    "chapter": "6. The Refinery"
+  },
+  "war_cores": {
+    "id": "69116ED22D1B7B53",
+    "title": "Cores for the War",
+    "chapter": "8. The Descent"
+  },
+  "zinc": {
+    "id": "504F80DB7D216741",
+    "title": "Brass",
+    "chapter": "4. The Athanor"
+  }
 }

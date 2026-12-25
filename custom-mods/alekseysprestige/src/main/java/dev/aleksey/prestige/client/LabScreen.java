@@ -2,6 +2,7 @@ package dev.aleksey.prestige.client;
 
 import dev.aleksey.prestige.net.LabActionPayload;
 import dev.aleksey.prestige.net.LabPayload;
+import dev.ftb.mods.ftblibrary.ui.ScreenWrapper;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
@@ -30,13 +31,19 @@ public final class LabScreen extends Screen {
     private static final int TAB = 24;
     private static final int BUNDLES_Y = 48;
     private static final int GRID_Y = 68;
-    private static final int FOOTER = 42;
+    private static final int FOOTER = 52;
+    private static final int LINK = 0xFF6FD8FF;
+    private static final int LINE = 11;
     private static final int PH = GRID_Y + ROWS * CELL_H + FOOTER;
     private static final int MANY = 5;
 
     /** The tab and bundle stay as they were when the lab is opened again. */
     private static String tab = "";
     private static String bundle = "";
+
+    /** The lab to come back to when the quest book it opened is closed. */
+    private static LabScreen waiting;
+    private static boolean sawBook;
 
     private LabPayload state;
     /** Index of the chosen item, -1 for none. */
@@ -52,8 +59,36 @@ public final class LabScreen extends Screen {
             lab.state = payload;
             lab.rebuildWidgets();
         } else if (payload.open()) {
+            waiting = null;
             mc.setScreen(new LabScreen(payload));
+        } else if (waiting != null) {
+            waiting.state = payload;        // a reward claimed in the book changes what the lab shows
         }
+    }
+
+    /** Opens the quest book, at a quest if one is named. */
+    private void openBook(String quest) {
+        waiting = this;
+        sawBook = false;
+        minecraft.player.connection.sendCommand(quest.isEmpty() ? "ftbquests open_book" : "ftbquests open_book " + quest);
+    }
+
+    /** Called every client tick. The book may return here itself; if it closes to the game instead, this puts the lab back. */
+    static void tick(net.minecraft.client.Minecraft mc) {
+        if (waiting == null) return;
+        if (mc.screen instanceof ScreenWrapper) {
+            sawBook = true;
+        } else if (mc.screen == waiting) {
+            if (sawBook) waiting = null;
+        } else if (mc.screen == null) {
+            LabScreen back = waiting;
+            waiting = null;
+            if (sawBook) mc.setScreen(back);
+        }
+    }
+
+    static void forget() {
+        waiting = null;
     }
 
     /** Short enough for a cell: 850, 8.2k, 139k, 1.5M. */
@@ -98,10 +133,9 @@ public final class LabScreen extends Screen {
 
     @Override
     protected void init() {
-        // The server opens the book over this window, so closing the book comes back here.
         addRenderableWidget(new PrestigeUi.GoldButton(font, left() + 6, top() + 4, 44, 14,
                 Component.translatable("gui.alekseysprestige.lab.quests"),
-                b -> minecraft.player.connection.sendCommand("ftbquests open_book")));
+                b -> openBook("")));
         if (state.tabs().isEmpty()) return;
         if (state.tabs().stream().noneMatch(t -> t.id().equals(tab))) tab = state.tabs().getFirst().id();
         List<LabPayload.Bundle> here = bundles();
@@ -125,6 +159,7 @@ public final class LabScreen extends Screen {
         }
         LabPayload.Bundle now = current();
         if (now == null) return;
+        addQuestLinks(now);
         int y = top() + PH - 24;
         int right = left() + PW - 8;
         if (now.owned()) {
@@ -138,7 +173,7 @@ public final class LabScreen extends Screen {
         } else if (now.opensWith().isEmpty()) {
             if (now.points() > 0) {
                 right -= 72;
-                Button b = buyButton(right, y, Component.translatable("gui.alekseysprestige.lab.points", now.points()),
+                Button b = buyButton(right, y, 70, Component.translatable("gui.alekseysprestige.lab.points", now.points()),
                         state.canDecide() && state.points() >= now.points(),
                         new LabActionPayload(LabActionPayload.Action.BUY_WITH_POINTS, now.id(), 0, 0),
                         Component.translatable("gui.alekseysprestige.lab.confirm_points", now.points()),
@@ -147,13 +182,31 @@ public final class LabScreen extends Screen {
                         : "msg.alekseysprestige.officers_only", state.points())));
             }
             if (now.emc() > 0) {
-                right -= 72;
-                Button b = buyButton(right, y, Component.literal(brief(now.emc()) + " EMC"), state.balance() >= now.emc(),
+                Component price = Component.literal(brief(now.emc()) + " " + state.currency());
+                int w = Math.max(70, font.width(price) + 10);
+                right -= w + 2;
+                Button b = buyButton(right, y, w, price, state.balance() >= now.emc(),
                         new LabActionPayload(LabActionPayload.Action.BUY_WITH_EMC, now.id(), 0, 0),
                         Component.translatable("gui.alekseysprestige.lab.confirm_emc", full(now.emc()), state.currency()),
                         Component.translatable("gui.alekseysprestige.lab.confirm_emc_text", now.name(), state.currency()));
                 b.setTooltip(Tooltip.create(Component.literal(full(now.emc()) + " " + state.currency())));
             }
+        }
+    }
+
+    /** The missing quests, each a link into the quest book, under the footer's first line. */
+    private void addQuestLinks(LabPayload.Bundle now) {
+        int x = left() + 10;
+        int y = top() + PH - FOOTER + 5;
+        if (!now.opensWith().isEmpty()) {
+            for (LabPayload.Quest quest : now.opensWith()) {
+                y += LINE;
+                addRenderableWidget(new QuestLink(x, y, Component.empty(), quest));
+            }
+        } else if (!now.worksFrom().isEmpty()) {
+            // Recipes already learned show only this; ones still for sale keep their description above it.
+            addRenderableWidget(new QuestLink(x, now.owned() ? y : y + LINE,
+                    Component.translatable("gui.alekseysprestige.lab.works_from"), now.worksFrom().getFirst()));
         }
     }
 
@@ -167,8 +220,8 @@ public final class LabScreen extends Screen {
     }
 
     /** A button that spends something for good, so it asks first. */
-    private Button buyButton(int x, int y, Component label, boolean active, LabActionPayload action, Component question, Component detail) {
-        Button b = addRenderableWidget(new PrestigeUi.GoldButton(font, x, y, 70, 18, label,
+    private Button buyButton(int x, int y, int w, Component label, boolean active, LabActionPayload action, Component question, Component detail) {
+        Button b = addRenderableWidget(new PrestigeUi.GoldButton(font, x, y, w, 18, label,
                 self -> minecraft.setScreen(new ConfirmScreen(yes -> {
                     minecraft.setScreen(this);
                     if (yes) PacketDistributor.sendToServer(action);
@@ -253,35 +306,27 @@ public final class LabScreen extends Screen {
     private void drawFooter(GuiGraphics g, LabPayload.Bundle now) {
         int x = left() + 10;
         int y = top() + PH - FOOTER + 5;
-        Component line;
-        int color = PrestigeUi.MUTED;
         if (!now.opensWith().isEmpty()) {
-            line = Component.translatable("gui.alekseysprestige.lab.opens_with", now.opensWith());
-        } else if (now.owned() && !now.worksFrom().isEmpty()) {
-            line = Component.translatable("gui.alekseysprestige.lab.works_from", now.worksFrom());
-        } else if (now.owned()) {
-            line = Component.literal(now.desc());
-        } else {
-            line = Component.literal(now.desc()).append(" ").append(Component.translatable("gui.alekseysprestige.lab.for_sale"));
-            color = PrestigeUi.TEXT;
+            g.drawString(font, Component.translatable("gui.alekseysprestige.lab.opens_with" + (now.opensWith().size() > 1 ? "_any" : "")),
+                    x, y, PrestigeUi.MUTED, true);
+            return;     // the quests are links, added in init
         }
-        boolean buttons = now.owned() || now.opensWith().isEmpty();
-        if (!buttons) {
-            g.drawWordWrap(font, line, x, y, PW - 20, color);
+        if (!now.owned()) {
+            Component line = Component.literal(now.desc()).append(" ").append(Component.translatable("gui.alekseysprestige.lab.for_sale"));
+            g.drawString(font, font.plainSubstrByWidth(line.getString(), PW - 20), x, y, PrestigeUi.TEXT, true);
             return;
         }
-        g.drawString(font, font.plainSubstrByWidth(line.getString(), PW - 20), x, y, color, true);
-        if (now.owned() && chosen >= 0 && chosen < now.goods().size()) {
+        if (now.worksFrom().isEmpty()) {
+            g.drawString(font, font.plainSubstrByWidth(now.desc(), PW - 20), x, y, PrestigeUi.MUTED, true);
+        }
+        if (chosen >= 0 && chosen < now.goods().size()) {
             LabPayload.Good good = now.goods().get(chosen);
             int room = PW - 20 - 120;
             g.drawString(font, font.plainSubstrByWidth(good.stack().getCount() + " " + good.stack().getHoverName().getString(), room),
-                    x, y + 12, PrestigeUi.TEXT, true);
-            g.drawString(font, font.plainSubstrByWidth(full(good.cost()) + " " + state.currency(), room), x, y + 23, PrestigeUi.GOLD, true);
-        } else if (now.owned() && usable(now)) {
-            g.drawString(font, Component.translatable("gui.alekseysprestige.lab.choose"), x, y + 17, PrestigeUi.MUTED, true);
-        } else if (!now.owned() && !now.worksFrom().isEmpty()) {
-            g.drawWordWrap(font, Component.translatable("gui.alekseysprestige.lab.works_from", now.worksFrom()), x, y + 11,
-                    PW - 24 - (now.points() > 0 ? 72 : 0) - (now.emc() > 0 ? 72 : 0), PrestigeUi.MUTED);
+                    x, y + 14, PrestigeUi.TEXT, true);
+            g.drawString(font, font.plainSubstrByWidth(full(good.cost()) + " " + state.currency(), room), x, y + 26, PrestigeUi.GOLD, true);
+        } else if (usable(now)) {
+            g.drawString(font, Component.translatable("gui.alekseysprestige.lab.choose"), x, y + 20, PrestigeUi.MUTED, true);
         }
     }
 
@@ -346,6 +391,30 @@ public final class LabScreen extends Screen {
             int color = usable(shown) ? PrestigeUi.GOLD : !shown.owned() && shown.opensWith().isEmpty() ? PrestigeUi.TEXT : 0xFF8A8098;
             String name = font.plainSubstrByWidth(shown.name(), width - 6);
             g.drawString(font, name, getX() + (width - font.width(name)) / 2, getY() + 4, color, true);
+        }
+    }
+
+    /** A quest's name and chapter, blue and underlined. Clicking it shows the quest in the book. */
+    private final class QuestLink extends Button {
+        private final Component prefix;
+        private final String link;
+
+        QuestLink(int x, int y, Component prefix, LabPayload.Quest quest) {
+            super(x, y, 0, 10, Component.translatable("gui.alekseysprestige.lab.quest_link", quest.title(), quest.chapter()),
+                    b -> openBook(quest.id()), DEFAULT_NARRATION);
+            this.prefix = prefix;
+            link = font.plainSubstrByWidth(getMessage().getString(), PW - 20 - font.width(prefix));
+            setWidth(font.width(prefix) + font.width(link));
+            setTooltip(Tooltip.create(Component.translatable("gui.alekseysprestige.lab.quest_hint", quest.title(), quest.chapter())));
+        }
+
+        @Override
+        protected void renderWidget(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+            g.drawString(font, prefix, getX(), getY(), PrestigeUi.MUTED, true);
+            int x = getX() + font.width(prefix);
+            int color = isHoveredOrFocused() ? 0xFFFFFFFF : LINK;
+            g.drawString(font, link, x, getY(), color, true);
+            g.fill(x, getY() + 9, x + font.width(link), getY() + 10, color);
         }
     }
 }
