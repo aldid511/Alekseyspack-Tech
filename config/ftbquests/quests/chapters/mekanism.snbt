@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mekanism"
-	group: ""
+	group: "075D184D76E55EEE"
 	icon: {
 		id: "mekanism:steel_casing"
 	}
@@ -45,7 +45,7 @@
 			y: -0.4d
 		}
 	]
-	order_index: 7
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
@@ -262,6 +262,15 @@
 					silent: true
 					team_reward: true
 					type: "command"
+				}
+				{
+					count: 32
+					id: "02D40FB385EF3DEC"
+					item: {
+						count: 1
+						id: "mekanism:structural_glass"
+					}
+					type: "item"
 				}
 			]
 			shape: "diamond"

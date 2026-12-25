@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mystical_breeding"
-	group: ""
+	group: "075D184D76E55EEE"
 	icon: {
 		id: "mysticalagriculture:inferium_essence"
 	}
@@ -14,7 +14,7 @@
 			order: 0
 			rotation: 0.0d
 			width: 34.2d
-			x: 3.0472902097902095d
+			x: 2.8626748251748246d
 			y: -1.45d
 		}
 		{
@@ -22,7 +22,7 @@
 			image: "alekseyspack:textures/quests/mystical_breeding_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 8.22d
+			width: 8.95d
 			x: 0.0d
 			y: -9.7d
 		}
@@ -36,7 +36,7 @@
 			y: 5.3d
 		}
 	]
-	order_index: 4
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -592,6 +592,24 @@
 					silent: true
 					team_reward: true
 					type: "command"
+				}
+				{
+					count: 8
+					id: "7FFC4EE97E2484F4"
+					item: {
+						count: 1
+						id: "mysticalagriculture:mystical_fertilizer"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "12D703523E34B3B4"
+					item: {
+						count: 1
+						id: "mysticalagriculture:soulstone_bricks"
+					}
+					type: "item"
 				}
 			]
 			shape: "diamond"

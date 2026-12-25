@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "worldgates"
-	group: "097503D344895135"
+	group: "14CBC7AA17989EC4"
 	icon: {
 		id: "alekseysprestige:dungeon_worldgate_1"
 	}
@@ -36,12 +36,12 @@
 			y: -1.4d
 		}
 	]
-	order_index: 1
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: [
-				"088215DD3C16256C"
+				"1395D414C52007AE"
 			]
 			id: "39EF1C6595DD0076"
 			rewards: [

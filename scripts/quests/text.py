@@ -9,7 +9,7 @@ Use \\n for a line break and \\n\\n for a new paragraph.
 """
 
 DESC = {
-    # ------------------------------------------------------------ 1. Exile
+    # ------------------------------------------------------------ I. Exile
     "welcome": "One tree. A bit of dirt. Population: you. Good luck.\n\n"
                "Whatever you do, don't lose that tree without saplings to replace it.\n\n"
                "Grab your bread, then the book already knows which island you picked.\n\n"
@@ -42,7 +42,7 @@ DESC = {
     "cobblegen": "Infinite rocks. You're technically rich now.\n\n"
                  "You've got water and you've got lava. You know what to do. Click the checkmark when the rocks keep coming.",
 
-    # ------------------------------------------------------------ 2. Sifting
+    # ------------------------------------------------------------ II. Ore from Dust
     "flint_mesh": "String was cute. Time to upgrade.\n\n"
                   "A sharper mesh finds shinier things in gravel. Little pieces add up to something you can smelt.",
     "iron": "Finally, buckets.\n\n"
@@ -66,7 +66,7 @@ DESC = {
     "mech_sieve": "Let a machine do the clicking. You've earned it.\n\n"
                   "Runs on power, which you don't have yet. Worth knowing it exists.",
 
-    # ------------------------------------------------------------ 3. Crop Sticks
+    # ------------------------------------------------------------ III. The Living Seed
     "inferium_essence": "Green goo that falls out of monsters. Lovely.\n\n"
                         "Monsters drop it now and then. Monsters like the dark. Make some dark.",
     "inferium_seeds": "The only seed in this pack you're allowed to craft. Treasure it.\n\n"
@@ -210,7 +210,7 @@ DESC = {
     "autocraft": "Teach it once, never craft it by hand again.\n\n"
                  "Patterns tell it how, crafting units give it room to think. The Guide has a whole section on this.",
 
-    # ------------------------------------------------------------ Movement
+    # ------------------------------------------------------------ Wings and Wands
     "jetpack": "Falling into the void gets old.\n\n"
                "It's made of parts. EMI has them. Charge it before you jump.",
     "angel_ring": "You can fly now. Do not abuse this.\n\n"
@@ -227,7 +227,7 @@ DESC = {
             "The suit is just the start. Some of its upgrades let you leave the ground.\n\n"
             "Wear all four pieces and keep them charged, and it takes most of the sting out of the Chaos Guardian too.",
 
-    # ------------------------------------------------------------ 8. The Descent
+    # ------------------------------------------------------------ VIII. The Descent
     "nether": "Bring a bucket of water. Oh wait.\n\n"
               "You know how portals work. Obsidian isn't as hard to get as it used to be.\n\n"
               "The Nether here is mostly empty space, but fortresses still float out there somewhere.",
@@ -272,7 +272,7 @@ DESC = {
     "reactor": "Absurd power. It can also delete a good chunk of your base.\n\n"
                "Read the Information Tablet twice. Build it far away. Then read it again.",
 
-    # ------------------------------------------------------------ 9. Rifts
+    # ------------------------------------------------------------ IX. Rifts
     "shards": "Shiny rocks from other worlds.\n\n"
               "There's no ore for these out here. Crushed rocks from other dimensions on your best mesh might have some.",
     "machine_frame": "The base of every RFTools machine.\n\n"

@@ -1,27 +1,32 @@
 {
 	chapter.06C17FAC00190D88.title: "The Hermetic Art"
-	chapter.092D47EA7BBF4EA1.title: "3. Crop Sticks"
-	chapter.0E77E388D0A9F0D1.title: "7. The Lattice"
-	chapter.10138904D2605D92.title: "6. The Refinery"
+	chapter.092D47EA7BBF4EA1.title: "III. The Living Seed"
+	chapter.0E77E388D0A9F0D1.title: "VII. The Lattice"
+	chapter.10138904D2605D92.title: "VI. The Refinery"
 	chapter.140D6D56B9922BE6.title: "Living Stock"
 	chapter.196FFD5A84A1E07E.title: "The Terms"
 	chapter.1D0E41FC5C3BECC1.title: "The Sacrifice: Tithes"
-	chapter.1E8B8B9F5C68C68A.title: "1. Exile"
+	chapter.1E8B8B9F5C68C68A.title: "I. Exile"
 	chapter.1FD4041F4511584D.title: "The Worldgates"
 	chapter.2116E36648747DD2.title: "Transmutation"
 	chapter.2185B56913185F49.title: "Nine Small Flames"
-	chapter.22342087C3E31DF2.title: "4. The Athanor"
+	chapter.22342087C3E31DF2.title: "IV. The Athanor"
 	chapter.416E1D1677E9D70F.title: "The Atelier"
-	chapter.459194B83D1E22FC.title: "Movement"
-	chapter.46241502AD047BC9.title: "5. The Foundry"
+	chapter.459194B83D1E22FC.title: "Wings and Wands"
+	chapter.46241502AD047BC9.title: "V. The Foundry"
+	chapter.477B30163C9B4D26.title: "Engines"
 	chapter.4B8567D19524A457.title: "What the Fire Left"
-	chapter.50BF388EADAD05A2.title: "8. The Descent"
+	chapter.50BF388EADAD05A2.title: "VIII. The Descent"
+	chapter.5578E8FC2040D2CB.title: "Comforts"
 	chapter.5870976EE347C702.title: "The Two Letters"
-	chapter.714FF253FC6E3556.title: "9. Rifts"
-	chapter.725BF27F58EB4992.title: "10. Magnum Opus"
-	chapter.7A368C212343BD20.title: "2. Sifting"
-	chapter_group.097503D344895135.title: "Side Works"
-	chapter_group.36F185B41FF85CF7.title: "Island Chronicles"
+	chapter.714FF253FC6E3556.title: "IX. Rifts"
+	chapter.725BF27F58EB4992.title: "X. Magnum Opus"
+	chapter.7A368C212343BD20.title: "II. Ore from Dust"
+	chapter_group.075D184D76E55EEE.title: "The Great Work"
+	chapter_group.14CBC7AA17989EC4.title: "Beyond the Hub"
+	chapter_group.2F75CD5C263266A9.title: "The Judgement"
+	chapter_group.433F6D494EE98F34.title: "The Lesser Works"
+	chapter_group.5D2E5A14929FF016.title: "The Handbook"
 	file.0000000000000001.title: "Alekseyspack: Skyblock"
 	quest.00375F87DBA63184.quest_desc: [
 		"It does not run out. Your blocks will."
@@ -29,6 +34,14 @@
 		"A nether star goes a long way."
 	]
 	quest.00375F87DBA63184.title: "No End to It"
+	quest.009D67D7822F59A7.quest_desc: [
+		"A crafting table has buttons to rotate, spread out and clear the grid, and it keeps your items when you close it."
+		""
+		"Point at a stack and press K to compress it, nine into one. Ctrl+K unpacks it, and Alt+K unpacks every stack of it."
+		""
+		"If one pattern makes two different things, a small button lets you pick."
+	]
+	quest.009D67D7822F59A7.title: "The Crafting Grid"
 	quest.0109AD3480AF2D71.quest_desc: [
 		"The quartermaster insists this is also research."
 		""
@@ -47,12 +60,24 @@
 		"A Klein Star carries EMC in your pocket."
 	]
 	quest.020E76FA391A2F64.title: "A Star to Hold It"
+	quest.027CC354EA97492A.quest_desc: [
+		"This block makes cobblestone by itself. It fills a container placed above it, or a hopper below takes from it."
+		""
+		"Put a stone block such as andesite or netherrack beside it and it copies that instead."
+	]
+	quest.027CC354EA97492A.title: "A Box of Rocks"
 	quest.032C7DF9A960F086.quest_desc: [
 		"Iron from a living thing, with no furnace and no fire. The Concordance called it theft from nature. Nature has not filed a complaint."
 		""
 		"A Crystalline bee and an Ashy Mining bee make an Iron bee. Crystalline bees come from nether quartz nests, the mining bee from dirt and gravel nests. Bring eight iron combs."
 	]
 	quest.032C7DF9A960F086.title: "A Bee That Makes Iron"
+	quest.03524D8F80FB91F5.quest_desc: [
+		"Give it power, a mesh, and a stack of what you want sifted."
+		""
+		"A better mesh finds better things, and Efficiency on the mesh makes it faster. Meshes still wear out."
+	]
+	quest.03524D8F80FB91F5.title: "The Sieve That Never Tires"
 	quest.038AF2DD37301DD9.quest_desc: [
 		"Sea lanterns. Prismarine has to come from somewhere."
 		""
@@ -191,7 +216,7 @@
 		""
 		"The Nether here is mostly empty space, but fortresses still float out there somewhere."
 	]
-	quest.088215DD3C16256C.title: "The Nether"
+	quest.088215DD3C16256C.title: "The First Descent"
 	quest.099AE462746B219C.quest_desc: [
 		"The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige."
 	]
@@ -337,6 +362,12 @@
 		"Read clockwise from here. These pages only explain, so tick them and move on. Your work starts in chapter 1, Exile."
 	]
 	quest.127304FC211AF178.title: "The Terms"
+	quest.12B0BE617661376E.quest_desc: [
+		"Pack nine cobblestone, dirt, gravel or sand into one compressed block in a crafting table."
+		""
+		"A compressed sieve takes those, and a compressed hammer crushes them. One go does the work of many."
+	]
+	quest.12B0BE617661376E.title: "Nine at Once"
 	quest.1373FE3B63E32A8C.quest_desc: [
 		"Someone is writing the faction's side of the story."
 		""
@@ -361,7 +392,7 @@
 		""
 		"&6Next: The Lattice.&r"
 	]
-	quest.1395D414C52007AE.title: "Five"
+	quest.1395D414C52007AE.title: "Five for One"
 	quest.140C10085D64876D.quest_desc: [
 		"Fire, stored for later."
 		""
@@ -613,7 +644,7 @@
 		""
 		"You've got water and you've got lava. You know what to do. Click the checkmark when the rocks keep coming."
 		""
-		"&6Next: Sifting.&r"
+		"&6Next: Ore from Dust.&r"
 	]
 	quest.223452A0AD8DA2F3.title: "Infinite Rocks"
 	quest.2290EFAF1F644A1A.quest_desc: [
@@ -855,6 +886,12 @@
 		"The Powah manual has the shape. Keep it cool."
 	]
 	quest.30638276005CB286.title: "Powah Reactor"
+	quest.30CFC3CED892F1CA.quest_desc: [
+		"Four every second. Its recipe wants an engineering processor."
+		""
+		"You will never be short of stone again."
+	]
+	quest.30CFC3CED892F1CA.title: "Too Many Rocks"
 	quest.312C4D270A43FC73.quest_desc: [
 		"The Concordance's crowns are made of it. So was the lock on your cell."
 		""
@@ -881,6 +918,12 @@
 		"Crops."
 	]
 	quest.322C27C0B5218967.title: "The Field"
+	quest.323443FD50B0BAC5.quest_desc: [
+		"The machines ahead run on power, called FE."
+		""
+		"Powah's furnator burns coal or charcoal and makes it. Set it against the machine, or join them with an energy pipe. EMI shows how to build one."
+	]
+	quest.323443FD50B0BAC5.title: "First Spark"
 	quest.3340D7DB0FB3F9F8.quest_desc: [
 		"Brick blocks for the walls."
 		""
@@ -896,6 +939,12 @@
 		"It's slow. Bring a book. Not that one, you've read that one."
 	]
 	quest.348E1A34C8F66CED.title: "Steel"
+	quest.34A8829F69B40EFB.quest_desc: [
+		"Put two elevators of the same color above each other."
+		""
+		"Stand on one and jump to go up. Sneak to go down."
+	]
+	quest.34A8829F69B40EFB.title: "No More Ladders"
 	quest.34D21B3F4CD59637.quest_desc: [
 		"The foundries of the Athanor went cold on the day of the sentence. Relight one."
 		""
@@ -910,6 +959,16 @@
 		"It's in the gravel. It's always in the gravel."
 	]
 	quest.34F5A843C1D23A0F.title: "Redstone"
+	quest.361148A2EBCA4164.quest_desc: [
+		"One every second. Its recipe wants a steel plate from the foundry."
+	]
+	quest.361148A2EBCA4164.title: "Brilliant Rocks"
+	quest.36ABDE86F0B723C9.quest_desc: [
+		"A backpack is a second inventory. Wear it on your back, or set it down like a chest."
+		""
+		"Better materials make it bigger and give it more upgrade slots."
+	]
+	quest.36ABDE86F0B723C9.title: "Deeper Pockets"
 	quest.374084C38CE4154D.quest_desc: [
 		"The first alchemists built as high as they could, and the storm moved in. The Triumvirate still copies the columns."
 		""
@@ -971,6 +1030,12 @@
 		"Make the ingots while you're away doing something else."
 	]
 	quest.3972B483211082B8.title: "Sixteen Crystals"
+	quest.39A3B3F073B69613.quest_desc: [
+		"Feed it cobblestone and it gives gravel. Feed it gravel and it gives sand."
+		""
+		"It works bare, but about twice as fast with a hammer in its tool slot. That hammer wears out. Fortune and Efficiency on it count."
+	]
+	quest.39A3B3F073B69613.title: "The Hammer That Swings Itself"
 	quest.39EF1C6595DD0076.quest_desc: [
 		"The Athanor's scouts mapped nine ruins before the sentence, and folded a door to each into a brass dish. The Concordance never learned what the dishes were."
 		""
@@ -1193,6 +1258,12 @@
 		"A stack of copper. Create will eat all of it."
 	]
 	quest.482A75BD350EC346.title: "Copper by the Stack"
+	quest.4833650699D901C6.quest_desc: [
+		"A breeder takes two chickens and seeds and hatches more. A roost holds chickens and collects what they lay."
+		""
+		"Empty them with a hopper or a pipe."
+	]
+	quest.4833650699D901C6.title: "Eggs Without Effort"
 	quest.485846BE44FD5A44.quest_desc: [
 		"Your first tool as an exile. The Concordance kept the good ones."
 		""
@@ -1218,7 +1289,7 @@
 		""
 		"Water makes it spin, shafts and cogs carry the spin. Ponder (hold W) shows you how."
 	]
-	quest.4A558E349A316F4E.title: "Make It Spin"
+	quest.4A558E349A316F4E.title: "The Athanor Turns"
 	quest.4A69185969BDB2AE.quest_desc: [
 		"Doubles your ore. Also crushes your spirit if you build it wrong."
 		""
@@ -1277,6 +1348,12 @@
 		"The end of the replaced road."
 	]
 	quest.4C34C5A9142F5228.title: "Four Thrones"
+	quest.4C399CD03DD26C34.quest_desc: [
+		"Join two blocks with pipe, then use the wrench on the end that should give. It now pulls items out and carries them to the other end."
+		""
+		"Hammer into sieve into chest, and you have a factory. Energy pipes carry power the same way."
+	]
+	quest.4C399CD03DD26C34.title: "Join Them Up"
 	quest.4C3A8C93175FEE2D.quest_desc: [
 		"Playing with friends? You can share your EMC and learned items. Skip this if you play alone."
 		""
@@ -1299,6 +1376,12 @@
 		"Sixteen honey treats. Honeycomb and a honey bottle make one."
 	]
 	quest.4C677428FCBDC141.title: "Treats"
+	quest.4CC1DA094CB2683A.quest_desc: [
+		"Upgrades go in the slots at the side of an open backpack."
+		""
+		"The pickup upgrade puts what you walk over straight into the bag. Its filter decides what it takes. There are upgrades for magnets, feeding you and much more: look in EMI."
+	]
+	quest.4CC1DA094CB2683A.title: "Pockets With Opinions"
 	quest.4CC4DD705132BF8A.quest_desc: [
 		"Science time."
 		""
@@ -1311,6 +1394,12 @@
 		"Wither skeletons hang out in fortresses. Or, you know, there's probably a crop for that."
 	]
 	quest.4CDD192F34DCE968.title: "Three Skulls"
+	quest.4D09D8358DBFAAF1.quest_desc: [
+		"Give it power and face it at your crops. It picks the ripe ones and keeps what drops."
+		""
+		"A hoe in its slot and a better upgrade make its reach bigger."
+	]
+	quest.4D09D8358DBFAAF1.title: "The Reaper"
 	quest.4D1AF2931BD6E782.quest_desc: [
 		"Light you can pour into matter. Handle it like you mean it."
 		""
@@ -1328,11 +1417,17 @@
 		""
 		"&6Next: The Descent.&r"
 	]
-	quest.4D1D4E206C50F7C4.title: "ME System"
+	quest.4D1D4E206C50F7C4.title: "The Lattice Wakes"
 	quest.4D84340C545B9000.quest_desc: [
 		"You have a cobble generator. Use it. Hold 256 at once to finish."
 	]
 	quest.4D84340C545B9000.title: "A Wall of Cobble"
+	quest.4DD825D6E5664BC4.quest_desc: [
+		"A hopper pulls from the block above and pushes into the block it points at. Sneak and place it against a chest to aim it there."
+		""
+		"A redstone signal stops it."
+	]
+	quest.4DD825D6E5664BC4.title: "Downhill"
 	quest.4E1DA015F3C4A2E8.quest_desc: [
 		"Draconium ingots for the hoard."
 		""
@@ -1429,6 +1524,12 @@
 		"Anything that used to be alive goes in. Wait. Dirt comes out. Nature is gross and wonderful."
 	]
 	quest.5589E42289DA6398.title: "Rot Barrel"
+	quest.56244EB38C9531C8.quest_desc: [
+		"Exile doesn't have to be uncomfortable."
+		""
+		"This chapter is the tricks that save your wrists and your temper. Nothing here is required."
+	]
+	quest.56244EB38C9531C8.title: "Small Mercies"
 	quest.5640B781181552D1.quest_desc: [
 		"A lot of very small rocks. Your mother would be proud."
 		""
@@ -1449,6 +1550,18 @@
 		"A stack of prudentium. Craft it up or grow it."
 	]
 	quest.581D131F5D2F1D56.title: "The Second Tithe"
+	quest.5824B63CF5A7EF5D.quest_desc: [
+		"Crouch, stand, crouch again beside a sapling. Each crouch has a chance to push it along."
+		""
+		"It works on saplings only. Nobody is watching. Probably."
+	]
+	quest.5824B63CF5A7EF5D.title: "Encourage the Trees"
+	quest.584242A67BB0D285.quest_desc: [
+		"Right click the face of a block and the wand extends that whole surface, using blocks from your inventory."
+		""
+		"Better wands place more at once."
+	]
+	quest.584242A67BB0D285.title: "Point and Build"
 	quest.58E475D1AD14792D.quest_desc: [
 		"Grind it to powder. Grind everything to powder."
 		""
@@ -1524,7 +1637,7 @@
 		""
 		"Keep sifting. It'll show up."
 		""
-		"&6Next: Crop Sticks.&r"
+		"&6Next: The Living Seed.&r"
 	]
 	quest.5D98E4F8A6EEA310.title: "Shiny"
 	quest.5DDFADC84C2BCE64.quest_desc: [
@@ -1562,13 +1675,19 @@
 		""
 		"Feed it dimlets and a lot of patience."
 	]
-	quest.5FE477F1F1098F1D.title: "Dimension Builder"
+	quest.5FE477F1F1098F1D.title: "A Door of Our Own"
 	quest.600BCFCF026C422D.quest_desc: [
 		"Inferium, but greener and better."
 		""
 		"Your new crystal and a pile of old goo. Then fancier dirt for the fancier crops."
 	]
 	quest.600BCFCF026C422D.title: "Prudentium"
+	quest.608919DD81246D9D.quest_desc: [
+		"Wooden makes one every 5 seconds, stone every 4, iron every 3."
+		""
+		"An upgrade item turns a placed generator into the next tier without breaking it."
+	]
+	quest.608919DD81246D9D.title: "Faster Rocks"
 	quest.611DBEFFFE7B7245.quest_desc: [
 		"A crafting table, but huge and slightly unhinged."
 		""
@@ -1637,6 +1756,12 @@
 		"Four stacks of inferium. A bigger farm is the only honest answer."
 	]
 	quest.64865F59BF32D5FE.title: "The First Tithe"
+	quest.64CC9AB2C7B0DCE4.quest_desc: [
+		"Stand anywhere on your island and type /sethome, or press P and pick Set home here."
+		""
+		"In a party only the leader and officers can. No cheats needed."
+	]
+	quest.64CC9AB2C7B0DCE4.title: "Move Home"
 	quest.64D46A7C37F8CE98.quest_desc: [
 		"Pick your next island at a gate in the hub. Quests are fresh, so their points can be earned again, and your keys are already open."
 	]
@@ -1685,6 +1810,12 @@
 		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.6925DC95B43E7035.title: "Shards by the Crate"
+	quest.694812C926F4A409.quest_desc: [
+		"Point at any item and press R to see how it is made, or U to see what it is used in. Press A to pin it to your favorites."
+		""
+		"The search box under the item list finds things by name."
+	]
+	quest.694812C926F4A409.title: "Ask the Book"
 	quest.6956D288926C6A3C.quest_desc: [
 		"Two stacks of redstone. Every machine later on wants some."
 	]
@@ -1764,6 +1895,10 @@
 		"The Powah manual has the chain of crystals behind them."
 	]
 	quest.6F222BF5FBB523F5.title: "Nitro"
+	quest.6F3B9384DE74D9E0.quest_desc: [
+		"One every 2 seconds. Its recipe wants andesite alloy."
+	]
+	quest.6F3B9384DE74D9E0.title: "Gilded Rocks"
 	quest.6F4D9D0DD9091149.quest_desc: [
 		"A copy of the sentence, sent as a reminder. Twelve charges. The breeding of matter into living things. Five measures from one. The building of doors. 'Each may be forgiven,' says a note in the margin, 'if it is never done again.'"
 		""
@@ -1806,6 +1941,12 @@
 		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.702553FAC4381F6E.title: "Earth from Nothing"
+	quest.712DA437B8BD5817.quest_desc: [
+		"Wooden shears collect leaves long before you see an iron ingot."
+		""
+		"They wear out fast. Carry planks."
+	]
+	quest.712DA437B8BD5817.title: "Shears Before Iron"
 	quest.718386F9B5D1A07F.quest_desc: [
 		"Mercury was also the messenger."
 		""
@@ -1870,6 +2011,18 @@
 		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.75E2D8D7343A8B56.title: "Timber from One Tree"
+	quest.75EEB4245F8AF330.quest_desc: [
+		"Place the connector against your wall of chests and the terminal where it touches the connector."
+		""
+		"One screen now lists everything in them, with a search box."
+	]
+	quest.75EEB4245F8AF330.title: "Every Chest at Once"
+	quest.76280688BFEE270B.quest_desc: [
+		"The minimap in the corner is yours, and there is a full world map too. Both can hold waypoints."
+		""
+		"Their keys are under Options, Controls. You can search that screen; look for Xaero."
+	]
+	quest.76280688BFEE270B.title: "Know Your Way"
 	quest.774AB65FFC3B9B1B.quest_desc: [
 		"They will tell you no exile has managed this. They are wrong, but not by much."
 		""
@@ -1885,6 +2038,12 @@
 		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.77AD48C7F50C235A.title: "Thinking Metal"
+	quest.77FAE766448740E2.quest_desc: [
+		"Hold the ` key (left of 1) and break a block to take every connected block of the same kind."
+		""
+		"Scroll while holding it to change the shape. It makes you hungrier, so pack a lunch."
+	]
+	quest.77FAE766448740E2.title: "The Whole Vein"
 	quest.78CFB78349AEA7B2.quest_desc: [
 		"The Triumvirate has asked about this twice. That has never happened before."
 		""
@@ -1949,6 +2108,16 @@
 		"Upgrade your way up from the basic one."
 	]
 	quest.7B4173595DAD5D13.title: "The Ultimate Cube"
+	quest.7B881D7262B48D29.quest_desc: [
+		"You have clicked enough. This chapter is the machines that click for you."
+		""
+		"Nothing here is required."
+	]
+	quest.7B881D7262B48D29.title: "Let It Run"
+	quest.7BBBF0D5FBBA37AB.quest_desc: [
+		"Two every second. Its recipe wants a Mekanism control circuit."
+	]
+	quest.7BBBF0D5FBBA37AB.title: "Green Rocks"
 	quest.7C78618FDB6181BF.quest_desc: [
 		"The best chestpiece around. You look great."
 		""
@@ -2006,6 +2175,12 @@
 		"These have no EMC, so the table can't make them. You keep them."
 	]
 	quest.7EA61521DDA45455.title: "Infused Alloy"
+	quest.7EB4D4FEFA26BAD1.quest_desc: [
+		"Middle click in a chest or your inventory to sort it."
+		""
+		"Hold shift and drag the mouse across items to move them all, or hold a stack and drag to spread it out."
+	]
+	quest.7EB4D4FEFA26BAD1.title: "Tidy Up"
 	quest.7EC4961DD91BBDF8.quest_desc: [
 		"Lead into gold was always a metaphor. Until you do it."
 		""
@@ -2409,8 +2584,12 @@
 	task.02BC58488E99E3C0.title: "Buy this Dispensation's key from the Triumvirate"
 	task.0345ECC166843814.title: "Buy this Dispensation's key from the Triumvirate"
 	task.0481B7E19AF2D70C.title: "Click to start your run here"
+	task.050D0BD55135A3E9.title: "A gold cobblestone generator or better"
 	task.091BECBF987CEF57.title: "A crimson or warped barrel"
+	task.09EF9386D174054E.title: "An iron cobblestone generator or better"
 	task.0CBCC96146E52C14.title: "Any hammer"
+	task.123815229E36ED56.title: "A wooden cobblestone generator or better"
+	task.126352660DC60C2D.title: "Two elevators of any color"
 	task.136A02957CB3FF43.title: "Click to start your run here"
 	task.14920584DD325988.title: "Any wooden sieve"
 	task.15C6FA6052A22432.title: "Hear the envoy's verdict"
@@ -2420,8 +2599,11 @@
 	task.242F476FD3CE119D.title: "Click to start your run here"
 	task.27B1933BD9279571.title: "Hear the envoy's verdict"
 	task.2A45DBCFAAF606B9.title: "Crimson or warped stems"
+	task.2EA627C4D9C96FF0.title: "An emerald cobblestone generator or better"
 	task.2F138929B48FCF13.title: "A pattern provider, block or flat"
+	task.3282516E8F0218AD.title: "Any wooden compressed sieve"
 	task.37659172FFE90E9D.title: "An iron hammer or better"
+	task.39DE4E1263107761.title: "A diamond cobblestone generator or better"
 	task.3B18576FDF5A474A.title: "Finish the Great Work"
 	task.4317826D73044F2A.title: "Any energizing rod"
 	task.464DA4E282EFE8B3.title: "Any crop sticks"
@@ -2444,9 +2626,12 @@
 	task.720366A444F86ECB.title: "An ME terminal or crafting terminal"
 	task.75BBFBAE83D15368.title: "Any wooden drawers"
 	task.766583E18439EEBC.title: "Click to start your run here"
+	task.77366287C1993D7D.title: "Any building wand"
 	task.789B4B6E5E4D568D.title: "Click to start your run here"
 	task.7977AC6E030496CB.title: "Any crook"
 	task.79F0DF999C8C337A.title: "Buy this Dispensation's key from the Triumvirate"
 	task.7AC68AB271E7EC09.title: "Any wooden compressed sieve"
 	task.7B2E33A362E49A05.title: "Bee cages or sturdy bee cages"
+	task.7B7AB2EDE6013D9F.title: "Any backpack"
+	task.7DACF1D24FED56B1.title: "Any Powah furnator"
 }

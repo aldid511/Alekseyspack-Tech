@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "sacrifice"
-	group: ""
+	group: "2F75CD5C263266A9"
 	icon: {
 		id: "minecraft:soul_lantern"
 	}

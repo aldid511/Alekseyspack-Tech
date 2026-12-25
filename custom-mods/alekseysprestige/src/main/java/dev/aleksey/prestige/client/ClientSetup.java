@@ -88,6 +88,7 @@ public final class ClientSetup {
 
         @SubscribeEvent
         public static void onTooltip(ItemTooltipEvent event) {
+            CobbleGenTooltipFix.apply(event.getItemStack(), event.getToolTip());
             if (LabMark.isMarked(event.getItemStack())) {
                 event.getToolTip().add(Component.translatable("gui.alekseysprestige.lab.mark").withStyle(ChatFormatting.LIGHT_PURPLE));
             }

@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "island_cold_athanor"
-	group: "36F185B41FF85CF7"
+	group: "14CBC7AA17989EC4"
 	icon: {
 		id: "minecraft:soul_campfire"
 	}
@@ -27,7 +27,7 @@
 			y: -5.7d
 		}
 	]
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{

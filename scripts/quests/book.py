@@ -32,6 +32,7 @@ class Q:
     secret: bool = False          # not shown until its dependencies are done
     line: int = 1                 # 2 = the chapter's second line
     max_dependents: int = 0  # >0: only this many of the quests behind this one can be completed; the rest lock
+    sendoff: list = field(default_factory=list)  # item gifts with their own reward ids, so adding one moves no other reward
 
 
 def item(id, count=1):
@@ -141,7 +142,7 @@ SHAPE_BONUS = {"diamond": 3, "gear": 4}
 
 
 def essence_reward(chapter_index, q):
-    if q.key.startswith(("start_", "intro_")) or q.key == "welcome" or q.repeat:
+    if q.key.startswith(("start_", "intro_", "com_", "eng_")) or q.key == "welcome" or q.repeat:
         return 0
     if any(r["type"] == "essence" for r in q.rewards):
         return None  # set by hand
@@ -171,7 +172,7 @@ def chapter(filename, title, icon):
 
 
 # ---------------------------------------------------------------- 1
-c = chapter("island_life", "1. Exile", f"{ED}:crook")
+c = chapter("island_life", "I. Exile", f"{ED}:crook")
 c += [
     Q("welcome", "Well, Here We Are", [check()], shape="gear", size=2.0,
       rewards=[give("minecraft:bread", 8)]),
@@ -193,7 +194,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 2
-c = chapter("ores_from_dust", "2. Sifting", f"{ED}:iron_ore_chunk")
+c = chapter("ores_from_dust", "II. Ore from Dust", f"{ED}:iron_ore_chunk")
 c += [
     Q("flint_mesh", "Flint Mesh", [any_of("A flint mesh or better", f"{ED}:{{}}_mesh", trees=["flint", "iron", "diamond", "netherite"])], ["sieve"], shape="hexagon"),
     Q("iron", "Iron", [item(f"{ED}:iron_ore_chunk", 4), item("minecraft:iron_ingot", 8)], ["flint_mesh"], rewards=[xp(3)]),
@@ -209,7 +210,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 3
-c = chapter("mystical_breeding", "3. Crop Sticks", f"{MA}:inferium_essence")
+c = chapter("mystical_breeding", "III. The Living Seed", f"{MA}:inferium_essence")
 c += [
     Q("inferium_essence", "Inferium", [item(f"{MA}:inferium_essence", 16)], ["sieve"], shape="hexagon", size=1.5),
     Q("inferium_seeds", "The Only Seed You Can Craft", [item(f"{MA}:inferium_seeds", 2)], ["inferium_essence"]),
@@ -234,10 +235,10 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 4
-c = chapter("create", "4. The Athanor", f"{CR}:cogwheel")
+c = chapter("create", "IV. The Athanor", f"{CR}:cogwheel")
 c += [
     Q("andesite_alloy", "Andesite Alloy", [item(f"{CR}:andesite_alloy", 16)], ["iron"], shape="hexagon"),
-    Q("water_wheel", "Make It Spin", [item(f"{CR}:water_wheel"), item(f"{CR}:shaft", 8), item(f"{CR}:cogwheel", 4)],
+    Q("water_wheel", "The Athanor Turns", [item(f"{CR}:water_wheel"), item(f"{CR}:shaft", 8), item(f"{CR}:cogwheel", 4)],
       ["andesite_alloy"]),
     Q("goggles", "Goggles", [item(f"{CR}:goggles")], ["water_wheel"], optional=True),
     Q("press", "Press", [item(f"{CR}:mechanical_press")], ["water_wheel"]),
@@ -272,7 +273,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 6
-c = chapter("immersive_engineering", "5. The Foundry", f"{IE}:hammer")
+c = chapter("immersive_engineering", "V. The Foundry", f"{IE}:hammer")
 c += [
     Q("manual", "Read the Manual", [item(f"{IE}:manual")], ["auto_sieve"], shape="hexagon"),
     Q("hammer_ie", "Engineer's Hammer", [item(f"{IE}:hammer")], ["manual"]),
@@ -291,14 +292,14 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 7
-c = chapter("mekanism", "6. The Refinery", f"{MEK}:steel_casing")
+c = chapter("mekanism", "VI. The Refinery", f"{MEK}:steel_casing")
 c += [
     Q("osmium", "Osmium", [item(f"{MEK}:ingot_osmium", 16)], ["arc_furnace"], shape="hexagon"),
     Q("casing", "Steel Casing", [item(f"{MEK}:steel_casing")], ["osmium"]),
     Q("enrichment", "Enrichment Chamber", [item(f"{MEK}:enrichment_chamber")], ["casing"]),
     Q("purification", "Purification Chamber", [item(f"{MEK}:purification_chamber")], ["enrichment"]),
     Q("injection", "Chemical Injection", [item(f"{MEK}:chemical_injection_chamber")], ["purification"]),
-    Q("five_x", "Five", [item(f"{MEK}:chemical_dissolution_chamber"), item(f"{MEK}:chemical_washer"),
+    Q("five_x", "Five for One", [item(f"{MEK}:chemical_dissolution_chamber"), item(f"{MEK}:chemical_washer"),
                          item(f"{MEK}:chemical_crystallizer")], ["injection"], shape="diamond", size=1.5, rewards=[xp(20)]),
     Q("energy_cube", "Battery", [any_of("Any energy cube", f"{MEK}:{{}}_energy_cube", trees=["basic", "advanced", "elite", "ultimate"])], ["casing"]),
     Q("gas_gen", "Burning Gas", [item("mekanismgenerators:gas_burning_generator")], ["energy_cube"], optional=True),
@@ -309,7 +310,7 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 8
-c = chapter("storage", "7. The Lattice", "ae2:controller")
+c = chapter("storage", "VII. The Lattice", "ae2:controller")
 c += [
     Q("backpack", "Backpack", [any_of("Any backpack", "sophisticatedbackpacks:{}", trees=["backpack"] + [
         f"{m}_backpack" for m in ["copper", "iron", "gold", "diamond", "netherite"]])], ["iron"], shape="hexagon"),
@@ -320,13 +321,13 @@ c += [
     Q("inscriber", "Inscriber", [item("ae2:inscriber")], ["certus"]),
     Q("processors", "Processors", [item("ae2:logic_processor"), item("ae2:calculation_processor"),
                                    item("ae2:engineering_processor")], ["inscriber"]),
-    Q("me_network", "ME System", [item("ae2:controller"), item("ae2:drive"), any_of("An ME terminal or crafting terminal", "ae2:{}", trees=["terminal", "crafting_terminal"])], ["processors"],
+    Q("me_network", "The Lattice Wakes", [item("ae2:controller"), item("ae2:drive"), any_of("An ME terminal or crafting terminal", "ae2:{}", trees=["terminal", "crafting_terminal"])], ["processors"],
       shape="diamond", size=1.5, rewards=[xp(15)]),
     Q("autocraft", "Autocrafting", [any_of("A pattern provider, block or flat", "ae2:{}", trees=["pattern_provider", "cable_pattern_provider"]), item("ae2:crafting_unit")], ["me_network"]),
 ]
 
 # ---------------------------------------------------------------- 9
-c = chapter("gear", "Movement", "angelring:angel_ring")
+c = chapter("gear", "Wings and Wands", "angelring:angel_ring")
 c += [
     Q("jetpack", "Jetpack", [item("ironjetpacks:strap"), item("ironjetpacks:basic_coil")], ["steel"], shape="hexagon"),
     Q("angel_ring", "Angel Ring", [item("angelring:angel_ring")], ["jetpack"], shape="diamond", size=1.5, rewards=[xp(10)]),
@@ -350,9 +351,9 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 11
-c = chapter("beyond_the_wither", "8. The Descent", "minecraft:nether_star")
+c = chapter("beyond_the_wither", "VIII. The Descent", "minecraft:nether_star")
 c += [
-    Q("nether", "The Nether", [dim("minecraft:the_nether")], ["me_network"], shape="hexagon"),
+    Q("nether", "The First Descent", [dim("minecraft:the_nether")], ["me_network"], shape="hexagon"),
     Q("blaze", "Blaze Rods", [item("minecraft:blaze_rod", 8)], ["nether"]),
     Q("wither_skulls", "Three Skulls", [item("minecraft:wither_skeleton_skull", 3)], ["nether"]),
     Q("wither", "The Wither", [kill("minecraft:wither")], ["wither_skulls", "blaze"], shape="diamond", size=2.0, rewards=[xp(30)]),
@@ -379,13 +380,13 @@ c += [
 ]
 
 # ---------------------------------------------------------------- 12
-c = chapter("new_worlds", "9. Rifts", "rftoolsdim:dimension_builder")
+c = chapter("new_worlds", "IX. Rifts", "rftoolsdim:dimension_builder")
 c += [
     Q("shards", "Dimensional Shards", [item("rftoolsbase:dimensionalshard", 16)], ["me_network", "wither"], shape="hexagon"),
     Q("machine_frame", "Machine Frame", [item("rftoolsbase:machine_frame")], ["shards"]),
     Q("researcher", "Research", [item("rftoolsdim:researcher"), item("rftoolsdim:dimlet_workbench")], ["machine_frame"]),
     Q("dimlets", "Dimlets", [item("rftoolsdim:empty_dimlet", 16)], ["researcher"]),
-    Q("builder", "Dimension Builder", [item("rftoolsdim:dimension_builder")], ["dimlets", "wyvern_core"]),
+    Q("builder", "A Door of Our Own", [item("rftoolsdim:dimension_builder")], ["dimlets", "wyvern_core"]),
     Q("power", "Feeding It", [item("rftoolspower:dimensionalcell_advanced")], ["builder"]),
     Q("first_dim", "A World of Your Own", [item("rftoolsdim:realized_dimension_tab")], ["power"], shape="diamond", size=2.0, rewards=[xp(30)]),
     Q("ec_tables", "Extended Crafting", [item("extendedcrafting:black_iron_ingot", 8)], ["wither"], shape="hexagon"),
@@ -400,7 +401,7 @@ c += [
 
 # ---------------------------------------------------------------- 13
 # What the Creative Energy Cell is made of. The cell itself stays in chapter 12 so its quest id is unchanged.
-c = chapter("magnum_opus", "10. Magnum Opus", "extendedcrafting:the_ultimate_catalyst")
+c = chapter("magnum_opus", "X. Magnum Opus", "extendedcrafting:the_ultimate_catalyst")
 c += [
     Q("opus_begin", "The Great Work", [check()], ["first_dim", "chaos"], shape="hexagon", size=1.5),
     Q("opus_table", "A Table Big Enough", [item("extendedcrafting:ultimate_table")], ["opus_begin"], shape="diamond"),
@@ -644,7 +645,7 @@ def gate(tier):
 
 c = chapter("worldgates", "The Worldgates", "alekseysprestige:dungeon_worldgate_1")
 c += [
-    Q("gate_begin", "A Door in a Box", [check()], ["nether"], shape="hexagon", size=1.5,
+    Q("gate_begin", "A Door in a Box", [check()], ["five_x"], shape="hexagon", size=1.5,
       rewards=[gate(1), give("alekseysprestige:hub_recall")]),
     Q("gate_hut", "I. The Mangrove Hut", [kill(f"{ISS}:apothecarist")], ["gate_begin"], rewards=[gate(2)]),
     Q("gate_pyre", "II. The Pyromancer Tower", [kill(f"{ISS}:pyromancer")], ["gate_hut"], rewards=[gate(3)]),
@@ -695,19 +696,44 @@ c += [
 ]
 
 # ---------------------------------------------------------------- book order
-# The Sacrifice (the Tithes) right after The Terms so it is easy to find, then the main story in play order, then the folders. (CHAPTERS keeps its old order so the
-# automatic hub EMC doesn't move.)
+# MAIN and SIDE are play order: gen-quests uses them to decide which chapter asks for an item first. GROUPS is only the contents list.
 MAIN = ["prologue", "sacrifice", "island_life", "ores_from_dust", "mystical_breeding", "create", "immersive_engineering", "mekanism",
         "storage", "beyond_the_wither", "new_worlds", "magnum_opus"]
-GROUPS = [("side", "Side Works", ["theurgy", "worldgates", "resource_animals", "transmutation", "gear", "atelier", "verdict"]),
-          ("isles", "Island Chronicles", ["island_cold_athanor", "island_broken_ring"])]
+SIDE = ["theurgy", "worldgates", "resource_animals", "transmutation", "gear", "atelier", "verdict",
+        "island_cold_athanor", "island_broken_ring", "comforts", "engines"]
+# The sections of the contents list, top to bottom.
+# Section names sound like the story, chapter names say what is inside, and only the main path is numbered.
+GROUPS = [("judgement", "The Judgement", ["prologue", "sacrifice", "verdict"]),
+          ("work", "The Great Work", MAIN[2:]),
+          ("handbook", "The Handbook", ["comforts", "engines"]),  # the guide chapters, guides.py
+          ("lesser", "The Lesser Works", ["resource_animals", "theurgy", "transmutation", "gear", "atelier"]),
+          ("beyond", "Beyond the Hub", ["worldgates", "island_cold_athanor", "island_broken_ring"])]
 
 # The quest that hands the player on to the next main chapter.
 NEXT = {
-    "cobblegen": "Sifting", "diamond": "Crop Sticks", "diamond_crop": "The Athanor", "auto_sieve": "The Foundry",
+    "cobblegen": "Ore from Dust", "diamond": "The Living Seed", "diamond_crop": "The Athanor", "auto_sieve": "The Foundry",
     "arc_furnace": "The Refinery", "five_x": "The Lattice", "me_network": "The Descent",
     "wyvern_core": "Rifts", "first_dim": "Magnum Opus, once the Chaos Guardian falls",
 }
+
+# ---------------------------------------------------------------- send-offs
+# The last quest of each main chapter hands over a few things from that chapter's mod. Never something a quest
+# asks for (it would tick itself) or a part that skips a gate.
+SENDOFF = {
+    "cobblegen": [give("exdeorum:cooked_silkworm", 8)],
+    "diamond": [give("exdeorum:compressed_gravel", 4), give("exdeorum:compressed_dust", 4)],
+    "diamond_crop": [give(f"{MA}:mystical_fertilizer", 8), give(f"{MA}:soulstone_bricks", 32)],
+    "auto_sieve": [give(f"{CR}:builders_tea", 4), give(f"{CR}:framed_glass", 16)],
+    "arc_furnace": [give(f"{IE}:concrete", 32), give(f"{IE}:steel_scaffolding_standard", 16)],
+    "five_x": [give(f"{MEK}:structural_glass", 32)],
+    "me_network": [give("ae2:sky_stone_brick", 32), give("ae2:quartz_vibrant_glass", 16)],
+    "wyvern_core": [give("draconicevolution:infused_obsidian", 8)],
+    "first_dim": [give("rftoolsbase:machine_base", 8), give("rftoolsbase:smartwrench")],
+    "opus_ready": [give("minecraft:enchanted_golden_apple", 2)],
+}
+for _f, _t, _i, _qs in CHAPTERS:
+    for _q in _qs:
+        _q.sendoff = SENDOFF.get(_q.key, [])
 
 # ---------------------------------------------------------------- introduction
 # First in the book (MAIN), last in this list so hub EMC amounts don't move. It explains prestige and pays nothing.
@@ -735,8 +761,14 @@ c += [
     page("intro_ending", "How It Ends", ["intro_again"], "minecraft:ender_eye"),
 ]
 
+# ---------------------------------------------------------------- guides
+# After every other chapter, so hub EMC amounts don't move.
+import guides  # noqa: E402
+
 # ---------------------------------------------------------------- descriptions
 from text import DESC, STORY  # noqa: E402
+
+DESC.update(guides.DESC)
 
 for _f, _t, _i, _qs in CHAPTERS:
     for _q in _qs:
