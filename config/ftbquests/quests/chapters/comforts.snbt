@@ -9,6 +9,15 @@
 	id: "5578E8FC2040D2CB"
 	images: [
 		{
+			height: 15.52d
+			image: "alekseyspack:textures/quests/comforts_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 20.77d
+			x: -0.3806818181818179d
+			y: 1.65d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/comforts_banner.png"
 			order: 1

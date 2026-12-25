@@ -9,6 +9,15 @@
 	id: "477B30163C9B4D26"
 	images: [
 		{
+			height: 20.42d
+			image: "alekseyspack:textures/quests/engines_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 27.33d
+			x: 0.3366258741258745d
+			y: 3.75d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/engines_banner.png"
 			order: 1
