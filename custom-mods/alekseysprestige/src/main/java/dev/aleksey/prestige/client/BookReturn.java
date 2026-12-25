@@ -6,6 +6,7 @@ import dev.ftb.mods.ftblibrary.ui.ScreenWrapper;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
+import net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -14,8 +15,9 @@ import net.neoforged.neoforge.network.PacketDistributor;
 
 /**
  * Closing a quest book that was opened from a crafting table, chest, machine or the inventory goes back there.
- * If the menu is still open the same screen is shown again. If it was closed on the way, the server is asked
- * to open the block again.
+ * FTB Library closes the menu when the book closes, which would empty a crafting grid, so BaseScreenMixin
+ * keeps it open and the same screen is shown again. If it was closed some other way, the server is asked to
+ * open the block again.
  */
 @EventBusSubscriber(modid = AlekseysPrestige.MODID, value = Dist.CLIENT)
 public final class BookReturn {
@@ -41,7 +43,7 @@ public final class BookReturn {
         Screen screen = mc.screen;
         if (screen instanceof AbstractContainerScreen<?> menu) {
             // The book may put the old screen back by itself, even after its menu was closed.
-            if (menu == back && menu.getMenu() != mc.player.containerMenu) {
+            if (menu == back && !isOpen(mc, menu)) {
                 mc.setScreen(null);
                 return;
             }
@@ -63,6 +65,18 @@ public final class BookReturn {
         }
     }
 
+    /** Whether closing the quest book now should leave the menu it was opened from open. */
+    public static boolean keepsMenuOpen() {
+        Minecraft mc = Minecraft.getInstance();
+        return mc.player != null && back != null && isOpen(mc, back);
+    }
+
+    private static boolean isOpen(Minecraft mc, AbstractContainerScreen<?> screen) {
+        // The creative inventory has a menu of its own that only the client knows.
+        return screen.getMenu() == mc.player.containerMenu
+                || screen instanceof CreativeModeInventoryScreen && mc.player.containerMenu == mc.player.inventoryMenu;
+    }
+
     private static boolean isBook(Screen screen) {
         return screen instanceof ScreenWrapper wrapper
                 && wrapper.getGui().getClass().getName().startsWith("dev.ftb.mods.ftbquests.");
@@ -70,7 +84,7 @@ public final class BookReturn {
 
     private static void restore(Minecraft mc, AbstractContainerScreen<?> screen) {
         if (mc.player.isDeadOrDying()) return;
-        if (screen.getMenu() == mc.player.containerMenu) {
+        if (isOpen(mc, screen)) {
             mc.setScreen(screen);
         } else {
             PacketDistributor.sendToServer(new ReopenPayload(screen.getMenu().containerId));

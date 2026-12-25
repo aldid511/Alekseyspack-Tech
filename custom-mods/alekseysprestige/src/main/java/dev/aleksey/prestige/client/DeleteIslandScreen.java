@@ -10,13 +10,13 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.util.FormattedCharSequence;
 import net.neoforged.neoforge.network.PacketDistributor;
 
-/** Deleting an island can't be undone: the button wakes only after DELETE is typed and five seconds have passed. */
+/** Deleting an island can't be undone: the button wakes only after "Delete" is typed and five seconds have passed. */
 public final class DeleteIslandScreen extends Screen {
     private static final int PW = 230;
     private static final int TEXT_TOP = 26;
     private static final int BOTTOM = 58;
     private static final int WAIT_TICKS = 100;
-    private static final String WORD = "DELETE";
+    private static final String WORD = "Delete";
 
     private List<FormattedCharSequence> text = List.of();
     private EditBox box;
@@ -65,7 +65,7 @@ public final class DeleteIslandScreen extends Screen {
 
     private void refresh() {
         int seconds = (WAIT_TICKS - ticks + 19) / 20;
-        yes.active = seconds <= 0 && box.getValue().trim().equalsIgnoreCase(WORD);
+        yes.active = seconds <= 0 && box.getValue().trim().equals(WORD);
         yes.setMessage(seconds > 0 ? Component.translatable("gui.alekseysprestige.delete_wait", seconds)
                 : Component.translatable("gui.alekseysprestige.delete_yes"));
     }
