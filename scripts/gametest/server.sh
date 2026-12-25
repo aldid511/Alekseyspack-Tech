@@ -21,5 +21,6 @@ for _ in $(seq 90); do kill -0 $PID 2>/dev/null || break; sleep 1; done
 if kill -0 $PID 2>/dev/null; then fail "The server did not stop within 90 seconds"; fi
 if compgen -G "crash-reports/*.txt" > /dev/null; then fail "The server crashed while stopping"; fi
 grep -q 'All dimensions are saved' "$LOG" || fail "The server stopped without saving the world"
+grep -qE 'Compressed sieve recipes moved to 9 sifts: [1-9][0-9]{2}' "$LOG" || fail "The compressed sieve recipes were not moved to 9 sifts"
 check_log
 pass "the server started, ran, saved and stopped."
