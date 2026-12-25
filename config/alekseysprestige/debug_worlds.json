@@ -1,15 +1,35 @@
 {
   "release": {
-    "version": "0.1.20",
+    "version": "0.1.21",
     "name": "This release",
-    "description": "Dungeon wipes and boss lockdown.",
+    "description": "Survival feedback: quests, islands, crafting, generators, lab blocks.",
     "mode": "survival",
     "island": true,
-    "commands": ["testkit 1"],
+    "commands": [
+      "give @s minecraft:birch_log 32",
+      "give @s minecraft:birch_planks 64",
+      "give @s minecraft:stick 16",
+      "give @s minecraft:oak_leaves 16",
+      "give @s minecraft:crafting_table",
+      "give @s minecraft:chest 4",
+      "give @s exdeorum:birch_barrel",
+      "give @s exdeorum:birch_crucible",
+      "give @s exdeorum:stone_hammer",
+      "give @s exdeorum:bone_crook",
+      "give @s havencobblegens:wooden_cobble_gen",
+      "give @s minecraft:villager_spawn_egg",
+      "give @s minecraft:iron_block[alekseysprestige:made_in_lab={}] 16",
+      "give @s reconstructedwands:iron_wand",
+      "give @s projecte:transmutation_table",
+      "give @s alekseysprestige:hub_recall"
+    ],
     "notes": [
-      "You are in dungeon I with its test gear. /testkit 2 takes you to the next one.",
-      "Die before the boss: the dungeon should be wiped and your dropped gear lost.",
-      "Leave or die during the boss fight: the gate should stay locked for you."
+      "Quests: the birch barrel, birch crucible, stone hammer and bone crook you carry should count.",
+      "Put items in the crafting table, open the quest book and close it. You should be back in the table.",
+      "The iron blocks are from the lab. Place some by hand and with the wand, break them, and try the Transmutation Table. It should refuse them.",
+      "Put a chest on the cobblestone generator, and use the spawn egg next to it.",
+      "/sethome moves your island home. Delete island is in the prestige window (P); do that last.",
+      "/testkit 1 takes you to dungeon I with its new gear."
     ]
   },
   "presets": [

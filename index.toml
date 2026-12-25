@@ -6,7 +6,159 @@ hash = "c0b98b379e9a6ffc82965ded46aa8d11fd346aafd75e36d6f8b4b0d729aad186"
 
 [[files]]
 file = "config/alekseysprestige/debug_worlds.json"
-hash = "cad1e4b7c99e4080fd2195941b28249929d4233d406252bc5b039311a1546a47"
+hash = "65d28fa5f92ab61107887a9d8c8702d50afc1189cd2e57634386f90223328b61"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__banners.json"
+hash = "7dbc7849c280ccc937a000c98c7f301e330c50b820109c2713ad0f6b72521b1f"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__beds.json"
+hash = "88f23a34a3839b9898fdccfa7f07b9f276ec158d7b8d0c13f52d94934adbaea1"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__boats.json"
+hash = "85de71c099ea588e4004acb634f799296a3466cf8d20cd76280b7b9ff2f366ec"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__buttons.json"
+hash = "f6acf71caab08bd7ddcd79d77c7edf3709ecb04bd136e07e1633e46d1acb6302"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__candles.json"
+hash = "f85a796297098158e93170d2b23016e8de5a9862670a8f77d42403a6cf43a53d"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__carpets.json"
+hash = "b4c54deed3fd21e3a55b9c1eb5f22765211d3608ada73a3cdc59d43b07b0f0df"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__concrete.json"
+hash = "77275e259bfb19df9ce3f939de4f9fd73b6051ac3d06f46198190649f4c11cc5"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__concrete_powder.json"
+hash = "9f6fc3099c98ecb1390887c411e93fa85846b95a368f9340f5a347da9ed5e376"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__crop_essences.json"
+hash = "c378b2d8f9b15027e7d6cfb2286e244fb4137bf439a4b6b9ff638cdd26cc3ba5"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__crop_seeds.json"
+hash = "32a302734edc6071c5ed6ebe4f1181283b821ca1789ad24d6a3a5988cf1e524c"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__doors.json"
+hash = "af39969bd0bd4400306b04e390d2d997cfabf088cf6f628e9017405539253b27"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__dyes.json"
+hash = "525892617ae7fbf489ed1eebc18538fa4f5f390b9da2ec0f20b8a143ee685db3"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__enchanted_books.json"
+hash = "02b0c2085ce3d49adc1f8e24525ebb550548a69d64d1773640ac927b56d74425"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__fence_gates.json"
+hash = "6357fa58dbc519593d6651a174488f8ffef5dc807718ebad1133502814eb0ec9"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__fences.json"
+hash = "4d1618eceaffed2802600e2ec601bbe802bf2d296c0bdc48fad9277cc22e006a"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__framed_blocks.json"
+hash = "27eb8be5a7b9fe26b4f41a3f231f37fd89438881c48bdf7b36f0644ea8f5e1aa"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__glass_panes.json"
+hash = "803704e465e48fd2f2f081eab4048e6d6bbba2113bb6f9b9b9fa174111962726"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__glazed_terracotta.json"
+hash = "d8cc18588b25e5e72569e0a083dbe52cecd219af472d805ba3ec1839f01b3b96"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__hanging_signs.json"
+hash = "e6e98f6e824ac3e108cf0905bded5a9df2ab14bc603e52a3b8b68765f4ef547a"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__leaves.json"
+hash = "3c180d9c1528764dd3d5bb0dce33eab865228d423c19861723a6c1b6ec9aaf80"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__lingering_potions.json"
+hash = "f45d267c25edde789dcd2a10f9dfef67daaab3c105f61f65544ce8497145314f"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__logs.json"
+hash = "3263328ba6cc070f721c2c2889cc0ee32af4b07abc9628c03e165b36d01f940b"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__planks.json"
+hash = "4af6865063bfe8556e797e0487fc238a77537d8e57c3eac9b1fed7fe72217676"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__potions.json"
+hash = "3b8cd94f101472218872de3ee616d84ad21c715bfbf29f75d2ff3d21f98641c9"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__rechiseled_blocks.json"
+hash = "c5e1fe970e7434b0cedd73da9bf7beb32ed2627d21024b7ea70a81bcd81019d1"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__saplings.json"
+hash = "cb7514ca5dce6604db7ff67b077680fec9ce1bd43da0c058f8ae5b165129002f"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__shulker_boxes.json"
+hash = "b3b7316d69070bedf210e8c122ce2f6e68546fe7a125f4efc9765cdab95bfd23"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__signs.json"
+hash = "7065f50b54c9f5265a22f5010fe3baf8c8297d8c803d7bb1e954e3fd8f24acd0"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__slabs.json"
+hash = "61279010f9fd87a5770003ddaa147388c72c8de19c6e4ee3b3f2d5bb98f00bb1"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__spawn_eggs.json"
+hash = "9b5bb197d5f4c59d65acd87265640200d58f276dd7b3e00593fcc1052a1a5678"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__splash_potions.json"
+hash = "5a4a7dddf3ffd01c9f25780036b7333f8d5ce140c950e0e853c80447ee284a33"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__stained_glass.json"
+hash = "1f1a5a1c3e3019aad32fd7f05e3aec4bbc0d9c04d8d84f8492a5d4c76f9172ff"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__stairs.json"
+hash = "b3ed120d588ecadcc60f019b9134e747bb13ee514356bbf98ec96a27ae6ce805"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__terracotta.json"
+hash = "fce64b322408db448993f2a48a74c65aa633ccdd6b938f3681395a2f666f1e0d"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__tipped_arrows.json"
+hash = "f1ddab294955330576b0439db80864aebc7c8c954884a5e8b957582b87c4e896"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__trapdoors.json"
+hash = "ce8cbd8fee112d35e3dacd65c9ea25e20a95f63cb5b5db239f2334689c14949a"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__walls.json"
+hash = "820d8c75c1d108af099afa5b490890deb6be5a42bd608bd95a90181e3787b7e9"
+
+[[files]]
+file = "config/emixx/stack_groups/alekseyspack__wool.json"
+hash = "6ee729f9b0b1f101c535f2908b4f2a45542d3bab85aa45db668974bede294d32"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -38,11 +190,11 @@ hash = "bb3b970f7105906e722b0ffec1ab571d8c7ae457d79b272fcba56b7508d8211b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_cold_athanor.snbt"
-hash = "b1f022f2b6be30b497589649da1161d7c9ccd02887239e885fb6ed44277505aa"
+hash = "f3d7180983081717d48cd8124437e0cd4793555a7c35cc474261f2abded0777b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_life.snbt"
-hash = "3704e4c7db86a033d143fb09522dccfab702023f85031ac54a4db56f98c82d7d"
+hash = "cb81ebec137fbeeb2d3a43ce764c343286c1df0ac5e7df64a5213c1f9fef59a7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magnum_opus.snbt"
@@ -50,11 +202,11 @@ hash = "e3763671e1e65a9ce0b802400dac47b9c7db773eda38652fd4d874715cf356ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "287891a613932885d42ffcd0f2bcb81a8dd3eabded7516475be9e85a71316a67"
+hash = "49420053da915eb4dff2629b2e39591bcf9427dc12c4c73a946fa270c7546971"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mystical_breeding.snbt"
-hash = "8859ce092391aba1b1f7757919f85329042df2fdb9122833a790e1e6e1965883"
+hash = "233b1134cee3641a4e6414e37fa9e20237affe4986434f402281a0d7e750665c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/new_worlds.snbt"
@@ -62,7 +214,7 @@ hash = "4b5382d55ea8662143932a02bc38c7f68580657ee1c9fc088487f04cf0f3e67a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ores_from_dust.snbt"
-hash = "8254619fb8e8da581445f58e333b6ba3a559f7d40d50cb415d3cfe69653b13ff"
+hash = "ccb9e33ec8c8b08e755a240a258e889cd8af98645a408e8ed62f741f42def858"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/prologue.snbt"
@@ -70,7 +222,7 @@ hash = "ee1bec9809e03c0a7fd5f6ba6ee1244cb767a746341a90cb9f0e134da578238d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/resource_animals.snbt"
-hash = "6522249fc7bd01ad3389ab0b1527cc6e1c891cae9f52709b481c6cf8f13b2a5f"
+hash = "92a6e5ca0bd3a9c4223d75637cc5aec1cf2951537683cb72360aa004a675afd2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sacrifice.snbt"
@@ -78,7 +230,7 @@ hash = "7b83ef481bedd2d41be33c8dbb74b98381b5897f2b0dd6e5000ffcc4cb87b3bf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
-hash = "60e71d658e4d4dbf2c7298d239b171c4d24a16e52920af903604868d29f6513a"
+hash = "70a9a34f70c61505ea04e40cf926c5244cff6027f7b4eaabb766edeb246a3e93"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/theurgy.snbt"
@@ -102,7 +254,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "5ec208dc556e5f943d03b027221f8cba57e3598ce6896289048ccfe1a639544d"
+hash = "ca7ebc383de9d550f37ae32be7b1a64d712a5e0ca6b1fd674285c35341105daa"
 
 [[files]]
 file = "config/iris.properties"
@@ -974,6 +1126,10 @@ file = "kubejs/server_scripts/emc.js"
 hash = "f6d04ad73ba9c20aeffe340c9c8a8385b562e9c694be4d67b566dfeff74d9411"
 
 [[files]]
+file = "kubejs/server_scripts/emi_groups.js"
+hash = "decb62c543eb105bc13a18eb702f6f4bfc024f982d82e5bb927c4d66736296c3"
+
+[[files]]
 file = "kubejs/server_scripts/end_teleport.js"
 hash = "60e0c580185ecd5579622261f3da72bd7d2b68f8d14b440cea953474b2abcdc3"
 
@@ -991,7 +1147,7 @@ hash = "e345331048c569f261241adf7a0a7db932a9a704fd1e76e2ebcddfe3c0b01371"
 
 [[files]]
 file = "kubejs/server_scripts/tribute_recipes.js"
-hash = "5a4881548060f4271af2b8584c3f244166e87af848026dec31c9999c9b215e04"
+hash = "6773ad2b26f7abfd1531e91bbf1b7590f04f7a5c20915e3f55eb50db1caa0f7a"
 
 [[files]]
 file = "kubejs/server_scripts/twerk_growth.js"
@@ -1007,7 +1163,7 @@ hash = "2488e52060da17de4a158af62d5b62a473fad9fef5973e4fc06d48bc35d64957"
 
 [[files]]
 file = "kubejs/startup_scripts/tribute_items.js"
-hash = "6c0229d4afa3f74f16757af33e2809c71dcd339fd95203b3de22ff793e090e4f"
+hash = "2fa91766f81ca5db1a7188c0090be3907430909cec7df710dbd2b45691a5198a"
 
 [[files]]
 file = "mods/ae2.pw.toml"
@@ -1050,6 +1206,11 @@ hash = "cd1696c6c8ce0885084185b1ea748cdc913bf96d2d59d5a68bcd218fd8a7a965"
 metafile = true
 
 [[files]]
+file = "mods/balm.pw.toml"
+hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
+metafile = true
+
+[[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
 metafile = true
@@ -1072,6 +1233,11 @@ metafile = true
 [[files]]
 file = "mods/codechicken-lib-1-8.pw.toml"
 hash = "107f1089debe869dc912e119eedbc3f6b523dbdd8193719ba51ce476914f4f5a"
+metafile = true
+
+[[files]]
+file = "mods/crafting-tweaks.pw.toml"
+hash = "b63999aa63a273098f42e22d8d5018c8617b8e2babdffc752d9aad3eefaaa76d"
 metafile = true
 
 [[files]]
@@ -1110,6 +1276,11 @@ hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
 metafile = true
 
 [[files]]
+file = "mods/emixx.pw.toml"
+hash = "4a36c2ae2b91369b7c15b42c5090c36def29400a2917fdaefefdadbcfa31f9f2"
+metafile = true
+
+[[files]]
 file = "mods/ex-deorum.pw.toml"
 hash = "1c26e78328eb345bac9416b06b3283cd3c72729351efdd77349dd6c509e69a50"
 metafile = true
@@ -1140,6 +1311,11 @@ hash = "fb08c651a13d41fc8512e6cddff76ff5acc06aa8bf453930c769cdfabadf1242"
 metafile = true
 
 [[files]]
+file = "mods/ftb-filter-system.pw.toml"
+hash = "8a133f808bce32c9a28edde809ec726800d5afa5c52458ed4befbd862dc9a013"
+metafile = true
+
+[[files]]
 file = "mods/ftb-library-forge.pw.toml"
 hash = "7b6106fe1b2d49a4ef126c49bdc59259734ff6f0c69911aac9c45f6c1c86c4f1"
 metafile = true
@@ -1157,6 +1333,11 @@ metafile = true
 [[files]]
 file = "mods/ftb-ultimine-forge.pw.toml"
 hash = "cb5afa366b1d8c4af21f1486b4615466eb4813c3deec9231fc79d97a34fbb4dc"
+metafile = true
+
+[[files]]
+file = "mods/ftb-xmod-compat.pw.toml"
+hash = "a5d8d95f1b4cf8420e7e44ba3f607db4b2de41c8bde6084fc28cf3ad1552fcd2"
 metafile = true
 
 [[files]]
@@ -1202,6 +1383,11 @@ metafile = true
 [[files]]
 file = "mods/industrial-foregoing.pw.toml"
 hash = "ba23075f690dafeee159499714c2810736e37f362e509763fcf3a838027181d0"
+metafile = true
+
+[[files]]
+file = "mods/inventory-sorter.pw.toml"
+hash = "01d2dc33988b6daf0fad9a63b7474832d3876455d1119d6c6e1dde9d203ad718"
 metafile = true
 
 [[files]]
@@ -1320,6 +1506,11 @@ hash = "93284ca7f2f23f0bb76d42b797cabf2aea1914ee9825bec82bf6ffe4c60dda0d"
 metafile = true
 
 [[files]]
+file = "mods/polymorph.pw.toml"
+hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
+metafile = true
+
+[[files]]
 file = "mods/powah.pw.toml"
 hash = "dc9fec9f7c8410ed73c1d9dec65df90b83af5a62a86e6a33b55dec5641f49f17"
 metafile = true
@@ -1332,6 +1523,11 @@ metafile = true
 [[files]]
 file = "mods/projecte.pw.toml"
 hash = "bdca798ffe4124bf43ea13f1fa5f0593a7539762240edb56c47b1976b413ebc4"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
 metafile = true
 
 [[files]]
@@ -1437,6 +1633,11 @@ metafile = true
 [[files]]
 file = "mods/toms-storage.pw.toml"
 hash = "a303683e4c74640f419c31db329e9afc3ee8f388abc5c6a536dc6169c274b5c6"
+metafile = true
+
+[[files]]
+file = "mods/visual-workbench.pw.toml"
+hash = "2684f71394862cff4c20d0f4d8491c0f86f12e66879381295e9088e0eded025d"
 metafile = true
 
 [[files]]
