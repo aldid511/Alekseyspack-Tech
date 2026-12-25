@@ -966,6 +966,10 @@ file = "kubejs/data/alekseysprestige/prestige_shop.json"
 hash = "c08d3b45beebf7f75e8e435efc3d160f0db1913b0288e765122c255e1415d3a4"
 
 [[files]]
+file = "kubejs/server_scripts/cobblegen.js"
+hash = "92f5c4d085c37fbd8b4d856e4a1655874ebd5fec8f015be7363f6e4175d8ba15"
+
+[[files]]
 file = "kubejs/server_scripts/emc.js"
 hash = "f6d04ad73ba9c20aeffe340c9c8a8385b562e9c694be4d67b566dfeff74d9411"
 
@@ -1178,6 +1182,11 @@ metafile = true
 [[files]]
 file = "mods/guideme.pw.toml"
 hash = "afbf995d300c4337cc36704087731f5c9a3d7bc49f9110bcfe72b9c345f24bd7"
+metafile = true
+
+[[files]]
+file = "mods/haven-cobble-generators.pw.toml"
+hash = "fb5a635f60a332e0dd1291b20260454d254dbc7014f07caa85538961f551a8ca"
 metafile = true
 
 [[files]]
