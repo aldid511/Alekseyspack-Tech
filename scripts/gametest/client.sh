@@ -6,6 +6,7 @@ source "$(dirname "$0")/common.sh"
 prepare "$1"
 cd "$GAME"
 cp "$ROOT/scripts/gametest/visit_hub.js" kubejs/server_scripts/
+mkdir -p kubejs/client_scripts; cp "$ROOT/scripts/gametest/tmp_reset.js" kubejs/client_scripts/
 # Every release brings its own debug world: config/alekseysprestige/debug_worlds.json has to name this version.
 want="$(grep '^mod_version=' "$ROOT/custom-mods/alekseysprestige/gradle.properties" | cut -d= -f2)"
 got="$(python3 -c 'import json, sys; print(json.load(open(sys.argv[1]))["release"]["version"])' config/alekseysprestige/debug_worlds.json)"
@@ -23,7 +24,7 @@ for folder, name, created in [('Debug old', 'Debug old', 1), ('Debug newer', 'De
             json.dump({'folder': folder, 'created': created, 'done': True}, marker)
 P
 printf '%s\n' onboardAccessibility:false narrator:0 renderDistance:6 simulationDistance:5 maxFps:30 \
-  pauseOnLostFocus:false fullscreen:false tutorialStep:none joinedFirstServer:true > options.txt
+  pauseOnLostFocus:false fullscreen:false tutorialStep:none joinedFirstServer:true version:3955 key_key.craftingtweaks.compress_one:key.keyboard.k:CONTROL key_key.craftingtweaks.compress_stack:key.keyboard.k key_key.craftingtweaks.compress_all:key.keyboard.k:SHIFT key_key.craftingtweaks.decompress_stack:key.keyboard.unknown key_key.craftingtweaks.decompress_all:key.keyboard.unknown key_key.craftingtweaks.refill_last_stack:key.keyboard.tab > options.txt
 export DISPLAY=:99
 Xvfb :99 -screen 0 1280x720x24 > /dev/null 2>&1 &
 XVFB=$!
@@ -42,6 +43,15 @@ alive "standing in the hub"
 for kept in "Debug newer" "Debug kept" "Full playtest"; do
   [ -e "saves/$kept/level.dat" ] || fail "Making a debug world deleted '$kept'"
 done
+echo "--- first launch"; grep -h -E 'RESET' logs/kubejs/client.log; grep -E 'default key|defaults to key' "$LOG" || true
+kill $PID; sleep 20
+rm -rf "saves/Debug"* logs/kubejs/client.log
+python3 "$ROOT/scripts/gametest/launch.py" "$NEO" "$GAME" > "$LOG" 2>&1 &
+PID=$!
+wait_for 'Dev joined the game' 900 "the second start"
+sleep 30
+echo "--- second launch"; grep -h -E 'RESET' logs/kubejs/client.log; grep -E 'default key|defaults to key' "$LOG" || true
+ls config/defaultoptions; grep -E '^key_key.craftingtweaks' options.txt
 check_log
 kill $PID 2>/dev/null || true
 pass "the game started, made the debug world and drew the hub."
