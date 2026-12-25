@@ -644,7 +644,7 @@ def gate(tier):
 
 c = chapter("worldgates", "The Worldgates", "alekseysprestige:dungeon_worldgate_1")
 c += [
-    Q("gate_begin", "A Door in a Box", [check()], ["nether"], shape="hexagon", size=1.5,
+    Q("gate_begin", "A Door in a Box", [check()], ["five_x"], shape="hexagon", size=1.5,
       rewards=[gate(1), give("alekseysprestige:hub_recall")]),
     Q("gate_hut", "I. The Mangrove Hut", [kill(f"{ISS}:apothecarist")], ["gate_begin"], rewards=[gate(2)]),
     Q("gate_pyre", "II. The Pyromancer Tower", [kill(f"{ISS}:pyromancer")], ["gate_hut"], rewards=[gate(3)]),

@@ -28,7 +28,7 @@ public final class TestKit {
 
     private static Kit kitFor(Dungeon dungeon) {
         return switch (dungeon) {
-            // Gate I opens after the Nether, so no kit is below enchanted diamond.
+            // Gate I opens after The Refinery, where diamonds and enchanting are long available, so no kit is below enchanted diamond.
             case MANGROVE_HUT, PYROMANCER_TOWER, EVOKER_FORT, ICE_SPIDER_DEN -> Kit.DIAMOND;  // 50 to 60 health, spells, crowds
             case CATACOMBS, ANCIENT_FACTORY, FROSTED_PRISON, ACROPOLIS, CITADEL -> Kit.NETHERITE;  // 390 to 1000 health
         };

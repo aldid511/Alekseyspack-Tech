@@ -41,7 +41,7 @@
 	quests: [
 		{
 			dependencies: [
-				"088215DD3C16256C"
+				"1395D414C52007AE"
 			]
 			id: "39EF1C6595DD0076"
 			rewards: [
