@@ -28,6 +28,8 @@ mr mekanism-tools
 mr ae2
 mr pipez
 cf industrial-foregoing
+# Tiered cobblestone generators. Recipes are gated per tier: kubejs/server_scripts/cobblegen.js. All Rights Reserved
+cf haven-cobble-generators
 # Endgame: custom dimensions
 cf rftools-base
 cf rftools-power
