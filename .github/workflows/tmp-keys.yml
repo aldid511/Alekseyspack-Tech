@@ -11,9 +11,6 @@ jobs:
       - uses: actions/setup-java@v4
         with: {distribution: temurin, java-version: '21'}
       - run: |
-          for m in controlling balm; do curl -sSL -o $m.jar "$(sed -n 's/^url = "\(.*\)"/\1/p' mods/$m.pw.toml)"; done
-          unzip -o -q balm.jar 'META-INF/jarjar/*' -d x || true
-          K=$(ls x/META-INF/jarjar/kuma*.jar)
-          echo "=== helper"; c=$(unzip -Z1 controlling.jar | grep -i 'PlatformHelper.class$' | grep -vi IPlatform); javap -c -p -classpath controlling.jar "${c%.class}" | grep -A14 'void setToDefault'
-          echo "=== kuma classes"; unzip -Z1 $K | grep class | grep -viE 'fabric|forge/' 
-          for c in $(unzip -Z1 $K | grep -iE 'neoforge.*\.class$'); do echo "=== $c"; javap -c -p -classpath $K "${c%.class}" | grep -E '^[a-z].*(class|interface)|\);$|invoke|putfield' | head -80; done
+          curl -sSL -o d.jar "$(sed -n 's/^url = "\(.*\)"/\1/p' mods/default-options.pw.toml)"
+          for c in DefaultOptions DefaultOptionsInitializer DefaultOptionsHandlerImpl; do echo "=== $c"; javap -c -p -classpath d.jar net.blay09.mods.defaultoptions.$c || true; done
+          unzip -Z1 d.jar | grep class
