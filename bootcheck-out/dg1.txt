@@ -1,0 +1,25 @@
+DG t=60 chat to Anna: Anna has made the advancement [Don't Look Down...]
+DG t=60 chat to Anna: Bob joined the game
+DG t=60 chat to Anna: Bob has made the advancement [Don't Look Down...]
+DG t=60 chat to Bob: Bob has made the advancement [Don't Look Down...]
+DG t=140 chat to Anna: <System @Test> Anna has joined your party!
+DG t=140 chat to Anna: <Anna @Test> Invited Bob
+DG t=140 chat to Bob: Anna has invited you to join their party!
+DG t=140 chat to Bob: [Accept ✔] [Decline ✘]
+DG t=150 party Test#f83ab952
+DG t=150 chat to Bob: <System @Test> Bob has joined your party!
+DG t=150 chat to Anna: <System @Test> Bob has joined your party!
+DG t=160 PASS one team
+DG t=290 home BlockPos{x=5001, y=65, z=4000} Anna (5001.5, 65.0, 4000.5) Bob (5001.5, 65.0, 4000.5)
+DG t=290 PASS both home
+DG t=290 chat to Anna: The hub is calling you back...
+DG t=320 PASS /hub waits
+DG t=365 PASS /hub arrives
+DG t=365 chat to Anna: Your island is calling you back...
+DG t=395 PASS recall waits
+DG t=440 PASS recall leads home after a hit
+DG t=440 chat to Anna: The portal pushes you back. First defeat the guardian of the Mangrove Hut in this run.
+DG t=450 PASS tier 2 is locked
+DG t=495 FAIL Anna goes in early
+DG FAIL step 10
+DG t=495 DONE after an exception in step 10

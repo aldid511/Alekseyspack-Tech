@@ -1,0 +1,5 @@
+DG t=60 PASS closed list is empty after the restart
+DG t=60 chat to Anna: +500 Quintessence
+DG t=140 FAIL the fight goes on after the restart
+DG t=140 FAIL fallen kept
+DG t=145 DONE
