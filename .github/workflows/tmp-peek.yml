@@ -10,7 +10,5 @@ jobs:
       - run: |
           url=$(sed -n 's/^url = "\(.*\)"/\1/p' mods/emixx.pw.toml)
           mkdir /tmp/j && curl -sSLf "$url" -o /tmp/j.jar && cd /tmp/j && unzip -q /tmp/j.jar
-          echo "== files"; find . -type f ! -name '*.class' ! -name '*.png' | head -80
-          echo "== group classes"; find . -name '*.class' | grep -iE 'group|config' | head -60
-          echo "== json"; for f in $(find assets data -name '*.json' ! -path '*lang*' 2>/dev/null | head -12); do echo "--- $f"; head -c 600 $f; echo; done
-          echo "== strings"; for f in $(find . -name '*.class' | grep -iE 'group' | grep -iE 'manag|load|config|reload|serial' | head -8); do echo "--- $f"; javap -p -c -constants "$f" | grep -E 'String |^(public|final|class)' | head -40; done
+          for c in group/StackGroups group/GroupConfig\$Companion group/GroupSelector\$Companion group/GroupSelector\$IdSelector group/GroupSelector\$TagSelector config/EmiPlusPlusConfig editor/StackGroupEditorScreen\$Companion; do echo "--- $c"; javap -p -c -constants "concerrox/minecraft/emiplusplus/$c.class" | grep -E 'String |Method .*(resolve|get|load|list|walk|Path|Regex|startsWith|Char)|^(public|final|class)|bipush' | grep -vE 'Intrinsics|getValue|getClass' | head -90; done
+          echo "--- lang"; grep -iE 'group' assets/emixx/lang/en_us.json | head -30
