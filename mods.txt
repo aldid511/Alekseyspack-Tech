@@ -88,8 +88,8 @@ mr theurgy
 mr irons-spells-n-spellbooks
 # Three big dungeons for the Dungeon Worldgates (docs/WORLDGATES.md). Non-commercial license: ask its author before the server sells anything
 mr l_enders-cataclysm
-# Crafting quality of life (EMI++ adds collapsible item groups to EMI; Balm and Puzzles Lib are libraries)
-mr emixx
+# Crafting quality of life (Collapsible Groups folds item variants in EMI; Balm and Puzzles Lib are libraries)
+cf collapsible-groups
 mr balm
 mr crafting-tweaks
 mr puzzles-lib
@@ -97,3 +97,6 @@ mr visual-workbench
 mr polymorph
 # Middle click sorts chests and the inventory
 cf inventory-sorter
+# Controls screen: search and conflict filter (Searchables is its library). Default Options ships the pack's default keys
+mr controlling
+mr default-options

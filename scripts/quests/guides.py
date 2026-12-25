@@ -38,6 +38,7 @@ c += [
          "Hold shift and drag the mouse across items to move them all, or hold a stack and drag to spread it out."),
     page("com_grid", "The Crafting Grid", "minecraft:crafting_table", ["com_start"],
          "A crafting table has buttons to rotate, spread out and clear the grid, and it keeps your items when you close it.\n\n"
+         "Point at a stack and press K to compress it, nine into one. Ctrl+K unpacks it, and Alt+K unpacks every stack of it.\n\n"
          "If one pattern makes two different things, a small button lets you pick."),
     page("com_home", "Move Home", "minecraft:compass", ["com_start"],
          "Stand anywhere on your island and type /sethome, or press P and pick Set home here.\n\n"
@@ -47,7 +48,7 @@ c += [
          "It works on saplings only. Nobody is watching. Probably."),
     page("com_map", "Know Your Way", "minecraft:map", ["com_start"],
          "The minimap in the corner is yours, and there is a full world map too. Both can hold waypoints.\n\n"
-         "Their keys are listed under Options, Controls, in the Xaero sections."),
+         "Their keys are under Options, Controls. You can search that screen; look for Xaero."),
     make("com_shears", "Shears Before Iron", [item("woodenshears:wooden_shears")], ["crook"],
          "Wooden shears collect leaves long before you see an iron ingot.\n\n"
          "They wear out fast. Carry planks.",

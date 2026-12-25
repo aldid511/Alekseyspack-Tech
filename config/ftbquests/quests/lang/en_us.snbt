@@ -37,6 +37,8 @@
 	quest.009D67D7822F59A7.quest_desc: [
 		"A crafting table has buttons to rotate, spread out and clear the grid, and it keeps your items when you close it."
 		""
+		"Point at a stack and press K to compress it, nine into one. Ctrl+K unpacks it, and Alt+K unpacks every stack of it."
+		""
 		"If one pattern makes two different things, a small button lets you pick."
 	]
 	quest.009D67D7822F59A7.title: "The Crafting Grid"
@@ -2016,7 +2018,7 @@
 	quest.76280688BFEE270B.quest_desc: [
 		"The minimap in the corner is yours, and there is a full world map too. Both can hold waypoints."
 		""
-		"Their keys are listed under Options, Controls, in the Xaero sections."
+		"Their keys are under Options, Controls. You can search that screen; look for Xaero."
 	]
 	quest.76280688BFEE270B.title: "Know Your Way"
 	quest.774AB65FFC3B9B1B.quest_desc: [
