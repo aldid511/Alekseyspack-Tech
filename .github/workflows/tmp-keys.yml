@@ -12,9 +12,8 @@ jobs:
         with: {distribution: temurin, java-version: '21'}
       - run: |
           for m in controlling balm; do curl -sSL -o $m.jar "$(sed -n 's/^url = "\(.*\)"/\1/p' mods/$m.pw.toml)"; done
-          unzip -o -q balm.jar 'META-INF/jarjar/*' -d x || true; ls x/META-INF/jarjar || true
-          for jar in controlling.jar x/META-INF/jarjar/kuma*.jar; do
-            for c in $(unzip -Z1 $jar | grep -iE '(KeyEntry|ManagedKeyMapping|NeoForge.*Key.*)\.class$' | grep -v '\$[0-9]'); do
-              echo "=== $jar $c"; javap -c -p -classpath $jar "${c%.class}" | grep -E '\);$|^public|^class|^final|setToDefault|setKey|DefaultKey|KeyModifier|extends'
-            done
-          done
+          unzip -o -q balm.jar 'META-INF/jarjar/*' -d x || true
+          K=$(ls x/META-INF/jarjar/kuma*.jar)
+          echo "=== helper"; c=$(unzip -Z1 controlling.jar | grep -i 'PlatformHelper.class$' | grep -vi IPlatform); javap -c -p -classpath controlling.jar "${c%.class}" | grep -A14 'void setToDefault'
+          echo "=== kuma classes"; unzip -Z1 $K | grep class | grep -viE 'fabric|forge/' 
+          for c in $(unzip -Z1 $K | grep -iE 'neoforge.*\.class$'); do echo "=== $c"; javap -c -p -classpath $K "${c%.class}" | grep -E '^[a-z].*(class|interface)|\);$|invoke|putfield' | head -80; done
