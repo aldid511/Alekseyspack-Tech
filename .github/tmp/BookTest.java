@@ -68,6 +68,10 @@ public final class BookTest {
             if (c[1].equals("inventory")) mc.setScreen(new InventoryScreen(mc.player));
             else if (!c[1].equals("none")) mc.gameMode.useItemOn(mc.player, InteractionHand.MAIN_HAND,
                     new BlockHitResult(Vec3.atCenterOf(pos), Direction.UP, pos, false));
+            say(at + " use at " + pos + " block=" + mc.level.getBlockState(pos).getBlock() + " hand=" + mc.player.getMainHandItem() + " sneak=" + mc.player.isShiftKeyDown());
+        } else if (step == 34 || step == 45) {
+            say(at + " t" + step + " " + name(mc) + " client=" + mc.player.containerMenu.getClass().getSimpleName());
+            server(p -> say("  server=" + p.containerMenu.getClass().getSimpleName() + " block=" + p.serverLevel().getBlockState(pos).getBlock()));
         } else if (step == 50 && !c[1].equals("none")) {
             server(p -> {
                 p.containerMenu.getSlot(slot).set(new ItemStack(Items.DIRT, 5));
