@@ -7,4 +7,3 @@ ServerEvents.tags('item', function (event) {
   event.add('alekseyspack:emi/crop_essences', /^mystical(agriculture|agradditions):.*_essence$/)
   event.add('alekseyspack:emi/spawn_eggs', /_spawn_egg$/)
 })
-ServerEvents.loaded(function () { ['rechiseled_blocks','framed_blocks','crop_seeds','crop_essences','spawn_eggs'].forEach(function (k) { console.log('TEMPTAG ' + k + ' ' + Ingredient.of('#alekseyspack:emi/' + k).itemIds.size()) }) })

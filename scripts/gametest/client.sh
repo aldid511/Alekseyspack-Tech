@@ -31,4 +31,3 @@ alive "standing in the hub"
 check_log
 kill $PID 2>/dev/null || true
 pass "the game started, opened the test world and drew the hub."
-echo "=== TEMP"; grep -E "emiplusplus|EMI\+\+|group config|Loaded group|Baked .* groups|alekseyspack:emi|TEMPTAG" "$LOG" logs/kubejs/*.log | head -80
