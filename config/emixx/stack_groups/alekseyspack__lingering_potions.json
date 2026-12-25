@@ -1,0 +1,7 @@
+{
+  "name": "Lingering potions",
+  "id": "alekseyspack:lingering_potions",
+  "includes": [
+    "item:minecraft:lingering_potion"
+  ]
+}

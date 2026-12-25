@@ -1,0 +1,7 @@
+{
+  "name": "Planks",
+  "id": "alekseyspack:planks",
+  "includes": [
+    "#item:minecraft:planks"
+  ]
+}

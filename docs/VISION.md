@@ -69,6 +69,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The first chapter, The Terms, explains prestige to players. Update it whenever a prestige rule changes.
 - Players never see raw commands, category ids or stage ids.
 - There are extra chapters, including quality-of-life ones (storage, movement, building) with mods to match.
+- EMI stays the recipe viewer, with quality-of-life mods for it and for crafting where they serve the pack: EMI++, Crafting Tweaks, Visual Workbench and Polymorph (2026-12-25).
 
 ## Not decided yet
 

@@ -1,0 +1,7 @@
+{
+  "name": "Crop seeds",
+  "id": "alekseyspack:crop_seeds",
+  "includes": [
+    "#item:alekseyspack:emi/crop_seeds"
+  ]
+}
