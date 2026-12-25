@@ -1202,6 +1202,10 @@ file = "kubejs/server_scripts/cobblegen.js"
 hash = "92f5c4d085c37fbd8b4d856e4a1655874ebd5fec8f015be7363f6e4175d8ba15"
 
 [[files]]
+file = "kubejs/server_scripts/compressed_sieve.js"
+hash = "45f4c7b6af5f721534ee63bb30b1538a41d80b633647b5f799fef3a40811c78b"
+
+[[files]]
 file = "kubejs/server_scripts/emc.js"
 hash = "f6d04ad73ba9c20aeffe340c9c8a8385b562e9c694be4d67b566dfeff74d9411"
 
