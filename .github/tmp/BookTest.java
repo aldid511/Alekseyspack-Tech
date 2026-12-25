@@ -93,11 +93,12 @@ public final class BookTest {
             if (mc.screen != null) mc.screen.mouseReleased(x, y, 0);
         } else if (step == 100 && c[0].equals("book")) {
             say(at + " in book: " + name(mc));
-            mc.screen.keyPressed(GLFW.GLFW_KEY_ESCAPE, 0, 0);
+            if (mc.screen != null) mc.screen.keyPressed(GLFW.GLFW_KEY_ESCAPE, 0, 0);
         } else if (step == 110) {
             report(mc, c, "before close");
             if (c[0].equals("walk")) server(p -> p.teleportTo(p.getX() - 40, p.getY() + 1, p.getZ()));
-            else mc.screen.keyPressed(GLFW.GLFW_KEY_ESCAPE, 0, 0);
+            else if (mc.screen != null) mc.screen.keyPressed(GLFW.GLFW_KEY_ESCAPE, 0, 0);
+            else say(at + " no screen to close");
         } else if (step == 130) {
             report(mc, c, "closed");
             if (c[0].equals("walk")) server(p -> p.teleportTo(p.getX() + 40, p.getY() - 1, p.getZ()));

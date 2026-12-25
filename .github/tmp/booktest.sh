@@ -8,6 +8,7 @@ Xvfb :99 -screen 0 1280x720x24 > /dev/null 2>&1 &
 sleep 3
 python3 "$ROOT/scripts/gametest/launch.py" "$NEO" "$GAME" > "$LOG" 2>&1 &
 PID=$!
+trap 'grep BOOKTEST "$LOG" | sed "s/.*STDOUT\]: /OUT /"' EXIT
 wait_for 'Dev joined the game' 900 "the player is in the debug world"
 wait_for 'BOOKTEST END' 600 "the book tests are over"
 grep BOOKTEST "$LOG"
