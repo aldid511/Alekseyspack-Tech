@@ -163,6 +163,17 @@ public final class PrestigeActions {
         if (before == null || !before.team().equals(now.team()) || before.run() > now.run()) return;
 
         data.lab(player.getUUID()).paid.clear();     // quests pay hub EMC again in the new run
+        wipe(player);
+        if (mine.data().home == null) {
+            toHub(player, true);
+        } else {
+            player.setRespawnPosition(player.server.overworld().dimension(), null, 0f, false, false);  // not the old bed
+            goHome(player, mine.data());
+        }
+    }
+
+    /** Takes everything a player carries: items, ender chest, island EMC (unless the team pools it) and XP. */
+    private static void wipe(ServerPlayer player) {
         player.closeContainer();
         player.getInventory().clearContent();
         player.getEnderChestInventory().clearContent();
@@ -183,12 +194,6 @@ public final class PrestigeActions {
         player.getFoodData().setFoodLevel(20);
         player.removeTag("end_access");         // from the Twelve Eyes quest, which is reset too
         giveQuestBook(player);                  // went with the inventory
-        if (mine.data().home == null) {
-            toHub(player, true);
-        } else {
-            player.setRespawnPosition(player.server.overworld().dimension(), null, 0f, false, false);  // not the old bed
-            goHome(player, mine.data());
-        }
     }
 
     /** The FTB Quests book, for a new player and at the start of each run. */
@@ -341,8 +346,9 @@ public final class PrestigeActions {
     }
 
     /**
-     * Gives up this run's island so another can be picked. Only the island: belongings, quests and points stay. Its blocks
-     * stay in the world, far from everything, with no way back.
+     * Gives up this run's island so another can be picked. It takes what the team carries too (inventory, ender chest, XP,
+     * island EMC), so starter chests can't be collected again and again. Quests and points stay. The island's blocks stay
+     * in the world, far from everything, with no way back.
      */
     public static void deleteIsland(ServerPlayer player) {
         Teams.Mine mine = Teams.of(player).orElse(null);
@@ -362,6 +368,11 @@ public final class PrestigeActions {
         team.deleted++;
         team.toMove.clear();
         mine.team().getMembers().forEach(id -> team.toMove.add(id.toString()));
+        if (ModList.get().isLoaded(TEAM_EMC)) {     // pooled, so wiped once for everyone, as at a prestige
+            Set<UUID> everyone = new HashSet<>(mine.team().getMembers());
+            for (ServerPlayer member : mine.online()) everyone.add(member.getUUID());
+            TeamEmc.wipe(everyone);
+        }
         for (ServerPlayer member : mine.online()) {
             team.toMove.add(member.getUUID().toString());
             moveOff(member, team);
@@ -379,6 +390,7 @@ public final class PrestigeActions {
         player.closeContainer();
         player.stopRiding();
         player.resetFallDistance();
+        wipe(player);
         toHub(player, false);
         PrestigeData.get(player.server).setDirty();
     }
@@ -422,6 +434,7 @@ public final class PrestigeActions {
         if (mine == null) return;
         TeamPrestige team = mine.data();
         if (team.toMove.remove(player.getUUID().toString())) {     // their island was deleted while they were dead or away
+            wipe(player);
             toHub(player, false);
             return;
         }
