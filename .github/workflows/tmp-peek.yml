@@ -10,5 +10,6 @@ jobs:
       - run: |
           url=$(sed -n 's/^url = "\(.*\)"/\1/p' mods/emixx.pw.toml)
           mkdir /tmp/j && curl -sSLf "$url" -o /tmp/j.jar && cd /tmp/j && unzip -q /tmp/j.jar
-          for c in group/StackGroups group/GroupConfig\$Companion group/GroupSelector\$Companion group/GroupSelector\$IdSelector group/GroupSelector\$TagSelector config/EmiPlusPlusConfig editor/StackGroupEditorScreen\$Companion; do echo "--- $c"; javap -p -c -constants "concerrox/minecraft/emiplusplus/$c.class" | grep -E 'String |Method .*(resolve|get|load|list|walk|Path|Regex|startsWith|Char)|^(public|final|class)|bipush' | grep -vE 'Intrinsics|getValue|getClass' | head -90; done
-          echo "--- lang"; grep -iE 'group' assets/emixx/lang/en_us.json | head -30
+          echo "=== words"; for w in planks walls potion stack_groups wool enchanted_book; do echo "--- $w"; grep -rlaF "$w" . | head -10; done
+          echo "=== optional"; javap -p -c 'concerrox/minecraft/emiplusplus/group/GroupConfig$$serializer.class' | sed -n '/static {/,$p' | grep -E 'iconst|addElement|String '
+          echo "=== ctor"; javap -p -c 'concerrox/minecraft/emiplusplus/group/GroupConfig.class' | grep -A75 'GroupConfig(int, java' | head -75
