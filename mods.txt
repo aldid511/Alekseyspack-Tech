@@ -97,3 +97,6 @@ mr visual-workbench
 mr polymorph
 # Middle click sorts chests and the inventory
 cf inventory-sorter
+# Controls screen: search and conflict filter (Searchables is its library). Default Options ships the pack's default keys
+mr controlling
+mr default-options
