@@ -1002,6 +1002,10 @@ file = "kubejs/server_scripts/worldsalt.js"
 hash = "134ecad1aebb173a59e51c5226518882b8470fab579b7f62debc18155c61609f"
 
 [[files]]
+file = "kubejs/server_scripts/zz_any_variant.js"
+hash = "60d399c18cfd3b0a8ed974021fbc65a4d579f7c2f8f3afac7817ac603456b6cd"
+
+[[files]]
 file = "kubejs/startup_scripts/items.js"
 hash = "2488e52060da17de4a158af62d5b62a473fad9fef5973e4fc06d48bc35d64957"
 
