@@ -962,6 +962,10 @@ file = "kubejs/data/alekseysprestige/prestige_shop.json"
 hash = "c08d3b45beebf7f75e8e435efc3d160f0db1913b0288e765122c255e1415d3a4"
 
 [[files]]
+file = "kubejs/server_scripts/cobblegen.js"
+hash = "92f5c4d085c37fbd8b4d856e4a1655874ebd5fec8f015be7363f6e4175d8ba15"
+
+[[files]]
 file = "kubejs/server_scripts/emc.js"
 hash = "f6d04ad73ba9c20aeffe340c9c8a8385b562e9c694be4d67b566dfeff74d9411"
 
