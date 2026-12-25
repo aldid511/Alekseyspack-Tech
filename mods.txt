@@ -17,6 +17,7 @@ cf ftb-quests-forge
 # Skyblock start
 cf skyblock-builder
 mr ex-deorum
+mr wooden-shears
 # Progression gating
 cf astages
 # Automation
