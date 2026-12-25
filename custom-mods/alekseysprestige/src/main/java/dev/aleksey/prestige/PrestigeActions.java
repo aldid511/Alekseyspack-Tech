@@ -340,6 +340,49 @@ public final class PrestigeActions {
         }
     }
 
+    /**
+     * Gives up this run's island so another can be picked. Only the island: belongings, quests and points stay. Its blocks
+     * stay in the world, far from everything, with no way back.
+     */
+    public static void deleteIsland(ServerPlayer player) {
+        Teams.Mine mine = Teams.of(player).orElse(null);
+        if (mine == null) return;
+        TeamPrestige team = mine.data();
+        if (team.home == null || team.shopOpen) return;
+        if (!mine.canDecide(player)) {
+            tell(player, "officers_only");
+            return;
+        }
+        if (mine.online().stream().anyMatch(m -> m.level().dimension() == Depths.LEVEL)) {
+            tell(player, "delete_from_dungeon");
+            return;
+        }
+        team.island = "";
+        team.home = null;
+        team.deleted++;
+        team.toMove.clear();
+        mine.team().getMembers().forEach(id -> team.toMove.add(id.toString()));
+        for (ServerPlayer member : mine.online()) {
+            team.toMove.add(member.getUUID().toString());
+            moveOff(member, team);
+            tell(member, "island_deleted");
+        }
+        changed(mine);
+    }
+
+    /** Takes a member off a deleted island, bed and all. Someone dead is moved when they respawn. */
+    public static void moveOff(ServerPlayer player, TeamPrestige team) {
+        if (!team.toMove.contains(player.getUUID().toString())) return;
+        player.setRespawnPosition(player.server.overworld().dimension(), null, 0f, false, false);
+        if (player.isDeadOrDying()) return;
+        team.toMove.remove(player.getUUID().toString());
+        player.closeContainer();
+        player.stopRiding();
+        player.resetFallDistance();
+        toHub(player, false);
+        PrestigeData.get(player.server).setDirty();
+    }
+
     /** To this run's island, or to the hub while the team has none. */
     public static void sendHome(ServerPlayer player) {
         TeamPrestige team = Teams.of(player).map(Teams.Mine::data).orElse(null);
@@ -378,7 +421,11 @@ public final class PrestigeActions {
         Teams.Mine mine = Teams.of(player).orElse(null);
         if (mine == null) return;
         TeamPrestige team = mine.data();
-        if (team.home == null && team.runs == 0 && !PrestigeData.get(player.server).startInHub) return;   // the old way of starting
+        if (team.toMove.remove(player.getUUID().toString())) {     // their island was deleted while they were dead or away
+            toHub(player, false);
+            return;
+        }
+        if (team.home == null && team.runs == 0 && team.deleted == 0 && !PrestigeData.get(player.server).startInHub) return;   // the old way of starting
         if (before.bed() != null) {
             player.setRespawnPosition(before.bedLevel(), before.bed(), before.bedYaw(), false, false);
             player.teleportTo(before.level(), before.pos().x, before.pos().y, before.pos().z, before.yaw(), 0f);
@@ -404,7 +451,7 @@ public final class PrestigeActions {
             return;
         }
         TeamPrestige team = mine.data();
-        if (team.home == null && team.runs == 0 && !Hub.contains(player) && !PrestigeData.get(player.server).startInHub) {
+        if (team.home == null && team.runs == 0 && team.deleted == 0 && !Hub.contains(player) && !PrestigeData.get(player.server).startInHub) {
             if (player.level() != player.server.overworld() || !player.onGround()) {
                 tell(player, "stand_at_home");
                 return;

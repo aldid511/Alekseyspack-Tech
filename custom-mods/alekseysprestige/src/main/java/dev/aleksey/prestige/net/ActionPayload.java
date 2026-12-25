@@ -7,7 +7,7 @@ import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 
 /** Client to server: a button in one of the prestige windows. The server checks everything. */
 public record ActionPayload(Action action, String id) implements CustomPacketPayload {
-    public enum Action { PRESTIGE, BUY_KEY, BUY_ISLAND, CLOSE_SHOP, CHOOSE_ISLAND, ASK_ISLAND }
+    public enum Action { PRESTIGE, BUY_KEY, BUY_ISLAND, CLOSE_SHOP, CHOOSE_ISLAND, ASK_ISLAND, DELETE_ISLAND }
 
     public static final Type<ActionPayload> TYPE = new Type<>(AlekseysPrestige.id("action"));
     public static final StreamCodec<FriendlyByteBuf, ActionPayload> CODEC = StreamCodec.of((buf, p) -> {

@@ -120,6 +120,7 @@ public final class PrestigeEvents {
             PrestigeData data = PrestigeData.get(server);
             boolean firstTime = !data.members.containsKey(player.getUUID());
             PrestigeActions.catchUp(player, mine);
+            PrestigeActions.moveOff(player, mine.data());
             if (firstTime) PrestigeActions.giveQuestBook(player);
             if (firstTime && data.startInHub && !Hub.contains(player)) PrestigeActions.toHub(player, false);
             Teams.syncStages(mine);
