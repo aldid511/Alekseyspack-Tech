@@ -93,6 +93,7 @@ public final class DungeonTest {
         return m;
     }
     private static LivingEntity boss;
+    private static void sprint(MinecraftServer s) { s.getCommands().performPrefixedCommand(s.createCommandSourceStack(), "tick sprint 1150"); }
     private static void heal() { for (ServerPlayer p : P) if (p != null && p.isAlive()) { p.setHealth(p.getMaxHealth()); p.invulnerableTime = 0; } }
 
     @SubscribeEvent(priority = EventPriority.HIGHEST)
@@ -131,7 +132,7 @@ public final class DungeonTest {
             case 6 -> { check("/hub arrives", Hub.contains(P[0])); P[0].setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Depths.RECALL.get()));
                 Depths.RECALL.get().use(P[0].level(), P[0], InteractionHand.MAIN_HAND); return 30; }
             case 7 -> { check("recall waits", Hub.contains(P[0])); P[0].hurt(P[0].damageSources().generic(), 2); return 45; }
-            case 8 -> { check("recall leads home after a hit", home(0)); gate(0, 2); return 10; }
+            case 8 -> { check("recall leads home after a hit", home(0)); gate(0, 2); return 45; }
             case 9 -> { check("tier 2 is locked", !in(0)); gate(0, 1); return 45; }
             case 10 -> { check("Anna goes in early", in(0) && !in(1)); first = visit(1).arrival; gate(0, 0); return 45; }
             case 11 -> { check("out to bank", !in(0) && visit(1) != null); gate(0, 1); gate(1, 1); return 45; }
@@ -162,8 +163,8 @@ public final class DungeonTest {
             case 30 -> { check("the last death before the boss wipes it", visit(2) == null); respawn(server, 1); return 45; }
             case 31 -> { gate(0, 2); return 60; }
             case 32 -> { check("new tier 2", in(0) && !visit(2).arrival.equals(first)); boss = guardian(0, Dungeon.PYROMANCER_TOWER);
-                boss.hurt(P[0].damageSources().playerAttack(P[0]), 1); check("fight", visit(2).isFight()); quit(0); return 1200; }
-            case 33 -> { check("a minute offline is fine", visit(2) != null && visit(2).isFight()); return 1300; }
+                boss.hurt(P[0].damageSources().playerAttack(P[0]), 1); check("fight", visit(2).isFight()); quit(0); sprint(server); return 1200; }
+            case 33 -> { check("a minute offline is fine", visit(2) != null && visit(2).isFight()); sprint(server); return 1300; }
             case 34 -> { check("two minutes offline lose it", visit(2) == null); join(server, 0); return 60; }
             case 35 -> { check("Anna wakes up at home", home(0)); run(server, 0, "testkit 1"); return 60; }
             case 36 -> { check("testkit gives a fresh one, tier 2 stays open", in(0) && !visit(1).done && team().fallen.contains("mangrove_hut"));

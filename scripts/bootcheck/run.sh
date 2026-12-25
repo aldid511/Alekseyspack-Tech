@@ -18,7 +18,7 @@ files() { (cd world/dimensions/alekseysprestige/depths && find . -name '*.mca' -
 for run in 1 2; do
   L=/tmp/work/run$run.log; rm -f con; mkfifo con; exec 3<>con
   DGTEST=$run ./run.sh nogui < con > $L 2>&1 & P=$!
-  for _ in $(seq 400); do grep -q 'DG DONE' $L && break; kill -0 $P 2>/dev/null || break; sleep 1; done
+  for _ in $(seq 400); do grep -q ' DG t=.* DONE' $L && break; kill -0 $P 2>/dev/null || break; sleep 1; done
   echo stop >&3; for _ in $(seq 90); do kill -0 $P 2>/dev/null || break; sleep 1; done; kill -9 $P 2>/dev/null
   files $run
   grep ' DG ' $L | sed 's/.*DG /DG /' | cut -c1-400 > /tmp/dg$run.txt
