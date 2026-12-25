@@ -10,6 +10,18 @@ cp "$ROOT/scripts/gametest/visit_hub.js" kubejs/server_scripts/
 want="$(grep '^mod_version=' "$ROOT/custom-mods/alekseysprestige/gradle.properties" | cut -d= -f2)"
 got="$(python3 -c 'import json, sys; print(json.load(open(sys.argv[1]))["release"]["version"])' config/alekseysprestige/debug_worlds.json)"
 [ "$want" = "$got" ] || fail "The release debug world is for $got, not $want. Update \"release\" in config/alekseysprestige/debug_worlds.json"
+# Stand-in worlds, to check what making a debug world deletes: only "Debug old" may go.
+python3 - <<'P'
+import json, os, nbtlib
+for folder, name, created in [('Debug old', 'Debug old', 1), ('Debug newer', 'Debug newer', 2),
+                              ('Debug kept', 'Full playtest 2', 0), ('Full playtest', 'Full playtest', None)]:
+    os.makedirs(f'saves/{folder}')
+    data = nbtlib.Compound({'LevelName': nbtlib.String(name)})
+    nbtlib.File({'Data': data}, gzipped=True).save(f'saves/{folder}/level.dat')
+    if created is not None:
+        with open(f'saves/{folder}/alekseys_debug.json', 'w') as marker:
+            json.dump({'folder': folder, 'created': created, 'done': True}, marker)
+P
 printf '%s\n' onboardAccessibility:false narrator:0 renderDistance:6 simulationDistance:5 maxFps:30 \
   pauseOnLostFocus:false fullscreen:false tutorialStep:none joinedFirstServer:true > options.txt
 export DISPLAY=:99
@@ -26,6 +38,10 @@ wait_for 'Render thread.*\[CHAT\] gametest hub: ' 300 "the hub trip is over"
 grep -q 'gametest hub: true' "$LOG" || fail "/hub did not take the player to the hub"
 wait_for 'Render thread.*\[CHAT\] gametest end' 180 "the game still draws after a while in the hub"
 alive "standing in the hub"
+[ ! -e "saves/Debug old" ] || fail "The oldest debug world was not deleted"
+for kept in "Debug newer" "Debug kept" "Full playtest"; do
+  [ -e "saves/$kept/level.dat" ] || fail "Making a debug world deleted '$kept'"
+done
 check_log
 kill $PID 2>/dev/null || true
 pass "the game started, made the debug world and drew the hub."
