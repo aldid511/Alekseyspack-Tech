@@ -38,7 +38,7 @@ The following paths are **overwritten by generators**. Always edit the generator
 | `docs/hub/hub-plan.svg` | `scripts/islands/hub_plan.py` | `python3 scripts/islands/hub_plan.py` |
 | `custom-mods/alekseysprestige/src/main/resources/data/alekseysprestige/structure/hub.nbt` | `scripts/islands/hub.py` (reads the two above) | `python3 scripts/islands/hub.py` |
 | `server/datapack/**`, `server/STORE-COMMANDS.md` | `server/cosmetics.json` & `server/gen_cosmetics.py` | `python3 server/gen_cosmetics.py` |
-| `index.toml` & `pack.toml` `[index] hash` | `.packwizignore` + tracked pack files | `packwiz refresh` (plus `preserve.py` if `saves/` changed) |
+| `index.toml` & `pack.toml` `[index] hash` | `.packwizignore` + tracked pack files | `packwiz refresh` |
 
 ### Critical FTB Quests Invariants
 - **Quest ID stability:** IDs derive from `chapter_filename + quest_key`. Never rename an existing quest key or chapter filename once players have progress, or their progress resets.
@@ -59,14 +59,7 @@ When splitting tasks across parallel workers (`/swarm`, `/teamwork`, or backgrou
 ### Conflict-Free Versioning Rules
 1. **Compile on GitHub:** Push Java changes to a work branch. `custom-mods.yml` compiles every push that touches `custom-mods/`; read the result before going on. Never merge or build on a commit that didn't compile. Compiling locally is fine where the Maven hosts can be reached, but never needed.
 2. **Defer `packwiz refresh` and `mod_version` bumps to the final integration/verifier step:** Parallel workers touching `index.toml`, `pack.toml`, or `mod_version` will collide. Let `@verifier` (or the final commit before PR) run generators + `packwiz refresh` once.
-3. **Preserve test-world flags:** If `saves/TechTest/` is touched, run:
-   ```bash
-   packwiz refresh
-   python3 scripts/test-worlds/preserve.py index.toml "saves/TechTest/"
-   packwiz refresh
-   ```
-   so `preserve = true` stays set on `saves/TechTest/**` (preventing Prism Launcher from wiping player test worlds).
-4. **Keep `.packwizignore` strict:** Repo-level dev files (`AGENTS.md`, `CLAUDE.md`, `.agents/**`, `custom-mods/**`, `scripts/**`, `server/**`, `docs/**`) must stay in `.packwizignore` so they never leak into players' `.minecraft/` folders via `index.toml`.
+3. **Keep `.packwizignore` strict:** Repo-level dev files (`AGENTS.md`, `CLAUDE.md`, `.agents/**`, `custom-mods/**`, `scripts/**`, `server/**`, `docs/**`) must stay in `.packwizignore` so they never leak into players' `.minecraft/` folders via `index.toml`.
 
 ### Version Notes
 - Each minor version has one file, `docs/versions/<major>.<minor>.md` (`0.1.md`, `0.2.md`, ...). Create it when work on that version starts.
@@ -75,12 +68,15 @@ When splitting tasks across parallel workers (`/swarm`, `/teamwork`, or backgrou
 ## 4. Verification Checklist Before Opening/Merging a PR
 
 ### Game tests
-`.github/workflows/game-tests.yml` runs on every pull request. If `custom-mods/`, `mods/`, `kubejs/` or the loader version changed, it compiles the mod, starts the pack on a new server, and starts the real game, opens the test world and goes to the hub. Otherwise it passes right away.
+`.github/workflows/game-tests.yml` runs on every pull request. If `custom-mods/`, `mods/`, `kubejs/` or the loader version changed, it compiles the mod, starts the pack on a new server, and starts the real game, makes the release's debug world and goes to the hub. Otherwise it passes right away.
 - **Never merge while the "Game tests" check is failing or running.** The reason for a failure is at the end of the failed job's log.
 - A new `mod_version` on `main` is published only after the same tests pass there.
 - They catch crashes, a game that hangs, errors from our mod, and KubeJS scripts or recipes that don't load. They don't judge how anything looks or plays, so that still goes on the playtest list.
 - If a change moves the hub or renames `/hub`, update `scripts/gametest/visit_hub.js` in the same PR.
-- Run "Sync mods" and "Generate test worlds" on a work branch, never on `main`.
+- Run "Sync mods" on a work branch, never on `main`.
+
+### Debug world for the release
+No world is shipped. The "New debug world" button on the title screen makes one on the player's PC from `config/alekseysprestige/debug_worlds.json`. In every release, rewrite its `release` entry for what changed: `version` (must equal `mod_version`, the game tests check it), a one-line `description`, `mode`, `island`, the `commands` that set the test up, and `notes` saying what to try. The client game test builds that world and fails if a command doesn't run. A change with no new `mod_version` can update the entry too.
 
 ### Before the PR
 ```bash
@@ -92,9 +88,7 @@ python3 scripts/gen-ma-mutations.py
 python3 scripts/islands/gen_islands.py
 python3 scripts/islands/gen_unlock_islands.py
 
-# 3. Refresh Packwiz index and preserve TechTest world entries
-packwiz refresh
-python3 scripts/test-worlds/preserve.py index.toml "saves/TechTest/"
+# 3. Refresh Packwiz index
 packwiz refresh
 
 # 4. Sanity-check index.toml contains zero dev/agent paths

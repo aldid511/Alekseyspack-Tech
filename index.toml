@@ -5,6 +5,10 @@ file = "config/ProjectE/custom_emc.json"
 hash = "c0b98b379e9a6ffc82965ded46aa8d11fd346aafd75e36d6f8b4b0d729aad186"
 
 [[files]]
+file = "config/alekseysprestige/debug_worlds.json"
+hash = "cad1e4b7c99e4080fd2195941b28249929d4233d406252bc5b039311a1546a47"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "9d172b7b6ce5e3b90553cb801af88f016889977960539b73d2beb45e3f23a14e"
 
@@ -1435,136 +1439,6 @@ metafile = true
 file = "mods/xaeros-world-map.pw.toml"
 hash = "3a8e91aecdb602039ba1f7445bbf6b64cc5a46344339a3ffaf3b2e3eb2f5bcbc"
 metafile = true
-
-[[files]]
-file = "saves/TechTest/DIM-1/data/brandonscore_world_entity.dat"
-hash = "a9b0287e6fbb465a604fc9adc03a506295e7a98c1c29d397bf32ec2ffbb64f04"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/DIM-1/data/neoforge_data_attachments.dat"
-hash = "908fa80717a7ed4aaf7685bb5f3495b0da51fdcbeaf7db5cf265368dff9eb924"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/DIM-1/data/raids.dat"
-hash = "5f3af2cf05da8981afc2d5f02184cb4a9566fb48078834e6f9ece37c5b014c3f"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/DIM1/data/brandonscore_world_entity.dat"
-hash = "a9b0287e6fbb465a604fc9adc03a506295e7a98c1c29d397bf32ec2ffbb64f04"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/DIM1/data/neoforge_data_attachments.dat"
-hash = "908fa80717a7ed4aaf7685bb5f3495b0da51fdcbeaf7db5cf265368dff9eb924"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/DIM1/data/raids_end.dat"
-hash = "5f3af2cf05da8981afc2d5f02184cb4a9566fb48078834e6f9ece37c5b014c3f"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/data/RFToolsDimensions.dat"
-hash = "f07eba5df0f4712d3bf52fffe206aff9d92b0bcffd7ff8e3da71bc13bb61415c"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/data/brandonscore_world_entity.dat"
-hash = "a9b0287e6fbb465a604fc9adc03a506295e7a98c1c29d397bf32ec2ffbb64f04"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/data/neoforge_data_attachments.dat"
-hash = "908fa80717a7ed4aaf7685bb5f3495b0da51fdcbeaf7db5cf265368dff9eb924"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/data/raids.dat"
-hash = "5f3af2cf05da8981afc2d5f02184cb4a9566fb48078834e6f9ece37c5b014c3f"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/data/rftoolsdim_block_knowledge.dat"
-hash = "4f9bb8b75460af2b53f98b70fefffdd757d745e37dd2df310e2bea74f83077ce"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/data/skyblockbuilder/main.dat"
-hash = "5ba505c326c01c7e292644e8ea45a9e3baee3fda09c16dc8eb93871fd1c63323"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/data/skyblockbuilder/template.dat"
-hash = "911cc0f4ee597a3ebb0cdb37822b7e7c47852d082bcfeeb56abf635268a0fca6"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/datapacks/test_world/data/test_world/advancement/welcome.json"
-hash = "3aa14ddd4effbfc93c559ff112ef11a305aa0e18e0398f21cd747c2df0edc7d4"
-
-[[files]]
-file = "saves/TechTest/datapacks/test_world/data/test_world/function/rules.mcfunction"
-hash = "968d3e27fd0685fe1dc00ef0b1a9c5d823615c0e6678990ea1353417e66c22fb"
-
-[[files]]
-file = "saves/TechTest/datapacks/test_world/data/test_world/function/setup.mcfunction"
-hash = "3efbcee659b798e98c9eb6f317566422bf155ed2c1712a65f78bb257b6ec8fdf"
-
-[[files]]
-file = "saves/TechTest/datapacks/test_world/data/test_world/function/welcome.mcfunction"
-hash = "96b2b1144be62121f416bbf459d43f719d68df8057246b9b7df070ba95103ad5"
-
-[[files]]
-file = "saves/TechTest/datapacks/test_world/pack.mcmeta"
-hash = "cacd371d5dfa2fe9b5be046a46231a5a549ef50ce5762b5882403530bbb950c1"
-
-[[files]]
-file = "saves/TechTest/dimensions/ae2/spatial_storage/data/brandonscore_world_entity.dat"
-hash = "a9b0287e6fbb465a604fc9adc03a506295e7a98c1c29d397bf32ec2ffbb64f04"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/dimensions/ae2/spatial_storage/data/neoforge_data_attachments.dat"
-hash = "908fa80717a7ed4aaf7685bb5f3495b0da51fdcbeaf7db5cf265368dff9eb924"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/dimensions/ae2/spatial_storage/data/raids.dat"
-hash = "5f3af2cf05da8981afc2d5f02184cb4a9566fb48078834e6f9ece37c5b014c3f"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/level.dat"
-hash = "f972a5ee740268b7d6a7666173d6e83d4c37a5732cc2dcb15adecfb5fc88bf0f"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/region/r.-1.-1.mca"
-hash = "6efaf4244fddab5be7c873079e05b4ac4fe973571c1425cfdff3266b512759fb"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/region/r.-1.0.mca"
-hash = "980b31f8b56e960cb917e3295be074fb9c0fbaf35bc4a923b05c9059c87e6458"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/region/r.0.-1.mca"
-hash = "0401f25e425d73824c0fce0060e71b41fe1c43dc2f08da7a7e6e50bfa3d301b3"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/region/r.0.0.mca"
-hash = "f0ce3ae1793e5beca6400257ea777e99be0d7d538bea509528b165e97ff70526"
-preserve = true
-
-[[files]]
-file = "saves/TechTest/serverconfig/readme.txt"
-hash = "b1022ab932f8f0ea0cf78d9f312e95b85a4f96f59ca430e63f9a435e512d1186"
-preserve = true
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt"

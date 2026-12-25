@@ -70,6 +70,11 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - Players never see raw commands, category ids or stage ids.
 - There are extra chapters, including quality-of-life ones (storage, movement, building) with mods to match.
 
+**Debug worlds** (2026-12-25)
+- A "New debug world" button on the title screen makes a fresh world on the player's PC, from general presets. No world is shipped with the pack; Tech Test is gone.
+- Every release also has its own debug world setup for what changed, written during the release work.
+- Making one deletes older debug worlds and keeps the 2 newest. Other worlds, such as "Full playtest", are never touched.
+
 ## Not decided yet
 
 Build the suggestion until Aleksey says otherwise, and say so in the PR. The suggestions are Claude's, mostly from the [design doc](https://claude.ai/artifact/QTMD3edY717Tm3BopAF3fr).

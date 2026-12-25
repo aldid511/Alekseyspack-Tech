@@ -2,7 +2,7 @@
 // It sends the player to the hub, then says in chat where they are and, later, that the game still runs.
 PlayerEvents.loggedIn(event => {
   const { player, server } = event
-  // The world needs a while to draw its first frames on a machine without a graphics card.
+  // After the debug world's own setup, and time to draw on a machine without a graphics card.
   server.scheduleInTicks(600, () => {
     player.runCommandSilent('hub')
     server.scheduleInTicks(400, () => {

@@ -1,0 +1,51 @@
+{
+  "release": {
+    "version": "0.1.20",
+    "name": "This release",
+    "description": "Dungeon wipes and boss lockdown.",
+    "mode": "survival",
+    "island": true,
+    "commands": ["testkit 1"],
+    "notes": [
+      "You are in dungeon I with its test gear. /testkit 2 takes you to the next one.",
+      "Die before the boss: the dungeon should be wiped and your dropped gear lost.",
+      "Leave or die during the boss fight: the gate should stay locked for you."
+    ]
+  },
+  "presets": [
+    {
+      "id": "sandbox",
+      "name": "Sandbox",
+      "description": "A new island in creative. Always day, no mobs.",
+      "mode": "creative",
+      "island": true,
+      "commands": ["gamerule doDaylightCycle false", "gamerule doWeatherCycle false", "gamerule doMobSpawning false", "time set noon"]
+    },
+    {
+      "id": "hub",
+      "name": "Hub and lab",
+      "description": "In the hub with Quintessence and prestige points.",
+      "mode": "survival",
+      "commands": ["prestige essence 1000000", "prestige award 100"],
+      "notes": ["/lab opens the lab. P opens the prestige window."]
+    },
+    {
+      "id": "dungeons",
+      "name": "Dungeons",
+      "description": "Pick a tier and arrive with its test gear.",
+      "mode": "survival",
+      "island": true,
+      "tiers": true,
+      "commands": ["testkit {tier}"]
+    },
+    {
+      "id": "endgame",
+      "name": "Endgame",
+      "description": "Ready to try the finale.",
+      "mode": "creative",
+      "island": true,
+      "commands": ["prestige award 1000"],
+      "notes": ["Type /prestige finale to see the ending. /prestige epilogue plays it again."]
+    }
+  ]
+}

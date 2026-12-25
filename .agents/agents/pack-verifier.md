@@ -3,8 +3,7 @@ name: pack-verifier
 description: >-
   Verifier subagent for Alekseyspack: Tech. Checks the mod build and game tests on GitHub,
   re-runs Python generators to check for stale outputs, refreshes the Packwiz
-  index while preserving TechTest world flags, and verifies zero dev files
-  leaked into index.toml.
+  index, and verifies zero dev files leaked into index.toml.
 subagent: true
 mainAgent: false
 model: inherit
@@ -25,10 +24,8 @@ Run these checks in order from the repository root and report concise pass/fail 
    python3 scripts/gen-ma-mutations.py
    python3 scripts/islands/gen_islands.py
    ```
-3. **Refresh Packwiz index & enforce `preserve = true` on `saves/TechTest/`**:
+3. **Refresh Packwiz index**:
    ```bash
-   packwiz refresh
-   python3 scripts/test-worlds/preserve.py index.toml "saves/TechTest/"
    packwiz refresh
    ```
 4. **Check `.packwizignore` hygiene**:

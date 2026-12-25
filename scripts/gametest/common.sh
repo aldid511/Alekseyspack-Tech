@@ -6,12 +6,12 @@ LOG="${RUNNER_TEMP:-/tmp}/game.log"
 NEO="$(grep '^neoforge' "$ROOT/pack.toml" | cut -d'"' -f2)"
 PID=
 
-# Swaps the pack's released mod for the one under test, and starts from the repository's test world.
+# Swaps the pack's released mod for the one under test, and starts with no worlds.
 prepare() { # mod jar
   rm -f "$GAME"/mods/alekseysprestige-*.jar
   cp "$1" "$GAME/mods/"
   rm -rf "$GAME/saves" "$GAME/crash-reports"
-  cp -r "$ROOT/saves" "$GAME/"
+  mkdir -p "$GAME/saves"
 }
 
 # Prints why the test failed in the run itself, then stops it.

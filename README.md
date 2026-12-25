@@ -17,7 +17,7 @@ mods.txt               the wishlist of mods for this pack
 mods/*.pw.toml         one file per mod (download source + hash), written by packwiz
 config/                config overrides (FTB Quests, Skyblock Builder)
 kubejs/                KubeJS scripts, AgriCraft mutations, lab recipes, quest banner art
-saves/TechTest/        ready-made Skyblock test world
+config/alekseysprestige/debug_worlds.json  setups for the "New debug world" button
 custom-mods/
   alekseysprestige/    Aleksey's Prestige NeoForge Java 21 mod (team prestige points, key shop, hub)
 scripts/
