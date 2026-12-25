@@ -974,6 +974,14 @@ file = "kubejs/data/alekseysprestige/prestige_shop.json"
 hash = "c08d3b45beebf7f75e8e435efc3d160f0db1913b0288e765122c255e1415d3a4"
 
 [[files]]
+file = "kubejs/data/mekanism/data_maps/damage_type/mekasuit_absorption.json"
+hash = "d4494117c3b7239f7c12c64b4a0969b40a9c893c719b67a7271a7ef76d235f17"
+
+[[files]]
+file = "kubejs/data/mekanism/tags/damage_type/mekasuit_always_supported.json"
+hash = "0191f66600698c1058b0b48684d61d3daccdef77e2dfc055f05126874e1d8204"
+
+[[files]]
 file = "kubejs/server_scripts/cobblegen.js"
 hash = "92f5c4d085c37fbd8b4d856e4a1655874ebd5fec8f015be7363f6e4175d8ba15"
 
@@ -996,6 +1004,10 @@ hash = "552a66ab10e09bb01a3fda182ec8b20a96543d072b8730f0be089928dcd7b92d"
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
 hash = "e345331048c569f261241adf7a0a7db932a9a704fd1e76e2ebcddfe3c0b01371"
+
+[[files]]
+file = "kubejs/server_scripts/suits.js"
+hash = "a34ff927e8d77b0143222fe4520a60d143aa0c287cf930a80002b35fd29a4175"
 
 [[files]]
 file = "kubejs/server_scripts/tribute_recipes.js"

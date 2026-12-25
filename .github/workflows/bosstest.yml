@@ -1,0 +1,26 @@
+name: Boss test (temporary)
+on:
+  push:
+    branches: [claude/project-thread-3r3dzi]
+    paths: ['scripts/bosstest/**']
+permissions:
+  contents: read
+jobs:
+  boss:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: 21}
+      - uses: actions/setup-go@v5
+        with: {go-version: stable, cache: false}
+      - run: |
+          go install github.com/packwiz/packwiz@latest
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+      - uses: actions/cache/restore@v4
+        with:
+          path: /tmp/pack/game
+          key: pack-server-${{ hashFiles('mods/*.pw.toml') }}
+          restore-keys: pack-server-
+      - run: cp scripts/bosstest/BossTest.java custom-mods/alekseysprestige/src/main/java/dev/aleksey/prestige/ && bash scripts/bosstest/run.sh
