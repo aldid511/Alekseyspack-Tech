@@ -1,0 +1,5 @@
+key_key.craftingtweaks.compress_one:key.keyboard.unknown
+key_key.craftingtweaks.compress_stack:key.keyboard.k
+key_key.craftingtweaks.decompress_stack:key.keyboard.k:CONTROL
+key_key.craftingtweaks.decompress_all:key.keyboard.k:ALT
+key_key.craftingtweaks.refill_last_stack:key.keyboard.unknown

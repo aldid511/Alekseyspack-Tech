@@ -2,8 +2,6 @@ package dev.aleksey.prestige.client;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Map;
-import java.util.TreeMap;
 
 import dev.aleksey.prestige.AlekseysPrestige;
 import dev.emi.emi.api.EmiEntrypoint;
@@ -49,24 +47,22 @@ public class CompostEmiPlugin implements EmiPlugin {
             registry.addWorkstation(category, barrel);
             registry.addWorkstation(category, barrel("stone_barrel"));
 
-            // One page for each number of items it takes to fill the barrel.
-            Map<Integer, List<ItemStack>> byCount = new TreeMap<>();
+            // One page, like other recipes: the input slot goes through everything that composts,
+            // and its number is how many of that item fill the barrel.
+            List<EmiStack> stacks = new ArrayList<>();
             for (RecipeHolder<BarrelCompostRecipe> holder
                     : registry.getRecipeManager().getAllRecipesFor(ERecipeTypes.BARREL_COMPOST.get())) {
                 BarrelCompostRecipe recipe = holder.value();
                 if (recipe.getVolume() > 0) {
                     int count = Math.ceilDiv(FULL, recipe.getVolume());
-                    byCount.computeIfAbsent(count, key -> new ArrayList<>())
-                            .addAll(List.of(recipe.ingredient().getItems()));
+                    for (ItemStack item : recipe.ingredient().getItems()) {
+                        stacks.add(EmiStack.of(item, count));
+                    }
                 }
             }
-            byCount.forEach((count, items) -> {
-                if (!items.isEmpty()) {
-                    List<EmiStack> stacks = items.stream().map(stack -> EmiStack.of(stack, count)).toList();
-                    registry.addRecipe(new Recipe(category, id("/composting/" + count),
-                            EmiIngredient.of(stacks, count), count));
-                }
-            });
+            if (!stacks.isEmpty()) {
+                registry.addRecipe(new Recipe(category, id("/composting"), stacks));
+            }
         }
 
         private static EmiStack barrel(String name) {
@@ -78,7 +74,7 @@ public class CompostEmiPlugin implements EmiPlugin {
         }
     }
 
-    private record Recipe(EmiRecipeCategory category, ResourceLocation id, EmiIngredient input, int count)
+    private record Recipe(EmiRecipeCategory category, ResourceLocation id, List<EmiStack> stacks)
             implements EmiRecipe {
         @Override
         public EmiRecipeCategory getCategory() {
@@ -92,12 +88,18 @@ public class CompostEmiPlugin implements EmiPlugin {
 
         @Override
         public List<EmiIngredient> getInputs() {
-            return List.of(input);
+            return List.of(EmiIngredient.of(stacks));
         }
 
         @Override
         public List<EmiStack> getOutputs() {
             return List.of(EmiStack.of(Items.DIRT));
+        }
+
+        @Override
+        public boolean supportsRecipeTree() {
+            // The number needed differs from item to item.
+            return false;
         }
 
         @Override
@@ -107,16 +109,14 @@ public class CompostEmiPlugin implements EmiPlugin {
 
         @Override
         public int getDisplayHeight() {
-            return 30;
+            return 18;
         }
 
         @Override
         public void addWidgets(WidgetHolder widgets) {
-            widgets.addSlot(input, 0, 0);
+            widgets.addGeneratedSlot(random -> stacks.get(random.nextInt(stacks.size())), id.hashCode(), 0, 0);
             widgets.addFillingArrow(26, 1, 10000);
             widgets.addSlot(EmiStack.of(Items.DIRT), 58, 0).recipeContext(this);
-            widgets.addText(Component.translatable("emi.alekseysprestige.composting.fill", count),
-                    0, 21, 0xff808080, false);
         }
     }
 }
