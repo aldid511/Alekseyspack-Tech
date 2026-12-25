@@ -1066,36 +1066,116 @@ file = "kubejs/data/alekseyspack/agricraft/mutations/zombie.json"
 hash = "45b1b97d7a98cac00abbde9cc8daecf1967a26c49e1421a66cba43aef3a3769a"
 
 [[files]]
+file = "kubejs/data/alekseyspack/recipe/compressed_sieve/crushed_end_stone_diamond_dimensional_shard.json"
+hash = "3c3ddeb467de4e1e08221e6d3c4fc35093a21771fc4a4e49b6b3257a120bbb9b"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/compressed_sieve/crushed_end_stone_netherite_dimensional_shard.json"
+hash = "6cf98663ed5d1227f8bf60c4622a8ef89e295a54d65f1307295718dbcffe5534"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/compressed_sieve/crushed_netherrack_diamond_dimensional_shard.json"
+hash = "e97c9f06a2ac1d6a1fe2893dc81df995d78afac705b043f55b8afa9bad902ad6"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/compressed_sieve/crushed_netherrack_netherite_dimensional_shard.json"
+hash = "3eb664b743934458bd70cafaa86902272debbfff1751bfc2881d824d04f84448"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/compressed_sieve/dirt_diamond_inferium.json"
+hash = "acc3acb3bb5b9424f3cc479689b25680d7b24bd3599dd837a1b46f00307e2d64"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/compressed_sieve/dirt_flint_inferium.json"
+hash = "4b81f57f5d23621943885695214733a6dd39d51a019dfb4c6bdd86146b6d20f7"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/compressed_sieve/dirt_golden_inferium.json"
+hash = "202843e03fde637eacf9bb0eec4e6b7944857222657ff6c799ea9e910f0cd0c6"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/compressed_sieve/dirt_iron_inferium.json"
+hash = "287bba3d9f334b3f162701a7dbf98975dcb4e98972d8a6d7924f594bd945238b"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/compressed_sieve/dirt_netherite_inferium.json"
+hash = "cbea5629396c1443af716e217a1cc3ffa4b65dfd492a470e71bf19886560e502"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/compressed_sieve/dirt_string_inferium.json"
+hash = "e1f6512c89bd68505c06e9c467ab29b5ff29f2e399b2fcc9bf9e8572a47d3d59"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/compressed_sieve/gravel_diamond_prosperity.json"
+hash = "0077bf3caab88037c94095e00ca3ce4daf318a86ad644595319942f02e0d2b6a"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/compressed_sieve/gravel_golden_prosperity.json"
+hash = "55b4101b9f58588fb0495eeef8e011e96b24bcc65e3b6c65d5a01af85ca3a515"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/compressed_sieve/gravel_iron_prosperity.json"
+hash = "0bb6ac95ab020b6c3c80f7afbbc4598e442540941c2b38a65ca8f96743ae4570"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/compressed_sieve/gravel_netherite_prosperity.json"
+hash = "537c3528ebc71143e9376e0519ea2da8c9d89cefc452dc9de6a1eff99fea4270"
+
+[[files]]
 file = "kubejs/data/alekseyspack/recipe/sieve/crushed_end_stone_diamond_dimensional_shard.json"
 hash = "428c7737fa1ed953c8bf9e70f4eee80f98d9b570fee6eb1859e48bbc173be533"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/sieve/crushed_end_stone_netherite_dimensional_shard.json"
+hash = "65b925ad6ceca59b1aa52d8087d825391e06be9adb60691f3a57367e50f51af1"
 
 [[files]]
 file = "kubejs/data/alekseyspack/recipe/sieve/crushed_netherrack_diamond_dimensional_shard.json"
 hash = "a8023e34f71dd44cfd8d36448a8ed8a6c46a1da22c7d1206562dd8be81dd2343"
 
 [[files]]
+file = "kubejs/data/alekseyspack/recipe/sieve/crushed_netherrack_netherite_dimensional_shard.json"
+hash = "8dbf5d040f6533be4f42b114fda7a03345ab1da9cb26c26a9ccb3b319ed8707e"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/sieve/dirt_diamond_inferium.json"
+hash = "f8ca4bdf07ca41b84bf7d74f70295b051b8f035fecbd22ff2733c288a4d64d55"
+
+[[files]]
 file = "kubejs/data/alekseyspack/recipe/sieve/dirt_flint_inferium.json"
-hash = "8b9e8ffbbdabbc440e484a1790b9b4d73587c8ff788172009b4a7f905284c5a8"
+hash = "9b732a933e872063908e796a273642ff029b70367a3ec09f3fa2443be3635fa0"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/sieve/dirt_golden_inferium.json"
+hash = "87dee07dd23eda3fe66b65e94ae7e8bab9e26259717ac78dcecb313ebf6d482c"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/sieve/dirt_iron_inferium.json"
+hash = "bd0da5f5770cbc722ab7762c737d580a990faeebfd9b9d3752225a2d613b3978"
+
+[[files]]
+file = "kubejs/data/alekseyspack/recipe/sieve/dirt_netherite_inferium.json"
+hash = "69343d3b40ff67af153446abbfc6e99a1f1f388cdaac4b7ec7a1bfd5494599af"
 
 [[files]]
 file = "kubejs/data/alekseyspack/recipe/sieve/dirt_string_inferium.json"
-hash = "88458079e794c46c43c16eed239f2cc64aa92bfdf1e64834fd7e293ec53db859"
+hash = "03567cdc6e93444632f51086eeafbab0606fa8b7a7f88cc8554ca96b2bb75a2d"
 
 [[files]]
 file = "kubejs/data/alekseyspack/recipe/sieve/gravel_diamond_prosperity.json"
-hash = "9974bea420a9290141e435b102dd206f9bc8437d939168b75dbb361d2909f319"
+hash = "21992e90fc45f8f30539034d4ffca3fb196f4a32b4ee6dc69c59f320b4a88450"
 
 [[files]]
 file = "kubejs/data/alekseyspack/recipe/sieve/gravel_golden_prosperity.json"
-hash = "6aadc53abd8861e4dbe2eacbd868d0dd629d45e92a820114a316621fbf9e0cf8"
+hash = "121ea859e033d29d9535fe3ef8a17e894cfc5191bf44ccd5b46e94852160cea7"
 
 [[files]]
 file = "kubejs/data/alekseyspack/recipe/sieve/gravel_iron_prosperity.json"
-hash = "fc30eb1a084a1766889dae56f936693e9933c2a452e07ce8d240ff2e7dfb32e9"
+hash = "f8ce43d8e77149b0eafe8e94aac6a673eb14997f190ce562ccd285908c4a5ac3"
 
 [[files]]
 file = "kubejs/data/alekseyspack/recipe/sieve/gravel_netherite_prosperity.json"
-hash = "1b0e157ff4ca8dee9f3fac57018f43571f6c3b206afa231f5e5b1d9f317a375c"
+hash = "656ea9d34f8f424ea348d01cbb7d4dc6e41a5f87304e8e29eaf5f0ad9fde2047"
 
 [[files]]
 file = "kubejs/data/alekseyspack/structure/islands/broken_ring.nbt"
