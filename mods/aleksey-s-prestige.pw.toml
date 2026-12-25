@@ -1,8 +1,8 @@
 name = "Aleksey's Prestige"
-filename = "alekseysprestige-0.1.20.jar"
+filename = "alekseysprestige-0.1.21.jar"
 side = "both"
 
 [download]
-url = "https://github.com/aldid511/Alekseyspack-Tech/releases/download/alekseysprestige-v0.1.20/alekseysprestige-0.1.20.jar"
+url = "https://github.com/aldid511/Alekseyspack-Tech/releases/download/alekseysprestige-v0.1.21/alekseysprestige-0.1.21.jar"
 hash-format = "sha256"
-hash = "3fa127a109cdde12a9634de669bc25aa5e80f6ca0583edf7e47d1ed371c4f396"
+hash = "e8386276352123895365afc712f5a5a53f3f6c62680a7d175fdde5e49dfa449f"
