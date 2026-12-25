@@ -1,7 +1,0 @@
-{
-  "name": "Framed blocks",
-  "id": "alekseyspack:framed_blocks",
-  "includes": [
-    "#item:alekseyspack:emi/framed_blocks"
-  ]
-}

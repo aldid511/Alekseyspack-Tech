@@ -1,7 +1,0 @@
-{
-  "name": "Shulker boxes",
-  "id": "alekseyspack:shulker_boxes",
-  "includes": [
-    "#item:c:shulker_boxes"
-  ]
-}
