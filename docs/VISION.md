@@ -50,6 +50,9 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - Dungeon Worldgates lead to dungeons in a world of their own, one gate per dungeon in tiers, with a quest for each. There is nothing to mine there: mithril comes from the dungeons.
 - Kept after playing them (2026-12-24): Mangrove Hut, Pyromancer Tower, Evoker Fort, Ice Spider Den, Catacombs, Citadel. Taken out: Impaled Icebreaker, Mountain Tower, Ancient Battleground. No priest houses.
 - L_Ender's Cataclysm fills the open gates (2026-12-24): Ancient Factory, Frosted Prison, Acropolis. Its license is non-commercial, so its author has to agree before the server sells anything. See [WORLDGATES.md](WORLDGATES.md).
+- A failed dungeon is wiped, and the next visit gets a new one. It has failed when every player in it has died (2026-12-25).
+- Before the boss fight, a party can go in and out freely: part of it can go in early, clear up to the boss, leave to bank the loot and come back (2026-12-25).
+- When the boss fight starts, the gates into that dungeon lock. A player who dies or leaves during the fight can't get back in (2026-12-25).
 
 **Quest book and art**
 - New players start with the quest book (2026-12-24). It is given again at the start of each run, since a prestige takes the inventory.
