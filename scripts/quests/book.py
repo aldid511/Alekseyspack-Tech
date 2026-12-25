@@ -187,7 +187,7 @@ c += [
     Q("gravel", "A Pile of Rubble", [item("minecraft:gravel", 32), item("minecraft:sand", 32), item(f"{ED}:dust", 16)], ["hammer"],
       rewards=[xp(3)]),
     Q("sieve", "The Sieve", [any_of("Any wooden sieve", f"{ED}:{{}}_sieve"), any_of("Any mesh", f"{ED}:{{}}_mesh", trees=MESHES)], ["string", "dirt"], shape="hexagon", size=1.5),
-    Q("porcelain", "Porcelain", [item(f"{ED}:porcelain_clay_ball", 8)], ["sieve", "gravel"]),
+    Q("porcelain", "Porcelain", [item(f"{ED}:porcelain_clay_ball", 7)], ["sieve", "gravel"]),
     Q("lava_crucible", "Hot Pot", [item(f"{ED}:porcelain_crucible")], ["porcelain"]),
     Q("cobblegen", "Infinite Rocks", [check()], ["lava_crucible", "water_crucible"], shape="diamond", rewards=[xp(5)]),
 ]

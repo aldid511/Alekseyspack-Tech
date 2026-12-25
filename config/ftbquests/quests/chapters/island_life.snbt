@@ -466,7 +466,7 @@
 			]
 			tasks: [
 				{
-					count: 8L
+					count: 7L
 					id: "5EBA715E05534841"
 					item: {
 						count: 1
