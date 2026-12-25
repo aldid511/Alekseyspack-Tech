@@ -74,6 +74,7 @@ public final class PrestigeSync {
             case CHOOSE_ISLAND -> PrestigeActions.chooseIsland(player, payload.id());
             case DELETE_ISLAND -> PrestigeActions.deleteIsland(player);
             case ASK_ISLAND -> PrestigeActions.askIsland(player, payload.id());
+            case SET_HOME -> PrestigeActions.setHome(player);
         }
     }
 }

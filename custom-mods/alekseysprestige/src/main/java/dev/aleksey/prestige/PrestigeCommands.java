@@ -38,6 +38,10 @@ public final class PrestigeCommands {
             PrestigeActions.callHub(ctx.getSource().getPlayerOrException());
             return 1;
         }));
+        event.getDispatcher().register(Commands.literal("sethome").executes(ctx -> {
+            PrestigeActions.setHome(ctx.getSource().getPlayerOrException());
+            return 1;
+        }));
         event.getDispatcher().register(Commands.literal("lab").executes(ctx -> {
             Lab.open(ctx.getSource().getPlayerOrException());
             return 1;

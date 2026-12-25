@@ -339,6 +339,8 @@ public final class PrestigeActions {
         team.island = id;
         team.home = placed.spawn();
         team.homeYaw = placed.yaw();
+        team.start = team.home;
+        team.startYaw = team.homeYaw;
         changed(mine);
         for (ServerPlayer member : mine.online()) {
             if (Hub.contains(member)) goHome(member, team);
@@ -395,6 +397,59 @@ public final class PrestigeActions {
         PrestigeData.get(player.server).setDirty();
     }
 
+    /**
+     * Moves this run's home to where the player stands, anywhere on their own island. A party's leader or officers decide it,
+     * a player alone always can. It becomes the player's respawn point too, until they next sleep in a bed.
+     */
+    public static void setHome(ServerPlayer player) {
+        Teams.Mine mine = Teams.of(player).orElse(null);
+        if (mine == null) return;
+        TeamPrestige team = mine.data();
+        if (team.home == null) {
+            tell(player, "home_no_island");
+            return;
+        }
+        if (!mine.canDecide(player)) {
+            tell(player, "officers_only");
+            return;
+        }
+        ServerLevel level = player.server.overworld();
+        BlockPos spot = BlockPos.containing(player.getX(), player.getY() + 0.5, player.getZ());     // on top of a slab
+        if (player.level() != level || Hub.contains(player) || !sameIsland(spot, team.home)) {
+            tell(player, "home_not_island");
+            return;
+        }
+        if (!player.onGround() || player.isPassenger() || player.isInLava()) {
+            tell(player, "home_no_footing");
+            return;
+        }
+        if (team.start == null) {       // from before homes could move
+            team.start = team.home;
+            team.startYaw = team.homeYaw;
+        }
+        team.home = spot;
+        team.homeYaw = player.getYRot();
+        player.setRespawnPosition(level.dimension(), spot, team.homeYaw, true, false);
+        changed(mine);
+        for (ServerPlayer member : mine.online()) tell(member, "home_set");
+    }
+
+    /** Islands stand in a row, ISLAND_SPACING apart. Each one's ground reaches halfway to the next. */
+    private static boolean sameIsland(BlockPos a, BlockPos b) {
+        return Math.floorDiv(a.getX() + ISLAND_SPACING / 2, ISLAND_SPACING) == Math.floorDiv(b.getX() + ISLAND_SPACING / 2, ISLAND_SPACING)
+                && Math.floorDiv(a.getZ() - ISLAND_Z + ISLAND_SPACING / 2, ISLAND_SPACING)
+                == Math.floorDiv(b.getZ() - ISLAND_Z + ISLAND_SPACING / 2, ISLAND_SPACING);
+    }
+
+    /** Whether there is anything to land on: the floor of a home someone chose may have been mined since. */
+    private static boolean hasFloor(ServerLevel level, BlockPos spot) {
+        for (int down = 0; down <= 8; down++) {
+            BlockPos pos = spot.below(down);
+            if (!level.getBlockState(pos).getCollisionShape(level, pos).isEmpty()) return true;
+        }
+        return false;
+    }
+
     /** To this run's island, or to the hub while the team has none. */
     public static void sendHome(ServerPlayer player) {
         TeamPrestige team = Teams.of(player).map(Teams.Mine::data).orElse(null);
@@ -404,13 +459,20 @@ public final class PrestigeActions {
 
     private static void goHome(ServerPlayer player, TeamPrestige team) {
         ServerLevel level = player.server.overworld();
-        // A bed stays the respawn point. Forced ones are the hub's, Skyblock Builder's or an earlier home.
-        if (player.getRespawnPosition() == null || player.isRespawnForced()) {
-            player.setRespawnPosition(level.dimension(), team.home, team.homeYaw, true, false);
+        BlockPos home = team.home;
+        float yaw = team.homeYaw;
+        if (team.start != null && !hasFloor(level, home)) {     // don't drop them into the void
+            home = team.start;
+            yaw = team.startYaw;
+            tell(player, "home_gone");
         }
-        BlockPos feet = Hub.clearSpot(level, team.home);     // they may have built on it
+        // A bed stays the respawn point. Forced ones are the hub's, Skyblock Builder's or a home.
+        if (player.getRespawnPosition() == null || player.isRespawnForced()) {
+            player.setRespawnPosition(level.dimension(), home, yaw, true, false);
+        }
+        BlockPos feet = Hub.clearSpot(level, home);     // they may have built on it
         player.stopRiding();
-        player.teleportTo(level, feet.getX() + 0.5, feet.getY(), feet.getZ() + 0.5, team.homeYaw, 0f);
+        player.teleportTo(level, feet.getX() + 0.5, feet.getY(), feet.getZ() + 0.5, yaw, 0f);
         player.resetFallDistance();
         player.playNotifySound(PrestigeSounds.GATE_TRAVEL.get(), SoundSource.PLAYERS, 0.8f, 1f);
     }
