@@ -1177,6 +1177,11 @@ hash = "afbf995d300c4337cc36704087731f5c9a3d7bc49f9110bcfe72b9c345f24bd7"
 metafile = true
 
 [[files]]
+file = "mods/haven-cobble-generators.pw.toml"
+hash = "fb5a635f60a332e0dd1291b20260454d254dbc7014f07caa85538961f551a8ca"
+metafile = true
+
+[[files]]
 file = "mods/haydenapi.pw.toml"
 hash = "1786d9195462da4c4fbb62eca162a1cba82c1b25e73a1a064aa52d07b18306e2"
 metafile = true
