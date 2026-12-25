@@ -427,10 +427,11 @@ def build(known_ids):
                 [{"type": "command", "command": "/prestige award %d %s.%s" % (points, filename, q.key), "shared": True}] if points else []) + (
                 [{"type": "command", "command": "/prestige award %d" % book.REPEAT_POINTS[q.key], "shared": True}] if q.key in book.REPEAT_POINTS else []) + (
                 [{"type": "command", "command": "/prestige reach %s" % q.key, "shared": True, "icon": "minecraft:enchanted_book"}] if q.key in lab else [])
-            for n, r in enumerate(q.rewards + extra):
+            numbered = [("reward", n, r) for n, r in enumerate(q.rewards + extra)] + [("sendoff", n, r) for n, r in enumerate(q.sendoff)]
+            for kind, n, r in numbered:
                 if r["type"] == "essence":  # each player's own, once per run
                     r = {"type": "command", "command": "/prestige essence %d %s.%s" % (r["amount"], filename, q.key), "icon": "minecraft:experience_bottle"}
-                rew = {"id": qid(filename, q.key, "reward", str(n)), "type": r["type"]}
+                rew = {"id": qid(filename, q.key, kind, str(n)), "type": r["type"]}
                 if r["type"] == "item":
                     rew["item"] = item_stack(check_id(r["id"]))
                     if r["count"] > 1:

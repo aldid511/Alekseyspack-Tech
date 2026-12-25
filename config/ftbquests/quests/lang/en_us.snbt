@@ -194,7 +194,7 @@
 		""
 		"The Nether here is mostly empty space, but fortresses still float out there somewhere."
 	]
-	quest.088215DD3C16256C.title: "The Nether"
+	quest.088215DD3C16256C.title: "The First Descent"
 	quest.099AE462746B219C.quest_desc: [
 		"The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige."
 	]
@@ -364,7 +364,7 @@
 		""
 		"&6Next: The Lattice.&r"
 	]
-	quest.1395D414C52007AE.title: "Five"
+	quest.1395D414C52007AE.title: "Five for One"
 	quest.140C10085D64876D.quest_desc: [
 		"Fire, stored for later."
 		""
@@ -1219,7 +1219,7 @@
 		""
 		"Water makes it spin, shafts and cogs carry the spin. Ponder (hold W) shows you how."
 	]
-	quest.4A558E349A316F4E.title: "Make It Spin"
+	quest.4A558E349A316F4E.title: "The Athanor Turns"
 	quest.4A69185969BDB2AE.quest_desc: [
 		"Doubles your ore. Also crushes your spirit if you build it wrong."
 		""
@@ -1329,7 +1329,7 @@
 		""
 		"&6Next: The Descent.&r"
 	]
-	quest.4D1D4E206C50F7C4.title: "ME System"
+	quest.4D1D4E206C50F7C4.title: "The Lattice Wakes"
 	quest.4D84340C545B9000.quest_desc: [
 		"You have a cobble generator. Use it. Hold 256 at once to finish."
 	]
@@ -1563,7 +1563,7 @@
 		""
 		"Feed it dimlets and a lot of patience."
 	]
-	quest.5FE477F1F1098F1D.title: "Dimension Builder"
+	quest.5FE477F1F1098F1D.title: "A Door of Our Own"
 	quest.600BCFCF026C422D.quest_desc: [
 		"Inferium, but greener and better."
 		""

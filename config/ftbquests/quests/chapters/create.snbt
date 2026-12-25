@@ -393,6 +393,24 @@
 					team_reward: true
 					type: "command"
 				}
+				{
+					count: 4
+					id: "754EA00F97CFFC68"
+					item: {
+						count: 1
+						id: "create:builders_tea"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "45D2C8A9AC705C62"
+					item: {
+						count: 1
+						id: "create:framed_glass"
+					}
+					type: "item"
+				}
 			]
 			shape: "gear"
 			size: 1.5d

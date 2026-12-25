@@ -263,6 +263,15 @@
 					team_reward: true
 					type: "command"
 				}
+				{
+					count: 32
+					id: "02D40FB385EF3DEC"
+					item: {
+						count: 1
+						id: "mekanism:structural_glass"
+					}
+					type: "item"
+				}
 			]
 			shape: "diamond"
 			size: 1.5d
