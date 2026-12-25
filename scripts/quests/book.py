@@ -44,7 +44,7 @@ NETHER_TREES = ["crimson", "warped"]
 
 
 def any_of(label, pattern, count=1, trees=TREES):
-    """Item task any of the trees' versions completes, such as pattern "exdeorum:{}_barrel".
+    """Item task any of the trees' versions completes, such as pattern "exdeorum:{}_barrel". `trees` fills the pattern.
 
     Needs FTB Filter System and FTB XMod Compat. `label` is the task's title; "id" is the variant it falls back to.
     """
@@ -300,7 +300,7 @@ c += [
     Q("injection", "Chemical Injection", [item(f"{MEK}:chemical_injection_chamber")], ["purification"]),
     Q("five_x", "Five", [item(f"{MEK}:chemical_dissolution_chamber"), item(f"{MEK}:chemical_washer"),
                          item(f"{MEK}:chemical_crystallizer")], ["injection"], shape="diamond", size=1.5, rewards=[xp(20)]),
-    Q("energy_cube", "Battery", [item(f"{MEK}:basic_energy_cube")], ["casing"]),
+    Q("energy_cube", "Battery", [any_of("Any energy cube", f"{MEK}:{{}}_energy_cube", trees=["basic", "advanced", "elite", "ultimate"])], ["casing"]),
     Q("gas_gen", "Burning Gas", [item("mekanismgenerators:gas_burning_generator")], ["energy_cube"], optional=True),
     Q("powah_orb", "Energizing Orb", [item("powah:energizing_orb"), any_of("Any energizing rod", "powah:energizing_rod_{}", trees=RODS[1:] + RODS[:1])], ["casing"]),
     Q("powah_crystals", "Crystals", [item("powah:crystal_blazing"), item("powah:crystal_niotic")], ["powah_orb"]),
@@ -320,9 +320,9 @@ c += [
     Q("inscriber", "Inscriber", [item("ae2:inscriber")], ["certus"]),
     Q("processors", "Processors", [item("ae2:logic_processor"), item("ae2:calculation_processor"),
                                    item("ae2:engineering_processor")], ["inscriber"]),
-    Q("me_network", "ME System", [item("ae2:controller"), item("ae2:drive"), item("ae2:terminal")], ["processors"],
+    Q("me_network", "ME System", [item("ae2:controller"), item("ae2:drive"), any_of("An ME terminal or crafting terminal", "ae2:{}", trees=["terminal", "crafting_terminal"])], ["processors"],
       shape="diamond", size=1.5, rewards=[xp(15)]),
-    Q("autocraft", "Autocrafting", [item("ae2:pattern_provider"), item("ae2:crafting_unit")], ["me_network"]),
+    Q("autocraft", "Autocrafting", [any_of("A pattern provider, block or flat", "ae2:{}", trees=["pattern_provider", "cable_pattern_provider"]), item("ae2:crafting_unit")], ["me_network"]),
 ]
 
 # ---------------------------------------------------------------- 9
@@ -561,7 +561,7 @@ c = chapter("island_cold_athanor", "What the Fire Left", "minecraft:soul_campfir
 c += [
     Q("cold_seal", "Under Seal", [stage("prestige_island_cold_athanor")], [], shape="hexagon", size=1.5),
     Q("cold_stems", "Wood That Does Not Burn", [any_of("Crimson or warped stems", "minecraft:{}_stem", 16, NETHER_TREES)], ["cold_seal"], secret=True),
-    Q("cold_tools", "Blackstone", [item("minecraft:stone_pickaxe"), item("minecraft:furnace")], ["cold_stems"], secret=True),
+    Q("cold_tools", "Blackstone", [any_of("A stone pickaxe or better", "minecraft:{}_pickaxe", trees=["stone", "iron", "diamond", "netherite"]), item("minecraft:furnace")], ["cold_stems"], secret=True),
     Q("cold_barrel", "A Red Barrel", [any_of("A crimson or warped barrel", "exdeorum:{}_barrel", trees=NETHER_TREES)], ["cold_stems"], secret=True),
     Q("cold_soil", "The First Soil", [item("minecraft:dirt", 4)], ["cold_barrel"], secret=True),
     Q("cold_green", "Green Again", [any_tag("Logs of any Overworld tree", LOGS, 16)], ["cold_soil"], secret=True),

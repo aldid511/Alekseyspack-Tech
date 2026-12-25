@@ -120,8 +120,11 @@
 				{
 					id: "66AB39A08EEB5998"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(minecraft:stone_pickaxe)item(minecraft:iron_pickaxe)item(minecraft:diamond_pickaxe)item(minecraft:netherite_pickaxe))"
+						}
 						count: 1
-						id: "minecraft:stone_pickaxe"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}

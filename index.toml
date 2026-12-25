@@ -34,7 +34,7 @@ hash = "3521a3e4bb6ee4389d75481c4491849abe778d725873a2092b4f4f02833098c8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_cold_athanor.snbt"
-hash = "f453e2b43578b884d297e7e94a97266d68777bea9f55e520e79cabca1e2ee9d1"
+hash = "f63d80ce25617fac974a517c0ec9016a0132f4afd891488f04c7cac20b4d671d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_life.snbt"
@@ -46,7 +46,7 @@ hash = "e3763671e1e65a9ce0b802400dac47b9c7db773eda38652fd4d874715cf356ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "f8ab60cefffc3e3b777405385d69c7eb245f4bb4eff3dc11273cb75c10462761"
+hash = "49420053da915eb4dff2629b2e39591bcf9427dc12c4c73a946fa270c7546971"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mystical_breeding.snbt"
@@ -74,7 +74,7 @@ hash = "7b83ef481bedd2d41be33c8dbb74b98381b5897f2b0dd6e5000ffcc4cb87b3bf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
-hash = "7396692b2d300d792fcc86f30d5bbda0d46dce626311f2ae73e8779e8204bae5"
+hash = "70a9a34f70c61505ea04e40cf926c5244cff6027f7b4eaabb766edeb246a3e93"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/theurgy.snbt"
@@ -98,7 +98,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "69c96cdd7a1729799f7a38c35417505e90104c3024ee36538aa3da08b7027c8c"
+hash = "a588e90f91709c76bcfb374d5079ac3c69f3a99f4bfe5b9d3cc074fcf040e316"
 
 [[files]]
 file = "config/iris.properties"

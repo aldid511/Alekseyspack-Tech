@@ -350,8 +350,11 @@
 				{
 					id: "720366A444F86ECB"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(ae2:terminal)item(ae2:crafting_terminal))"
+						}
 						count: 1
-						id: "ae2:terminal"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -405,8 +408,11 @@
 				{
 					id: "2F138929B48FCF13"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(ae2:pattern_provider)item(ae2:cable_pattern_provider))"
+						}
 						count: 1
-						id: "ae2:pattern_provider"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}

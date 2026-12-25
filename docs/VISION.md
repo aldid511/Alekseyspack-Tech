@@ -69,6 +69,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The first chapter, The Terms, explains prestige to players. Update it whenever a prestige rule changes.
 - Players never see raw commands, category ids or stage ids.
 - A quest that asks for something made of wood takes any tree's version, such as any wooden barrel (2026-12-25). The two Cold Athanor station quests take crimson or warped.
+- The same goes for tools and parts, such as any hammer for Smash (2026-12-25). A quest about reaching a tier takes that tier or a better one.
 - There are extra chapters, including quality-of-life ones (storage, movement, building) with mods to match.
 
 ## Not decided yet
