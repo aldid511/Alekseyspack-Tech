@@ -966,8 +966,12 @@ file = "kubejs/data/alekseysprestige/prestige_shop.json"
 hash = "c08d3b45beebf7f75e8e435efc3d160f0db1913b0288e765122c255e1415d3a4"
 
 [[files]]
+file = "kubejs/server_scripts/buckets.js"
+hash = "275b09c5e95117a2819c5a10fc5b72a708a1d25a88667293ece85907070c2b93"
+
+[[files]]
 file = "kubejs/server_scripts/cobblegen.js"
-hash = "92f5c4d085c37fbd8b4d856e4a1655874ebd5fec8f015be7363f6e4175d8ba15"
+hash = "09a5b7a7f1007bd967e3b660cc96d5daf8c06a9e5c9d8dfc6cf7f290bd20c0f2"
 
 [[files]]
 file = "kubejs/server_scripts/emc.js"
@@ -1003,7 +1007,7 @@ hash = "134ecad1aebb173a59e51c5226518882b8470fab579b7f62debc18155c61609f"
 
 [[files]]
 file = "kubejs/server_scripts/zz_any_variant.js"
-hash = "60d399c18cfd3b0a8ed974021fbc65a4d579f7c2f8f3afac7817ac603456b6cd"
+hash = "7c34b60bf56331a1c1d36dc24902a51f44a62fb3eef304ace534a7eb47744da0"
 
 [[files]]
 file = "kubejs/startup_scripts/items.js"
