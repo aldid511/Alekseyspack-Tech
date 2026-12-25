@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Dungeon Worldgates' looks: models and textures of the projector, its portal and the hub recall, in the prestige
+"""The Dungeon Worldgates' looks: models and textures of the projector, its portal and the recall item, in the prestige
 mod, in the pack's colours (docs/theme/THEME.md). Edit this and run it again; don't edit its output.
 
 What takes a tier's colour is drawn in grey here and has tint index 0. The colours are in Dungeon.java."""

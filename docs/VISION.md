@@ -50,9 +50,13 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - Dungeon Worldgates lead to dungeons in a world of their own, one gate per dungeon in tiers, with a quest for each. There is nothing to mine there: mithril comes from the dungeons.
 - Kept after playing them (2026-12-24): Mangrove Hut, Pyromancer Tower, Evoker Fort, Ice Spider Den, Catacombs, Citadel. Taken out: Impaled Icebreaker, Mountain Tower, Ancient Battleground. No priest houses.
 - L_Ender's Cataclysm fills the open gates (2026-12-24): Ancient Factory, Frosted Prison, Acropolis. Its license is non-commercial, so its author has to agree before the server sells anything. See [WORLDGATES.md](WORLDGATES.md).
-- A failed dungeon is wiped, and the next visit gets a new one. It has failed when every player in it has died (2026-12-25).
+- A failed dungeon is wiped, and the next visit gets a new one. It has failed when every player in it has died, before the boss or during the fight, or when the last player leaves during the fight (2026-12-25).
+- Players risk their gear: what they drop in a failed dungeon is gone with it (2026-12-25).
+- Everything can be done solo, and is easier in a group. Group content may come later (2026-12-25).
 - Before the boss fight, a party can go in and out freely: part of it can go in early, clear up to the boss, leave to bank the loot and come back (2026-12-25).
-- When the boss fight starts, the gates into that dungeon lock. A player who dies or leaves during the fight can't get back in (2026-12-25).
+- When the boss fight starts, the gates into that dungeon lock. A player who dies or leaves during the fight can't get back in until it is over (2026-12-25).
+- The only way out of a boss fight is the recall item. It takes a few seconds, hits don't cancel it, and it leads to the player's island, not the hub (2026-12-25).
+- `/hub` takes a few seconds too, so it can't save someone falling into the void. It doesn't work in a dungeon, so nobody saves their items by dying in the hub (2026-12-25).
 
 **Quest book and art**
 - New players start with the quest book (2026-12-24). It is given again at the start of each run, since a prestige takes the inventory.

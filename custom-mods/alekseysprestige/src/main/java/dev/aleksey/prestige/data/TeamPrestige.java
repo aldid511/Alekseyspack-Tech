@@ -6,6 +6,7 @@ import java.util.LinkedHashSet;
 import java.util.Map;
 import java.util.Set;
 import java.util.TreeMap;
+import java.util.UUID;
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.ListTag;
@@ -44,6 +45,8 @@ public final class TeamPrestige {
     public float homeYaw;
     /** This run's dungeons by tier, from the first time its worldgate is used. Emptied by a prestige. */
     public final Map<Integer, Visit> dungeons = new TreeMap<>();
+    /** Dungeons, by id, whose guardian fell in this run. They open the gate of the next tier. */
+    public final Set<String> fallen = new LinkedHashSet<>();
 
     /** One dungeon the team has been to: where they land, when it was made (game time), and whether its guardian fell. */
     public static final class Visit {
@@ -51,11 +54,18 @@ public final class TeamPrestige {
         public final float yaw;
         public final long made;
         public boolean done;
+        /** Who is still in the fight with the guardian. Empty when there is none. */
+        public final Set<UUID> fighters = new LinkedHashSet<>();
 
         public Visit(BlockPos arrival, float yaw, long made) {
             this.arrival = arrival;
             this.yaw = yaw;
             this.made = made;
+        }
+
+        /** The gates are shut during the fight. */
+        public boolean isFight() {
+            return !fighters.isEmpty();
         }
     }
 
@@ -87,9 +97,11 @@ public final class TeamPrestige {
             entry.putFloat("yaw", visit.yaw);
             entry.putLong("made", visit.made);
             entry.putBoolean("done", visit.done);
+            entry.put("fighters", strings(visit.fighters.stream().map(UUID::toString).toList()));
             visits.add(entry);
         });
         t.put("dungeons", visits);
+        t.put("fallen", strings(fallen));
         return t;
     }
 
@@ -113,12 +125,19 @@ public final class TeamPrestige {
             p.home = BlockPos.of(t.getLong("home"));
             p.homeYaw = t.getFloat("homeYaw");
         }
+        read(t, "fallen", p.fallen);
         ListTag visits = t.getList("dungeons", Tag.TAG_COMPOUND);
         for (int i = 0; i < visits.size(); i++) {
             CompoundTag entry = visits.getCompound(i);
             Visit visit = new Visit(BlockPos.of(entry.getLong("arrival")), entry.getFloat("yaw"), entry.getLong("made"));
             visit.done = entry.getBoolean("done");
-            Dungeon.byId(entry.getString("dungeon")).ifPresent(d -> p.dungeons.put(d.tier(), visit));
+            Set<String> fighters = new LinkedHashSet<>();
+            read(entry, "fighters", fighters);
+            for (String fighter : fighters) visit.fighters.add(UUID.fromString(fighter));
+            Dungeon.byId(entry.getString("dungeon")).ifPresent(d -> {
+                p.dungeons.put(d.tier(), visit);
+                if (visit.done) p.fallen.add(d.id());       // saves from mod 0.1.19 and older have no list
+            });
         }
         return p;
     }

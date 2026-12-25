@@ -35,7 +35,7 @@ public final class PrestigeCommands {
     @SubscribeEvent
     public static void register(RegisterCommandsEvent event) {
         event.getDispatcher().register(Commands.literal("hub").executes(ctx -> {
-            PrestigeActions.visitHub(ctx.getSource().getPlayerOrException());
+            PrestigeActions.callHub(ctx.getSource().getPlayerOrException());
             return 1;
         }));
         event.getDispatcher().register(Commands.literal("lab").executes(ctx -> {

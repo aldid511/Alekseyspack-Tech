@@ -2,6 +2,9 @@ package dev.aleksey.prestige;
 
 import dev.aleksey.prestige.data.PrestigeData;
 import dev.aleksey.prestige.data.TeamPrestige;
+import dev.aleksey.prestige.depths.Depths;
+import dev.aleksey.prestige.depths.Fights;
+import dev.aleksey.prestige.depths.Recall;
 import dev.aleksey.prestige.hub.Hub;
 import dev.aleksey.prestige.island.IslandPlacer;
 import dev.aleksey.prestige.net.CutscenePayload;
@@ -125,7 +128,9 @@ public final class PrestigeActions {
         team.runQuests.clear();
         team.reached.clear();
         team.sigils.clear();
+        for (TeamPrestige.Visit visit : team.dungeons.values()) Fights.close(starter.server, visit);
         team.dungeons.clear();
+        team.fallen.clear();
         team.shopOpen = true;
         if (!team.island.isEmpty()) team.finishedIslands.add(team.island);
         team.island = "";
@@ -314,6 +319,13 @@ public final class PrestigeActions {
         }
     }
 
+    /** To this run's island, or to the hub while the team has none. */
+    public static void sendHome(ServerPlayer player) {
+        TeamPrestige team = Teams.of(player).map(Teams.Mine::data).orElse(null);
+        if (team != null && team.home != null) goHome(player, team);
+        else toHub(player, false);
+    }
+
     private static void goHome(ServerPlayer player, TeamPrestige team) {
         ServerLevel level = player.server.overworld();
         // A bed stays the respawn point. Forced ones are the hub's, Skyblock Builder's or an earlier home.
@@ -356,10 +368,20 @@ public final class PrestigeActions {
         }
     }
 
-    /** /hub. Worlds from before this version have no home saved, so the island the player leaves from becomes it. */
+    /** /hub: a few seconds later, so it can't catch a fall, and never out of a dungeon, so nobody saves their things in the hub. */
+    public static void callHub(ServerPlayer player) {
+        if (player.level().dimension() == Depths.LEVEL) tell(player, "hub_from_dungeon");
+        else Recall.start(player, "recall_hub", PrestigeActions::visitHub);
+    }
+
+    /** Takes a player to the hub right away. Worlds from before this version have no home saved, so the island the player leaves from becomes it. */
     public static void visitHub(ServerPlayer player) {
         Teams.Mine mine = Teams.of(player).orElse(null);
         if (mine == null) return;
+        if (player.level().dimension() == Depths.LEVEL) {       // walked into a gate while waiting
+            tell(player, "hub_from_dungeon");
+            return;
+        }
         TeamPrestige team = mine.data();
         if (team.home == null && team.runs == 0 && !Hub.contains(player) && !PrestigeData.get(player.server).startInHub) {
             if (player.level() != player.server.overworld() || !player.onGround()) {
