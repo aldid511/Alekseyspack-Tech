@@ -1,3 +1,3 @@
-[00:31:02] [main/ERROR] [minecraft/RecipeManager]: Error parsing recipe productivebees:centrifuge/modularbees/honeycomb_imperial: Failed to parse either. First: Not a json array: {"item":"modularbees:honey_jelly"}; Second: No key tag in MapLike[{"item":"modularbees:honey_jelly"}]; Unknown registry k
-[00:31:03] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe productivebees:centrifuge/modularbees/honeycomb_imperial: com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: {"item":"modularbees:honey_jelly"}; Second: No key tag in MapLike[{"item":"mo
-[00:31:03] [main/ERROR] [Curios API/]: example is not a registered slot type!
+[00:43:25] [main/ERROR] [minecraft/RecipeManager]: Error parsing recipe productivebees:centrifuge/modularbees/honeycomb_imperial: Failed to parse either. First: Not a json array: {"item":"modularbees:honey_jelly"}; Second: No key tag in MapLike[{"item":"modularbees:honey_jelly"}]; Unknown registry k
+[00:43:25] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe productivebees:centrifuge/modularbees/honeycomb_imperial: com.google.gson.JsonParseException: Failed to parse either. First: Not a json array: {"item":"modularbees:honey_jelly"}; Second: No key tag in MapLike[{"item":"mo
+[00:43:26] [main/ERROR] [Curios API/]: example is not a registered slot type!

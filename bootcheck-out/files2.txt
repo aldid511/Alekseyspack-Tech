@@ -1,0 +1,17 @@
+./entities/r.-67.32.mca
+./entities/r.-67.33.mca
+./entities/r.-68.32.mca
+./entities/r.-68.33.mca
+./poi/r.-67.33.mca
+./region/r.-1.-1.mca
+./region/r.-1.0.mca
+./region/r.-67.32.mca
+./region/r.-67.33.mca
+./region/r.-68.32.mca
+./region/r.-68.33.mca
+./region/r.0.-1.mca
+./region/r.0.0.mca
+./region/r.10.7.mca
+./region/r.10.8.mca
+./region/r.9.7.mca
+./region/r.9.8.mca
