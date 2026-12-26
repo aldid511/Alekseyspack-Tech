@@ -266,7 +266,7 @@ DESC = {
     "draconic_chest": "The best chestpiece around. You look great.\n\n"
                       "More fusion. More power. Totally worth it.",
     "chaos": "It lives on its own island in the End, very far out. Fly far. Then a bit further.\n\n"
-             "Bring a full, charged MekaSuit, or a Wyvern or Draconic chestpiece with shield modules. Normal armor does nothing. "
+             "Bring a full, charged MekaSuit, or a Wyvern or Draconic chestpiece with shield and energy modules. Without energy the shield never fills, and filling takes a while. Normal armor does nothing. "
              "Add flight, a bow or a strong weapon, and spare power.\n\n"
              "Crystals first. They heal and protect it. A crystal only cracks for 10 seconds after the Guardian's own fire hits it: "
              "stand by one, step aside, then hit it. Chaotic weapons skip the wait. It can bring crystals back, so keep going.\n\n"
