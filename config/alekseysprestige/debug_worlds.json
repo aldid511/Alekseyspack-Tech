@@ -10,7 +10,7 @@
       "give @s minecraft:crafting_table"
     ],
     "notes": [
-      "Install the Draconic modules in the chestpiece.",
+      "The Draconic chestpiece is charged. Its shield fills slowly while worn.",
       "Wither: build it from the soul sand and skulls.",
       "/testkit dragon and /testkit guardian go to the End.",
       "/gamemode creative to fly. /hub goes back.",

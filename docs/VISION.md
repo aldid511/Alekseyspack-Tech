@@ -35,7 +35,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - Anything that gives free EMC is locked until endless mode, which opens after the finale. Condensers and other items that don't generate free EMC are not locked.
 - The best items are gated behind a lot of time spent in created worlds.
 - A whole "sacrifice" chapter pays prestige points.
-- Both the MekaSuit and the Draconic chestpieces can take on the Chaos Guardian, so no single suit is required for the finale. Both are stronger and cost more materials, with no created-world time. The Wither, the Ender Dragon and the Guardian are harder (2026-12-25). See [BOSSES.md](BOSSES.md).
+- Both the MekaSuit and the Draconic chestpieces can take on the Chaos Guardian, so no single suit is required for the finale. Both are stronger and cost more materials, with no created-world time. The Wither, the Ender Dragon and the Guardian are harder (2026-12-25). Both suits may be worn together, and they stay as strong as they are until players who reach that stage report problems (2026-12-26). See [BOSSES.md](BOSSES.md).
 
 **Islands**
 - Picking a starting island locks the other choices.
