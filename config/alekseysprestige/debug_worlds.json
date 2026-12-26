@@ -1,29 +1,22 @@
 {
   "release": {
-    "version": "0.1.23",
+    "version": "0.1.24",
     "name": "This release",
-    "description": "The new quest book, sieve drops, porcelain buckets and fixes.",
+    "description": "Boss rebalance and both endgame suits, and the crafting table fix.",
     "mode": "survival",
     "island": true,
     "commands": [
+      "testkit bosses",
       "give @s minecraft:crafting_table",
-      "give @s minecraft:birch_log 32",
-      "give @s minecraft:cobblestone 64",
-      "give @s minecraft:iron_ingot 32",
-      "give @s minecraft:glass 8",
-      "give @s exdeorum:porcelain_water_bucket",
-      "give @s exdeorum:porcelain_lava_bucket",
-      "give @s havencobblegens:wooden_cobble_gen",
-      "give @s exdeorum:oak_compressed_sieve",
-      "give @s exdeorum:flint_mesh",
-      "give @s exdeorum:compressed_dirt 16"
+      "testkit dragon",
+      "testkit guardian"
     ],
     "notes": [
-      "Quest book: five sections, and the new Comforts and Engines chapters.",
-      "Sieve compressed dirt with the flint mesh: inferium essence drops.",
-      "Hover the cobble generator: 8 blocks, 0.20 a second.",
-      "Craft a wooden cobble generator with the porcelain buckets.",
-      "Put items in the crafting table, open the quest book, close it."
+      "Install the Draconic modules in the chestpiece.",
+      "Wither: build it from the soul sand and skulls.",
+      "/testkit dragon and /testkit guardian go to the End.",
+      "/gamemode creative to fly. /hub goes back.",
+      "Put items in the crafting table and close it."
     ]
   },
   "presets": [
