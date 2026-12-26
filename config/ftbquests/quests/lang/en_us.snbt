@@ -460,7 +460,9 @@
 		""
 		"Chaos islands are very far out in the End. Fly far. Then a bit further."
 		""
-		"Wear your best armor. Bring more food than you think you need."
+		"Normal armor does nothing here. Wear a full, charged MekaSuit, or a Wyvern or Draconic chestpiece with shield modules."
+		""
+		"Its crystals only crack just after its own fire hits them, so stand near one and move. When it charges its laser, get behind something."
 	]
 	quest.156136EC279BD56C.title: "Chaos Guardian"
 	quest.156CDB4BC3C6BA80.quest_desc: [
@@ -2191,6 +2193,8 @@
 		"Armour that runs on power. Classy."
 		""
 		"The suit is just the start. Some of its upgrades let you leave the ground."
+		""
+		"Wear all four pieces and keep them charged, and it takes most of the sting out of the Chaos Guardian too."
 	]
 	quest.7F0309598260C9A1.title: "MekaSuit"
 	quest.7F2A3B22E65D85E2.quest_desc: [
