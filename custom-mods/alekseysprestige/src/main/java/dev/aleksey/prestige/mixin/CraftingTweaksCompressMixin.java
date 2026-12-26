@@ -1,0 +1,40 @@
+package dev.aleksey.prestige.mixin;
+
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
+import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
+import java.util.List;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.inventory.RecipeCraftingHolder;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.crafting.CraftingInput;
+import net.minecraft.world.item.crafting.CraftingRecipe;
+import net.minecraft.world.item.crafting.RecipeHolder;
+import net.minecraft.world.item.crafting.RecipeType;
+import net.minecraft.world.level.Level;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Pseudo;
+import org.spongepowered.asm.mixin.injection.At;
+
+/**
+ * Crafting Tweaks' compress keys make anything a square of one item makes, such as a crafting table from planks. Here
+ * they only make what can be crafted back into the same items, in the same number.
+ */
+@Pseudo
+@Mixin(targets = "net.blay09.mods.craftingtweaks.network.CompressMessage")
+abstract class CraftingTweaksCompressMixin {
+    @WrapOperation(method = "findRecipe", at = @At(value = "INVOKE", target = "Lnet/blay09/mods/craftingtweaks/network/CompressMessage;assembleResult(Lnet/minecraft/world/item/crafting/CraftingInput;Lnet/minecraft/world/inventory/RecipeCraftingHolder;Lnet/minecraft/server/level/ServerPlayer;)Lnet/minecraft/world/item/ItemStack;"))
+    private static ItemStack alekseysprestige$onlyWhatTurnsBack(CraftingInput input, RecipeCraftingHolder holder, ServerPlayer player, Operation<ItemStack> original) {
+        ItemStack result = original.call(input, holder, player);
+        if (result.isEmpty()) return result;
+        Level level = player.level();
+        CraftingInput back = CraftingInput.of(1, 1, List.of(result.copyWithCount(1)));
+        for (RecipeHolder<CraftingRecipe> recipe : level.getRecipeManager().getRecipesFor(RecipeType.CRAFTING, back, level)) {
+            ItemStack returned = recipe.value().assemble(back, level.registryAccess());
+            if (ItemStack.isSameItemSameComponents(returned, input.getItem(0))
+                    && returned.getCount() * result.getCount() == input.ingredientCount()) {
+                return result;
+            }
+        }
+        return ItemStack.EMPTY;
+    }
+}
