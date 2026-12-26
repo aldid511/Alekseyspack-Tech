@@ -54,4 +54,9 @@ check_log() {
   [ -z "$bad" ] || { echo "$bad"; fail "Aleksey's Prestige logged an error"; }
   bad="$(grep -E 'KubeJS .*with [1-9][0-9]* errors|with [1-9][0-9]* failed recipes' "$LOG" || true)"
   [ -z "$bad" ] || { echo "$bad"; fail "A KubeJS script or recipe failed to load"; }
+  # An error thrown while a script runs (inside an event) is not in that count. KubeJS logs it as an ERROR
+  # in the main log and in logs/kubejs/, and skips the rest of that event, so its recipes are not changed.
+  bad="$({ grep -hE '/(ERROR|FATAL)\] \[KubeJS (Startup|Server|Client)' "$LOG"
+           grep -hE '\[(ERROR|FATAL)\]' "$GAME"/logs/kubejs/{startup,server,client}.log; } 2>/dev/null | head -20 || true)"
+  [ -z "$bad" ] || { echo "$bad"; fail "A KubeJS script logged an error"; }
 }
