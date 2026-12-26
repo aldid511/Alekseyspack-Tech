@@ -22,7 +22,7 @@ PlayerEvents.loggedIn(event => {
           player.openMenu(player.level.getBlockState(pos).getMenuProvider(player.level, pos))
         }
         for (let key of ['COMPRESS_ONE', 'COMPRESS_STACK', 'COMPRESS_ALL']) {
-          for (let id of ['minecraft:iron_ingot', 'minecraft:gold_nugget', 'minecraft:oak_planks', 'minecraft:string', 'create:zinc_ingot', 'mekanism:ingot_steel', 'marked']) {
+          for (let id of ['minecraft:iron_ingot', 'minecraft:gold_nugget', 'minecraft:oak_planks', 'minecraft:string', 'create:zinc_ingot', 'mekanism:ingot_steel', 'marked', 'exdeorum:stone_pebble', 'exdeorum:iron_ore_chunk']) {
             cmd(`clear ${name}`)
             let item = id == 'marked' ? 'minecraft:copper_ingot[alekseysprestige:made_in_lab={}]' : id
             let real = id == 'marked' ? 'minecraft:copper_ingot' : id
