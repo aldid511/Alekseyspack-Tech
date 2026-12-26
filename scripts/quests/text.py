@@ -236,7 +236,7 @@ DESC = {
     "wither_skulls": "Three spooky heads. Collect them all.\n\n"
                      "Wither skeletons hang out in fortresses. Or, you know, there's probably a crop for that.",
     "wither": "Don't fight it next to your base. Seriously.\n\n"
-              "You know the shape. Bring armor, food, potions, and a backup plan.",
+              "It blows up when it appears, so step back. It breaks blocks, and its skulls give you Wither: drink milk. Below half health arrows bounce off, so finish it with a sword. It has 450 health here.",
     "star_crop": "Yes, you can farm nether stars. No, it isn't fair.\n\n"
                  "This seed is crafted, not bred, and it wants a star to get started.",
     "end_eyes": "Twelve eyes, all staring at you. Creepy.\n\n"
@@ -246,7 +246,7 @@ DESC = {
            "Twelve eyes opened the way. From now on, type /end in the Overworld. Every trip costs 4 ender pearls.\n\n"
            "There's a little shrine at the edge of the landing platform. Step into it to go home. Or you could just die. Your call.",
     "dragon": "Big lizard. Very rude.\n\n"
-              "Deal with the crystals first. Don't forget your souvenirs.",
+              "Shoot the crystals on the pillars first, because they heal it. Some sit in cages. It has 400 health here. Arrows bounce off while it perches, so use a sword then.\n\nIts knock-up and the fall after it do the killing. Stay out of the purple breath, and don't forget your souvenirs.",
     "draconium": "Purple metal from the End.\n\n"
                  "Mining it means going back to the End. Breeding it means not doing that.",
     "fusion": "A crafting ring. Very sci-fi.\n\n"
@@ -265,10 +265,14 @@ DESC = {
                      "You know the drill. Fusion crafting.",
     "draconic_chest": "The best chestpiece around. You look great.\n\n"
                       "More fusion. More power. Totally worth it.",
-    "chaos": "It lives on its own island in the End, and it hits very hard.\n\n"
-             "Chaos islands are very far out in the End. Fly far. Then a bit further.\n\n"
-             "Normal armor does nothing here. Wear a full, charged MekaSuit, or a Wyvern or Draconic chestpiece with shield modules.\n\n"
-             "Its crystals only crack just after its own fire hits them, so stand near one and move. When it charges its laser, get behind something.",
+    "chaos": "It lives on its own island in the End, very far out. Fly far. Then a bit further.\n\n"
+             "Bring a full, charged MekaSuit, or a Wyvern or Draconic chestpiece with shield modules. Normal armor does nothing. "
+             "Add flight, a bow or a strong weapon, and spare power.\n\n"
+             "Crystals first. They heal and protect it. A crystal only cracks for 10 seconds after the Guardian's own fire hits it: "
+             "stand by one, step aside, then hit it. Chaotic weapons skip the wait. It can bring crystals back, so keep going.\n\n"
+             "The laser takes health directly and no suit stops it. When it charges, get behind something solid.\n\n"
+             "Its shield is huge, so this takes a while. After it dies, break the chaos crystal for the shards and get away at once: "
+             "the island blows up.",
     "reactor": "Absurd power. It can also delete a good chunk of your base.\n\n"
                "Read the Information Tablet twice. Build it far away. Then read it again.",
 
@@ -655,26 +659,32 @@ DESC.update({
     "gate_pyre": "The tower burned down. Its owner is fine with that.\n\n"
                  "The ruin is the easy part. Look for the stairs, because the pyromancer is in the cellar.",
     "gate_fort": "They have a flag, a wall and very poor manners.\n\n"
-                 "Pillagers and vindicators hold the yard. The archevoker is at the top of the tower, and will not come down for you.",
+                 "Pillagers and vindicators hold the yard. The archevoker is at the top of the tower, and will not come down for you.\n\n"
+                 "He keeps calling vexes that fly through walls. Kill each batch fast.",
     "gate_den": "You know that feeling of something on your neck?\n\n"
-                "The fort leads down into the ice. The spiders sleep in frosted eggs, and breaking one wakes it.",
+                "The fort leads down into the ice. The spiders sleep in frosted eggs, and breaking one wakes it.\n\n"
+                "The spider pounces and pins you, healing as it holds on. A raised shield stops the grab. If someone gets iced in, friends break them out with a weak hit.",
     "gate_king": "He's only resting.\n\n"
                  "You land in the far halls. Find the throne room, and touch the skeleton on the throne when you're ready. "
-                 "Not before. He gets up again when you think it's over.",
+                 "Not before. He gets up again when you think it's over.\n\n"
+                 "He has two forms: the second one flies and throws more skulls. Kill the small fry before you wake him.",
     "gate_factory": "Everyone left. The machines were not told.\n\n"
                     "Bring a nether star: the Harbinger stands asleep in the far hall until you right-click it with one. "
                     "Watch the floor for shock plates on the way.\n\n"
-                    "The walls don't break in here, so keep the Island Recall at hand.",
+                    "The walls don't break in here, so keep the Island Recall at hand.\n\n"
+                    "Under half health arrows stop working, so bring a good sword. Dodge his charge and his big homing laser. His shots wither you: bring golden apples.",
     "gate_prison": "A whole mountain, for one inmate.\n\n"
                    "His cell is at the bottom, behind the Door of Seal. The Aptrgangr, the big ones, carry strange keys that open it. "
-                   "Touch the tombstone behind the door when you're ready.",
+                   "Touch the tombstone behind the door when you're ready.\n\n"
+                   "Every hit he lands makes him stronger, up to five. His grab and his floor blast go straight through shields, and the grab can kill from full health: carry a Totem of Undying.\n\nFast hits beat heavy ones, Smite works, and arrows from far away don't.",
     "gate_acropolis": "Somebody dropped anchor from the sky.\n\n"
                       "You land halfway up. Ride the bubble columns and take the stairs. Scylla waits in the round hall near the top. "
-                      "Mind the edges, because it's a long way down.",
+                      "Mind the edges, because it's a long way down.\n\n"
+                      "Her lightning goes through shields, and every water hit makes it hurt more. Move out when the floor crackles. Hit her from the side or back. Smite does nothing.\n\nProtection, Feather Falling and a Totem of Undying help.",
     "gate_tyros": "All those gates, and it ends with a bell.\n\n"
-                  "The gate opens at the edge of the arena, high up in the citadel. Walk to the middle and ring the Cinderous Soulcaller. Tyros answers. "
-                  "Halfway through he takes to the air: hurt him quickly then, or take cover.\n\n"
-                  "The bell breaks when it works. If he wins, make another from cinder essence, netherite scrap and mithril.",
+                  "The gate opens at the edge of the arena, high up in the citadel. Walk to the middle and ring the Cinderous Soulcaller. Tyros answers.\n\n"
+                  "The bell breaks when it works. If he wins, make another from cinder essence, netherite scrap and mithril.\n\n"
+                  "At half health he charges a giant fireball: hit him hard to stop it, or get behind a wall. Kill his knights early, hit from the side, and don't bother with fire.",
     "gate_mithril": "Lighter than steel, and harder to find than an honest alchemist.\n\n"
                     "Only the dungeons have it, as scrap: in some of the chests, and always on the last five bosses.",
 })

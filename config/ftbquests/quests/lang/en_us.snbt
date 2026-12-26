@@ -319,7 +319,9 @@
 		""
 		"Big lizard. Very rude."
 		""
-		"Deal with the crystals first. Don't forget your souvenirs."
+		"Shoot the crystals on the pillars first, because they heal it. Some sit in cages. It has 400 health here. Arrows bounce off while it perches, so use a sword then."
+		""
+		"Its knock-up and the fall after it do the killing. Stay out of the purple breath, and don't forget your souvenirs."
 	]
 	quest.0F33ADE6B8C5ED5A.title: "The Dragon"
 	quest.0FC2BA32BBF3622B.quest_desc: [
@@ -412,6 +414,8 @@
 		"Bring a nether star: the Harbinger stands asleep in the far hall until you right-click it with one. Watch the floor for shock plates on the way."
 		""
 		"The walls don't break in here, so keep the Island Recall at hand."
+		""
+		"Under half health arrows stop working, so bring a good sword. Dodge his charge and his big homing laser. His shots wither you: bring golden apples."
 	]
 	quest.140C8891E359B491.title: "VI. The Ancient Factory"
 	quest.146B4114DA4D762C.quest_desc: [
@@ -460,13 +464,15 @@
 	quest.156136EC279BD56C.quest_desc: [
 		"What you took from the Guardian was never meant to be held. The Triumvirate wants it anyway."
 		""
-		"It lives on its own island in the End, and it hits very hard."
+		"It lives on its own island in the End, very far out. Fly far. Then a bit further."
 		""
-		"Chaos islands are very far out in the End. Fly far. Then a bit further."
+		"Bring a full, charged MekaSuit, or a Wyvern or Draconic chestpiece with shield modules. Normal armor does nothing. Add flight, a bow or a strong weapon, and spare power."
 		""
-		"Normal armor does nothing here. Wear a full, charged MekaSuit, or a Wyvern or Draconic chestpiece with shield modules."
+		"Crystals first. They heal and protect it. A crystal only cracks for 10 seconds after the Guardian's own fire hits it: stand by one, step aside, then hit it. Chaotic weapons skip the wait. It can bring crystals back, so keep going."
 		""
-		"Its crystals only crack just after its own fire hits them, so stand near one and move. When it charges its laser, get behind something."
+		"The laser takes health directly and no suit stops it. When it charges, get behind something solid."
+		""
+		"Its shield is huge, so this takes a while. After it dies, break the chaos crystal for the shards and get away at once: the island blows up."
 	]
 	quest.156136EC279BD56C.title: "Chaos Guardian"
 	quest.156CDB4BC3C6BA80.quest_desc: [
@@ -910,6 +916,8 @@
 		"They have a flag, a wall and very poor manners."
 		""
 		"Pillagers and vindicators hold the yard. The archevoker is at the top of the tower, and will not come down for you."
+		""
+		"He keeps calling vexes that fly through walls. Kill each batch fast."
 	]
 	quest.31CA2D20DFC4EA0A.title: "III. The Evoker Fort"
 	quest.31FE94E8F549FF81.quest_desc: [
@@ -979,6 +987,10 @@
 		"Somebody dropped anchor from the sky."
 		""
 		"You land halfway up. Ride the bubble columns and take the stairs. Scylla waits in the round hall near the top. Mind the edges, because it's a long way down."
+		""
+		"Her lightning goes through shields, and every water hit makes it hurt more. Move out when the floor crackles. Hit her from the side or back. Smite does nothing."
+		""
+		"Protection, Feather Falling and a Totem of Undying help."
 	]
 	quest.374084C38CE4154D.title: "VIII. The Acropolis"
 	quest.3746D782BA97C332.quest_desc: [
@@ -1165,9 +1177,11 @@
 		""
 		"All those gates, and it ends with a bell."
 		""
-		"The gate opens at the edge of the arena, high up in the citadel. Walk to the middle and ring the Cinderous Soulcaller. Tyros answers. Halfway through he takes to the air: hurt him quickly then, or take cover."
+		"The gate opens at the edge of the arena, high up in the citadel. Walk to the middle and ring the Cinderous Soulcaller. Tyros answers."
 		""
 		"The bell breaks when it works. If he wins, make another from cinder essence, netherite scrap and mithril."
+		""
+		"At half health he charges a giant fireball: hit him hard to stop it, or get behind a wall. Kill his knights early, hit from the side, and don't bother with fire."
 	]
 	quest.40F42E79867B0CAF.title: "IX. The Citadel"
 	quest.41DDF6384AE8A872.quest_desc: [
@@ -1258,6 +1272,8 @@
 		"He's only resting."
 		""
 		"You land in the far halls. Find the throne room, and touch the skeleton on the throne when you're ready. Not before. He gets up again when you think it's over."
+		""
+		"He has two forms: the second one flies and throws more skulls. Kill the small fry before you wake him."
 	]
 	quest.477B84EDB249D814.title: "V. The Catacombs"
 	quest.482A75BD350EC346.quest_desc: [
@@ -2038,7 +2054,7 @@
 		""
 		"Don't fight it next to your base. Seriously."
 		""
-		"You know the shape. Bring armor, food, potions, and a backup plan."
+		"It blows up when it appears, so step back. It breaks blocks, and its skulls give you Wither: drink milk. Below half health arrows bounce off, so finish it with a sword. It has 450 health here."
 	]
 	quest.774AB65FFC3B9B1B.title: "The Wither"
 	quest.77AD48C7F50C235A.quest_desc: [
@@ -2110,6 +2126,8 @@
 		"You know that feeling of something on your neck?"
 		""
 		"The fort leads down into the ice. The spiders sleep in frosted eggs, and breaking one wakes it."
+		""
+		"The spider pounces and pins you, healing as it holds on. A raised shield stops the grab. If someone gets iced in, friends break them out with a weak hit."
 	]
 	quest.7B30668AE27BD9E9.title: "IV. The Ice Spider Den"
 	quest.7B4173595DAD5D13.quest_desc: [
@@ -2215,6 +2233,10 @@
 		"A whole mountain, for one inmate."
 		""
 		"His cell is at the bottom, behind the Door of Seal. The Aptrgangr, the big ones, carry strange keys that open it. Touch the tombstone behind the door when you're ready."
+		""
+		"Every hit he lands makes him stronger, up to five. His grab and his floor blast go straight through shields, and the grab can kill from full health: carry a Totem of Undying."
+		""
+		"Fast hits beat heavy ones, Smite works, and arrows from far away don't."
 	]
 	quest.7F2A3B22E65D85E2.title: "VII. The Frosted Prison"
 	reward.001616D21781A281.title: "12,000 Quintessence"

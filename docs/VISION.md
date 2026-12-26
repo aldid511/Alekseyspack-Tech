@@ -36,6 +36,8 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The best items are gated behind a lot of time spent in created worlds.
 - A whole "sacrifice" chapter pays prestige points.
 - Both the MekaSuit and the Draconic chestpieces can take on the Chaos Guardian, so no single suit is required for the finale. Both are stronger and cost more materials, with no created-world time. The Wither, the Ender Dragon and the Guardian are harder (2026-12-25). See [BOSSES.md](BOSSES.md).
+- The MekaSuit and Draconic armor may stack, and the armor stays as it is. It only changes if players run into trouble there (2026-12-26).
+- Every boss with special mechanics has them explained where players will see it: in its quest (2026-12-26).
 
 **Islands**
 - Picking a starting island locks the other choices.
