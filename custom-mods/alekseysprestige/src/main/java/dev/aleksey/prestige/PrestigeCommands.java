@@ -26,7 +26,8 @@ import net.neoforged.neoforge.network.PacketDistributor;
 /**
  * For players: /hub, /lab, /prestige, which opens the prestige window, and /prestige epilogue. For quests and operators:
  * /prestige award &lt;points&gt; [quest id], essence &lt;hub EMC&gt; [quest id], reach &lt;quest&gt;, finale, closeshop, reset, resetlab and
- * rebuildhub. /testkit &lt;tier&gt; is for trying out the dungeons.
+ * rebuildhub. /testkit &lt;tier&gt; is for trying out the dungeons, and /testkit bosses,
+ * dragon and guardian for the three bosses outside them.
  */
 @EventBusSubscriber(modid = AlekseysPrestige.MODID)
 public final class PrestigeCommands {
@@ -47,6 +48,18 @@ public final class PrestigeCommands {
             return 1;
         }));
         event.getDispatcher().register(Commands.literal("testkit").requires(s -> s.hasPermission(2))
+                .then(Commands.literal("bosses").executes(ctx -> {
+                    TestKit.bosses(ctx.getSource().getPlayerOrException());
+                    return 1;
+                }))
+                .then(Commands.literal("dragon").executes(ctx -> {
+                    TestKit.toDragon(ctx.getSource().getPlayerOrException());
+                    return 1;
+                }))
+                .then(Commands.literal("guardian").executes(ctx -> {
+                    TestKit.toGuardian(ctx.getSource().getPlayerOrException());
+                    return 1;
+                }))
                 .then(Commands.argument("tier", IntegerArgumentType.integer(1, Dungeon.values().length)).executes(ctx -> {
                     TestKit.use(ctx.getSource().getPlayerOrException(), IntegerArgumentType.getInteger(ctx, "tier"));
                     return 1;

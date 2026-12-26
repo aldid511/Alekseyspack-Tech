@@ -1,0 +1,424 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "comforts"
+	group: "5D2E5A14929FF016"
+	icon: {
+		id: "minecraft:red_bed"
+	}
+	id: "5578E8FC2040D2CB"
+	images: [
+		{
+			height: 15.52d
+			image: "alekseyspack:textures/quests/comforts_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 20.77d
+			x: -0.3806818181818179d
+			y: 1.65d
+		}
+		{
+			height: 2.4d
+			image: "alekseyspack:textures/quests/comforts_banner.png"
+			order: 1
+			rotation: 0.0d
+			width: 9.69d
+			x: 0.2d
+			y: -2.3d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/comforts_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 5.52d
+			x: -3.4d
+			y: 1.2d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/comforts_label1.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.2d
+			x: 3.6d
+			y: 1.2d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/comforts_label2.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.89d
+			x: 0.0d
+			y: 5.6d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:red_bed"
+			}
+			id: "56244EB38C9531C8"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3943393269036233"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"56244EB38C9531C8"
+			]
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "694812C926F4A409"
+			tasks: [
+				{
+					id: "10CBE76C7BF0680E"
+					type: "checkmark"
+				}
+			]
+			x: -5.0d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"56244EB38C9531C8"
+			]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "7EB4D4FEFA26BAD1"
+			tasks: [
+				{
+					id: "49ED51573C4A6727"
+					type: "checkmark"
+				}
+			]
+			x: -3.4d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"56244EB38C9531C8"
+			]
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "009D67D7822F59A7"
+			tasks: [
+				{
+					id: "268ABF077C9A2EC4"
+					type: "checkmark"
+				}
+			]
+			x: -1.8d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"56244EB38C9531C8"
+			]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "64CC9AB2C7B0DCE4"
+			tasks: [
+				{
+					id: "2FC9CF4212D17EEA"
+					type: "checkmark"
+				}
+			]
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"56244EB38C9531C8"
+			]
+			icon: {
+				id: "minecraft:oak_sapling"
+			}
+			id: "5824B63CF5A7EF5D"
+			tasks: [
+				{
+					id: "16AE471C35558ED3"
+					type: "checkmark"
+				}
+			]
+			x: -3.4d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"56244EB38C9531C8"
+			]
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "76280688BFEE270B"
+			tasks: [
+				{
+					id: "02D5FADBB549AFF3"
+					type: "checkmark"
+				}
+			]
+			x: -1.8d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"485846BE44FD5A44"
+			]
+			id: "712DA437B8BD5817"
+			rewards: [
+				{
+					count: 8
+					id: "1D0238564A48A225"
+					item: {
+						count: 1
+						id: "minecraft:apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0FB46DEEBD8C02D2"
+					item: {
+						count: 1
+						id: "woodenshears:wooden_shears"
+					}
+					type: "item"
+				}
+			]
+			x: 1.8d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"436C40AF5061F071"
+			]
+			id: "36ABDE86F0B723C9"
+			rewards: [
+				{
+					count: 8
+					id: "0D2C05375CA4A0B1"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7B7AB2EDE6013D9F"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:backpack)item(sophisticatedbackpacks:copper_backpack)item(sophisticatedbackpacks:iron_backpack)item(sophisticatedbackpacks:gold_backpack)item(sophisticatedbackpacks:diamond_backpack)item(sophisticatedbackpacks:netherite_backpack))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"36ABDE86F0B723C9"
+				"4C01183E8773242E"
+			]
+			id: "4CC1DA094CB2683A"
+			rewards: [
+				{
+					count: 8
+					id: "0005FD925943F3BC"
+					item: {
+						count: 1
+						id: "minecraft:cooked_chicken"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "000CF0029A002F84"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 5.4d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"6C245B34B62AE586"
+			]
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
+			id: "77FAE766448740E2"
+			tasks: [
+				{
+					id: "03B4E40978C5E12F"
+					type: "checkmark"
+				}
+			]
+			x: 1.8d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"29100D3A78AACD69"
+			]
+			id: "12B0BE617661376E"
+			rewards: [
+				{
+					count: 32
+					id: "6E44FF54C4500BFD"
+					item: {
+						count: 1
+						id: "exdeorum:dust"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3282516E8F0218AD"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:oak_compressed_sieve)item(exdeorum:spruce_compressed_sieve)item(exdeorum:birch_compressed_sieve)item(exdeorum:jungle_compressed_sieve)item(exdeorum:acacia_compressed_sieve)item(exdeorum:dark_oak_compressed_sieve)item(exdeorum:mangrove_compressed_sieve)item(exdeorum:cherry_compressed_sieve)item(exdeorum:bamboo_compressed_sieve)item(exdeorum:crimson_compressed_sieve)item(exdeorum:warped_compressed_sieve))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 6.8d
+		}
+		{
+			dependencies: [
+				"4C01183E8773242E"
+			]
+			id: "584242A67BB0D285"
+			rewards: [
+				{
+					count: 64
+					id: "2EBB9389ACA01DF4"
+					item: {
+						count: 1
+						id: "minecraft:stone_bricks"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "77366287C1993D7D"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(reconstructedwands:stone_wand)item(reconstructedwands:iron_wand)item(reconstructedwands:diamond_wand)item(reconstructedwands:infinity_wand))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 6.8d
+		}
+		{
+			dependencies: [
+				"4C01183E8773242E"
+			]
+			id: "34A8829F69B40EFB"
+			rewards: [
+				{
+					count: 32
+					id: "26D22A26CDD97A5E"
+					item: {
+						count: 1
+						id: "minecraft:scaffolding"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "126352660DC60C2D"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(elevatormod:elevator_white)item(elevatormod:elevator_orange)item(elevatormod:elevator_magenta)item(elevatormod:elevator_light_blue)item(elevatormod:elevator_yellow)item(elevatormod:elevator_lime)item(elevatormod:elevator_pink)item(elevatormod:elevator_gray)item(elevatormod:elevator_light_gray)item(elevatormod:elevator_cyan)item(elevatormod:elevator_purple)item(elevatormod:elevator_blue)item(elevatormod:elevator_brown)item(elevatormod:elevator_green)item(elevatormod:elevator_red)item(elevatormod:elevator_black))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 6.8d
+		}
+		{
+			dependencies: [
+				"4C01183E8773242E"
+			]
+			id: "75EEB4245F8AF330"
+			rewards: [
+				{
+					count: 8
+					id: "34FD38EA9EDDF48F"
+					item: {
+						count: 1
+						id: "minecraft:chest"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1C8D11DF438A6F6D"
+					item: {
+						count: 1
+						id: "toms_storage:inventory_connector"
+					}
+					type: "item"
+				}
+				{
+					id: "3B3872C158BE1D43"
+					item: {
+						count: 1
+						id: "toms_storage:storage_terminal"
+					}
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 6.8d
+		}
+	]
+}

@@ -3,11 +3,13 @@ package dev.aleksey.prestige.depths;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.Item;
@@ -15,11 +17,16 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Blocks;
+import net.neoforged.neoforge.capabilities.Capabilities;
+import net.neoforged.neoforge.energy.IEnergyStorage;
 import net.neoforged.neoforge.items.ItemHandlerHelper;
 
 /**
  * /testkit &lt;tier&gt;: gear that should beat a dungeon's guardian, and the trip there. The kits are a guess from
  * the guardians' health and damage. Nothing the player has is replaced.
+ * /testkit bosses, dragon and guardian do the same for the Wither, the Ender Dragon and the Chaos Guardian.
  */
 public final class TestKit {
     private enum Kit { DIAMOND, NETHERITE }
@@ -28,7 +35,7 @@ public final class TestKit {
 
     private static Kit kitFor(Dungeon dungeon) {
         return switch (dungeon) {
-            // Gate I opens after the Nether, so no kit is below enchanted diamond.
+            // Gate I opens after The Refinery, where diamonds and enchanting are long available, so no kit is below enchanted diamond.
             case MANGROVE_HUT, PYROMANCER_TOWER, EVOKER_FORT, ICE_SPIDER_DEN -> Kit.DIAMOND;  // 50 to 60 health, spells, crowds
             case CATACOMBS, ANCIENT_FACTORY, FROSTED_PRISON, ACROPOLIS, CITADEL -> Kit.NETHERITE;  // 390 to 1000 health
         };
@@ -36,12 +43,63 @@ public final class TestKit {
 
     public static void use(ServerPlayer player, int tier) {
         Dungeon dungeon = Dungeon.ofTier(tier).orElseThrow();
-        for (ItemStack stack : kit(player, dungeon)) {
+        give(player, kit(player, dungeon));
+        Depths.visitForTest(player, dungeon);
+    }
+
+    /** Both endgame suits, charged, and what else a boss fight takes. */
+    public static void bosses(ServerPlayer player) {
+        List<ItemStack> kit = new ArrayList<>();
+        for (String piece : new String[] {"helmet", "bodyarmor", "pants", "boots"}) kit.add(charged(modded("mekanism", "mekasuit_" + piece)));
+        kit.add(charged(modded("draconicevolution", "draconic_chestpiece")));   // goes to the inventory, the MekaSuit is on
+        // Without a shield module the chestpiece has no shield. The player installs them, as in a real game.
+        kit.add(modded("draconicevolution", "item_draconic_shield_control"));
+        kit.add(modded("draconicevolution", "item_draconic_large_shield_capacity"));
+        kit.add(modded("draconicevolution", "item_draconic_shield_capacity").copyWithCount(2));
+        kit.add(modded("draconicevolution", "item_draconic_flight"));
+        kit.add(with(player, Items.NETHERITE_SWORD, Map.of(Enchantments.SHARPNESS, 5)));
+        kit.add(with(player, Items.BOW, Map.of(Enchantments.POWER, 5, Enchantments.INFINITY, 1)));
+        kit.add(new ItemStack(Items.ARROW));
+        kit.add(new ItemStack(Items.ENCHANTED_GOLDEN_APPLE, 8));
+        kit.add(new ItemStack(Items.COOKED_BEEF, 64));
+        kit.add(new ItemStack(Items.SOUL_SAND, 4));
+        kit.add(new ItemStack(Items.WITHER_SKELETON_SKULL, 3));
+        give(player, kit);
+    }
+
+    /** Beside the middle of the End, where the dragon fight starts by itself. */
+    public static void toDragon(ServerPlayer player) {
+        toEnd(player, new BlockPos(60, 70, 0));
+    }
+
+    /** Short of the chaos island Draconic Evolution puts 10,000 blocks east of the middle. */
+    public static void toGuardian(ServerPlayer player) {
+        toEnd(player, new BlockPos(9850, 130, 0));
+    }
+
+    private static void toEnd(ServerPlayer player, BlockPos stand) {
+        ServerLevel end = player.server.getLevel(Level.END);
+        for (BlockPos pos : BlockPos.betweenClosed(stand.offset(-3, -1, -3), stand.offset(3, -1, 3))) {
+            end.setBlockAndUpdate(pos, Blocks.OBSIDIAN.defaultBlockState());
+        }
+        player.teleportTo(end, stand.getX() + 0.5, stand.getY(), stand.getZ() + 0.5, stand.getX() > 1000 ? -90 : 90, 0);
+    }
+
+    /** Worn where the slot is free, or else in the inventory. */
+    private static void give(ServerPlayer player, List<ItemStack> kit) {
+        for (ItemStack stack : kit) {
             EquipmentSlot slot = player.getEquipmentSlotForItem(stack);
             if (slot != EquipmentSlot.MAINHAND && player.getItemBySlot(slot).isEmpty()) player.setItemSlot(slot, stack);
             else ItemHandlerHelper.giveItemToPlayer(player, stack);
         }
-        Depths.visitForTest(player, dungeon);
+    }
+
+    private static ItemStack charged(ItemStack stack) {
+        IEnergyStorage energy = stack.getCapability(Capabilities.EnergyStorage.ITEM);
+        if (energy == null) throw new IllegalStateException("No energy storage on " + stack);
+        // Each call takes at most the item's transfer rate.
+        for (int i = 0; i < 100_000 && energy.receiveEnergy(Integer.MAX_VALUE, false) > 0; i++) {}
+        return stack;
     }
 
     private static List<ItemStack> kit(ServerPlayer player, Dungeon dungeon) {
@@ -70,8 +128,10 @@ public final class TestKit {
         return kit;
     }
 
+    /** Fails the command on a wrong id, rather than giving nothing. */
     private static ItemStack modded(String mod, String item) {
-        return new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.fromNamespaceAndPath(mod, item)));
+        ResourceLocation id = ResourceLocation.fromNamespaceAndPath(mod, item);
+        return new ItemStack(BuiltInRegistries.ITEM.getOptional(id).orElseThrow(() -> new IllegalStateException("No item " + id)));
     }
 
     private static void armor(ServerPlayer player, List<ItemStack> kit, int protection, Item... pieces) {

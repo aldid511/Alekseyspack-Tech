@@ -1,24 +1,20 @@
 {
   "release": {
-    "version": "0.1.22",
+    "version": "0.1.24",
     "name": "This release",
-    "description": "Crafting keys, key search and the new EMI item list.",
+    "description": "Boss rebalance and both endgame suits, and the crafting table fix.",
     "mode": "survival",
     "island": true,
     "commands": [
-      "give @s minecraft:iron_ingot 64",
-      "give @s minecraft:chest 4",
-      "give @s minecraft:crafting_table",
-      "give @s minecraft:birch_log 32",
-      "give @s minecraft:cobblestone 32",
-      "give @s minecraft:dirt 16",
-      "give @s exdeorum:birch_barrel"
+      "testkit bosses",
+      "give @s minecraft:crafting_table"
     ],
     "notes": [
-      "Controls: search Crafting Tweaks and reset the five keys if they are old.",
-      "Hover iron ingots: K makes blocks, Ctrl+K undoes it, Alt+K undoes all. Try it with a chest open too.",
-      "In the item list, variants are folded into groups that open on click.",
-      "In EMI, look up dirt, then birch planks."
+      "Install the Draconic modules in the chestpiece.",
+      "Wither: build it from the soul sand and skulls.",
+      "/testkit dragon and /testkit guardian go to the End.",
+      "/gamemode creative to fly. /hub goes back.",
+      "Put items in the crafting table and close it."
     ]
   },
   "presets": [
@@ -28,15 +24,25 @@
       "description": "A new island in creative. Always day, no mobs.",
       "mode": "creative",
       "island": true,
-      "commands": ["gamerule doDaylightCycle false", "gamerule doWeatherCycle false", "gamerule doMobSpawning false", "time set noon"]
+      "commands": [
+        "gamerule doDaylightCycle false",
+        "gamerule doWeatherCycle false",
+        "gamerule doMobSpawning false",
+        "time set noon"
+      ]
     },
     {
       "id": "hub",
       "name": "Hub and lab",
       "description": "In the hub with Quintessence and prestige points.",
       "mode": "survival",
-      "commands": ["prestige essence 1000000", "prestige award 100"],
-      "notes": ["/lab opens the lab. P opens the prestige window."]
+      "commands": [
+        "prestige essence 1000000",
+        "prestige award 100"
+      ],
+      "notes": [
+        "/lab opens the lab. P opens the prestige window."
+      ]
     },
     {
       "id": "dungeons",
@@ -45,7 +51,9 @@
       "mode": "survival",
       "island": true,
       "tiers": true,
-      "commands": ["testkit {tier}"]
+      "commands": [
+        "testkit {tier}"
+      ]
     },
     {
       "id": "endgame",
@@ -53,8 +61,12 @@
       "description": "Ready to try the finale.",
       "mode": "creative",
       "island": true,
-      "commands": ["prestige award 1000"],
-      "notes": ["Type /prestige finale to see the ending. /prestige epilogue plays it again."]
+      "commands": [
+        "prestige award 1000"
+      ],
+      "notes": [
+        "Type /prestige finale to see the ending. /prestige epilogue plays it again."
+      ]
     }
   ]
 }

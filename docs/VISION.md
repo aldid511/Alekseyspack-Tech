@@ -35,12 +35,13 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - Anything that gives free EMC is locked until endless mode, which opens after the finale. Condensers and other items that don't generate free EMC are not locked.
 - The best items are gated behind a lot of time spent in created worlds.
 - A whole "sacrifice" chapter pays prestige points.
+- Both the MekaSuit and the Draconic chestpieces can take on the Chaos Guardian, so no single suit is required for the finale. Both are stronger and cost more materials, with no created-world time. The Wither, the Ender Dragon and the Guardian are harder (2026-12-25). See [BOSSES.md](BOSSES.md).
 
 **Islands**
 - Picking a starting island locks the other choices.
 - The Exile island quests have a check mark that starts that island after a confirmation (2026-12-25).
 - The island home can be moved to any spot on the team's own island, with `/sethome` or a button in the prestige window. A party's leader and officers can, a player alone always can, and no cheats are needed (2026-12-25).
-- A team can delete its island and pick again. The confirmation is harder: a wait or typing DELETE. It wipes what the team carries (inventory, ender chest, XP, island EMC) and keeps quests and points (2026-12-25).
+- A team can delete its island and pick again. The confirmation is harder: a wait and typing "Delete", case sensitive. It wipes what the team carries (inventory, ender chest, XP, island EMC) and keeps quests and points (2026-12-25).
 - The five current islands are open on a first run. Custom islands added later are locked behind the prestige point shop.
 - Each locked island has its own quest chapter and quest line.
 - Before unlocking an island, the player is told only the name of its chapter.
@@ -53,7 +54,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - Dungeon Worldgates lead to dungeons in a world of their own, one gate per dungeon in tiers, with a quest for each. There is nothing to mine there: mithril comes from the dungeons.
 - Kept after playing them (2026-12-24): Mangrove Hut, Pyromancer Tower, Evoker Fort, Ice Spider Den, Catacombs, Citadel. Taken out: Impaled Icebreaker, Mountain Tower, Ancient Battleground. No priest houses.
 - L_Ender's Cataclysm fills the open gates (2026-12-24): Ancient Factory, Frosted Prison, Acropolis. Its license is non-commercial, so its author has to agree before the server sells anything. See [WORLDGATES.md](WORLDGATES.md).
-- Every dungeon can be beaten solo and is easier in a group (2026-12-25). Gate I opens after the Nether, so its fight is balanced for enchanted diamond, not iron, and no witches spawn around the Mangrove Hut.
+- Every dungeon can be beaten solo and is easier in a group (2026-12-25). Gate I opens at the end of The Refinery, before the ME system and the Nether. Its fight is balanced for enchanted diamond, not iron, and no witches spawn around the Mangrove Hut.
 - A failed dungeon is wiped, and the next visit gets a new one. It has failed when every player in it has died, before the boss or during the fight, or when the last player leaves during the fight (2026-12-25).
 - Players risk their gear: what they drop in a failed dungeon is gone with it (2026-12-25).
 - Everything can be done solo, and is easier in a group. Group content may come later (2026-12-25).
@@ -65,7 +66,10 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 
 **Quest book and art**
 - New players start with the quest book (2026-12-24). It is given again at the start of each run, since a prestige takes the inventory.
+- The Handbook holds two guide chapters, Comforts (quality of life) and Engines (automation). Their quests explain how things work, open once the item can be made, pay no Quintessence or prestige points, and give only small rewards that suit the item (2026-12-25).
 - The Sacrifice, where the Tithes are, sits between The Terms and Exile (2026-12-24).
+- The contents list has five sections, in this order (2026-12-25): **The Judgement** (The Terms, The Sacrifice: Tithes, The Two Letters), **The Great Work** (the main path, I to X), **The Handbook** (the guide chapters Comforts and Engines), **The Lesser Works** (optional crafts) and **Beyond the Hub** (dungeons and islands). Section names sound like the story, chapter names say what is inside, and only the main path is numbered.
+- The last quest of each main chapter also gives a few things from that chapter's mod (2026-12-25).
 - Turn-ins (2026-12-24): Tithes are items that must be crafted or processed and have no EMC. Dispensations only ever ask for items with no EMC. Turn-ins include fluids, which have no EMC either. Offerings are the only EMC and recipe checks; flip that only if balance needs it.
 - Theurgy needs explaining in the book (2026-12-24).
 - Every chapter has its own layout and a full pixel-art scene behind it.
@@ -75,7 +79,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - A quest that asks for something made of wood takes any tree's version, such as any wooden barrel (2026-12-25). The two Cold Athanor station quests take crimson or warped.
 - The same goes for tools and parts, such as any hammer for Smash (2026-12-25). A quest about reaching a tier takes that tier or a better one.
 - There are extra chapters, including quality-of-life ones (storage, movement, building) with mods to match.
-- EMI stays the recipe viewer, with quality-of-life mods for it and for crafting where they serve the pack: Collapsible Groups (which replaces EMI++), Crafting Tweaks, Visual Workbench and Polymorph, and Inventory Sorter for middle-click sorting (2026-12-25). Compress is K and decompress Ctrl+K, and both work with a chest open (2026-12-25).
+- EMI stays the recipe viewer, with quality-of-life mods for it and for crafting where they serve the pack: Collapsible Groups (which replaces EMI++), Crafting Tweaks, Visual Workbench and Polymorph, and Inventory Sorter for middle-click sorting (2026-12-25). Closing a crafting table puts the grid's items back in the inventory, as in the plain game; going into the quest book and back keeps them on the grid (2026-12-25). Compress is K and decompress Ctrl+K, and both work with a chest open (2026-12-25).
 
 **Debug worlds** (2026-12-25)
 - A "New debug world" button on the title screen makes a fresh world on the player's PC, from general presets. No world is shipped with the pack; Tech Test is gone.

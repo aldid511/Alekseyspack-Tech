@@ -1,0 +1,7 @@
+{
+  "values": [
+    {"id": "draconicevolution:guardian", "required": false},
+    {"id": "draconicevolution:guardian_projectile", "required": false},
+    {"id": "draconicevolution:guardian_laser", "required": false}
+  ]
+}

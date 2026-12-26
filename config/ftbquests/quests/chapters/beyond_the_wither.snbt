@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "beyond_the_wither"
-	group: ""
+	group: "075D184D76E55EEE"
 	icon: {
 		id: "minecraft:nether_star"
 	}
@@ -36,7 +36,7 @@
 			y: -2.6d
 		}
 	]
-	order_index: 9
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
@@ -469,6 +469,15 @@
 					permission_level: 2
 					silent: true
 					type: "command"
+				}
+				{
+					count: 8
+					id: "234C742699D0AC72"
+					item: {
+						count: 1
+						id: "draconicevolution:infused_obsidian"
+					}
+					type: "item"
 				}
 			]
 			tasks: [
