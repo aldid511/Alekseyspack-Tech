@@ -10,7 +10,7 @@ hash = "c0b98b379e9a6ffc82965ded46aa8d11fd346aafd75e36d6f8b4b0d729aad186"
 
 [[files]]
 file = "config/alekseysprestige/debug_worlds.json"
-hash = "466f5ba0e4e7af2f9d05c77fbd9401f2ef7d7e90918cf8f8973a1912ea600c36"
+hash = "ee7056e117b580eb97c3eb98bfb3f3d1b5d36ecea4dc21a249b8904ae9f65a7a"
 
 [[files]]
 file = "config/brandon3055/DraconicEvolution.cfg"
@@ -131,7 +131,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "144842279b7700dcc9d4411440fccf2355e610c8d352200f611080fa511d7b79"
+hash = "f10837b89ce508da6ef07cf255c91d583d04df0336a36816f57d3f7558e2cff3"
 
 [[files]]
 file = "config/iris.properties"

@@ -51,12 +51,9 @@ public final class TestKit {
     public static void bosses(ServerPlayer player) {
         List<ItemStack> kit = new ArrayList<>();
         for (String piece : new String[] {"helmet", "bodyarmor", "pants", "boots"}) kit.add(charged(modded("mekanism", "mekasuit_" + piece)));
-        kit.add(charged(modded("draconicevolution", "draconic_chestpiece")));   // goes to the inventory, the MekaSuit is on
-        // Without a shield module the chestpiece has no shield. The player installs them, as in a real game.
-        kit.add(modded("draconicevolution", "item_draconic_shield_control"));
-        kit.add(modded("draconicevolution", "item_draconic_large_shield_capacity"));
-        kit.add(modded("draconicevolution", "item_draconic_shield_capacity").copyWithCount(2));
-        kit.add(modded("draconicevolution", "item_draconic_flight"));
+        kit.add(draconicChestpiece(player));    // goes to the inventory, the MekaSuit is on
+        // Draconic Evolution has no other armor pieces, so these go with its chestpiece.
+        armor(player, kit, 4, Items.NETHERITE_HELMET, Items.NETHERITE_LEGGINGS, Items.NETHERITE_BOOTS);
         kit.add(with(player, Items.NETHERITE_SWORD, Map.of(Enchantments.SHARPNESS, 5)));
         kit.add(with(player, Items.BOW, Map.of(Enchantments.POWER, 5, Enchantments.INFINITY, 1)));
         kit.add(new ItemStack(Items.ARROW));
@@ -65,6 +62,18 @@ public final class TestKit {
         kit.add(new ItemStack(Items.SOUL_SAND, 4));
         kit.add(new ItemStack(Items.WITHER_SKELETON_SKULL, 3));
         give(player, kit);
+    }
+
+    /** Ready to fight. The chestpiece stores no power without energy modules, and its shield needs power. */
+    private static ItemStack draconicChestpiece(ServerPlayer player) {
+        ItemStack chestpiece = modded("draconicevolution", "draconic_chestpiece");
+        DraconicModules.install(player, chestpiece,
+                modded("draconicevolution", "item_draconic_large_shield_capacity"),
+                modded("draconicevolution", "item_draconic_shield_control"),
+                modded("draconicevolution", "item_draconic_shield_capacity").copyWithCount(2),
+                modded("draconicevolution", "item_draconic_flight"),
+                modded("draconicevolution", "item_draconic_energy").copyWithCount(4));
+        return charged(chestpiece);
     }
 
     /** Beside the middle of the End, where the dragon fight starts by itself. */
