@@ -7,9 +7,7 @@
     "island": true,
     "commands": [
       "testkit bosses",
-      "give @s minecraft:crafting_table",
-      "testkit dragon",
-      "testkit guardian"
+      "give @s minecraft:crafting_table"
     ],
     "notes": [
       "Install the Draconic modules in the chestpiece.",
