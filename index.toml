@@ -1172,7 +1172,7 @@ hash = "134ecad1aebb173a59e51c5226518882b8470fab579b7f62debc18155c61609f"
 
 [[files]]
 file = "kubejs/server_scripts/zz_any_variant.js"
-hash = "7c34b60bf56331a1c1d36dc24902a51f44a62fb3eef304ace534a7eb47744da0"
+hash = "4b7d04b9fbce9f4dcefebe53f7725817462b846ce2aebfe62239d5fb677913ff"
 
 [[files]]
 file = "kubejs/startup_scripts/items.js"

@@ -4,6 +4,7 @@
 source "$(dirname "$0")/common.sh"
 prepare "$1"
 cd "$GAME"
+cp "$ROOT/scripts/gametest/check_recipes.js" kubejs/server_scripts/
 curl -fsSL --retry 5 -o installer.jar "https://maven.neoforged.net/releases/net/neoforged/neoforge/$NEO/neoforge-$NEO-installer.jar"
 java -jar installer.jar --installServer > installer.log 2>&1 || { tail -50 installer.log; exit 1; }
 rm -rf saves world
@@ -23,4 +24,6 @@ if compgen -G "crash-reports/*.txt" > /dev/null; then fail "The server crashed w
 grep -q 'All dimensions are saved' "$LOG" || fail "The server stopped without saving the world"
 grep -qE 'Compressed sieve recipes moved to 9 sifts: [1-9][0-9]{2}' "$LOG" || fail "The compressed sieve recipes were not moved to 9 sifts"
 check_log
+grep -qE 'Any variant: [1-9][0-9]* recipes' "$LOG" || fail "The any-variant recipes were not changed"
+grep -q 'gametest porcelain: true' "$LOG" || fail "The wooden cobblestone generator does not take porcelain buckets"
 pass "the server started, ran, saved and stopped."
