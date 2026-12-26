@@ -19,7 +19,9 @@ ServerEvents.recipes(event => {
   }
   const changed = []
 
-  for (const type of ['minecraft:crafting_shaped', 'minecraft:crafting_shapeless', 'mcjtylib:copy_components', 'mysticalagriculture:infusion']) {
+  // Not a for loop: KubeJS's Rhino refuses a const in a loop body on the second pass.
+  const types = ['minecraft:crafting_shaped', 'minecraft:crafting_shapeless', 'mcjtylib:copy_components', 'mysticalagriculture:infusion']
+  types.forEach(type => {
     const crafting = type.startsWith('minecraft:')
     event.forEachRecipe({ type: type }, recipe => {
       const id = String(recipe.getId())
@@ -44,7 +46,7 @@ ServerEvents.recipes(event => {
       if (json.input) json.input = swap(json.input)
       if (touched) changed.push({ id: id, json: json })
     })
-  }
+  })
 
   changed.forEach(r => {
     event.remove({ id: r.id })
