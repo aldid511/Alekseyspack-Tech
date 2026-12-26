@@ -1,0 +1,7 @@
+{
+  "values": {
+    "draconicevolution:guardian": {"absorption": 0.9},
+    "draconicevolution:guardian_projectile": {"absorption": 0.9},
+    "draconicevolution:guardian_laser": {"absorption": 0.9}
+  }
+}

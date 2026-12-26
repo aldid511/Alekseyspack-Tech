@@ -1,12 +1,20 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/Mekanism/gear.toml"
+hash = "d2095ce3588624dfc2c8ffbd8b9249c60eaa119864e64aee63176fd4f6519e12"
+
+[[files]]
 file = "config/ProjectE/custom_emc.json"
 hash = "c0b98b379e9a6ffc82965ded46aa8d11fd346aafd75e36d6f8b4b0d729aad186"
 
 [[files]]
 file = "config/alekseysprestige/debug_worlds.json"
-hash = "525afbfa0b335a5422504195a75fffe4ae393d0dbf28c8aa073b20f16c689c6d"
+hash = "466f5ba0e4e7af2f9d05c77fbd9401f2ef7d7e90918cf8f8973a1912ea600c36"
+
+[[files]]
+file = "config/brandon3055/DraconicEvolution.cfg"
+hash = "900dcf7caf991f602ec94c0f98ff8e8e4c7fc8e8ef4d1c3dde4c858554af2e7c"
 
 [[files]]
 file = "config/craftingtweaks-common.toml"
@@ -123,7 +131,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "58dba6b04af1d5644a9682bdddb66a86f8378a1633480eab7f8a7ce3063836a1"
+hash = "be70e7278b8d33ec8a3f29796cb64fdcc95e2807d036d1c6d33e34ac2ee53d76"
 
 [[files]]
 file = "config/iris.properties"
@@ -1107,6 +1115,14 @@ file = "kubejs/data/alekseysprestige/prestige_shop.json"
 hash = "29923bd500083a4314250903afc247139edccdf0bae070c84dafabecbbe48556"
 
 [[files]]
+file = "kubejs/data/mekanism/data_maps/damage_type/mekasuit_absorption.json"
+hash = "d4494117c3b7239f7c12c64b4a0969b40a9c893c719b67a7271a7ef76d235f17"
+
+[[files]]
+file = "kubejs/data/mekanism/tags/damage_type/mekasuit_always_supported.json"
+hash = "0191f66600698c1058b0b48684d61d3daccdef77e2dfc055f05126874e1d8204"
+
+[[files]]
 file = "kubejs/server_scripts/buckets.js"
 hash = "275b09c5e95117a2819c5a10fc5b72a708a1d25a88667293ece85907070c2b93"
 
@@ -1137,6 +1153,10 @@ hash = "552a66ab10e09bb01a3fda182ec8b20a96543d072b8730f0be089928dcd7b92d"
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
 hash = "e345331048c569f261241adf7a0a7db932a9a704fd1e76e2ebcddfe3c0b01371"
+
+[[files]]
+file = "kubejs/server_scripts/suits.js"
+hash = "a34ff927e8d77b0143222fe4520a60d143aa0c287cf930a80002b35fd29a4175"
 
 [[files]]
 file = "kubejs/server_scripts/tribute_recipes.js"

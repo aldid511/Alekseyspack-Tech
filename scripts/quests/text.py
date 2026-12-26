@@ -224,7 +224,8 @@ DESC = {
     "wands": "Simpler than gadgets. Still magic.\n\n"
              "Click a wall, it gets longer. Click the checkmark when you have one.",
     "meka": "Armour that runs on power. Classy.\n\n"
-            "The suit is just the start. Some of its upgrades let you leave the ground.",
+            "The suit is just the start. Some of its upgrades let you leave the ground.\n\n"
+            "Wear all four pieces and keep them charged, and it takes most of the sting out of the Chaos Guardian too.",
 
     # ------------------------------------------------------------ VIII. The Descent
     "nether": "Bring a bucket of water. Oh wait.\n\n"
@@ -266,7 +267,8 @@ DESC = {
                       "More fusion. More power. Totally worth it.",
     "chaos": "It lives on its own island in the End, and it hits very hard.\n\n"
              "Chaos islands are very far out in the End. Fly far. Then a bit further.\n\n"
-             "Wear your best armor. Bring more food than you think you need.",
+             "Normal armor does nothing here. Wear a full, charged MekaSuit, or a Wyvern or Draconic chestpiece with shield modules.\n\n"
+             "Its crystals only crack just after its own fire hits them, so stand near one and move. When it charges its laser, get behind something.",
     "reactor": "Absurd power. It can also delete a good chunk of your base.\n\n"
                "Read the Information Tablet twice. Build it far away. Then read it again.",
 

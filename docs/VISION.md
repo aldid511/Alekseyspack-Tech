@@ -35,6 +35,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - Anything that gives free EMC is locked until endless mode, which opens after the finale. Condensers and other items that don't generate free EMC are not locked.
 - The best items are gated behind a lot of time spent in created worlds.
 - A whole "sacrifice" chapter pays prestige points.
+- Both the MekaSuit and the Draconic chestpieces can take on the Chaos Guardian, so no single suit is required for the finale. Both are stronger and cost more materials, with no created-world time. The Wither, the Ender Dragon and the Guardian are harder (2026-12-25). See [BOSSES.md](BOSSES.md).
 
 **Islands**
 - Picking a starting island locks the other choices.
@@ -78,7 +79,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - A quest that asks for something made of wood takes any tree's version, such as any wooden barrel (2026-12-25). The two Cold Athanor station quests take crimson or warped.
 - The same goes for tools and parts, such as any hammer for Smash (2026-12-25). A quest about reaching a tier takes that tier or a better one.
 - There are extra chapters, including quality-of-life ones (storage, movement, building) with mods to match.
-- EMI stays the recipe viewer, with quality-of-life mods for it and for crafting where they serve the pack: Collapsible Groups (which replaces EMI++), Crafting Tweaks, Visual Workbench and Polymorph, and Inventory Sorter for middle-click sorting (2026-12-25). Compress is K and decompress Ctrl+K, and both work with a chest open (2026-12-25).
+- EMI stays the recipe viewer, with quality-of-life mods for it and for crafting where they serve the pack: Collapsible Groups (which replaces EMI++), Crafting Tweaks, Visual Workbench and Polymorph, and Inventory Sorter for middle-click sorting (2026-12-25). Closing a crafting table puts the grid's items back in the inventory, as in the plain game; going into the quest book and back keeps them on the grid (2026-12-25). Compress is K and decompress Ctrl+K, and both work with a chest open (2026-12-25).
 
 **Debug worlds** (2026-12-25)
 - A "New debug world" button on the title screen makes a fresh world on the player's PC, from general presets. No world is shipped with the pack; Tech Test is gone.
