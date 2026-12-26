@@ -74,7 +74,7 @@ c += [
          "Right click the face of a block and the wand extends that whole surface, using blocks from your inventory.\n\n"
          "Better wands place more at once.",
          reward=[("minecraft:stone_bricks", 64)]),
-    make("com_elevator", "No More Ladders", [any_of("Two elevators of any color", "elevatormod:elevator_{}", 2, trees=[
+    make("com_elevator", "No More Ladders", [any_of("Two elevators of any color", "elevatorid:elevator_{}", 2, trees=[
          "white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray", "light_gray", "cyan", "purple",
          "blue", "brown", "green", "red", "black"])], ["iron"],
          "Put two elevators of the same color above each other.\n\n"

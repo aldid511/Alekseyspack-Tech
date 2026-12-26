@@ -599,6 +599,17 @@ STORY.update({
     "opus_salt": "Every world the faction makes leaves a little of itself on your boots. The Concordance never stayed anywhere long enough to notice.",
     "opus_worldheart": "A star, packed in the dust of places that did not exist until you asked.",
 })
+# Things a skyblock can only get in a way the mods' own guides don't say (checked against a recipe dump)
+DESC["processors"] = ("Tiny brains for your big computer.\n\n"
+                      "The Inscriber needs presses, and no meteorites fall here. Craft them from Certus Quartz Essence: check EMI.")
+DESC["bee_breeding"] += "\n\nOne parent of the iron bee, the Crystalline Bee, only nests in the Nether."
+DESC["redstone_bee"] += "\n\nOne parent, the Glowing Bee, only nests in the Nether."
+DESC["diamond_bee"] += "\n\nOne parent, the Ender Bee, only nests in the End."
+DESC["diamond_chicken"] += "\n\nThe family starts with a Quartz Chicken, which only spawns in the Nether."
+DESC["angel_ring"] += ("\n\nIt takes an Elytra, and there are no End cities out here. Reach the End, then buy one in the hub's "
+                       "Transmutation Lab, in the set called The End.")
+DESC["meka"] += ("\n\nIt starts as Netherite, and there are no bastions out here. The Transmutation Lab's Nether set sells "
+                 "the upgrade template. Copy it before you use it.")
 DESC["first_dim"] += "\n\nStay a while: every 5 minutes in a created world gives each player there one Worldsalt, which the finale needs."
 
 # island lines in the first chapter

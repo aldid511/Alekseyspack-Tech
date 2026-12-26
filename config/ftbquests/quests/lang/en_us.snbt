@@ -70,6 +70,8 @@
 		"Iron from a living thing, with no furnace and no fire. The Concordance called it theft from nature. Nature has not filed a complaint."
 		""
 		"A Crystalline bee and an Ashy Mining bee make an Iron bee. Crystalline bees come from nether quartz nests, the mining bee from dirt and gravel nests. Bring eight iron combs."
+		""
+		"One parent of the iron bee, the Crystalline Bee, only nests in the Nether."
 	]
 	quest.032C7DF9A960F086.title: "A Bee That Makes Iron"
 	quest.03524D8F80FB91F5.quest_desc: [
@@ -241,6 +243,8 @@
 		"You can fly now. Do not abuse this."
 		""
 		"It costs nothing to use. Wear it, jump, and jump again."
+		""
+		"It takes an Elytra, and there are no End cities out here. Reach the End, then buy one in the hub's Transmutation Lab, in the set called The End."
 	]
 	quest.0A749D52605A3662.title: "Angel Ring"
 	quest.0A947D18457573C7.quest_desc: [
@@ -1000,6 +1004,8 @@
 		"The hive remembers what you teach it."
 		""
 		"A Glowing bee and a Chocolate Mining bee. Eight combs."
+		""
+		"One parent, the Glowing Bee, only nests in the Nether."
 	]
 	quest.38A9D2818280BD29.title: "Redstone"
 	quest.38ADD6B37A3594A7.quest_desc: [
@@ -1588,6 +1594,8 @@
 		"The banner was never a joke."
 		""
 		"Lapis is Redstone with Blue Banded. Diamond is Ender with Lapis. Eight combs."
+		""
+		"One parent, the Ender Bee, only nests in the End."
 	]
 	quest.5A01CBEF127E0E1F.title: "Diamond Comb"
 	quest.5A90FBFCE37A4D2D.quest_desc: [
@@ -1843,7 +1851,7 @@
 	quest.6C6175AC0DB7A24C.quest_desc: [
 		"Tiny brains for your big computer."
 		""
-		"The Inscriber needs the right presses. The Guide explains where those come from."
+		"The Inscriber needs presses, and no meteorites fall here. Craft them from Certus Quartz Essence: check EMI."
 	]
 	quest.6C6175AC0DB7A24C.title: "Processors"
 	quest.6C675D16C6F50B68.quest_desc: [
@@ -1924,6 +1932,8 @@
 		"There is a page in the keeper's notes that says only: it worked, tell no one."
 		""
 		"Glass and Gold. Glass is Quartz and Redstone, so this one takes a family tree."
+		""
+		"The family starts with a Quartz Chicken, which only spawns in the Nether."
 	]
 	quest.6FCF5DB88C05D377.title: "Diamond"
 	quest.702159AF05644A9F.quest_desc: [
@@ -2195,6 +2205,8 @@
 		"The suit is just the start. Some of its upgrades let you leave the ground."
 		""
 		"Wear all four pieces and keep them charged, and it takes most of the sting out of the Chaos Guardian too."
+		""
+		"It starts as Netherite, and there are no bastions out here. The Transmutation Lab's Nether set sells the upgrade template. Copy it before you use it."
 	]
 	quest.7F0309598260C9A1.title: "MekaSuit"
 	quest.7F2A3B22E65D85E2.quest_desc: [
