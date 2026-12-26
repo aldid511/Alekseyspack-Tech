@@ -31,7 +31,7 @@ PlayerEvents.loggedIn(event => {
             cmd(`item replace entity ${name} inventory.0 with ${item} 18`)
             let before = items()
             send(CtType[key], real)
-            console.log(`CT ${where} ${key} ${id} | ${player.containerMenu.getClass().getSimpleName()} | ${before} -> ${items()}`)
+            console.log(`CT ${where} ${key} ${id} | ${before} -> ${items()}`)
             } catch (e) { console.log(`CT error ${where} ${key} ${id} ${e}`) }
           }
         }
