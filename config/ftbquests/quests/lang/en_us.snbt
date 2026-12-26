@@ -70,6 +70,8 @@
 		"Iron from a living thing, with no furnace and no fire. The Concordance called it theft from nature. Nature has not filed a complaint."
 		""
 		"A Crystalline bee and an Ashy Mining bee make an Iron bee. Crystalline bees come from nether quartz nests, the mining bee from dirt and gravel nests. Bring eight iron combs."
+		""
+		"One parent of the iron bee, the Crystalline Bee, only nests in the Nether."
 	]
 	quest.032C7DF9A960F086.title: "A Bee That Makes Iron"
 	quest.03524D8F80FB91F5.quest_desc: [
@@ -241,6 +243,8 @@
 		"You can fly now. Do not abuse this."
 		""
 		"It costs nothing to use. Wear it, jump, and jump again."
+		""
+		"It takes an Elytra, and there are no End cities out here. Reach the End, then buy one in the hub's Transmutation Lab, in the set called The End."
 	]
 	quest.0A749D52605A3662.title: "Angel Ring"
 	quest.0A947D18457573C7.quest_desc: [
@@ -315,7 +319,9 @@
 		""
 		"Big lizard. Very rude."
 		""
-		"Deal with the crystals first. Don't forget your souvenirs."
+		"Shoot the crystals on the pillars first, because they heal it. Some sit in cages. It has 400 health here. Arrows bounce off while it perches, so use a sword then."
+		""
+		"Its knock-up and the fall after it do the killing. Stay out of the purple breath, and don't forget your souvenirs."
 	]
 	quest.0F33ADE6B8C5ED5A.title: "The Dragon"
 	quest.0FC2BA32BBF3622B.quest_desc: [
@@ -408,6 +414,8 @@
 		"Bring a nether star: the Harbinger stands asleep in the far hall until you right-click it with one. Watch the floor for shock plates on the way."
 		""
 		"The walls don't break in here, so keep the Island Recall at hand."
+		""
+		"Under half health arrows stop working, so bring a good sword. Dodge his charge and his big homing laser. His shots wither you: bring golden apples."
 	]
 	quest.140C8891E359B491.title: "VI. The Ancient Factory"
 	quest.146B4114DA4D762C.quest_desc: [
@@ -456,13 +464,15 @@
 	quest.156136EC279BD56C.quest_desc: [
 		"What you took from the Guardian was never meant to be held. The Triumvirate wants it anyway."
 		""
-		"It lives on its own island in the End, and it hits very hard."
+		"It lives on its own island in the End, very far out. Fly far. Then a bit further."
 		""
-		"Chaos islands are very far out in the End. Fly far. Then a bit further."
+		"Bring a full, charged MekaSuit, or a Wyvern or Draconic chestpiece with shield and energy modules. Without energy the shield never fills, and filling takes a while. Normal armor does nothing. Add flight, a bow or a strong weapon, and spare power."
 		""
-		"Normal armor does nothing here. Wear a full, charged MekaSuit, or a Wyvern or Draconic chestpiece with shield modules."
+		"Crystals first. They heal and protect it. A crystal only cracks for 10 seconds after the Guardian's own fire hits it: stand by one, step aside, then hit it. Chaotic weapons skip the wait. It can bring crystals back, so keep going."
 		""
-		"Its crystals only crack just after its own fire hits them, so stand near one and move. When it charges its laser, get behind something."
+		"The laser takes health directly and no suit stops it. When it charges, get behind something solid."
+		""
+		"Its shield is huge, so this takes a while. After it dies, break the chaos crystal for the shards and get away at once: the island blows up."
 	]
 	quest.156136EC279BD56C.title: "Chaos Guardian"
 	quest.156CDB4BC3C6BA80.quest_desc: [
@@ -906,6 +916,8 @@
 		"They have a flag, a wall and very poor manners."
 		""
 		"Pillagers and vindicators hold the yard. The archevoker is at the top of the tower, and will not come down for you."
+		""
+		"He keeps calling vexes that fly through walls. Kill each batch fast."
 	]
 	quest.31CA2D20DFC4EA0A.title: "III. The Evoker Fort"
 	quest.31FE94E8F549FF81.quest_desc: [
@@ -975,6 +987,10 @@
 		"Somebody dropped anchor from the sky."
 		""
 		"You land halfway up. Ride the bubble columns and take the stairs. Scylla waits in the round hall near the top. Mind the edges, because it's a long way down."
+		""
+		"Her lightning goes through shields, and every water hit makes it hurt more. Move out when the floor crackles. Hit her from the side or back. Smite does nothing."
+		""
+		"Protection, Feather Falling and a Totem of Undying help."
 	]
 	quest.374084C38CE4154D.title: "VIII. The Acropolis"
 	quest.3746D782BA97C332.quest_desc: [
@@ -1000,6 +1016,8 @@
 		"The hive remembers what you teach it."
 		""
 		"A Glowing bee and a Chocolate Mining bee. Eight combs."
+		""
+		"One parent, the Glowing Bee, only nests in the Nether."
 	]
 	quest.38A9D2818280BD29.title: "Redstone"
 	quest.38ADD6B37A3594A7.quest_desc: [
@@ -1159,9 +1177,11 @@
 		""
 		"All those gates, and it ends with a bell."
 		""
-		"The gate opens at the edge of the arena, high up in the citadel. Walk to the middle and ring the Cinderous Soulcaller. Tyros answers. Halfway through he takes to the air: hurt him quickly then, or take cover."
+		"The gate opens at the edge of the arena, high up in the citadel. Walk to the middle and ring the Cinderous Soulcaller. Tyros answers."
 		""
 		"The bell breaks when it works. If he wins, make another from cinder essence, netherite scrap and mithril."
+		""
+		"At half health he charges a giant fireball: hit him hard to stop it, or get behind a wall. Kill his knights early, hit from the side, and don't bother with fire."
 	]
 	quest.40F42E79867B0CAF.title: "IX. The Citadel"
 	quest.41DDF6384AE8A872.quest_desc: [
@@ -1252,6 +1272,8 @@
 		"He's only resting."
 		""
 		"You land in the far halls. Find the throne room, and touch the skeleton on the throne when you're ready. Not before. He gets up again when you think it's over."
+		""
+		"He has two forms: the second one flies and throws more skulls. Kill the small fry before you wake him."
 	]
 	quest.477B84EDB249D814.title: "V. The Catacombs"
 	quest.482A75BD350EC346.quest_desc: [
@@ -1588,6 +1610,8 @@
 		"The banner was never a joke."
 		""
 		"Lapis is Redstone with Blue Banded. Diamond is Ender with Lapis. Eight combs."
+		""
+		"One parent, the Ender Bee, only nests in the End."
 	]
 	quest.5A01CBEF127E0E1F.title: "Diamond Comb"
 	quest.5A90FBFCE37A4D2D.quest_desc: [
@@ -1843,7 +1867,7 @@
 	quest.6C6175AC0DB7A24C.quest_desc: [
 		"Tiny brains for your big computer."
 		""
-		"The Inscriber needs the right presses. The Guide explains where those come from."
+		"The Inscriber needs presses, and no meteorites fall here. Craft them from Certus Quartz Essence: check EMI."
 	]
 	quest.6C6175AC0DB7A24C.title: "Processors"
 	quest.6C675D16C6F50B68.quest_desc: [
@@ -1924,6 +1948,8 @@
 		"There is a page in the keeper's notes that says only: it worked, tell no one."
 		""
 		"Glass and Gold. Glass is Quartz and Redstone, so this one takes a family tree."
+		""
+		"The family starts with a Quartz Chicken, which only spawns in the Nether."
 	]
 	quest.6FCF5DB88C05D377.title: "Diamond"
 	quest.702159AF05644A9F.quest_desc: [
@@ -2028,7 +2054,7 @@
 		""
 		"Don't fight it next to your base. Seriously."
 		""
-		"You know the shape. Bring armor, food, potions, and a backup plan."
+		"It blows up when it appears, so step back. It breaks blocks, and its skulls give you Wither: drink milk. Below half health arrows bounce off, so finish it with a sword. It has 450 health here."
 	]
 	quest.774AB65FFC3B9B1B.title: "The Wither"
 	quest.77AD48C7F50C235A.quest_desc: [
@@ -2100,6 +2126,8 @@
 		"You know that feeling of something on your neck?"
 		""
 		"The fort leads down into the ice. The spiders sleep in frosted eggs, and breaking one wakes it."
+		""
+		"The spider pounces and pins you, healing as it holds on. A raised shield stops the grab. If someone gets iced in, friends break them out with a weak hit."
 	]
 	quest.7B30668AE27BD9E9.title: "IV. The Ice Spider Den"
 	quest.7B4173595DAD5D13.quest_desc: [
@@ -2195,6 +2223,8 @@
 		"The suit is just the start. Some of its upgrades let you leave the ground."
 		""
 		"Wear all four pieces and keep them charged, and it takes most of the sting out of the Chaos Guardian too."
+		""
+		"It starts as Netherite, and there are no bastions out here. The Transmutation Lab's Nether set sells the upgrade template. Copy it before you use it."
 	]
 	quest.7F0309598260C9A1.title: "MekaSuit"
 	quest.7F2A3B22E65D85E2.quest_desc: [
@@ -2203,6 +2233,10 @@
 		"A whole mountain, for one inmate."
 		""
 		"His cell is at the bottom, behind the Door of Seal. The Aptrgangr, the big ones, carry strange keys that open it. Touch the tombstone behind the door when you're ready."
+		""
+		"Every hit he lands makes him stronger, up to five. His grab and his floor blast go straight through shields, and the grab can kill from full health: carry a Totem of Undying."
+		""
+		"Fast hits beat heavy ones, Smite works, and arrows from far away don't."
 	]
 	quest.7F2A3B22E65D85E2.title: "VII. The Frosted Prison"
 	reward.001616D21781A281.title: "12,000 Quintessence"
