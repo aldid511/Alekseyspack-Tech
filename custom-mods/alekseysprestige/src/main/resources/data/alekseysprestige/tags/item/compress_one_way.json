@@ -1,0 +1,6 @@
+{
+  "values": [
+    { "id": "#exdeorum:pebbles", "required": false },
+    { "id": "#exdeorum:ore_chunks", "required": false }
+  ]
+}
