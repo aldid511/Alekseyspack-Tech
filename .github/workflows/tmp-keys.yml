@@ -1,0 +1,15 @@
+name: tmp key dump
+on:
+  push:
+    branches: [claude/project-thread-nzlj92]
+    paths: ['.github/workflows/tmp-keys.yml']
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for m in ex-deorum mystical-agriculture; do curl -sSL -o $m.jar "$(sed -n 's/^url = "\(.*\)"/\1/p' mods/$m.pw.toml)"; done
+          echo "EXD $(unzip -p ex-deorum.jar assets/exdeorum/lang/en_us.json | grep -oE '"(item|block)\.exdeorum\.compressed_[a-z0-9_]*"' | tr '\n' ' ')"
+          echo "MA $(unzip -p mystical-agriculture.jar assets/mysticalagriculture/lang/en_us.json | grep -oE '"(item|block)\.mysticalagriculture\.[a-z_]*(essence|_block|ingot|gemstone|nugget)[a-z_]*"' | grep -E 'inferium|prudentium|tertium|imperium|supremium|insanium|soulium|prosperity' | tr '\n' ' ')"
+          unzip -Z1 mystical-agriculture.jar | grep -E 'tags/item/.*(essence|storage)' | head -20
