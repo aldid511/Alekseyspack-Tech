@@ -80,10 +80,16 @@ c += [
          "Put two elevators of the same color above each other.\n\n"
          "Stand on one and jump to go up. Sneak to go down.",
          reward=[("minecraft:scaffolding", 32)]),
-    make("com_iron_chest", "Bigger on the Inside", [item("ironchest:iron_chest")], ["iron"],
-         "An iron chest holds twice what a wooden one does. Gold, diamond and better hold more still.\n\n"
-         "An upgrade item turns a placed chest into the next tier and keeps what is in it.",
+    make("com_tiered", "Bigger on the Inside", [
+         any_of("An iron chest or better", "sophisticatedstorage:{}_chest", trees=["iron", "gold", "diamond", "netherite"]),
+         any_of("An iron barrel or better", "sophisticatedstorage:{}_barrel", trees=["iron", "gold", "diamond", "netherite"])], ["iron"],
+         "Chests and barrels come in tiers, and a better one holds more. They take upgrades like a backpack does.\n\n"
+         "A tier upgrade turns a placed one into the next tier and keeps what is in it.",
          reward=[("minecraft:chest", 4)]),
+    make("com_controller", "One Door for Everything", [item("sophisticatedstorage:controller")], ["com_tiered"],
+         "Set the controller against your chests and barrels, each touching it or another that does.\n\n"
+         "Put items into the controller and they go where that item already lives.",
+         reward=[("minecraft:barrel", 4)]),
     make("com_terminal", "Every Chest at Once", [item("toms_storage:inventory_connector"), item("toms_storage:storage_terminal")], ["iron"],
          "Place the connector against your wall of chests and the terminal where it touches the connector.\n\n"
          "One screen now lists everything in them, with a search box.",

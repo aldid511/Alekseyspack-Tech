@@ -175,6 +175,12 @@
 		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.071C3756E6A25B23.title: "Nine Flames Lit"
+	quest.0736C585093963CF.quest_desc: [
+		"Chests and barrels come in tiers, and a better one holds more. They take upgrades like a backpack does."
+		""
+		"A tier upgrade turns a placed one into the next tier and keeps what is in it."
+	]
+	quest.0736C585093963CF.title: "Bigger on the Inside"
 	quest.07521CA5E055F7FB.quest_desc: [
 		"Engineering blocks by the crate, for machines you haven't planned yet."
 		""
@@ -1466,6 +1472,12 @@
 		"An advanced beehive is where the real work happens. Planks, comb and another hive, with shears in the middle of the bottom row."
 	]
 	quest.519B0BE445D0FC9E.title: "A Proper Hive"
+	quest.51A228CE36DF54ED.quest_desc: [
+		"Set the controller against your chests and barrels, each touching it or another that does."
+		""
+		"Put items into the controller and they go where that item already lives."
+	]
+	quest.51A228CE36DF54ED.title: "One Door for Everything"
 	quest.51CF3A9745432676.quest_desc: [
 		"Please store it carefully."
 		""
@@ -1824,12 +1836,6 @@
 		"The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige."
 	]
 	quest.69766C40A1DD998E.title: "Under Seal"
-	quest.6ACDB9D531B1B657.quest_desc: [
-		"An iron chest holds twice what a wooden one does. Gold, diamond and better hold more still."
-		""
-		"An upgrade item turns a placed chest into the next tier and keeps what is in it."
-	]
-	quest.6ACDB9D531B1B657.title: "Bigger on the Inside"
 	quest.6B810D93FF02ACB8.quest_desc: [
 		"A pond, some sand. A small gift to go with it."
 	]
@@ -2613,9 +2619,11 @@
 	task.3B18576FDF5A474A.title: "Finish the Great Work"
 	task.4317826D73044F2A.title: "Any energizing rod"
 	task.464DA4E282EFE8B3.title: "Any crop sticks"
+	task.4A80799A7F73C530.title: "An iron barrel or better"
 	task.4BEEBA8CC7692A08.title: "Buy this Dispensation's key from the Triumvirate"
 	task.4FBC28D181F64886.title: "An iron mesh or better"
 	task.518B175CFE7D6A4C.title: "Logs of any Overworld tree"
+	task.523ABB9F95F70BEF.title: "An iron chest or better"
 	task.52F308D29F2EB89B.title: "Any advanced beehive"
 	task.54D135AC47B68709.title: "Any wooden crucible"
 	task.583DD92CED5F250A.title: "A crimson or warped sieve"

@@ -43,7 +43,7 @@ hash = "7daa043d01b17d6fe481800e1d7b48e1407b3c802c919462d0e7a42c87d9151f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/comforts.snbt"
-hash = "6b028b7a80c0c7ec6f0e45bdf4de5b6df8e27f35558329c4911e8906a2562525"
+hash = "d64a9313ab9b053983d1f5b275f80eae401bdbce1c1da80b8b16ab8c285baf63"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
@@ -131,7 +131,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7a4105268c499aac6e069b9d38e2896ac59be20ac757a97e5b8fe8b8b15fe98a"
+hash = "213e29115178ab177b27bb5f4ec4271b3ffd760ae09fa6c4a10a8c03e4969141"
 
 [[files]]
 file = "config/iris.properties"

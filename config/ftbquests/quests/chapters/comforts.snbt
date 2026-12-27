@@ -14,7 +14,7 @@
 			order: 0
 			rotation: 0.0d
 			width: 20.77d
-			x: -0.3806818181818179d
+			x: 0.519318181818182d
 			y: 1.65d
 		}
 		{
@@ -23,7 +23,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 9.69d
-			x: 0.2d
+			x: 1.1d
 			y: -2.3d
 		}
 		{
@@ -385,11 +385,11 @@
 			dependencies: [
 				"4C01183E8773242E"
 			]
-			id: "6ACDB9D531B1B657"
+			id: "0736C585093963CF"
 			rewards: [
 				{
 					count: 4
-					id: "19FF2C8F5D16D5E1"
+					id: "7B98BFA4D1883A8A"
 					item: {
 						count: 1
 						id: "minecraft:chest"
@@ -399,15 +399,58 @@
 			]
 			tasks: [
 				{
-					id: "27704870CD347A12"
+					id: "523ABB9F95F70BEF"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:iron_chest)item(sophisticatedstorage:gold_chest)item(sophisticatedstorage:diamond_chest)item(sophisticatedstorage:netherite_chest))"
+						}
 						count: 1
-						id: "ironchest:iron_chest"
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					id: "4A80799A7F73C530"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:iron_barrel)item(sophisticatedstorage:gold_barrel)item(sophisticatedstorage:diamond_barrel)item(sophisticatedstorage:netherite_barrel))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
 			]
 			x: 5.4d
+			y: 6.8d
+		}
+		{
+			dependencies: [
+				"0736C585093963CF"
+			]
+			id: "51A228CE36DF54ED"
+			rewards: [
+				{
+					count: 4
+					id: "6B785E96A16CE05C"
+					item: {
+						count: 1
+						id: "minecraft:barrel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0E89A30C43EAA591"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 7.2d
 			y: 6.8d
 		}
 		{
