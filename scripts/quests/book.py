@@ -431,7 +431,9 @@ POINTS = {
 
 
 def second_line(filename, after, keyed, points, steps):
-    """A chapter's Tithe: a cluster of its own. steps: (key, title, tasks); the last one pays and needs the rest.
+    """A chapter's Offering or Dispensation: a cluster of its own. steps: (key, title, tasks); the last one pays and needs the rest.
+
+    Every item they ask for is handed in and taken. Task ids don't change, so progress from before still counts.
 
     Keyed Tithes need their key from the shop and nothing else. (after is unused.)"""
     quests = next(c[3] for c in CHAPTERS if c[0] == filename)
@@ -443,6 +445,7 @@ def second_line(filename, after, keyed, points, steps):
     for n, (key, title, tasks) in enumerate(steps):
         last = n == len(steps) - 1
         deps = [k for k, _, _ in steps[:-1]] if last else list(first)
+        tasks = [dict(t, consume=True) if t["type"] == "item" else t for t in tasks]
         quests.append(Q(key, title, tasks, deps, line=2, shape="diamond" if last else "", optional=True))
         if last and points:
             POINTS[key] = points

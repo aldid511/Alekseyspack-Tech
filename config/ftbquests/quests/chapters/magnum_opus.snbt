@@ -607,6 +607,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					count: 32L
 					id: "59AFA88F6514C29A"
 					item: {
@@ -640,6 +641,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					count: 32L
 					id: "54E43BA8FFDDB9B5"
 					item: {
@@ -673,6 +675,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					count: 16L
 					id: "693C36BBD00AB9BC"
 					item: {
@@ -721,6 +724,7 @@
 			shape: "diamond"
 			tasks: [
 				{
+					consume_items: true
 					count: 8L
 					id: "6C9FEE41487CB95A"
 					item: {

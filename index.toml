@@ -35,11 +35,11 @@ hash = "cfb7f48d89ce7230a6a32b69a6f7fcf745306dd129fb5b033851698faa8d949d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/atelier.snbt"
-hash = "79e2b332e06a1d7f12646901c5090b2a2594aece874d5d102a24819ba3f926ba"
+hash = "1d1802ee21c557e5c4e5094e3c4571371e472ea6f291ca4cb823a66cdcf7d7e9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_wither.snbt"
-hash = "7daa043d01b17d6fe481800e1d7b48e1407b3c802c919462d0e7a42c87d9151f"
+hash = "aca9231bcc64a2b1c08af0b98c98714f3e6351cbbf8c3da011a1ecc2f770abc6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/comforts.snbt"
@@ -47,7 +47,7 @@ hash = "55c0b68b8d9b4fb94160c826f785ba2c2943a14d073f57891a30c0308cf35d81"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "6c335ae3e704c284d5cc0c5661596dddec1c892cdfebfad1c09c240bfb6e8b82"
+hash = "79cb35e28df25a12a994b67c78bb98be59c2f74bdd1621d4fc1b1c832a380d9d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/engines.snbt"
@@ -55,11 +55,11 @@ hash = "d5efa7bcf85357ec59b2e7dc1808fb2c115ecbbb2eccf697d2aa36509240d0be"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gear.snbt"
-hash = "a2d0e1ea4e3690820af80fdcdd00e5f2a33a3823cc4539e828b6861c8e135f53"
+hash = "8f949c5c0c736647ea289432cb2bf4ed5a0b78c95ea61a066e8d2390b8018db4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"
-hash = "d023b16b19d3a026d41119fcd767bf0797849fb1565afa1329269dd61c1cb5c8"
+hash = "fb81e67133d77cd017c463b515309414d7893744a928e1a0e9f6ebf67a80fd23"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_broken_ring.snbt"
@@ -71,27 +71,27 @@ hash = "ce047c850de18adf67612f765ca7a0a841941fb4f0ed28eb24662df7393c18c3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_life.snbt"
-hash = "626f64b3e9cf87242155ff85acfa1166a6927c4d85c325b8c27e3d2783f61c09"
+hash = "5cb9580e5542d55e776546661ac7591b6961b82ab395d526847a5d49800303d3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magnum_opus.snbt"
-hash = "c199ac05659d6f0f93ef984be2551fd617f776e5d4f127fa42cd8e26a7499ecd"
+hash = "986c775bc9e0add5fd0e7c194c36beeb32ca47053f66e1d5a5b4c0e770012cdc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "9bb734860062d08c2ee5ca2cdd6f9b3f7282863f2f8b632ebc80dc14b5bf2e7d"
+hash = "a3ce024f451f567bbbaf69111f425c85bafc9b8d64bd44eecea294be66b8439c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mystical_breeding.snbt"
-hash = "a3821c82c9da4db5b02d89bf90e54c0da626f849a22c8a9127a2d8227bc4d3f2"
+hash = "6abd754b484937f6a14ff327765640e9a2843ff02b25f320b3de8e49658a6b10"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/new_worlds.snbt"
-hash = "67b4a3f026a5aede457d2423d2932880f6e385e6dc0d3ca9162430af52dd78af"
+hash = "ce3a937b01446b6984c2fb3e7e608362df5a20af31cb4b86a63bcd054d5fcf4a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ores_from_dust.snbt"
-hash = "c21cdfb52fed9f36f1cf645f29c39938c5e1fd54fa442d350b39f9605beabb11"
+hash = "ad44ac6fde906b9eec3caae4eba02c0c2839145aede1e09ef0d162dc562ec185"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/prologue.snbt"
@@ -99,7 +99,7 @@ hash = "0fb2f94ca7e83b4d5569b9953c4351179a8bf47bcd188f5a3e9277ff53b1de62"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/resource_animals.snbt"
-hash = "78c4f7f15d82e26f7794a4b8aa8923c5f5a9c6c369b55684ef40ec751dc25d75"
+hash = "e4ae6d5ee42202a690614ae14e89e273b68f09c96308db5608874433d3106127"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sacrifice.snbt"
@@ -107,7 +107,7 @@ hash = "2e8f2fb29e8e0e5e04a82282749003274fe57fdd913833b1f4cb540b315e36ca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
-hash = "25ccde60d03d40ae12cf81f4fdf40489db9615487387c31ff58425d4ff2f2978"
+hash = "31bd50072c044256522caad8bcc7e19f58a0c4cd4f14989e6d8b998e902608ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/theurgy.snbt"
@@ -131,7 +131,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "144842279b7700dcc9d4411440fccf2355e610c8d352200f611080fa511d7b79"
+hash = "5d3e99f41069883d88626af23d74604eda7b23e67033e418db290deb7c95657b"
 
 [[files]]
 file = "config/iris.properties"
