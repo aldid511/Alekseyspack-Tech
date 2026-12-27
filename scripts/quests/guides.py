@@ -80,6 +80,10 @@ c += [
          "Put two elevators of the same color above each other.\n\n"
          "Stand on one and jump to go up. Sneak to go down.",
          reward=[("minecraft:scaffolding", 32)]),
+    make("com_iron_chest", "Bigger on the Inside", [item("ironchest:iron_chest")], ["iron"],
+         "An iron chest holds twice what a wooden one does. Gold, diamond and better hold more still.\n\n"
+         "An upgrade item turns a placed chest into the next tier and keeps what is in it.",
+         reward=[("minecraft:chest", 4)]),
     make("com_terminal", "Every Chest at Once", [item("toms_storage:inventory_connector"), item("toms_storage:storage_terminal")], ["iron"],
          "Place the connector against your wall of chests and the terminal where it touches the connector.\n\n"
          "One screen now lists everything in them, with a search box.",

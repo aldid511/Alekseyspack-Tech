@@ -385,6 +385,35 @@
 			dependencies: [
 				"4C01183E8773242E"
 			]
+			id: "6ACDB9D531B1B657"
+			rewards: [
+				{
+					count: 4
+					id: "19FF2C8F5D16D5E1"
+					item: {
+						count: 1
+						id: "minecraft:chest"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "27704870CD347A12"
+					item: {
+						count: 1
+						id: "ironchest:iron_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 5.4d
+			y: 6.8d
+		}
+		{
+			dependencies: [
+				"4C01183E8773242E"
+			]
 			id: "75EEB4245F8AF330"
 			rewards: [
 				{

@@ -1824,6 +1824,12 @@
 		"The Triumvirate sells this Dispensation, and keeps it under seal until you buy it. Its key is sold in the hub, only in the moment after a prestige."
 	]
 	quest.69766C40A1DD998E.title: "Under Seal"
+	quest.6ACDB9D531B1B657.quest_desc: [
+		"An iron chest holds twice what a wooden one does. Gold, diamond and better hold more still."
+		""
+		"An upgrade item turns a placed chest into the next tier and keeps what is in it."
+	]
+	quest.6ACDB9D531B1B657.title: "Bigger on the Inside"
 	quest.6B810D93FF02ACB8.quest_desc: [
 		"A pond, some sand. A small gift to go with it."
 	]
