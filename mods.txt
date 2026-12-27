@@ -54,6 +54,8 @@ mr productivebees
 # Power, storage, utility
 mr powah
 cf functional-storage
+# Bigger chests (iron, gold, diamond...). GPL-3.0
+cf iron-chests
 cf sophisticated-backpacks
 # Botania: no official 1.21.1 build (unofficial port: cf botania-revived)
 # Endgame
