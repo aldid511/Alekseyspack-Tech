@@ -1613,6 +1613,16 @@ hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
 
 [[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "e941f26c0422d5534282a4a8c0d787e6516cd13d9f05fd30174d3fa70c7ca3c3"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "2900abdb55335bf966d6b5df933d7cd9f9698254871d382f7ba070a654db3838"
+metafile = true
+
+[[files]]
 file = "mods/sophisticated-storage.pw.toml"
 hash = "d4fa2b1aefb1524a3c70788472dca15a14c43cbb817e44ae7de3ab89c4aa2b62"
 metafile = true
