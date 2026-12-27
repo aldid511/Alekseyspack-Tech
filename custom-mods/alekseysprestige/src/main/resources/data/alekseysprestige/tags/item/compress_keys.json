@@ -1,0 +1,248 @@
+{
+  "values": [
+    {
+      "id": "#c:nuggets",
+      "required": false
+    },
+    {
+      "id": "#c:ingots",
+      "required": false
+    },
+    {
+      "id": "#c:gems",
+      "required": false
+    },
+    {
+      "id": "#c:dusts",
+      "required": false
+    },
+    {
+      "id": "#c:raw_materials",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks",
+      "required": false
+    },
+    {
+      "id": "minecraft:coal",
+      "required": false
+    },
+    {
+      "id": "minecraft:charcoal",
+      "required": false
+    },
+    {
+      "id": "minecraft:wheat",
+      "required": false
+    },
+    {
+      "id": "minecraft:dried_kelp",
+      "required": false
+    },
+    {
+      "id": "minecraft:slime_ball",
+      "required": false
+    },
+    {
+      "id": "minecraft:bone_meal",
+      "required": false
+    },
+    {
+      "id": "minecraft:cobblestone",
+      "required": false
+    },
+    {
+      "id": "minecraft:cobbled_deepslate",
+      "required": false
+    },
+    {
+      "id": "minecraft:deepslate",
+      "required": false
+    },
+    {
+      "id": "minecraft:andesite",
+      "required": false
+    },
+    {
+      "id": "minecraft:diorite",
+      "required": false
+    },
+    {
+      "id": "minecraft:granite",
+      "required": false
+    },
+    {
+      "id": "minecraft:blackstone",
+      "required": false
+    },
+    {
+      "id": "minecraft:end_stone",
+      "required": false
+    },
+    {
+      "id": "minecraft:netherrack",
+      "required": false
+    },
+    {
+      "id": "minecraft:dirt",
+      "required": false
+    },
+    {
+      "id": "minecraft:gravel",
+      "required": false
+    },
+    {
+      "id": "minecraft:sand",
+      "required": false
+    },
+    {
+      "id": "minecraft:red_sand",
+      "required": false
+    },
+    {
+      "id": "minecraft:soul_sand",
+      "required": false
+    },
+    {
+      "id": "minecraft:moss_block",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_andesite",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_blackstone",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_cobbled_deepslate",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_cobblestone",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_crushed_blackstone",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_crushed_deepslate",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_crushed_end_stone",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_crushed_netherrack",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_deepslate",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_diorite",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_dirt",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_dust",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_end_stone",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_granite",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_gravel",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_moss_block",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_netherrack",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_red_sand",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_sand",
+      "required": false
+    },
+    {
+      "id": "exdeorum:compressed_soul_sand",
+      "required": false
+    },
+    {
+      "id": "exdeorum:dust",
+      "required": false
+    },
+    {
+      "id": "exdeorum:crushed_blackstone",
+      "required": false
+    },
+    {
+      "id": "exdeorum:crushed_deepslate",
+      "required": false
+    },
+    {
+      "id": "exdeorum:crushed_end_stone",
+      "required": false
+    },
+    {
+      "id": "exdeorum:crushed_netherrack",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:inferium_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prudentium_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:tertium_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:imperium_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:supremium_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagradditions:insanium_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prosperity_shard",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:soulium_dust",
+      "required": false
+    }
+  ]
+}

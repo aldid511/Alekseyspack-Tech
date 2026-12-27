@@ -1,5 +1,6 @@
 package dev.aleksey.prestige.mixin;
 
+import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import java.util.List;
@@ -21,15 +22,25 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 
 /**
- * Crafting Tweaks' compress keys make anything a square of one item makes, such as a crafting table from planks. Here
- * they only make what can be crafted back into the same items, in the same number. The exceptions are in the item tag
- * {@code alekseysprestige:compress_one_way}.
+ * Crafting Tweaks' compress and decompress keys act on anything a recipe allows, such as planks into buttons. Here they
+ * only touch the items in the tag {@code alekseysprestige:compress_keys}, and only compress into what can be crafted back
+ * into the same items in the same number. Items in {@code alekseysprestige:compress_one_way} compress even though they
+ * don't turn back.
  */
 @Pseudo
 @Mixin(targets = "net.blay09.mods.craftingtweaks.network.CompressMessage")
 abstract class CraftingTweaksCompressMixin {
     @Unique
     private static final TagKey<Item> ALEKSEYSPRESTIGE$ONE_WAY = ItemTags.create(ResourceLocation.fromNamespaceAndPath("alekseysprestige", "compress_one_way"));
+
+    @Unique
+    private static final TagKey<Item> ALEKSEYSPRESTIGE$KEYS = ItemTags.create(ResourceLocation.fromNamespaceAndPath("alekseysprestige", "compress_keys"));
+
+    /** The item under the mouse. Crafting Tweaks does nothing for an empty one, so that is what other items look like. */
+    @ModifyExpressionValue(method = "handle", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/inventory/Slot;getItem()Lnet/minecraft/world/item/ItemStack;", ordinal = 0))
+    private static ItemStack alekseysprestige$onlyListedItems(ItemStack stack) {
+        return stack.is(ALEKSEYSPRESTIGE$KEYS) || stack.is(ALEKSEYSPRESTIGE$ONE_WAY) ? stack : ItemStack.EMPTY;
+    }
 
     @WrapOperation(method = "findRecipe", at = @At(value = "INVOKE", target = "Lnet/blay09/mods/craftingtweaks/network/CompressMessage;assembleResult(Lnet/minecraft/world/item/crafting/CraftingInput;Lnet/minecraft/world/inventory/RecipeCraftingHolder;Lnet/minecraft/server/level/ServerPlayer;)Lnet/minecraft/world/item/ItemStack;"))
     private static ItemStack alekseysprestige$onlyWhatTurnsBack(CraftingInput input, RecipeCraftingHolder holder, ServerPlayer player, Operation<ItemStack> original) {
