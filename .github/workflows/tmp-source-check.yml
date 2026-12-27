@@ -1,0 +1,16 @@
+name: Temporary source check
+on: {push: {branches: [claude/project-thread-hgvf01]}}
+permissions: {contents: read}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p /tmp/j; cd mods
+          for f in *.pw.toml; do u=$(grep -m1 '^url' $f | cut -d'"' -f2); n=$(grep -m1 '^filename' $f | cut -d'"' -f2)
+          if [ -n "$u" ]; then curl -sfL --retry 3 -o "/tmp/j/$n" "$u" || echo "MISS $f"
+          else i=$(grep file-id $f | grep -o '[0-9]*'); e=$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "$n")
+          curl -sfL --retry 3 -o "/tmp/j/$n" "https://mediafilez.forgecdn.net/files/$((i/1000))/$((i%1000))/$e" || echo "MISS $f"; fi; done
+      - run: python3 tmpcheck/t.py
