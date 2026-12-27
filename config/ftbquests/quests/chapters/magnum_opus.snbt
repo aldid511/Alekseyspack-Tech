@@ -14,7 +14,7 @@
 			order: 0
 			rotation: 0.0d
 			width: 35.14d
-			x: 4.451136363636364d
+			x: 4.162901069518717d
 			y: -1.75d
 		}
 		{
@@ -22,7 +22,7 @@
 			image: "alekseyspack:textures/quests/magnum_opus_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 9.14d
+			width: 11.15d
 			x: 0.0d
 			y: -10.3d
 		}

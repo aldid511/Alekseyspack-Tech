@@ -22,7 +22,7 @@
 			image: "alekseyspack:textures/quests/island_cold_athanor_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 12.83d
+			width: 13.38d
 			x: -0.3d
 			y: -5.7d
 		}

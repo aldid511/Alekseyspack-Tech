@@ -13,7 +13,7 @@
 			image: "alekseyspack:textures/quests/theurgy_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 15.6d
+			width: 9.69d
 			x: 1.0d
 			y: -7.7d
 		}

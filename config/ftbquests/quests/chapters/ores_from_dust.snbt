@@ -9,12 +9,12 @@
 	id: "7A368C212343BD20"
 	images: [
 		{
-			height: 17.52d
+			height: 18.29d
 			image: "alekseyspack:textures/quests/ores_from_dust_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 23.45d
-			x: 1.351136363636364d
+			width: 24.48d
+			x: 0.9099598930481285d
 			y: 2.15d
 		}
 		{
@@ -22,7 +22,7 @@
 			image: "alekseyspack:textures/quests/ores_from_dust_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 10.8d
+			width: 12.56d
 			x: -1.3d
 			y: -2.3d
 		}

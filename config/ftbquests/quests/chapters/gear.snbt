@@ -9,12 +9,12 @@
 	id: "459194B83D1E22FC"
 	images: [
 		{
-			height: 20.43d
+			height: 19.84d
 			image: "alekseyspack:textures/quests/gear_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 27.35d
-			x: 4.043583916083916d
+			width: 26.56d
+			x: 4.382045454545455d
 			y: -2.25d
 		}
 		{
@@ -22,7 +22,7 @@
 			image: "alekseyspack:textures/quests/gear_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 11.35d
+			width: 9.69d
 			x: 0.0d
 			y: -5.1d
 		}
