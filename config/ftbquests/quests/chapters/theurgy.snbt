@@ -9,6 +9,15 @@
 	id: "06C17FAC00190D88"
 	images: [
 		{
+			height: 20.88d
+			image: "alekseyspack:textures/quests/theurgy_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 27.95d
+			x: 1.0d
+			y: -1.45d
+		}
+		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/theurgy_banner.png"
 			order: 1
