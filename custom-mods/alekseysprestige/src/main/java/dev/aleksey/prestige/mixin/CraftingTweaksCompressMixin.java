@@ -3,6 +3,7 @@ package dev.aleksey.prestige.mixin;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
+import java.util.Collections;
 import java.util.List;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
@@ -23,8 +24,8 @@ import org.spongepowered.asm.mixin.injection.At;
 
 /**
  * Crafting Tweaks' compress and decompress keys act on anything a recipe allows, such as planks into buttons. Here they
- * only touch the items in the tag {@code alekseysprestige:compress_keys}, and only compress into what can be crafted back
- * into the same items in the same number. Items in {@code alekseysprestige:compress_one_way} compress even though they
+ * only touch the items in the tag {@code alekseysprestige:compress_keys}, and only make what can be crafted back into the
+ * same items in the same number, both ways. Items in {@code alekseysprestige:compress_one_way} compress even though they
  * don't turn back.
  */
 @Pseudo
@@ -54,6 +55,21 @@ abstract class CraftingTweaksCompressMixin {
                     && returned.getCount() * result.getCount() == input.ingredientCount()) {
                 return result;
             }
+        }
+        return ItemStack.EMPTY;
+    }
+
+    /** Decompressing: one item into a square of four or nine that makes it again. This rules out dyes and the like. */
+    @WrapOperation(method = "handle", at = @At(value = "INVOKE", target = "Lnet/blay09/mods/craftingtweaks/network/CompressMessage;assembleResult(Lnet/minecraft/world/item/crafting/CraftingInput;Lnet/minecraft/world/inventory/RecipeCraftingHolder;Lnet/minecraft/server/level/ServerPlayer;)Lnet/minecraft/world/item/ItemStack;"))
+    private static ItemStack alekseysprestige$onlyIfItPacksAgain(CraftingInput input, RecipeCraftingHolder holder, ServerPlayer player, Operation<ItemStack> original) {
+        ItemStack result = original.call(input, holder, player);
+        int side = result.getCount() == 4 ? 2 : result.getCount() == 9 ? 3 : 0;
+        if (side == 0) return ItemStack.EMPTY;
+        Level level = player.level();
+        CraftingInput back = CraftingInput.of(side, side, Collections.nCopies(side * side, result.copyWithCount(1)));
+        for (RecipeHolder<CraftingRecipe> recipe : level.getRecipeManager().getRecipesFor(RecipeType.CRAFTING, back, level)) {
+            ItemStack returned = recipe.value().assemble(back, level.registryAccess());
+            if (returned.getCount() == 1 && ItemStack.isSameItemSameComponents(returned, input.getItem(0))) return result;
         }
         return ItemStack.EMPTY;
     }
