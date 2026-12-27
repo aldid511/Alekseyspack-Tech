@@ -64,6 +64,14 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The only way out of a boss fight is the recall item. It takes a few seconds, hits don't cancel it, and it leads to the player's island, not the hub (2026-12-25).
 - `/hub` takes a few seconds too, so it can't save someone falling into the void. It doesn't work in a dungeon, so nobody saves their items by dying in the hub (2026-12-25).
 
+**Quest structure** (2026-12-27, direction set by Aleksey, details still being planned)
+- One linear story path, the MSQ. Every MSQ quest is tied to a part of the story, written so a team can do it together and its leaders can read it out loud. It is the only text anyone has to read.
+- The MSQ is trimmed, except the starter chapter, which stays as it is. The amount of quests in the book stays: the rest moves into optional chapters.
+- Optional chapters are about a goal, such as resource generation, power or storage, with 2 or 3 chains each, one per mod that reaches the goal.
+- The next MSQ part is locked behind the end quest of a goal chapter, which any of its chains can satisfy. These are the hard part. Some take what is handed in, some only check that the team has it, and power is measured in FE.
+- For resources, players choose between seeds, chickens and sieves until the end game.
+- It ships in one release, together with the pull requests held for it.
+
 **Quest book and art**
 - New players start with the quest book (2026-12-24). It is given again at the start of each run, since a prestige takes the inventory.
 - The Handbook holds two guide chapters, Comforts (quality of life) and Engines (automation). Their quests explain how things work, open once the item can be made, pay no Quintessence or prestige points, and give only small rewards that suit the item (2026-12-25).
