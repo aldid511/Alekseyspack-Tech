@@ -53,9 +53,10 @@ mr modern-chickens
 mr productivebees
 # Power, storage, utility
 mr powah
-cf functional-storage
 # Tiered chests, barrels and a controller for them. All Rights Reserved, like the backpacks
 cf sophisticated-storage
+# The library both Sophisticated mods need
+cf sophisticated-core
 cf sophisticated-backpacks
 # Botania: no official 1.21.1 build (unofficial port: cf botania-revived)
 # Endgame

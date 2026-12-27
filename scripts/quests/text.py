@@ -195,8 +195,8 @@ DESC = {
     # ------------------------------------------------------------ 8. Storage
     "backpack": "Your inventory is already full, isn't it.\n\n"
                 "Leather, string, and a place to put things.",
-    "drawers": "For when you have 47 stacks of cobblestone and nowhere to put them.\n\n"
-               "Drawers hold a lot of one thing. A controller lets you dump into all of them at once.",
+    "drawers": "A limited barrel holds a lot of one to four things and shows how many on its face.\n\n"
+               "A controller lets you put everything in through one block.",
     "pipez": "Pipes. Item goes in, item comes out. Magic.\n\n"
              "One kind for items, one kind for power. Stop carrying things by hand.",
     "certus": "Rocks that glow. Science says they're useful.\n\n"

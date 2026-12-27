@@ -107,7 +107,7 @@ hash = "2e8f2fb29e8e0e5e04a82282749003274fe57fdd913833b1f4cb540b315e36ca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
-hash = "25ccde60d03d40ae12cf81f4fdf40489db9615487387c31ff58425d4ff2f2978"
+hash = "8a0967bf15eed5dee8f966e2cc0d304fdcb5d74ab71463e1761342ed8ec539f7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/theurgy.snbt"
@@ -131,7 +131,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "213e29115178ab177b27bb5f4ec4271b3ffd760ae09fa6c4a10a8c03e4969141"
+hash = "4f4a8ab140c90b03a68643f97ef281e170b0f58e5896fde5263ec37b83dad4fb"
 
 [[files]]
 file = "config/iris.properties"
@@ -1104,7 +1104,7 @@ hash = "228113d7d7d0b5ef9573fe30c74f6139172e2dfcaff2b4f9e5d0dd97db584af6"
 
 [[files]]
 file = "kubejs/data/alekseysprestige/lab.json"
-hash = "0529e1da00d13708d457298054ec1cbea44bc65247177b7c1d0a331c625df18e"
+hash = "48bcd9992cba0cd5f1e5b35e49d1958e5979f157a777c46d8a46026dba3fcc02"
 
 [[files]]
 file = "kubejs/data/alekseysprestige/lab_quests.json"
@@ -1368,11 +1368,6 @@ hash = "a5d8d95f1b4cf8420e7e44ba3f607db4b2de41c8bde6084fc28cf3ad1552fcd2"
 metafile = true
 
 [[files]]
-file = "mods/functional-storage.pw.toml"
-hash = "55c21e0159f5509b84d1e1fa42c2e478a3600c43007ede829cad5839aaa1b8da"
-metafile = true
-
-[[files]]
 file = "mods/fusion-connected-textures.pw.toml"
 hash = "ed3ea4a28a0e9c706c4d69a9cec0211caa51883068a9df631c53176fc06a4096"
 metafile = true
@@ -1615,16 +1610,6 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-backpacks.pw.toml"
-hash = "15ad2ded0f4396add5c0174129d8e6ce8660ceffda560b734a7bdd04ad102809"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-core.pw.toml"
-hash = "082d6240dde738b17d1d928400884455e3e5c04c2f67e25af131d89bcd871628"
 metafile = true
 
 [[files]]

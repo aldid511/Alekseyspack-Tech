@@ -314,8 +314,8 @@ c = chapter("storage", "VII. The Lattice", "ae2:controller")
 c += [
     Q("backpack", "Backpack", [any_of("Any backpack", "sophisticatedbackpacks:{}", trees=["backpack"] + [
         f"{m}_backpack" for m in ["copper", "iron", "gold", "diamond", "netherite"]])], ["iron"], shape="hexagon"),
-    Q("drawers", "Drawers", [any_of("Any wooden drawers", "functionalstorage:{}_1", 4,
-                                  [t for t in TREES if t != "bamboo"]), item("functionalstorage:storage_controller")], ["backpack"]),
+    Q("drawers", "Barrels", [any_of("Any limited barrels", "sophisticatedstorage:limited_barrel_{}", 4, ["1", "2", "3", "4"]),
+                             item("sophisticatedstorage:controller")], ["backpack"]),
     Q("pipez", "Pipes", [item("pipez:item_pipe", 16), item("pipez:energy_pipe", 16)], ["backpack"]),
     Q("certus", "Certus Quartz", [item("ae2:certus_quartz_crystal", 16)], ["pipez", "five_x"]),
     Q("inscriber", "Inscriber", [item("ae2:inscriber")], ["certus"]),

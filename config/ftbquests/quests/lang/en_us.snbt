@@ -702,11 +702,11 @@
 	quest.27E5A184C4AEE1DF.quest_desc: [
 		"The faction archive lost its catalogue in the move. Start a new one."
 		""
-		"For when you have 47 stacks of cobblestone and nowhere to put them."
+		"A limited barrel holds a lot of one to four things and shows how many on its face."
 		""
-		"Drawers hold a lot of one thing. A controller lets you dump into all of them at once."
+		"A controller lets you put everything in through one block."
 	]
-	quest.27E5A184C4AEE1DF.title: "Drawers"
+	quest.27E5A184C4AEE1DF.title: "Barrels"
 	quest.281963B7CBFEDD3A.quest_desc: [
 		"When the sentence fell, the Ninth Athanor was given one night to leave. The apprentices saved two things from the courtyard: the hens and the hives."
 		""
@@ -2638,7 +2638,7 @@
 	task.6DD90944D0C298FC.title: "A flint mesh or better"
 	task.6F3006CC46CDF8BE.title: "Any backpack"
 	task.720366A444F86ECB.title: "An ME terminal or crafting terminal"
-	task.75BBFBAE83D15368.title: "Any wooden drawers"
+	task.75BBFBAE83D15368.title: "Any limited barrels"
 	task.766583E18439EEBC.title: "Click to start your run here"
 	task.77366287C1993D7D.title: "Any building wand"
 	task.789B4B6E5E4D568D.title: "Click to start your run here"

@@ -188,7 +188,7 @@
       {"item": "powah:energizing_rod_basic", "cost": 8000}
     ]},
     {"id": "shelves", "tab": "lattice", "name": "Shelves", "desc": "Storage before the Lattice.", "opens_with": ["backpack"], "points": 1, "emc": 6000, "items": [
-      {"item": "functionalstorage:oak_1", "amount": 4, "cost": 2000},
+      {"item": "sophisticatedstorage:limited_barrel_1", "amount": 4, "cost": 2000},
       {"item": "sophisticatedbackpacks:backpack", "cost": 4000},
       {"item": "toms_storage:inventory_cable", "amount": 16, "cost": 800},
       {"item": "toms_storage:storage_terminal", "cost": 2000},
