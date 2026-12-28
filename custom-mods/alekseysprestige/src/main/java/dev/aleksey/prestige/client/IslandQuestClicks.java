@@ -39,7 +39,8 @@ public final class IslandQuestClicks {
                 || !(event.getScreen() instanceof ScreenWrapper wrapper) || !(wrapper.getGui() instanceof QuestScreen gui)) {
             return;
         }
-        String island = islandUnderMouse(gui);
+        TaskButton button = buttonUnderMouse(gui);
+        String island = button == null ? null : island(button);
         if (island != null) {
             event.setCanceled(true);
             Minecraft.getInstance().setScreen(null);    // so a "why not" message can be read
@@ -47,29 +48,36 @@ public final class IslandQuestClicks {
         }
     }
 
-    private static String islandUnderMouse(Panel panel) {
+    static TaskButton buttonUnderMouse(Panel panel) {
         for (Widget widget : panel.getWidgets()) {
             if (widget instanceof TaskButton button && button.isMouseOver()) {
-                return island(button);
+                return button;
             }
             if (widget instanceof Panel inner) {
-                String found = islandUnderMouse(inner);
+                TaskButton found = buttonUnderMouse(inner);
                 if (found != null) return found;
             }
         }
         return null;
     }
 
-    /** The island a task button's stage task is about, or null. The button doesn't offer its task, so it is read by type. */
+    /** The island a task button's stage task is about, or null. */
     private static String island(TaskButton button) {
+        Task task = task(button);
+        if (task == null) return null;
+        CompoundTag data = new CompoundTag();
+        task.writeData(data, Minecraft.getInstance().level.registryAccess());
+        String stage = data.getString("stage");
+        return stage.startsWith(STAGE) ? stage.substring(STAGE.length()) : null;
+    }
+
+    /** The button doesn't offer its task, so it is read by type. */
+    static Task task(TaskButton button) {
         for (Field field : TaskButton.class.getDeclaredFields()) {
             if (!Task.class.isAssignableFrom(field.getType())) continue;
             try {
                 field.setAccessible(true);
-                CompoundTag data = new CompoundTag();
-                ((Task) field.get(button)).writeData(data, Minecraft.getInstance().level.registryAccess());
-                String stage = data.getString("stage");
-                return stage.startsWith(STAGE) ? stage.substring(STAGE.length()) : null;
+                return (Task) field.get(button);
             } catch (ReflectiveOperationException e) {
                 LOGGER.warn("Could not read a quest task", e);
             }
