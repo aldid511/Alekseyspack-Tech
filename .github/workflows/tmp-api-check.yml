@@ -8,6 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
+          set +e
           get(){ i=$(grep file-id mods/$1.pw.toml | grep -o '[0-9]*$'); u=$(grep -m1 '^url' mods/$1.pw.toml | cut -d'"' -f2); n=$(grep -m1 '^filename' mods/$1.pw.toml | cut -d'"' -f2)
             [ -n "$u" ] || u="https://mediafilez.forgecdn.net/files/$((i/1000))/$((i%1000))/$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "$n")"; curl -sfL -o /tmp/$1.jar "$u"; mkdir -p /tmp/x/$1; unzip -qo /tmp/$1.jar -d /tmp/x/$1; }
           get ftb-quests-forge; get toms-storage; get mekanism; get draconic-evolution
