@@ -15,7 +15,7 @@ CHAPTERS = {
             "com_recipes": (-5, 2.4), "com_sort": (-3.4, 2.4), "com_grid": (-1.8, 2.4),
             "com_home": (-5, 4), "com_twerk": (-3.4, 4), "com_map": (-1.8, 4),
             "com_shears": (1.8, 2.4), "com_backpack": (3.6, 2.4), "com_upgrades": (5.4, 2.4), "com_ultimine": (1.8, 4),
-            "com_compressed_sieve": (-3, 6.8), "com_wand": (-1, 6.8), "com_elevator": (1, 6.8), "com_terminal": (3.2, 6.8),
+            "com_compressed_sieve": (-3, 6.8), "com_wand": (-1, 6.8), "com_elevator": (1, 6.8), "com_terminal": (3.2, 6.8), "com_tiered": (5.4, 6.8), "com_controller": (7.2, 6.8),
         },
         "labels": [("From the start", -3.4, 1.2), ("Early on", 3.6, 1.2), ("After iron", 0, 5.6)],
     },

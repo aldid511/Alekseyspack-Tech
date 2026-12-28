@@ -1108,7 +1108,7 @@ hash = "228113d7d7d0b5ef9573fe30c74f6139172e2dfcaff2b4f9e5d0dd97db584af6"
 
 [[files]]
 file = "kubejs/data/alekseysprestige/lab.json"
-hash = "0529e1da00d13708d457298054ec1cbea44bc65247177b7c1d0a331c625df18e"
+hash = "48bcd9992cba0cd5f1e5b35e49d1958e5979f157a777c46d8a46026dba3fcc02"
 
 [[files]]
 file = "kubejs/data/alekseysprestige/lab_quests.json"
@@ -1372,11 +1372,6 @@ hash = "a5d8d95f1b4cf8420e7e44ba3f607db4b2de41c8bde6084fc28cf3ad1552fcd2"
 metafile = true
 
 [[files]]
-file = "mods/functional-storage.pw.toml"
-hash = "55c21e0159f5509b84d1e1fa42c2e478a3600c43007ede829cad5839aaa1b8da"
-metafile = true
-
-[[files]]
 file = "mods/fusion-connected-textures.pw.toml"
 hash = "ed3ea4a28a0e9c706c4d69a9cec0211caa51883068a9df631c53176fc06a4096"
 metafile = true
@@ -1623,12 +1618,17 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "15ad2ded0f4396add5c0174129d8e6ce8660ceffda560b734a7bdd04ad102809"
+hash = "e941f26c0422d5534282a4a8c0d787e6516cd13d9f05fd30174d3fa70c7ca3c3"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "082d6240dde738b17d1d928400884455e3e5c04c2f67e25af131d89bcd871628"
+hash = "2900abdb55335bf966d6b5df933d7cd9f9698254871d382f7ba070a654db3838"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage.pw.toml"
+hash = "d4fa2b1aefb1524a3c70788472dca15a14c43cbb817e44ae7de3ab89c4aa2b62"
 metafile = true
 
 [[files]]

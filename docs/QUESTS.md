@@ -21,7 +21,7 @@ Main story, in play order (`MAIN` in `book.py`). The Terms comes first, then The
 - IV. The Athanor: Create
 - V. The Foundry: Immersive Engineering
 - VI. The Refinery: Mekanism 5x ore processing, Powah
-- VII. The Lattice: backpacks, drawers, pipes, AE2
+- VII. The Lattice: backpacks, barrels, pipes, AE2
 - VIII. The Descent: Wither, Dragon, Draconic Evolution, Chaos Guardian
 - IX. Rifts: RFTools Dimensions, Extended Crafting, the Creative Energy Cell
 - X. Magnum Opus: everything the Creative Energy Cell is made of
