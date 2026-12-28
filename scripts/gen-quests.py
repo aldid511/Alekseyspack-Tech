@@ -359,6 +359,10 @@ def reward_title(r):
     raise SystemExit(f"no reward title for {r['command']}")
 
 
+def n_quests():
+    return sum(len(c[3]) for c in structure.SHOWN)
+
+
 def build(known_ids):
     write_tributes()
     check_lab()
@@ -555,11 +559,21 @@ def build(known_ids):
     all_lang["file.0000000000000001.title"] = "Alekseyspack: Skyblock"
     (OUT / "lang/en_us.snbt").write_text(dump(all_lang) + "\n")
 
+    # For the server game test, which plays the story path through and tries every Proof.
+    code = lambda key: qid(structure.HOME[key], key)
+    shown = {f: [q for q in qs if q.line == 1 and not q.optional] for f, _, _, qs in structure.SHOWN}
+    (ROOT / "scripts/gametest/quest_path.json").write_text(json.dumps({
+        "quests": n_quests(), "parts": [{"title": t, "quests": [code(q.key) for q in shown[f] if not q.key.startswith("choose_")],
+                                        "proof": code(structure.LINKS[f]) if f in structure.LINKS else ""}
+                                       for part in structure.STORY_PATH for f, t, _, _ in structure.SHOWN if f == part],
+        "either": {"proof_storage": [code(k) for k in structure.QUESTS["proof_storage"].deps]},
+        "turn_ins": {k: code(k) for k in structure.QUESTS if k.startswith("proof_")},
+        "choices": [code("choose_pardon"), code("choose_replace")]}, indent=1) + "\n")
+
     if unknown:
         print("Unknown item ids:\n  " + "\n  ".join(sorted(unknown)))
         sys.exit(1)
-    n = sum(len(c[3]) for c in structure.SHOWN)
-    print(f"wrote {len(structure.SHOWN)} chapters, {n} quests to {OUT.relative_to(ROOT)}")
+    print(f"wrote {len(structure.SHOWN)} chapters, {n_quests()} quests to {OUT.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
