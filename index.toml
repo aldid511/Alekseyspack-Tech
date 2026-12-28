@@ -10,7 +10,7 @@ hash = "c0b98b379e9a6ffc82965ded46aa8d11fd346aafd75e36d6f8b4b0d729aad186"
 
 [[files]]
 file = "config/alekseysprestige/debug_worlds.json"
-hash = "466f5ba0e4e7af2f9d05c77fbd9401f2ef7d7e90918cf8f8973a1912ea600c36"
+hash = "4268a4ed8e8c22f563bb71bac273e190da98055253996ed8a63b7f0929136a1c"
 
 [[files]]
 file = "config/brandon3055/DraconicEvolution.cfg"
@@ -31,99 +31,107 @@ preserve = true
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "cfb7f48d89ce7230a6a32b69a6f7fcf745306dd129fb5b033851698faa8d949d"
+hash = "73c4434c3aecacdebb594ee0e2cea0634b88efe817941a82ad9972c63b3624e1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/atelier.snbt"
-hash = "79e2b332e06a1d7f12646901c5090b2a2594aece874d5d102a24819ba3f926ba"
+hash = "d0990e011a1f9bfa3b9e04531a8a8fed10c656cbffcae7ecb2a32abafdc125b4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_wither.snbt"
-hash = "7daa043d01b17d6fe481800e1d7b48e1407b3c802c919462d0e7a42c87d9151f"
+hash = "03676d92f3e190ed59e977812aabb9fa4e084a8295e0a950ceab6923a4ad65a4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/comforts.snbt"
-hash = "55c0b68b8d9b4fb94160c826f785ba2c2943a14d073f57891a30c0308cf35d81"
+hash = "3e132f66a915da79b6364994fdeda9002a1419572c3a7ba903428f474bc1416c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "6c335ae3e704c284d5cc0c5661596dddec1c892cdfebfad1c09c240bfb6e8b82"
+hash = "8427ae9648454fa0eaa539abf74acf892902c1f9d7f97c60946e23ec51949553"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/engines.snbt"
-hash = "d5efa7bcf85357ec59b2e7dc1808fb2c115ecbbb2eccf697d2aa36509240d0be"
+hash = "1e7fd7793d8cb91a56cb8e5d04dd6cfb9a8686c9ce0f1b22832358cabedfae68"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/gear.snbt"
-hash = "a2d0e1ea4e3690820af80fdcdd00e5f2a33a3823cc4539e828b6861c8e135f53"
+file = "config/ftbquests/quests/chapters/goal_gear.snbt"
+hash = "813a16808dad501e46ab08c9c07b4eb9875c6c0967b5a1d535d1e5ef014c767e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/goal_machines.snbt"
+hash = "1bedfd1c900017745ffcd447bfdc8da20acd73beeea4afc57cf8f2781935b6b8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/goal_power.snbt"
+hash = "e5667f3f0c3c00ff445351e47fa9d50ca3e5c217ddea2fc564b810995ab5e91b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/goal_resources.snbt"
+hash = "21b6ebe8d8619254eec00802827ed755e010dcf6b8904c974ea93ddc10e6f71b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/goal_storage.snbt"
+hash = "729a393bea46441fb6142c6473f81fc67ea0a52d3cd64c6929f838c8bc005f32"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"
-hash = "d023b16b19d3a026d41119fcd767bf0797849fb1565afa1329269dd61c1cb5c8"
+hash = "ac09a107ccec3e2704e80b994968ed8c8cb91056dae0e6da1412c878447e12bd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_broken_ring.snbt"
-hash = "5ee7b4aea36df375c4c7689c29b0c5b8252d09351a1e62a944c004e5a47fbb66"
+hash = "4abec39b86014cdd98a0be320e9c2e180af81aded3a54c7dbebb71c9665b9339"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_cold_athanor.snbt"
-hash = "ce047c850de18adf67612f765ca7a0a841941fb4f0ed28eb24662df7393c18c3"
+hash = "a45c1fad536b99c74618c2349db463d46cd67c3129714cd5baacfd04f773d3ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_life.snbt"
-hash = "626f64b3e9cf87242155ff85acfa1166a6927c4d85c325b8c27e3d2783f61c09"
+hash = "d7a192bbd63d22946d0105a76f3d93dcd3427b692d9e5e9dd56d6b74db1a2ec2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magnum_opus.snbt"
-hash = "c199ac05659d6f0f93ef984be2551fd617f776e5d4f127fa42cd8e26a7499ecd"
+hash = "6d72f9cbca8ba6909bf1ffd2eb0a9f68d8223e374377350a4e7f323f581b0875"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "9bb734860062d08c2ee5ca2cdd6f9b3f7282863f2f8b632ebc80dc14b5bf2e7d"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/mystical_breeding.snbt"
-hash = "a3821c82c9da4db5b02d89bf90e54c0da626f849a22c8a9127a2d8227bc4d3f2"
+hash = "9fc50a2f2df595dd44df3c3aa84497a25f4934a4375daf5fcfdbabc6d6999d03"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/new_worlds.snbt"
-hash = "67b4a3f026a5aede457d2423d2932880f6e385e6dc0d3ca9162430af52dd78af"
+hash = "59d8e4572785fe5388487fa1cf57d3bbe4b597a9fae7e9bd6a251db286921d58"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ores_from_dust.snbt"
-hash = "c21cdfb52fed9f36f1cf645f29c39938c5e1fd54fa442d350b39f9605beabb11"
+hash = "bb267c2eef8bbe92a6f0fb33a6e6a3bf33990145fd0be67afe0a70f90ee022a6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/prologue.snbt"
-hash = "0fb2f94ca7e83b4d5569b9953c4351179a8bf47bcd188f5a3e9277ff53b1de62"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/resource_animals.snbt"
-hash = "78c4f7f15d82e26f7794a4b8aa8923c5f5a9c6c369b55684ef40ec751dc25d75"
+hash = "13f6fb323def2ee0e04ee2137b43353e03d32d5345a341834de24386b4862880"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sacrifice.snbt"
-hash = "2e8f2fb29e8e0e5e04a82282749003274fe57fdd913833b1f4cb540b315e36ca"
+hash = "37d4c9cb805ba257c36a7eb713d7764f03026996c326baeb5bb16e00f84f5ce2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
-hash = "25ccde60d03d40ae12cf81f4fdf40489db9615487387c31ff58425d4ff2f2978"
+hash = "eab6ec05baf4c6da2a6e569e817ee7c0c72a2a4bcf86a43964f89aa5d1a8c30c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/theurgy.snbt"
-hash = "481b8f52175f561be26bb865e0af4914c99a2db08902ea3b81d7115f4d6e17c6"
+hash = "92b10a7232b70ab93d777fd81e6cc56e7340906ca5cfddc0d80f1753a7e404d6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/transmutation.snbt"
-hash = "ce74171716a46c7c2eaf181de9ae585253f283684c35852d8f941a07318262d7"
+hash = "1cec21f3c1cd1bde2172b99dfe629da37cb83a75a50528b601fd89cd0915e239"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/verdict.snbt"
-hash = "a3c2d0de4570de8309a3a18bd12d646bf1472bb4fbbbea68caf7e977156f6a2e"
+hash = "e9bb4c6a616ef176f38df97cdc1cdab83218302b0570ca4b44cedffc207016d5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/worldgates.snbt"
-hash = "63dcd4310f504af9f8d5bdc1e3b9da065bdf5add4b7c15176d01e7bb92b97796"
+hash = "242c3da004bb35e831bcc39d9112f41ebba0391bf5c7bb6701ca7b8fd7b11cef"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -131,7 +139,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "144842279b7700dcc9d4411440fccf2355e610c8d352200f611080fa511d7b79"
+hash = "3c2130aed91b537bdf0ed9f6cb1b91e282a95ecbfd5127af3fe56c9c16b49089"
 
 [[files]]
 file = "config/iris.properties"
@@ -328,7 +336,7 @@ hash = "865ffc82145db85f04bf1f2a38872d4dddc13df478d1a055c05307881485943a"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/atelier_banner.png"
-hash = "5436fd2a7a79e9a895e7a763169836a890fddf01c767419fab504670212a22ad"
+hash = "43c3106cf37abc9be1a438a86c68e741fded53a2b86c9a6ed4185b69887134f1"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/atelier_bg.png"
@@ -336,23 +344,27 @@ hash = "07454373f5195bb393bac474740d7f23e1dbc5f57b2b04c8ce4e9b1b502d4156"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/atelier_label0.png"
+hash = "e1ee8ba4ea9c489d553d7f16e32d858899eace8f2244e933669257bdcccd81fd"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/atelier_label1.png"
+hash = "5bf19a7a29949e08d3c9352b8ee4ab7fae30a1eb806dee32cd554901c570f102"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/atelier_label2.png"
 hash = "6cd7a26deee78981cb37739c8e8d5926d8887edd83970d91c02aa8c8bfbb8e2c"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/beyond_the_wither_banner.png"
-hash = "f48990f9dd673fad10f77250f6249ccf4b421cae4cd77c3845d44fd2c3ad7761"
+hash = "e1a7c8cd2d0bc7abbd4739ab306e827bef9ed4866800abb2bb698d264cc47e74"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/beyond_the_wither_bg.png"
 hash = "ad76223cfda2215ab92e23d40d5dc4f44efab81e91904e25a9087fae85cee65b"
 
 [[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/beyond_the_wither_label0.png"
-hash = "2f70adb45faa874ca26ed8e1070cc0ace23c75ede7acb55464d61ea5a0fa54f0"
-
-[[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/comforts_banner.png"
-hash = "b2803bec1d522847fb5aceb8192b97e793723b1589f2ca76f68f1b93482e7199"
+hash = "72ff49985531c32cba68f285f251c57df0823577aa346895e7f78b2c0334e4b6"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/comforts_bg.png"
@@ -372,19 +384,15 @@ hash = "8538783f8be4454c4a9fc56d375cc6447bf60481f25182c5fe776f2a0cff4ecf"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/create_banner.png"
-hash = "8b10ed363f93751c375ce49ac3ae9d69e31772904536b890322da1168539a14d"
+hash = "1217f84a54cd4900aa061d68bc50220ef04bd8d04dc3471d63241640286b8cbe"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/create_bg.png"
 hash = "6c7edfc851d39e378f62dfbbef61496bbbb1e084088f6147604bd821713eac67"
 
 [[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/create_label0.png"
-hash = "67a4d10c80ed58c513f7c7b6e7d1087ab6a1e5409ec2f5d3ce8b3b5dc21ddcde"
-
-[[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/engines_banner.png"
-hash = "ca45a58ec52c3bdbcc32b78963eae54663885f5fdb4c204f8f6ac29102c5341f"
+hash = "adbf8f023266c94c715b1d8b4db4690c94b1f5c5b3ea7f0e91a40744e8a4360e"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/engines_bg.png"
@@ -403,40 +411,200 @@ file = "kubejs/assets/alekseyspack/textures/quests/engines_label2.png"
 hash = "e36f4fb6b0ca956d1c760c6508781964350ad444caecd3a9ea2b10db0f512dc0"
 
 [[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/gear_banner.png"
-hash = "7e7c11b8aa7c6f2e38f4984bd1960c6a4e16de81c32a09e27cbb1e817bd3a7b8"
+file = "kubejs/assets/alekseyspack/textures/quests/goal_gear_banner.png"
+hash = "a3a49737d6114ce8d8e1ed5a73cacb7a7b927bba7ea7310ef8fbe5cc29fc2e1f"
 
 [[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/gear_bg.png"
+file = "kubejs/assets/alekseyspack/textures/quests/goal_gear_bg.png"
 hash = "9323c34142dbd49ecf5b758649ea2f56140681220265fa5c62b661869a10e222"
 
 [[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/gear_label0.png"
+file = "kubejs/assets/alekseyspack/textures/quests/goal_gear_label0.png"
+hash = "2cfe2178253d01d68f68a240af811de2d4637bf52dc9b2abd71348d30329cb79"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_gear_label1.png"
+hash = "cd4bf4a4314318e66c970e349b7045a630ac0be8b4488d42d12b958442b354c2"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_gear_label2.png"
 hash = "e64d09c7fcc6d1448e401cd4015bfab0e94b9ed62014a0a282e8fb0f957ddbbd"
 
 [[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/gear_label1.png"
-hash = "8b58aa4de7ff595f1369168083c7508fe1367f1d5c78e5d19272d1ecd1a93a32"
+file = "kubejs/assets/alekseyspack/textures/quests/goal_gear_label3.png"
+hash = "c4ba36170480c0357b9b2ef536b8098696cd2b4d84b35486f358bedbb0c5170d"
 
 [[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/gear_label2.png"
+file = "kubejs/assets/alekseyspack/textures/quests/goal_gear_label4.png"
 hash = "919facce171c41b58aabbfaf51f862dc119dc938c12ceccf2eb602d49a3bd469"
 
 [[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_gear_label5.png"
+hash = "2f70adb45faa874ca26ed8e1070cc0ace23c75ede7acb55464d61ea5a0fa54f0"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_machines_banner.png"
+hash = "9bf8f79e7c6ac2526aecfd42ae9713dce7ea46bff584e0b2a9face61c8f66ca7"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_machines_bg.png"
+hash = "0234973f061e1ce470b7d1666965d991ea8b401fb539a8d212f8e5881f1d950d"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_machines_label0.png"
+hash = "6ef58aee159169a420ff66697475f108fc5fd18945c1f1de8b535c0dbbf6070a"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_machines_label1.png"
+hash = "08aa88186c9e5ba1e97fbad6df246fb69055e1265c26962b4fe72faf58c09d64"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_machines_label2.png"
+hash = "99ca64775d3cb0c299fa4b07e776003399786691b4586255c70c9b1c666d243e"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_machines_label3.png"
+hash = "d4d000dfd4f3bd8a7421b2893d6433947bcee897757f1b4293948f6cb47e3836"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_machines_label4.png"
+hash = "4fe339d14370e34734740ce09eb4e7ba75aa28bae9918fc59bfd6b454900bc60"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_machines_label5.png"
+hash = "c4ba36170480c0357b9b2ef536b8098696cd2b4d84b35486f358bedbb0c5170d"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_machines_label6.png"
+hash = "67a4d10c80ed58c513f7c7b6e7d1087ab6a1e5409ec2f5d3ce8b3b5dc21ddcde"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_machines_label7.png"
+hash = "20fb9419e3ff896bfcd58148c0b69a3082e7255b4486ae96e84e791e8b3411f4"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_machines_label8.png"
+hash = "028e3aa10476ba83a9d359f5391aacb7c91934a4a0959e65ebcd76464c41ebc3"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_power_banner.png"
+hash = "c75e9cd407a520ce2c9874a62477469bb8492a82cab90e9e41df85c40ff37d35"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_power_bg.png"
+hash = "5d73c0b2a972413adaa4c301f38154012d9567f95ab12b0068cdcb6fa2bbeb6a"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_power_label0.png"
+hash = "08aa88186c9e5ba1e97fbad6df246fb69055e1265c26962b4fe72faf58c09d64"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_power_label1.png"
+hash = "99ca64775d3cb0c299fa4b07e776003399786691b4586255c70c9b1c666d243e"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_power_label2.png"
+hash = "99ad352bd64e55d295fb96a4277661c3ee157136c01a6cf645352d251c28f064"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_power_label3.png"
+hash = "0ea27a8a1dbdf6261287e60bb087136e651b11572a0b53bcbdda7e5af8bdbe7f"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_power_label4.png"
+hash = "d4d000dfd4f3bd8a7421b2893d6433947bcee897757f1b4293948f6cb47e3836"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_power_label5.png"
+hash = "da9b3b676002c3fa4d4618b33c379edc5979b20c0be21af2e6c3aa8eac40ae78"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_resources_banner.png"
+hash = "6086b6f9da52afd6841b877580a6f8991f956dbb833829751794224a7c8eb826"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_resources_bg.png"
+hash = "1df65f71440f05ef1caf070805dbe6beff53491d717ca868e2ed3a6d37762b6b"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_resources_label0.png"
+hash = "e2e5f9f015220887fd080923f6b96f23ccc7613e2f13fd2ddf9425433f9f8779"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_resources_label1.png"
+hash = "1baf88b587dcb288b99d7a30894a70bcd41190bb4c3523bb5bfd72a1da9edb10"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_resources_label2.png"
+hash = "c0b74cfb19b94d5d55ffa2c66e1f7e95aac19ed99fb9b2e3d7d71f580524c722"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_resources_label3.png"
+hash = "77be4046675df00309bbec339bf267d7c685ccc66f783cf10c1a6a26cdcffcd9"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_resources_label4.png"
+hash = "af438d4dbe471b67e08867ee2c98dd4dcf1ab77178ea52b0e01e531f2b69d64a"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_resources_label5.png"
+hash = "da9b3b676002c3fa4d4618b33c379edc5979b20c0be21af2e6c3aa8eac40ae78"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_resources_label6.png"
+hash = "37fe1afc1d95d2d8ad6888ff0c4a209e9c91e2a11fd6c2b434374284baa25275"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_resources_label7.png"
+hash = "e10e18a7f588087e63e96dae80e5d52d86f808a378af62fe925ad989ae4ebeb0"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_resources_label8.png"
+hash = "a9ea7535f0ae43a6570c289a9a7757aafe2532287077c9e30865bbe6fb3b7588"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_storage_banner.png"
+hash = "66dd98afaa3ce661c5fe4015820bf2b185b35f40438775588a7f4f8b6f933772"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_storage_bg.png"
+hash = "5512cd9868e85933be41266cc5214c736951b8ece7ac174a684f58ca17fb5a9f"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_storage_label0.png"
+hash = "ada6ebfff08e491031b45821099cec5be2546845b3dbd78ff9f239321e58445e"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_storage_label1.png"
+hash = "a83b21f7cc17a10ca648f1f230a9765915d1544db833c2d3903a1a31884fa72a"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_storage_label2.png"
+hash = "f6c5a8c705b60c750434466e135ba7e5fd0c94b4610cd8440659e790c04407d0"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_storage_label3.png"
+hash = "b4ee0804b4f4681b8b2eb1e1fff611180c9ed63ac5aad70cdb73c82e35c8fff7"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_storage_label4.png"
+hash = "c4ba36170480c0357b9b2ef536b8098696cd2b4d84b35486f358bedbb0c5170d"
+
+[[files]]
+file = "kubejs/assets/alekseyspack/textures/quests/goal_storage_label5.png"
+hash = "87d27dd413232907210182a2baedc9af57816d8b5e610f42c4c27000008b4d2c"
+
+[[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/immersive_engineering_banner.png"
-hash = "a01358ea2d3ea0442e4f5cfe7f7a029f574c639b34e625a99a73927facf14183"
+hash = "df635769e85a9001784cd8a837a08e4b83780b94b5a9d83127283d483f456aa1"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/immersive_engineering_bg.png"
 hash = "9d0064d92f2fac0c5bb4e799d5fb0f4b4afdaa4c35ac0ba907882855e95092d3"
 
 [[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/immersive_engineering_label0.png"
-hash = "20fb9419e3ff896bfcd58148c0b69a3082e7255b4486ae96e84e791e8b3411f4"
-
-[[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/island_broken_ring_banner.png"
-hash = "ab1bd7a9fed04da041093ae30a04e9545c396b4682695b92e23dff56e35b3637"
+hash = "3e34ac52015d433178f6f5b8437f01cf6bb7e334a17a63f4888224aa3f5171f8"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/island_broken_ring_bg.png"
@@ -444,7 +612,7 @@ hash = "514b13728cfbf256bda56a2bf83b3c148f7910d3a93dd0148f9e3592aceed6b2"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/island_cold_athanor_banner.png"
-hash = "4ea4836481df27b3974d5a98c1e6832d6e27b78e932590d5959c31f280928970"
+hash = "3b0cccfce0d7931ac874b7e28878434f61ae55ad58581c30d1aa86181d5f0c65"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/island_cold_athanor_bg.png"
@@ -452,7 +620,7 @@ hash = "f9a892bd1a54ff0649c0ebdcc9360465ab35d69b764dde35f2f6df1fa46d66ff"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/island_life_banner.png"
-hash = "b5806c5351b3b79289f19cebbd26d77cc161ee99bad0b25df196463722d7c8fe"
+hash = "fcdee03c31f644d3048e455a87e21666ae039373a3ca49d67106916928e2f2e0"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/island_life_bg.png"
@@ -468,7 +636,7 @@ hash = "01426e7415a36f32ff18d787c9b711fa05592d17d6740bb11d9262d0e6f72c6c"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/magnum_opus_banner.png"
-hash = "278363bf8f561395522432519c5c0f31b420327cc26cfacf15cf9ea72bc950fd"
+hash = "0b864f872c9f9abbd24f4f2a9bbf875d003cef489c510025246ece8ae33bc363"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/magnum_opus_bg.png"
@@ -480,35 +648,15 @@ hash = "e59be524fade12fd1128bf09119320460df4f110eceae304ba19681731ef12ed"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/mekanism_banner.png"
-hash = "04b570078226c5ac4d051f708372fc19dbdd6ed668299f08a1863b608f72fb0b"
+hash = "1b960b9ab7b7265ed69e43fb2a59599c0707e7b9ea802b49c2aa60c4e37f3d13"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/mekanism_bg.png"
 hash = "436a4bfaeaa26b85a6047d3fcad73aab8a2bb4841cbdea6371293a7bfe495783"
 
 [[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/mekanism_label0.png"
-hash = "99ad352bd64e55d295fb96a4277661c3ee157136c01a6cf645352d251c28f064"
-
-[[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/mekanism_label1.png"
-hash = "028e3aa10476ba83a9d359f5391aacb7c91934a4a0959e65ebcd76464c41ebc3"
-
-[[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/mystical_breeding_banner.png"
-hash = "b665c884c285c8c4b47aa0c78aa5c055e666d023e537c2d309baf162067f9af1"
-
-[[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/mystical_breeding_bg.png"
-hash = "1df65f71440f05ef1caf070805dbe6beff53491d717ca868e2ed3a6d37762b6b"
-
-[[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/mystical_breeding_label0.png"
-hash = "e10e18a7f588087e63e96dae80e5d52d86f808a378af62fe925ad989ae4ebeb0"
-
-[[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/new_worlds_banner.png"
-hash = "13604880e9c56d25144d4c278ed1ae3476af444bb32b2da30df1021692ad45c8"
+hash = "511df8ff32dce9ca2b9519513cafb9858815b4cfe61c47f6f2eaeff050b20f99"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/new_worlds_bg.png"
@@ -520,15 +668,11 @@ hash = "c9505c8988f0a6e11eab3db39d6a41ecee10430eb2b462d0cbc1a32848ed7729"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/ores_from_dust_banner.png"
-hash = "de6d4252235f381152fb013b7b14ad240d0689764eff74454b7e304561c3c3ee"
+hash = "a5e3cddb05a26c9ef7fd3fb3e116d05e26bbdb680ace5d67834ed2bc2f4c526e"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/ores_from_dust_bg.png"
 hash = "67125f763f260d01f6bab352f3738588dbca0a279bbfd656520ed2fdb9facddf"
-
-[[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/ores_from_dust_label0.png"
-hash = "37fe1afc1d95d2d8ad6888ff0c4a209e9c91e2a11fd6c2b434374284baa25275"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/prologue_banner.png"
@@ -555,28 +699,8 @@ file = "kubejs/assets/alekseyspack/textures/quests/prologue_label3.png"
 hash = "76d8151ade6d2641bf81394245b76ebb496528470dbfc170ea6fa0054e516557"
 
 [[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/resource_animals_banner.png"
-hash = "9cf71adba642c34ca623303888c044aa38654bed51dca720e4d2c49e4ee7fff5"
-
-[[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/resource_animals_bg.png"
-hash = "fb0bf40064a3aeb1c2781e117f22e960302236edba1f989219f6a04b01b69493"
-
-[[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/resource_animals_label0.png"
-hash = "c0b74cfb19b94d5d55ffa2c66e1f7e95aac19ed99fb9b2e3d7d71f580524c722"
-
-[[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/resource_animals_label1.png"
-hash = "77be4046675df00309bbec339bf267d7c685ccc66f783cf10c1a6a26cdcffcd9"
-
-[[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/resource_animals_label2.png"
-hash = "a9ea7535f0ae43a6570c289a9a7757aafe2532287077c9e30865bbe6fb3b7588"
-
-[[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/sacrifice_banner.png"
-hash = "3f8b079d1e0bbf47ed023a61c475dcf33cbdbbfcc69a78972afb96077480450c"
+hash = "18db2694e81a370c72eb58c49559bd4056389c954ed2536041617f799c6baad7"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/sacrifice_bg.png"
@@ -588,23 +712,23 @@ hash = "4728ed6522e911b226e3751f6196a0590d76fc5b5f87182a0280bd8be12fed23"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/storage_banner.png"
-hash = "86fd8b88aa17dbd6dea606a2e488d61122d54e53a9a6f2afc9877d6f98b8a92b"
+hash = "2e5beb5c95a486973df8b1c50478bd62eae148fad4be62a7a7709996621432a0"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/storage_bg.png"
 hash = "710252c9168a5ecd7b000e8d8267495872fd06eb50c95100976cb223f86fda8f"
 
 [[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/storage_label0.png"
-hash = "87d27dd413232907210182a2baedc9af57816d8b5e610f42c4c27000008b4d2c"
+file = "kubejs/assets/alekseyspack/textures/quests/theurgy_banner.png"
+hash = "ee71941c0ffb76158fd6e32c0499ff90006f11c4d6b18cb12334de77a2d89c27"
 
 [[files]]
-file = "kubejs/assets/alekseyspack/textures/quests/theurgy_banner.png"
-hash = "7e33e1b3b9c97b57f75a809d4856fa67bbe47efee383768264a7fe8217c13e62"
+file = "kubejs/assets/alekseyspack/textures/quests/theurgy_bg.png"
+hash = "d1f8191e9c16edc796db5a39c74ef4618019f0a86d6856e3c48c555651b1ca23"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/transmutation_banner.png"
-hash = "5ac869f487b0e99a4939cc33a8b4d421585cec4bdc69f6b4f4e381592dd7556b"
+hash = "8409073a4234276509fe043c5216f99d8141946b19a17ad27ecf3a583653eba6"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/transmutation_bg.png"
@@ -616,7 +740,7 @@ hash = "cf4a3f06111ad8d0e1f3e5491f2fc25a441d057fce749a8f0b734199966d9689"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/verdict_banner.png"
-hash = "86f695c4cea5fa29f06b6117a2fdf923f98d1c19f6f1b8c3f94544cefd613dc5"
+hash = "544f9e7a366a1e00c65181d3ca50be5ae76f34cae9fb1d4ebb777620f18ee2e1"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/verdict_bg.png"
@@ -632,7 +756,7 @@ hash = "323ccb02b642ec494f43c50fcfed8d7514e21f8b704060ae489d1fe98a235c20"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/worldgates_banner.png"
-hash = "a8b2e5a0dc939acbc1c93051cfc2f9ad042ae2fbd4354c506f6153ecf79fb969"
+hash = "c2c146208f7f7a6ffe8de1fc0556a38854d5fcecb428d8f613e0c64cdfc682e2"
 
 [[files]]
 file = "kubejs/assets/alekseyspack/textures/quests/worldgates_bg.png"
@@ -1104,15 +1228,15 @@ hash = "228113d7d7d0b5ef9573fe30c74f6139172e2dfcaff2b4f9e5d0dd97db584af6"
 
 [[files]]
 file = "kubejs/data/alekseysprestige/lab.json"
-hash = "0529e1da00d13708d457298054ec1cbea44bc65247177b7c1d0a331c625df18e"
+hash = "48bcd9992cba0cd5f1e5b35e49d1958e5979f157a777c46d8a46026dba3fcc02"
 
 [[files]]
 file = "kubejs/data/alekseysprestige/lab_quests.json"
-hash = "9028f88d06338bb3e11a773a1db6a179e41c46ee8df183b0d99feebca64ee29b"
+hash = "3cb147bf03f5c3d8d14a4cc886f8081072162d0d7d4de5e89004162e156fe827"
 
 [[files]]
 file = "kubejs/data/alekseysprestige/prestige_shop.json"
-hash = "29923bd500083a4314250903afc247139edccdf0bae070c84dafabecbbe48556"
+hash = "b7bca4751a6ef9621d16519db519f81273b7c533ca360a6e9ed00a40b2dd7769"
 
 [[files]]
 file = "kubejs/data/mekanism/data_maps/damage_type/mekasuit_absorption.json"
@@ -1152,7 +1276,7 @@ hash = "552a66ab10e09bb01a3fda182ec8b20a96543d072b8730f0be089928dcd7b92d"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "e345331048c569f261241adf7a0a7db932a9a704fd1e76e2ebcddfe3c0b01371"
+hash = "3306178eaf0260b7d28c91d41e78e47c93fae122ff3fe5a76952ed210c5091d4"
 
 [[files]]
 file = "kubejs/server_scripts/suits.js"
@@ -1365,11 +1489,6 @@ metafile = true
 [[files]]
 file = "mods/ftb-xmod-compat.pw.toml"
 hash = "a5d8d95f1b4cf8420e7e44ba3f607db4b2de41c8bde6084fc28cf3ad1552fcd2"
-metafile = true
-
-[[files]]
-file = "mods/functional-storage.pw.toml"
-hash = "55c21e0159f5509b84d1e1fa42c2e478a3600c43007ede829cad5839aaa1b8da"
 metafile = true
 
 [[files]]
@@ -1619,12 +1738,17 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "15ad2ded0f4396add5c0174129d8e6ce8660ceffda560b734a7bdd04ad102809"
+hash = "e941f26c0422d5534282a4a8c0d787e6516cd13d9f05fd30174d3fa70c7ca3c3"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "082d6240dde738b17d1d928400884455e3e5c04c2f67e25af131d89bcd871628"
+hash = "2900abdb55335bf966d6b5df933d7cd9f9698254871d382f7ba070a654db3838"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage.pw.toml"
+hash = "d4fa2b1aefb1524a3c70788472dca15a14c43cbb817e44ae7de3ab89c4aa2b62"
 metafile = true
 
 [[files]]

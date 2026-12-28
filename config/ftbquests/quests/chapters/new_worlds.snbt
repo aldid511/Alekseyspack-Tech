@@ -9,12 +9,12 @@
 	id: "714FF253FC6E3556"
 	images: [
 		{
-			height: 20.97d
+			height: 21.06d
 			image: "alekseyspack:textures/quests/new_worlds_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 28.07d
-			x: 4.632045454545455d
+			width: 28.19d
+			x: 4.5820454545454545d
 			y: -1.75d
 		}
 		{
@@ -23,7 +23,7 @@
 			order: 1
 			rotation: 0.0d
 			width: 10.8d
-			x: 0.0d
+			x: -0.1d
 			y: -6.9d
 		}
 		{
@@ -36,13 +36,22 @@
 			y: -4.6d
 		}
 	]
-	order_index: 8
-	quest_links: [ ]
+	order_index: 7
+	quest_links: [
+		{
+			id: "191D964664DC5AC1"
+			linked_quest: "018E20E25ADBB696"
+			shape: "gear"
+			size: 2.0d
+			x: 3.2d
+			y: 3.4d
+		}
+	]
 	quests: [
 		{
 			dependencies: [
-				"4D1D4E206C50F7C4"
-				"774AB65FFC3B9B1B"
+				"16E2FD96D98E9CF7"
+				"13A54C78E1237535"
 			]
 			id: "0CB32B2444BD6B27"
 			rewards: [
@@ -77,37 +86,6 @@
 			dependencies: [
 				"0CB32B2444BD6B27"
 			]
-			id: "2DD790E495D5A273"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 4000 new_worlds.machine_frame"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "545BB619C89CEFED"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "1F3343D1E17FE38A"
-					item: {
-						count: 1
-						id: "rftoolsbase:machine_frame"
-					}
-					type: "item"
-				}
-			]
-			x: -2.8d
-			y: 3.6d
-		}
-		{
-			dependencies: [
-				"2DD790E495D5A273"
-			]
 			id: "4CC4DD705132BF8A"
 			rewards: [
 				{
@@ -140,8 +118,8 @@
 					type: "item"
 				}
 			]
-			x: -4.4d
-			y: 1.4d
+			x: -3.6d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -184,13 +162,12 @@
 					type: "item"
 				}
 			]
-			x: -4.4d
-			y: -1.4d
+			x: -4.6d
+			y: 0.0d
 		}
 		{
 			dependencies: [
 				"4F3C75DD6E1D3124"
-				"65F67254FB37FF12"
 			]
 			id: "5FE477F1F1098F1D"
 			rewards: [
@@ -216,43 +193,12 @@
 					type: "item"
 				}
 			]
-			x: -2.8d
-			y: -3.6d
+			x: -3.6d
+			y: -3.0d
 		}
 		{
 			dependencies: [
 				"5FE477F1F1098F1D"
-			]
-			id: "6366965A242C88A5"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 4000 new_worlds.power"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "5307C82868F1D964"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "46712CCF90A63345"
-					item: {
-						count: 1
-						id: "rftoolspower:dimensionalcell_advanced"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: -4.6d
-		}
-		{
-			dependencies: [
-				"6366965A242C88A5"
 			]
 			id: "729C578FA9A0A350"
 			rewards: [
@@ -284,23 +230,6 @@
 					team_reward: true
 					type: "command"
 				}
-				{
-					count: 8
-					id: "4CDD6E32477B343A"
-					item: {
-						count: 1
-						id: "rftoolsbase:machine_base"
-					}
-					type: "item"
-				}
-				{
-					id: "4276A682498DA5A2"
-					item: {
-						count: 1
-						id: "rftoolsbase:smartwrench"
-					}
-					type: "item"
-				}
 			]
 			shape: "diamond"
 			size: 2.0d
@@ -314,201 +243,104 @@
 					type: "item"
 				}
 			]
-			x: 2.8d
-			y: -3.6d
-		}
-		{
-			dependencies: [
-				"774AB65FFC3B9B1B"
-			]
-			id: "7D042E0B7C9757A1"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 4000 new_worlds.ec_tables"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "653A9C434DEEF4D3"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			shape: "hexagon"
-			tasks: [
-				{
-					count: 8L
-					id: "58A080DA2949503A"
-					item: {
-						count: 1
-						id: "extendedcrafting:black_iron_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: 2.8d
-			y: 3.6d
-		}
-		{
-			dependencies: [
-				"7D042E0B7C9757A1"
-			]
-			id: "458B4CED9E8A57DB"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 4000 new_worlds.ec_components"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "11BAC6F0E2C7273F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 8L
-					id: "5BA624962F948EF7"
-					item: {
-						count: 1
-						id: "extendedcrafting:enhanced_ender_ingot"
-					}
-					type: "item"
-				}
-				{
-					count: 8L
-					id: "78E0ACA53A8F78D1"
-					item: {
-						count: 1
-						id: "extendedcrafting:crystaltine_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: 4.4d
-			y: 1.4d
-		}
-		{
-			dependencies: [
-				"458B4CED9E8A57DB"
-				"729C578FA9A0A350"
-				"061EF93321298488"
-				"156136EC279BD56C"
-			]
-			id: "554F44C18BDBF896"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 16000 new_worlds.ultimate"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "76AB65500F4A5781"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			shape: "gear"
-			size: 1.5d
-			tasks: [
-				{
-					id: "6ADC0D7D7DC2A290"
-					item: {
-						count: 1
-						id: "extendedcrafting:the_ultimate_catalyst"
-					}
-					type: "item"
-				}
-			]
 			x: 0.0d
-			y: 1.2d
+			y: -4.6d
 		}
 		{
 			dependencies: [
-				"7D042E0B7C9757A1"
-				"156136EC279BD56C"
+				"729C578FA9A0A350"
 			]
-			id: "061EF93321298488"
+			id: "156136EC279BD56C"
 			rewards: [
 				{
+					id: "6EB7D34B09A3877B"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
 					auto: "enabled"
-					command: "/prestige essence 4000 new_worlds.chaos_link"
+					command: "/prestige essence 12000 beyond_the_wither.chaos"
 					icon: {
 						id: "minecraft:experience_bottle"
 					}
-					id: "7258FF4F7430085F"
+					id: "1D69B934BFAB4605"
 					permission_level: 2
 					silent: true
 					type: "command"
 				}
-			]
-			tasks: [
-				{
-					id: "165F866DBFAFAE38"
-					item: {
-						count: 1
-						id: "draconicevolution:chaotic_core"
-					}
-					type: "item"
-				}
-			]
-			x: 4.4d
-			y: -1.4d
-		}
-		{
-			dependencies: [
-				"554F44C18BDBF896"
-				"10B2BC598888778A"
-			]
-			id: "40E2EF55C70C7B7E"
-			rewards: [
-				{
-					id: "305AC38191481640"
-					type: "xp_levels"
-					xp_levels: 100
-				}
 				{
 					auto: "enabled"
-					command: "/prestige finale"
+					command: "/prestige award 4 beyond_the_wither.chaos"
 					icon: {
 						id: "minecraft:amethyst_shard"
 					}
-					id: "45443C6EF6F7F101"
+					id: "6FED302FFC5E97AE"
 					permission_level: 2
 					silent: true
 					team_reward: true
 					type: "command"
 				}
-				{
-					auto: "enabled"
-					command: "/prestige essence 20000 new_worlds.creative"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "3F94FC908DD4E8C9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
-			shape: "gear"
-			size: 3.0d
+			shape: "diamond"
+			size: 2.0d
 			tasks: [
 				{
-					id: "39044849A054BB82"
+					id: "3D57971640F04BC1"
 					item: {
 						count: 1
-						id: "powah:energy_cell_creative"
+						id: "draconicevolution:chaos_shard"
 					}
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -1.2d
+			x: 3.8d
+			y: -2.8d
+		}
+		{
+			dependencies: [
+				"156136EC279BD56C"
+			]
+			id: "396A4EA79D489A55"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 500 verdict.letter_third"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "5E53D269DCE424C9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					count: 8
+					id: "361F7DFB88D88003"
+					item: {
+						count: 1
+						id: "rftoolsbase:machine_base"
+					}
+					type: "item"
+				}
+				{
+					id: "2E63C85F8923CD45"
+					item: {
+						count: 1
+						id: "rftoolsbase:smartwrench"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3FDD71FBFE00F29F"
+					type: "checkmark"
+				}
+			]
+			x: 4.4d
+			y: 0.4d
 		}
 		{
 			icon: {
@@ -565,6 +397,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					count: 32L
 					id: "0E6C2CF8CCE184A5"
 					item: {
@@ -598,6 +431,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					count: 2L
 					id: "1ED4F03C0AEDB775"
 					item: {
@@ -631,6 +465,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					count: 8L
 					id: "69A8D01EEBADDC11"
 					item: {
@@ -691,6 +526,7 @@
 			shape: "diamond"
 			tasks: [
 				{
+					consume_items: true
 					count: 64L
 					id: "35A83AD0EB35EB6D"
 					item: {

@@ -9,171 +9,40 @@
 	id: "0E77E388D0A9F0D1"
 	images: [
 		{
-			height: 18.29d
+			height: 15.15d
 			image: "alekseyspack:textures/quests/storage_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 24.48d
-			x: 3.829912587412588d
-			y: 0.25d
+			width: 20.28d
+			x: 0.0d
+			y: 0.85d
 		}
 		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/storage_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 9.32d
+			width: 13.38d
 			x: 0.0d
-			y: -4.3d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/storage_label0.png"
-			order: 1
-			rotation: 0.0d
-			width: 8.52d
-			x: 8.06d
-			y: -2.0d
+			y: -2.3d
 		}
 	]
-	order_index: 6
-	quest_links: [ ]
+	order_index: 5
+	quest_links: [
+		{
+			id: "20D110CA6391EA3B"
+			linked_quest: "60AB3B0006A81D37"
+			shape: "gear"
+			size: 2.0d
+			x: 3.2d
+			y: 5.2d
+		}
+	]
 	quests: [
 		{
 			dependencies: [
-				"4C01183E8773242E"
-			]
-			id: "54DE44FFAE0A9DDE"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 storage.backpack"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "010B77AE74407303"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "enabled"
-					command: "/prestige reach backpack"
-					icon: {
-						id: "minecraft:enchanted_book"
-					}
-					id: "590E44F4A03559CF"
-					permission_level: 2
-					silent: true
-					team_reward: true
-					type: "command"
-				}
-			]
-			shape: "hexagon"
-			tasks: [
-				{
-					id: "6F3006CC46CDF8BE"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:backpack)item(sophisticatedbackpacks:copper_backpack)item(sophisticatedbackpacks:iron_backpack)item(sophisticatedbackpacks:gold_backpack)item(sophisticatedbackpacks:diamond_backpack)item(sophisticatedbackpacks:netherite_backpack))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: 6.0d
-		}
-		{
-			dependencies: [
-				"54DE44FFAE0A9DDE"
-			]
-			id: "27E5A184C4AEE1DF"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 storage.drawers"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "70BB4D6CAA6DE941"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 4L
-					id: "75BBFBAE83D15368"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(functionalstorage:oak_1)item(functionalstorage:spruce_1)item(functionalstorage:birch_1)item(functionalstorage:jungle_1)item(functionalstorage:acacia_1)item(functionalstorage:dark_oak_1)item(functionalstorage:mangrove_1)item(functionalstorage:cherry_1)item(functionalstorage:crimson_1)item(functionalstorage:warped_1))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-				{
-					id: "0AAEDD8DEB9557CB"
-					item: {
-						count: 1
-						id: "functionalstorage:storage_controller"
-					}
-					type: "item"
-				}
-			]
-			x: -2.6d
-			y: 6.0d
-		}
-		{
-			dependencies: [
-				"54DE44FFAE0A9DDE"
-			]
-			id: "78F893527D93FE5D"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 storage.pipez"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "4856C7B126C0DDD2"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 16L
-					id: "25D86027C4E17E24"
-					item: {
-						count: 1
-						id: "pipez:item_pipe"
-					}
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "29AFE256933CC4DD"
-					item: {
-						count: 1
-						id: "pipez:energy_pipe"
-					}
-					type: "item"
-				}
-			]
-			x: 2.6d
-			y: 6.0d
-		}
-		{
-			dependencies: [
-				"78F893527D93FE5D"
-				"1395D414C52007AE"
+				"6F4D9D0DD9091149"
+				"5F182B8FA2DB797A"
 			]
 			id: "1919BE58AF5DC635"
 			rewards: [
@@ -200,8 +69,8 @@
 					type: "item"
 				}
 			]
-			x: 2.6d
-			y: 4.0d
+			x: -3.2d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -231,8 +100,8 @@
 					type: "item"
 				}
 			]
-			x: 2.6d
-			y: 2.0d
+			x: -3.2d
+			y: 2.4d
 		}
 		{
 			dependencies: [
@@ -290,7 +159,7 @@
 					type: "item"
 				}
 			]
-			x: 2.6d
+			x: -1.8d
 			y: 0.0d
 		}
 		{
@@ -327,24 +196,6 @@
 					team_reward: true
 					type: "command"
 				}
-				{
-					count: 32
-					id: "505B32F69422E7F5"
-					item: {
-						count: 1
-						id: "ae2:sky_stone_brick"
-					}
-					type: "item"
-				}
-				{
-					count: 16
-					id: "3B34C1875C255B5D"
-					item: {
-						count: 1
-						id: "ae2:quartz_vibrant_glass"
-					}
-					type: "item"
-				}
 			]
 			shape: "diamond"
 			size: 1.5d
@@ -377,251 +228,55 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -2.0d
+			x: 1.8d
+			y: 0.0d
 		}
 		{
 			dependencies: [
 				"4D1D4E206C50F7C4"
 			]
-			id: "26BC43AC28354B3D"
+			id: "12563A5F7F1F052E"
 			rewards: [
 				{
 					auto: "enabled"
-					command: "/prestige essence 2000 storage.autocraft"
+					command: "/prestige essence 500 verdict.letter_archive"
 					icon: {
 						id: "minecraft:experience_bottle"
 					}
-					id: "3220C3629619967A"
+					id: "19FB695BE0A85F9C"
 					permission_level: 2
 					silent: true
 					type: "command"
 				}
 				{
-					auto: "enabled"
-					command: "/prestige award 2 storage.autocraft"
-					icon: {
-						id: "minecraft:amethyst_shard"
-					}
-					id: "403980DEDEFA3BCA"
-					permission_level: 2
-					silent: true
-					team_reward: true
-					type: "command"
-				}
-				{
-					auto: "enabled"
-					command: "/prestige reach autocraft"
-					icon: {
-						id: "minecraft:enchanted_book"
-					}
-					id: "245FFAE15FDAC2F8"
-					permission_level: 2
-					silent: true
-					team_reward: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "2F138929B48FCF13"
+					count: 32
+					id: "6D8F4A699D5AB79A"
 					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(ae2:pattern_provider)item(ae2:cable_pattern_provider))"
-						}
 						count: 1
-						id: "ftbfiltersystem:smart_filter"
+						id: "ae2:sky_stone_brick"
 					}
 					type: "item"
 				}
 				{
-					id: "670F337C8995EB2E"
+					count: 16
+					id: "1F365D3CB9066568"
 					item: {
 						count: 1
-						id: "ae2:crafting_unit"
+						id: "ae2:quartz_vibrant_glass"
 					}
 					type: "item"
-				}
-			]
-			x: -2.6d
-			y: 0.0d
-		}
-		{
-			icon: {
-				id: "minecraft:tripwire_hook"
-			}
-			id: "6DD73FAFD1C2CF00"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 storage.key_storage"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "6D6AAD3CF28D034E"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "hexagon"
+			size: 1.5d
 			tasks: [
 				{
-					icon: {
-						id: "minecraft:tripwire_hook"
-					}
-					id: "02BC58488E99E3C0"
-					stage: "prestige_key_storage"
-					team_stage: true
-					type: "gamestage"
+					id: "46FEF3D57109E9DD"
+					type: "checkmark"
 				}
 			]
-			x: 8.06d
-			y: -0.8d
-		}
-		{
-			dependencies: [
-				"6DD73FAFD1C2CF00"
-			]
-			id: "751FCFF7E1E61B67"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 storage.archive_certus"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "07B5D8B35D00FAEA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 32L
-					id: "0F3AD9F6B169CD79"
-					item: {
-						count: 1
-						id: "alekseyspack:bale_certus_quartz_crystal"
-					}
-					type: "item"
-				}
-			]
-			x: 7.31d
-			y: 0.7d
-		}
-		{
-			dependencies: [
-				"6DD73FAFD1C2CF00"
-			]
-			id: "6C675D16C6F50B68"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 storage.archive_fluix"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "7C93D44B0145692F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 16L
-					id: "28413E18188411FC"
-					item: {
-						count: 1
-						id: "alekseyspack:bale_fluix_crystal"
-					}
-					type: "item"
-				}
-			]
-			x: 8.81d
-			y: 0.7d
-		}
-		{
-			dependencies: [
-				"751FCFF7E1E61B67"
-				"6C675D16C6F50B68"
-			]
-			id: "0D0D09DAC51D939B"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 6000 storage.archive_logic"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "3DE9AA9552108F96"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "enabled"
-					command: "/prestige award 1 storage.archive_logic"
-					icon: {
-						id: "minecraft:amethyst_shard"
-					}
-					id: "2660C3A42C5630E1"
-					permission_level: 2
-					silent: true
-					team_reward: true
-					type: "command"
-				}
-				{
-					auto: "enabled"
-					command: "/prestige reach archive_logic"
-					icon: {
-						id: "minecraft:enchanted_book"
-					}
-					id: "7B601BF9339D2EC8"
-					permission_level: 2
-					silent: true
-					team_reward: true
-					type: "command"
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					count: 8L
-					id: "7E6FA824914106C7"
-					item: {
-						count: 1
-						id: "alekseyspack:bale_logic_processor"
-					}
-					type: "item"
-				}
-				{
-					count: 8L
-					id: "09EA5629E0519291"
-					item: {
-						count: 1
-						id: "alekseyspack:bale_calculation_processor"
-					}
-					type: "item"
-				}
-				{
-					count: 8L
-					id: "00E77101DB4EF6E8"
-					item: {
-						count: 1
-						id: "alekseyspack:bale_engineering_processor"
-					}
-					type: "item"
-				}
-			]
-			x: 8.06d
-			y: 2.2d
+			x: 3.2d
+			y: 2.4d
 		}
 	]
 }

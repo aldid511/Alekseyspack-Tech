@@ -74,12 +74,22 @@ c += [
          "Right click the face of a block and the wand extends that whole surface, using blocks from your inventory.\n\n"
          "Better wands place more at once.",
          reward=[("minecraft:stone_bricks", 64)]),
-    make("com_elevator", "No More Ladders", [any_of("Two elevators of any color", "elevatormod:elevator_{}", 2, trees=[
+    make("com_elevator", "No More Ladders", [any_of("Two elevators of any color", "elevatorid:elevator_{}", 2, trees=[
          "white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray", "light_gray", "cyan", "purple",
          "blue", "brown", "green", "red", "black"])], ["iron"],
          "Put two elevators of the same color above each other.\n\n"
          "Stand on one and jump to go up. Sneak to go down.",
          reward=[("minecraft:scaffolding", 32)]),
+    make("com_tiered", "Bigger on the Inside", [
+         any_of("An iron chest or better", "sophisticatedstorage:{}_chest", trees=["iron", "gold", "diamond", "netherite"]),
+         any_of("An iron barrel or better", "sophisticatedstorage:{}_barrel", trees=["iron", "gold", "diamond", "netherite"])], ["iron"],
+         "Chests and barrels come in tiers, and a better one holds more. They take upgrades like a backpack does.\n\n"
+         "A tier upgrade turns a placed one into the next tier and keeps what is in it.",
+         reward=[("minecraft:chest", 4)]),
+    make("com_controller", "One Door for Everything", [item("sophisticatedstorage:controller")], ["com_tiered"],
+         "Set the controller against your chests and barrels, each touching it or another that does.\n\n"
+         "Put items into the controller and they go where that item already lives.",
+         reward=[("minecraft:barrel", 4)]),
     make("com_terminal", "Every Chest at Once", [item("toms_storage:inventory_connector"), item("toms_storage:storage_terminal")], ["iron"],
          "Place the connector against your wall of chests and the terminal where it touches the connector.\n\n"
          "One screen now lists everything in them, with a search box.",

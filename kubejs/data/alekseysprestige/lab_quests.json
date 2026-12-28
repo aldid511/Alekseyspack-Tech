@@ -2,47 +2,47 @@
   "andesite_alloy": {
     "id": "078495D9254D900B",
     "title": "Andesite Alloy",
-    "chapter": "IV. The Athanor"
+    "chapter": "III. The Athanor"
   },
   "arc_furnace": {
     "id": "4B3357330892FEBF",
     "title": "Arc Furnace",
-    "chapter": "V. The Foundry"
+    "chapter": "Machines"
   },
   "archive_logic": {
     "id": "0D0D09DAC51D939B",
     "title": "Sixty Four Thoughts",
-    "chapter": "VII. The Lattice"
+    "chapter": "Storage"
   },
   "auto_sieve": {
     "id": "148D26D6A6418165",
     "title": "Hands Off",
-    "chapter": "IV. The Athanor"
+    "chapter": "Machines"
   },
   "autocraft": {
     "id": "26BC43AC28354B3D",
     "title": "Autocrafting",
-    "chapter": "VII. The Lattice"
+    "chapter": "Storage"
   },
   "backpack": {
     "id": "54DE44FFAE0A9DDE",
     "title": "Backpack",
-    "chapter": "VII. The Lattice"
+    "chapter": "Storage"
   },
   "bees": {
     "id": "519B0BE445D0FC9E",
     "title": "A Proper Hive",
-    "chapter": "Living Stock"
+    "chapter": "Resources"
   },
   "casing": {
     "id": "3054E52D93CA7854",
     "title": "Steel Casing",
-    "chapter": "VI. The Refinery"
+    "chapter": "V. The Refinery"
   },
   "chickens": {
     "id": "281963B7CBFEDD3A",
     "title": "A Place to Roost",
-    "chapter": "Living Stock"
+    "chapter": "Resources"
   },
   "cobblegen": {
     "id": "223452A0AD8DA2F3",
@@ -57,37 +57,37 @@
   "diamond": {
     "id": "5D98E4F8A6EEA310",
     "title": "Shiny",
-    "chapter": "II. Ore from Dust"
+    "chapter": "Resources"
   },
   "diamond_crop": {
     "id": "3DCBDB08B90C2321",
     "title": "Diamonds, Farmed",
-    "chapter": "III. The Living Seed"
+    "chapter": "Resources"
   },
   "dimlets": {
     "id": "4F3C75DD6E1D3124",
     "title": "Dimlets",
-    "chapter": "IX. Rifts"
+    "chapter": "VIII. Rifts"
   },
   "draconium_core": {
     "id": "2F6D276D36B4BF4E",
     "title": "Draconium Core",
-    "chapter": "VIII. The Descent"
+    "chapter": "Gear"
   },
   "dragon": {
     "id": "0F33ADE6B8C5ED5A",
     "title": "The Dragon",
-    "chapter": "VIII. The Descent"
+    "chapter": "VII. The Descent"
   },
   "end": {
     "id": "796511A11EE85F17",
     "title": "The End",
-    "chapter": "VIII. The Descent"
+    "chapter": "VII. The Descent"
   },
   "five_x": {
     "id": "1395D414C52007AE",
     "title": "Five for One",
-    "chapter": "VI. The Refinery"
+    "chapter": "V. The Refinery"
   },
   "hall_light": {
     "id": "038AF2DD37301DD9",
@@ -97,12 +97,12 @@
   "iron": {
     "id": "4C01183E8773242E",
     "title": "Iron",
-    "chapter": "II. Ore from Dust"
+    "chapter": "II. First Metal"
   },
   "levy_blocks": {
     "id": "07521CA5E055F7FB",
     "title": "Frames of the Foundry",
-    "chapter": "V. The Foundry"
+    "chapter": "Machines"
   },
   "lone_apples": {
     "id": "1A8496088E00668B",
@@ -112,12 +112,12 @@
   "me_network": {
     "id": "4D1D4E206C50F7C4",
     "title": "The Lattice Wakes",
-    "chapter": "VII. The Lattice"
+    "chapter": "VI. The Lattice"
   },
   "nether": {
     "id": "088215DD3C16256C",
     "title": "The First Descent",
-    "chapter": "VIII. The Descent"
+    "chapter": "VII. The Descent"
   },
   "offer_circuits": {
     "id": "0396FEBDC50B20B3",
@@ -152,12 +152,12 @@
   "processors": {
     "id": "6C6175AC0DB7A24C",
     "title": "Processors",
-    "chapter": "VII. The Lattice"
+    "chapter": "VI. The Lattice"
   },
   "prudentium": {
     "id": "600BCFCF026C422D",
     "title": "Prudentium",
-    "chapter": "III. The Living Seed"
+    "chapter": "Resources"
   },
   "quarry_builder": {
     "id": "190F65F7F67CD23E",
@@ -167,7 +167,7 @@
   "rift_crystaltine": {
     "id": "3DCFE55AA1A2A325",
     "title": "Crystaltine Stores",
-    "chapter": "IX. Rifts"
+    "chapter": "VIII. Rifts"
   },
   "ring_whole": {
     "id": "071C3756E6A25B23",
@@ -182,41 +182,41 @@
   "shop_precision": {
     "id": "4979167A7D694096",
     "title": "Eight Mechanisms",
-    "chapter": "IV. The Athanor"
+    "chapter": "Machines"
   },
   "steam": {
     "id": "1E310B523930CF1F",
     "title": "Steam",
-    "chapter": "IV. The Athanor"
+    "chapter": "Machines"
   },
   "steel": {
     "id": "348E1A34C8F66CED",
     "title": "Steel",
-    "chapter": "V. The Foundry"
+    "chapter": "IV. The Foundry"
   },
   "tally_treats": {
     "id": "4C677428FCBDC141",
     "title": "Treats",
-    "chapter": "Living Stock"
+    "chapter": "Resources"
   },
   "tithe_iron": {
     "id": "0AC688C788338AB5",
     "title": "Harvested Iron",
-    "chapter": "III. The Living Seed"
+    "chapter": "Resources"
   },
   "vat_alloy": {
     "id": "7EA61521DDA45455",
     "title": "Infused Alloy",
-    "chapter": "VI. The Refinery"
+    "chapter": "Machines"
   },
   "war_cores": {
     "id": "69116ED22D1B7B53",
     "title": "Cores for the War",
-    "chapter": "VIII. The Descent"
+    "chapter": "Gear"
   },
   "zinc": {
     "id": "504F80DB7D216741",
     "title": "Brass",
-    "chapter": "IV. The Athanor"
+    "chapter": "III. The Athanor"
   }
 }

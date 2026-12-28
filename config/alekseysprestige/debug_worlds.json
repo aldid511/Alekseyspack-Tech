@@ -1,20 +1,30 @@
 {
   "release": {
-    "version": "0.1.24",
+    "version": "0.1.25",
     "name": "This release",
-    "description": "Boss rebalance and both endgame suits, and the crafting table fix.",
+    "description": "The story path, its Proofs, and the choice between the two endings.",
     "mode": "survival",
     "island": true,
     "commands": [
-      "testkit bosses",
-      "give @s minecraft:crafting_table"
+      "give @s minecraft:iron_ingot 128",
+      "give @s minecraft:copper_ingot 64",
+      "give @s minecraft:redstone 64",
+      "give @s ftbquests:screen_1",
+      "give @s powah:energy_cell_creative",
+      "ftbquests change_progress @s complete 6E7D0D0BE84036B7",
+      "ftbquests change_progress @s complete 6F4D9D0DD9091149",
+      "ftbquests change_progress @s complete 40E2EF55C70C7B7E"
     ],
     "notes": [
-      "Install the Draconic modules in the chestpiece.",
-      "Wither: build it from the soul sand and skulls.",
-      "/testkit dragon and /testkit guardian go to the End.",
-      "/gamemode creative to fly. /hub goes back.",
-      "Put items in the crafting table and close it."
+      "Hand in the Proof of Plenty, then see The Athanor open.",
+      "Proof of Fire: place the Task Screen, right click it, put the power cell beside it.",
+      "Magnum Opus: the ???? quest should now show its goal.",
+      "Then type /prestige essence 2000000 and wait five seconds.",
+      "Finish one ending. The other one should lock.",
+      "Your compress key (K, or Z) turns iron ingots into blocks. Planks stay.",
+      "In the quest book, your inventory key closes it, like Escape.",
+      "/testkit bosses gives the boss kit, with a charged chestpiece.",
+      "/gamemode creative to fly. /hub goes to the hub."
     ]
   },
   "presets": [
@@ -65,7 +75,7 @@
         "prestige award 1000"
       ],
       "notes": [
-        "Type /prestige finale to see the ending. /prestige epilogue plays it again."
+        "Type /prestige finale returned, or replaced, to see an ending. /prestige epilogue plays it again."
       ]
     }
   ]

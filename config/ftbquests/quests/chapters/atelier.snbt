@@ -9,21 +9,21 @@
 	id: "416E1D1677E9D70F"
 	images: [
 		{
-			height: 21.62d
+			height: 22.41d
 			image: "alekseyspack:textures/quests/atelier_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 28.94d
-			x: -2.512255244755244d
-			y: 0.35d
+			width: 30.0d
+			x: -2.05840909090909d
+			y: 1.05d
 		}
 		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/atelier_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 15.78d
-			x: 0.0d
+			width: 7.11d
+			x: 2.6d
 			y: -4.1d
 		}
 		{
@@ -31,12 +31,30 @@
 			image: "alekseyspack:textures/quests/atelier_label0.png"
 			order: 1
 			rotation: 0.0d
+			width: 2.11d
+			x: 0.0d
+			y: 7.4d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/atelier_label1.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.93d
+			x: 7.0d
+			y: 7.2d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/atelier_label2.png"
+			order: 1
+			rotation: 0.0d
 			width: 8.11d
 			x: -8.86d
-			y: 1.8d
+			y: 3.2d
 		}
 	]
-	order_index: 4
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
@@ -288,6 +306,128 @@
 			y: -1.8d
 		}
 		{
+			dependencies: [
+				"5D98E4F8A6EEA310"
+			]
+			id: "156CDB4BC3C6BA80"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2500 gear.building_gadget"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "381C610566624222"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "13AAED5866DB981A"
+					item: {
+						count: 1
+						id: "buildinggadgets2:gadget_building"
+					}
+					type: "item"
+				}
+			]
+			x: 6.4d
+			y: 5.6d
+		}
+		{
+			dependencies: [
+				"156CDB4BC3C6BA80"
+			]
+			id: "4C63A7C2F89BCCB7"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2500 gear.exchanger"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "0ADB4C92D8DCB46E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "7D49286F27BB0000"
+					item: {
+						count: 1
+						id: "buildinggadgets2:gadget_exchanging"
+					}
+					type: "item"
+				}
+			]
+			x: 7.6d
+			y: 3.6d
+		}
+		{
+			dependencies: [
+				"4C63A7C2F89BCCB7"
+			]
+			id: "5C83CFB66FBDC49E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2500 gear.copy_paste"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "10269FCF6F51AFBE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "3A42F98F0A3C6E47"
+					item: {
+						count: 1
+						id: "buildinggadgets2:gadget_copy_paste"
+					}
+					type: "item"
+				}
+			]
+			x: 8.8d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"156CDB4BC3C6BA80"
+			]
+			id: "3FA6A182C2B40E3B"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2500 gear.wands"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "43DC5B0AAD7C30D7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "6944A6425036CAB6"
+					type: "checkmark"
+				}
+			]
+			x: 5.2d
+			y: 3.6d
+		}
+		{
 			icon: {
 				id: "minecraft:tripwire_hook"
 			}
@@ -319,7 +459,7 @@
 				}
 			]
 			x: -8.86d
-			y: 3.0d
+			y: 4.4d
 		}
 		{
 			dependencies: [
@@ -342,6 +482,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					count: 64L
 					id: "47D2C00B29D1F949"
 					item: {
@@ -352,7 +493,7 @@
 				}
 			]
 			x: -10.36d
-			y: 4.5d
+			y: 5.9d
 		}
 		{
 			dependencies: [
@@ -375,6 +516,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					count: 32L
 					id: "27323A6C597BA138"
 					item: {
@@ -385,7 +527,7 @@
 				}
 			]
 			x: -8.86d
-			y: 4.5d
+			y: 5.9d
 		}
 		{
 			dependencies: [
@@ -408,6 +550,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					count: 32L
 					id: "03D547F246F9ECA8"
 					item: {
@@ -418,7 +561,7 @@
 				}
 			]
 			x: -7.36d
-			y: 4.5d
+			y: 5.9d
 		}
 		{
 			dependencies: [
@@ -468,6 +611,7 @@
 			shape: "diamond"
 			tasks: [
 				{
+					consume_items: true
 					count: 8L
 					id: "08F43C0F34A96B72"
 					item: {
@@ -478,7 +622,7 @@
 				}
 			]
 			x: -8.86d
-			y: 6.0d
+			y: 7.4d
 		}
 	]
 }

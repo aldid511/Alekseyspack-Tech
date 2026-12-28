@@ -14,7 +14,7 @@
 			order: 0
 			rotation: 0.0d
 			width: 30.76d
-			x: 1.6569755244755253d
+			x: 0.9915909090909096d
 			y: 3.25d
 		}
 		{
@@ -22,7 +22,7 @@
 			image: "alekseyspack:textures/quests/island_life_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 12.46d
+			width: 7.66d
 			x: 4.9d
 			y: -3.9d
 		}
@@ -582,6 +582,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					count: 256L
 					id: "27065044F318AFD5"
 					item: {
@@ -612,6 +613,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					count: 128L
 					id: "5A7168BDDE593DE9"
 					item: {
@@ -647,6 +649,7 @@
 			shape: "diamond"
 			tasks: [
 				{
+					consume_items: true
 					count: 64L
 					id: "00D8F47F433BC9C1"
 					item: {

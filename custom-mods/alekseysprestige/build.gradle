@@ -41,6 +41,9 @@ dependencies {
     compileOnly('curse.maven:projecte-226410:6611984') { transitive = false }          // project and file id, 1.1.0
     compileOnly('zj6ZBpmY:reconstructedwands-neoforge-1.21.1-2.0.1:zvyv789W')          // RE:Constructed Wands 2.0.1
     compileOnly('maven.modrinth:s8yzno9t:5Oubeti2') { transitive = false }             // TeamProjectE Reborn 1.1.0
+    compileOnly('curse.maven:draconic-evolution-223565:8797042') { transitive = false } // 3.1.4.633
+    compileOnly('curse.maven:brandons-core-231382:7130990') { transitive = false }     // Draconic Evolution's API needs these two
+    compileOnly('curse.maven:codechicken-lib-242818:8491811') { transitive = false }
 }
 
 neoForge {

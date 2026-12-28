@@ -21,7 +21,7 @@ To let everyone decide, make every member an officer in FTB Teams.
 | Need | Use |
 |---|---|
 | Pay points once per run | Command reward `/prestige award <points> <quest_id>`, permission level 2, silent, team reward |
-| Pay points every time (repeatable turn-in) | The same without the quest id. It doesn't count toward the ending |
+| Pay points every time (repeatable turn-in) | The same without the quest id. |
 | Pay hub EMC, once per player per run | Command reward `/prestige essence <amount> <quest_id>`, permission level 2, silent |
 | Tell the lab a quest is done | `/prestige reach <quest key>`, team reward. `gen-quests.py` adds it for every quest in `lab.json` |
 | Lock a line behind a key | A `gamestage` task with stage `prestige_key_<key id>` and `team_stage: true` |
@@ -31,10 +31,12 @@ Quest ids are one word: letters, digits, `_`, `.`, `-`, `+`. `/prestige addxp` i
 
 ## The endings
 
-The last quest runs `/prestige finale` (permission level 2, silent, team reward). `Finale.java` picks the ending:
+The team chooses. Both quests sit at the end of Magnum Opus and open when its last quest is done:
 
-- **You replace the Concordance** with at least `ending_quests` prestige quests, counted over all runs. The number is in `prestige_shop.json`, now 45: one full run has 24 without any keys and 32 with all of them, plus one on an island with its own turn-ins. Quests done again in a later run count again.
-- **The Concordance takes you back** with fewer. The team can prestige and finish again for the other ending.
+- **The Pardon** runs `/prestige finale returned`: the Concordance takes the team back.
+- **????** runs `/prestige finale replaced`: the team replaces the Concordance. It waits for the stage `prestige_quintessence`, which the team has while one member alone holds `replace_quintessence` (`prestige_shop.json`, now 2,000,000). It is checked, not taken. Members' balances are not added together, because each member is paid the same for a quest.
+
+The first one finished locks the other for this run. A team that is short leaves both open and prestiges: Quintessence stays, but the Magnum Opus has to be finished again. A later run can still have the other ending.
 
 Everyone online sees the scene and wakes in the tribunal. Nothing is wiped. `/prestige epilogue` plays the scene again, for whoever missed it. The text is under `ending.alekseysprestige.*` in `en_us.json`. Later judgements open with a different line.
 
@@ -56,4 +58,4 @@ Either ending opens endless mode for good:
 
 ## Operator commands
 
-`/prestige award <points> [quest_id]`, `/prestige finale`, `/prestige closeshop`, `/prestige reset` (points, keys, islands and count of your team), `/prestige rebuildhub`, `/testkit <tier>` ([WORLDGATES.md](WORLDGATES.md)). For the lab, see [LAB.md](LAB.md).
+`/prestige award <points> [quest_id]`, `/prestige finale <returned|replaced>`, `/prestige closeshop`, `/prestige reset` (points, keys, islands and count of your team), `/prestige rebuildhub`, `/testkit <tier>` ([WORLDGATES.md](WORLDGATES.md)). For the lab, see [LAB.md](LAB.md).

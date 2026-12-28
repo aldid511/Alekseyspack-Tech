@@ -25,7 +25,7 @@ The following paths are **overwritten by generators**. Always edit the generator
 
 | Generated Output (DO NOT HAND-EDIT) | Source of Truth to Edit | Regenerate Command |
 |---|---|---|
-| `config/ftbquests/quests/**` & `kubejs/assets/alekseyspack/textures/quests/*.png` | `scripts/quests/{book,text,layout,pixelart}.py` | `python3 scripts/gen-quests.py` |
+| `config/ftbquests/quests/**` & `kubejs/assets/alekseyspack/textures/quests/*.png` | `scripts/quests/{book,guides,structure,story,text,layout,pixelart}.py` | `python3 scripts/gen-quests.py` |
 | Turn-in goods: `kubejs/startup_scripts/tribute_items.js`, `kubejs/server_scripts/tribute_recipes.js`, `kubejs/assets/alekseyspack/textures/item/tribute/`, and their entries in `config/ProjectE/custom_emc.json` | `scripts/quests/tribute.py` & `book.py` | `python3 scripts/gen-quests.py` |
 | `kubejs/data/alekseysprestige/lab_quests.json` (quest names for the lab) | `kubejs/data/alekseysprestige/lab.json` & `scripts/quests/book.py` | `python3 scripts/gen-quests.py` |
 | `kubejs/data/alekseyspack/agricraft/mutations/*.json`, `kubejs/client_scripts/hide_ma_crops.js`, `docs/ma-crop-tree.md` | `scripts/gen-ma-mutations.py` | `python3 scripts/gen-ma-mutations.py` |
@@ -39,10 +39,11 @@ The following paths are **overwritten by generators**. Always edit the generator
 | `docs/hub/hub-plan.svg` | `scripts/islands/hub_plan.py` | `python3 scripts/islands/hub_plan.py` |
 | `custom-mods/alekseysprestige/src/main/resources/data/alekseysprestige/structure/hub.nbt` | `scripts/islands/hub.py` (reads the two above) | `python3 scripts/islands/hub.py` |
 | `server/datapack/**`, `server/STORE-COMMANDS.md` | `server/cosmetics.json` & `server/gen_cosmetics.py` | `python3 server/gen_cosmetics.py` |
+| `scripts/gametest/quest_path.json` (what the server game test plays) | `scripts/quests/structure.py` | `python3 scripts/gen-quests.py` |
 | `index.toml` & `pack.toml` `[index] hash` | `.packwizignore` + tracked pack files | `packwiz refresh` |
 
 ### Critical FTB Quests Invariants
-- **Quest ID stability:** IDs derive from `chapter_filename + quest_key`. Never rename an existing quest key or chapter filename once players have progress, or their progress resets.
+- **Quest ID stability:** IDs derive from the *home* chapter filename in `book.py` + `quest_key`. To show a quest in another chapter, change `structure.py`, not its home. Never rename an existing quest key or home chapter once players have progress, or their progress resets.
 - **Signed 64-bit Hex Parse Bug:** FTB Quests `2101.1.x` parses hex IDs with `Long.parseLong(hex, 16)`, which rejects leading digits `8–F` and silently assigns random IDs (breaking `lang/en_us.snbt`). `gen-quests.py` clears the top bit (`& 0x7FFFFFFFFFFFFFFF`); keep that logic intact.
 - **Progression order:** `kubejs/server_scripts/progression.js` hard-gates each tier's entry machine on the previous tier (`Create → IE → Mekanism/Powah → AE2 → Draconic → RFTools Dimensions`). Keep quest dependencies aligned with recipe gates.
 

@@ -9,13 +9,13 @@
 	id: "196FFD5A84A1E07E"
 	images: [
 		{
-			height: 18.08d
+			height: 20.18d
 			image: "alekseyspack:textures/quests/prologue_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 24.22d
+			width: 27.03d
 			x: 0.10568181818181799d
-			y: -1.05d
+			y: -1.95d
 		}
 		{
 			height: 2.4d
@@ -24,7 +24,7 @@
 			rotation: 0.0d
 			width: 10.8d
 			x: 0.0d
-			y: -6.1d
+			y: -7.9d
 		}
 		{
 			height: 0.75d
@@ -310,6 +310,25 @@
 			]
 			x: -6.4d
 			y: -1.2d
+		}
+		{
+			dependencies: [
+				"127304FC211AF178"
+			]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "160B668CC82D54E3"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "25702E439B8A7A11"
+					type: "checkmark"
+				}
+			]
+			x: -3.6d
+			y: -5.6d
 		}
 	]
 }

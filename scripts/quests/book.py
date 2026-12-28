@@ -30,6 +30,7 @@ class Q:
     hide_lines: bool = False  # don't draw the lines into this quest (for quests with many requirements)
     repeat: bool = False          # can be handed in again and again
     secret: bool = False          # not shown until its dependencies are done
+    shadow: bool = False          # shown, but its text and tasks stay hidden until it can be started
     line: int = 1                 # 2 = the chapter's second line
     max_dependents: int = 0  # >0: only this many of the quests behind this one can be completed; the rest lock
     sendoff: list = field(default_factory=list)  # item gifts with their own reward ids, so adding one moves no other reward
@@ -103,6 +104,11 @@ def fluid(id, buckets):
     """Fluid task, filled through an FTB Quests Task Screen. The liquid is taken."""
     assert id in tribute.FLUIDS, id
     return {"type": "fluid", "id": id, "amount": buckets * 1000}
+
+
+def energy(fe):
+    """Power task, in FE, delivered by cable to an FTB Quests Task Screen."""
+    return {"type": "forge_energy", "value": fe}
 
 
 def stage(name):
@@ -314,8 +320,8 @@ c = chapter("storage", "VII. The Lattice", "ae2:controller")
 c += [
     Q("backpack", "Backpack", [any_of("Any backpack", "sophisticatedbackpacks:{}", trees=["backpack"] + [
         f"{m}_backpack" for m in ["copper", "iron", "gold", "diamond", "netherite"]])], ["iron"], shape="hexagon"),
-    Q("drawers", "Drawers", [any_of("Any wooden drawers", "functionalstorage:{}_1", 4,
-                                  [t for t in TREES if t != "bamboo"]), item("functionalstorage:storage_controller")], ["backpack"]),
+    Q("drawers", "Barrels", [any_of("Any limited barrels", "sophisticatedstorage:limited_barrel_{}", 4, ["1", "2", "3", "4"]),
+                             item("sophisticatedstorage:controller")], ["backpack"]),
     Q("pipez", "Pipes", [item("pipez:item_pipe", 16), item("pipez:energy_pipe", 16)], ["backpack"]),
     Q("certus", "Certus Quartz", [item("ae2:certus_quartz_crystal", 16)], ["pipez", "five_x"]),
     Q("inscriber", "Inscriber", [item("ae2:inscriber")], ["certus"]),
@@ -431,7 +437,9 @@ POINTS = {
 
 
 def second_line(filename, after, keyed, points, steps):
-    """A chapter's Tithe: a cluster of its own. steps: (key, title, tasks); the last one pays and needs the rest.
+    """A chapter's Offering or Dispensation: a cluster of its own. steps: (key, title, tasks); the last one pays and needs the rest.
+
+    Every item they ask for is handed in and taken. Task ids don't change, so progress from before still counts.
 
     Keyed Tithes need their key from the shop and nothing else. (after is unused.)"""
     quests = next(c[3] for c in CHAPTERS if c[0] == filename)
@@ -443,6 +451,7 @@ def second_line(filename, after, keyed, points, steps):
     for n, (key, title, tasks) in enumerate(steps):
         last = n == len(steps) - 1
         deps = [k for k, _, _ in steps[:-1]] if last else list(first)
+        tasks = [dict(t, consume=True) if t["type"] == "item" else t for t in tasks]
         quests.append(Q(key, title, tasks, deps, line=2, shape="diamond" if last else "", optional=True))
         if last and points:
             POINTS[key] = points
@@ -696,28 +705,16 @@ c += [
 ]
 
 # ---------------------------------------------------------------- book order
-# MAIN and SIDE are play order: gen-quests uses them to decide which chapter asks for an item first. GROUPS is only the contents list.
+# Play order of the home chapters: gen-quests uses it to decide which one asks for an item first. What the book shows is in structure.py.
 MAIN = ["prologue", "sacrifice", "island_life", "ores_from_dust", "mystical_breeding", "create", "immersive_engineering", "mekanism",
         "storage", "beyond_the_wither", "new_worlds", "magnum_opus"]
 SIDE = ["theurgy", "worldgates", "resource_animals", "transmutation", "gear", "atelier", "verdict",
         "island_cold_athanor", "island_broken_ring", "comforts", "engines"]
-# The sections of the contents list, top to bottom.
-# Section names sound like the story, chapter names say what is inside, and only the main path is numbered.
-GROUPS = [("judgement", "The Judgement", ["prologue", "sacrifice", "verdict"]),
-          ("work", "The Great Work", MAIN[2:]),
-          ("handbook", "The Handbook", ["comforts", "engines"]),  # the guide chapters, guides.py
-          ("lesser", "The Lesser Works", ["resource_animals", "theurgy", "transmutation", "gear", "atelier"]),
-          ("beyond", "Beyond the Hub", ["worldgates", "island_cold_athanor", "island_broken_ring"])]
-
-# The quest that hands the player on to the next main chapter.
-NEXT = {
-    "cobblegen": "Ore from Dust", "diamond": "The Living Seed", "diamond_crop": "The Athanor", "auto_sieve": "The Foundry",
-    "arc_furnace": "The Refinery", "five_x": "The Lattice", "me_network": "The Descent",
-    "wyvern_core": "Rifts", "first_dim": "Magnum Opus, once the Chaos Guardian falls",
-}
+# Where a finished quest sends the reader; filled in by structure.py.
+NEXT = {}
 
 # ---------------------------------------------------------------- send-offs
-# The last quest of each main chapter hands over a few things from that chapter's mod. Never something a quest
+# The last quest of each main chapter (since moved to the letters by structure.py) hands over a few things from that chapter's mod. Never something a quest
 # asks for (it would tick itself) or a part that skips a gate.
 SENDOFF = {
     "cobblegen": [give("exdeorum:cooked_silkworm", 8)],
@@ -731,10 +728,6 @@ SENDOFF = {
     "first_dim": [give("rftoolsbase:machine_base", 8), give("rftoolsbase:smartwrench")],
     "opus_ready": [give("minecraft:enchanted_golden_apple", 2)],
 }
-for _f, _t, _i, _qs in CHAPTERS:
-    for _q in _qs:
-        _q.sendoff = SENDOFF.get(_q.key, [])
-
 # ---------------------------------------------------------------- introduction
 # First in the book (MAIN), last in this list so hub EMC amounts don't move. It explains prestige and pays nothing.
 c = chapter("prologue", "The Terms", "minecraft:writable_book")
@@ -765,10 +758,19 @@ c += [
 # After every other chapter, so hub EMC amounts don't move.
 import guides  # noqa: E402
 
+# ---------------------------------------------------------------- arrangement
+# Everything above is grouped by home chapter, which quest ids come from. structure.py decides what is shown where.
+import structure  # noqa: E402
+
 # ---------------------------------------------------------------- descriptions
 from text import DESC, STORY  # noqa: E402
 
+import story  # noqa: E402
+
 DESC.update(guides.DESC)
+DESC.update(story.PROOFS)
+STORY.update({k: read for k, (read, _) in story.PATH.items()})
+DESC.update({k: f"&7{do}&r" for k, (_, do) in story.PATH.items()})  # gray, so whoever reads out loud knows where to stop
 
 for _f, _t, _i, _qs in CHAPTERS:
     for _q in _qs:

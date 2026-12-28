@@ -1,0 +1,2035 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "goal_resources"
+	group: "301F07B308D7DE97"
+	icon: {
+		id: "minecraft:raw_iron"
+	}
+	id: "46A88CC1D0C4F5D3"
+	images: [
+		{
+			height: 38.97d
+			image: "alekseyspack:textures/quests/goal_resources_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 52.16d
+			x: 1.2999999999999998d
+			y: 2.5d
+		}
+		{
+			height: 2.4d
+			image: "alekseyspack:textures/quests/goal_resources_banner.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.78d
+			x: 1.3d
+			y: -11.5d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_resources_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.39d
+			x: -12.0d
+			y: -1.6d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_resources_label1.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.11d
+			x: 0.0d
+			y: 9.4d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_resources_label2.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.2d
+			x: 8.6d
+			y: 5.8d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_resources_label3.png"
+			order: 1
+			rotation: 0.0d
+			width: 1.7d
+			x: 15.4d
+			y: 5.8d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_resources_label4.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.39d
+			x: 0.0d
+			y: -9.2d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_resources_label5.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.02d
+			x: 0.0d
+			y: 12.8d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_resources_label6.png"
+			order: 1
+			rotation: 0.0d
+			width: 6.2d
+			x: -6.84d
+			y: 15.0d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_resources_label7.png"
+			order: 1
+			rotation: 0.0d
+			width: 6.2d
+			x: 1.37d
+			y: 15.0d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_resources_label8.png"
+			order: 1
+			rotation: 0.0d
+			width: 6.07d
+			x: 9.5d
+			y: 15.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"68EA18DAD19C4C69"
+			]
+			id: "7E30537FAEAF8492"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 ores_from_dust.copper"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "343CF296AE73FD6C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "3DA2D3854865B781"
+					item: {
+						count: 1
+						id: "exdeorum:copper_ore_chunk"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1BB2C52E2737C98E"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -14.4d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"68EA18DAD19C4C69"
+			]
+			id: "523788D4C64FAF8A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 ores_from_dust.gold"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "04EA5CC889D969D9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "75533526147720E3"
+					item: {
+						count: 1
+						id: "exdeorum:gold_ore_chunk"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "754BB4B3241286A7"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4C01183E8773242E"
+			]
+			id: "43774C7332FA09A6"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 ores_from_dust.stone_hammer"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "2730CF3F5AED7979"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "37659172FFE90E9D"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:iron_hammer)item(exdeorum:diamond_hammer)item(exdeorum:netherite_hammer))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -14.4d
+			y: 2.2d
+		}
+		{
+			dependencies: [
+				"29100D3A78AACD69"
+			]
+			id: "34F5A843C1D23A0F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 ores_from_dust.redstone"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "7439C6EFA51FC97D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "21C887AAEDB501DB"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+			]
+			x: -12.0d
+			y: 2.2d
+		}
+		{
+			dependencies: [
+				"29100D3A78AACD69"
+			]
+			id: "5D98E4F8A6EEA310"
+			rewards: [
+				{
+					id: "284307032E05EBC6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 ores_from_dust.diamond"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "5E55EA7A58DA4088"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach diamond"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "077C4956008B1E06"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "05724EF369E14309"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			x: -9.6d
+			y: 2.2d
+		}
+		{
+			dependencies: [
+				"29100D3A78AACD69"
+			]
+			id: "46C7849D3C241F65"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 ores_from_dust.prosperity"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "00EB68E2DE63E181"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "641502A0A28B246C"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prosperity_shard"
+					}
+					type: "item"
+				}
+			]
+			x: -9.6d
+			y: 4.4d
+		}
+		{
+			dependencies: [
+				"29100D3A78AACD69"
+			]
+			id: "29FE83B489869BBE"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 ores_from_dust.compressed"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "333FB479440D58A9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "7AC68AB271E7EC09"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(exdeorum:oak_compressed_sieve)item(exdeorum:spruce_compressed_sieve)item(exdeorum:birch_compressed_sieve)item(exdeorum:jungle_compressed_sieve)item(exdeorum:acacia_compressed_sieve)item(exdeorum:dark_oak_compressed_sieve)item(exdeorum:mangrove_compressed_sieve)item(exdeorum:cherry_compressed_sieve)item(exdeorum:bamboo_compressed_sieve)item(exdeorum:crimson_compressed_sieve)item(exdeorum:warped_compressed_sieve))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -12.0d
+			y: 4.4d
+		}
+		{
+			dependencies: [
+				"34F5A843C1D23A0F"
+			]
+			id: "61C65D18BD7B9CA0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 3200 ores_from_dust.mech_sieve"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "0ED8762639DCE668"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "5F6BBDF3BD2C735C"
+					item: {
+						count: 1
+						id: "exdeorum:mechanical_sieve"
+					}
+					type: "item"
+				}
+			]
+			x: -14.4d
+			y: 4.4d
+		}
+		{
+			dependencies: [
+				"088215DD3C16256C"
+			]
+			id: "22CA0B1A6DFF3725"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.blaze"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "00E16D5E3A1581ED"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "4F57C3B382152637"
+					item: {
+						count: 1
+						id: "minecraft:blaze_rod"
+					}
+					type: "item"
+				}
+			]
+			x: -9.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0A146985289B8F56"
+			]
+			id: "646ECEEB0B7B8EBC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.inferium_essence"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "06DC8706FE9D4BD6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "4C007FA4D4B89833"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"646ECEEB0B7B8EBC"
+			]
+			id: "626BCEE867A9BFB4"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.inferium_seeds"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "2BDA7778E0137007"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "400F9A4014257B54"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: -1.4d
+			y: 6.4d
+		}
+		{
+			dependencies: [
+				"646ECEEB0B7B8EBC"
+			]
+			id: "04CABDCDF8372ACF"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.crop_sticks"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "60CDE8124766330C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "464DA4E282EFE8B3"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(agricraft:wooden_crop_sticks)item(agricraft:iron_crop_sticks)item(agricraft:obsidian_crop_sticks))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 1.4d
+			y: 6.4d
+		}
+		{
+			dependencies: [
+				"04CABDCDF8372ACF"
+			]
+			id: "58FEDA376A383F68"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.analyzer"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "32F93D7E4D021CCD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "27DAC52EA687B2E6"
+					item: {
+						count: 1
+						id: "agricraft:seed_analyzer"
+					}
+					type: "item"
+				}
+				{
+					id: "102726B9042E8F56"
+					item: {
+						count: 1
+						id: "agricraft:journal"
+					}
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"626BCEE867A9BFB4"
+				"58FEDA376A383F68"
+			]
+			id: "6EA49059B20398E8"
+			rewards: [
+				{
+					id: "4CD0ABD9E2B43EF9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					auto: "enabled"
+					command: "/prestige essence 3000 mystical_breeding.first_cross"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "7E70C365062F8BE2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3E0BB7BA938B9FA4"
+					item: {
+						count: 1
+						id: "mysticalagriculture:air_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "2100135FBEA5ABB1"
+					item: {
+						count: 1
+						id: "mysticalagriculture:earth_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "61F280669633EC9A"
+					item: {
+						count: 1
+						id: "mysticalagriculture:water_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "5410EDC3CCD8809E"
+					item: {
+						count: 1
+						id: "mysticalagriculture:fire_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.6d
+		}
+		{
+			dependencies: [
+				"6EA49059B20398E8"
+			]
+			id: "661E313AF13F27D0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.farmland"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "53870C6C546CBCD9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "3538E3B8E8D07B8E"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_farmland"
+					}
+					type: "item"
+				}
+			]
+			x: -2.6d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"6EA49059B20398E8"
+			]
+			id: "57D3D121543C3EB3"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.tier1"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "7A52A6D77BCAD237"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "4F132E1C6D9EF9FA"
+					item: {
+						count: 1
+						id: "mysticalagriculture:stone_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "7AF3DF480EF1F12F"
+					item: {
+						count: 1
+						id: "mysticalagriculture:dirt_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "1892181338E7E120"
+					item: {
+						count: 1
+						id: "mysticalagriculture:wood_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.8d
+		}
+		{
+			dependencies: [
+				"57D3D121543C3EB3"
+				"5D98E4F8A6EEA310"
+				"46C7849D3C241F65"
+			]
+			id: "6EFC1F8B234A8281"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.infusion_crystal"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "6ACDCA6552B3A2BF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "0CB4BC033E69C98C"
+					item: {
+						count: 1
+						id: "mysticalagriculture:infusion_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"6EFC1F8B234A8281"
+				"661E313AF13F27D0"
+			]
+			id: "600BCFCF026C422D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.prudentium"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "0DD91556B7A95229"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach prudentium"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "577E37F0DA7D7D3C"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "15C25B69A5EF0ECD"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prudentium_essence"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "21FB21EFCC74C4A8"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prudentium_farmland"
+					}
+					type: "item"
+				}
+			]
+			x: -1.4d
+			y: -0.4d
+		}
+		{
+			dependencies: [
+				"600BCFCF026C422D"
+			]
+			id: "6CBD453C3486F3D1"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.tier2"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "6346077A0ACDA1F7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "1BABE8A5884CB2C0"
+					item: {
+						count: 1
+						id: "mysticalagriculture:coal_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "2C329720269A2DB7"
+					item: {
+						count: 1
+						id: "mysticalagriculture:nature_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.8d
+		}
+		{
+			dependencies: [
+				"6CBD453C3486F3D1"
+			]
+			id: "2C678BDE14BDA99A"
+			rewards: [
+				{
+					id: "27C44D84EE2B1793"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					auto: "enabled"
+					command: "/prestige essence 3000 mystical_breeding.iron_crop"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "3DF9936B486B0217"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					count: 8L
+					id: "3B4F6D213090C963"
+					item: {
+						count: 1
+						id: "mysticalagriculture:iron_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -3.6d
+		}
+		{
+			dependencies: [
+				"58FEDA376A383F68"
+				"2C678BDE14BDA99A"
+			]
+			id: "4F9B565ACD5EF9A4"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.stats"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "41E110FA2DCEB42A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "4B08FC310BAAC0C7"
+					type: "checkmark"
+				}
+			]
+			x: 2.8d
+			y: -4.4d
+		}
+		{
+			dependencies: [
+				"2C678BDE14BDA99A"
+			]
+			id: "2D7F67DFEBEDFFE4"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.gold_crop"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "72600DEABEA179D1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5308958C3188C303"
+					item: {
+						count: 1
+						id: "mysticalagriculture:gold_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -5.6d
+		}
+		{
+			dependencies: [
+				"2D7F67DFEBEDFFE4"
+			]
+			id: "3DCBDB08B90C2321"
+			rewards: [
+				{
+					id: "2981142319DA20BE"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					auto: "enabled"
+					command: "/prestige essence 3000 mystical_breeding.diamond_crop"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "47718AD5672C8949"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 1 mystical_breeding.diamond_crop"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
+					id: "79FB2E9363B771A6"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach diamond_crop"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "15CDC78F53CDF81C"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					count: 8
+					id: "7FFC4EE97E2484F4"
+					item: {
+						count: 1
+						id: "mysticalagriculture:mystical_fertilizer"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "12D703523E34B3B4"
+					item: {
+						count: 1
+						id: "mysticalagriculture:soulstone_bricks"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					count: 8L
+					id: "2102DC672E95B31B"
+					item: {
+						count: 1
+						id: "mysticalagriculture:diamond_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -7.4d
+		}
+		{
+			dependencies: [
+				"2C678BDE14BDA99A"
+			]
+			id: "3AF4E21E7A622029"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.harvester"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "7DE3AE09745BCEE9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "29CD887C0CB31AED"
+					item: {
+						count: 1
+						id: "mysticalagriculture:harvester"
+					}
+					type: "item"
+				}
+			]
+			x: -2.8d
+			y: -4.4d
+		}
+		{
+			dependencies: [
+				"774AB65FFC3B9B1B"
+			]
+			id: "5FCAC87B81E8A18F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.star_crop"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "18E87876D0B32C16"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "3DEDCAC4CA189DF5"
+					item: {
+						count: 1
+						id: "mysticalagradditions:nether_star_shard"
+					}
+					type: "item"
+				}
+			]
+			x: 2.8d
+			y: -6.8d
+		}
+		{
+			dependencies: [
+				"4C01183E8773242E"
+			]
+			id: "281963B7CBFEDD3A"
+			rewards: [
+				{
+					count: 2
+					id: "156BF7ECBDF9BCD6"
+					item: {
+						count: 1
+						id: "minecraft:chicken_spawn_egg"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.chickens"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "54BB9C00A08665C0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach chickens"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "20061C93286DF085"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "57F57A2EE5DD6C19"
+					item: {
+						count: 1
+						id: "chickens:roost"
+					}
+					type: "item"
+				}
+			]
+			x: 8.4d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"281963B7CBFEDD3A"
+			]
+			id: "4C1665C837378868"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.catcher"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "28AA7548A5108380"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "2D7EF3B25A2A6380"
+					item: {
+						count: 1
+						id: "chickens:catcher"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"4C1665C837378868"
+			]
+			id: "1D519FA55521EA45"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.chicken_breeder"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "5DC6BC8E86FA30E7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "15A18CBEF3E57167"
+					item: {
+						count: 1
+						id: "chickens:breeder"
+					}
+					type: "item"
+				}
+			]
+			x: 7.4d
+			y: 0.4d
+		}
+		{
+			dependencies: [
+				"1D519FA55521EA45"
+			]
+			id: "4C32DCC68D14AD7B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 3600 resource_animals.iron_chicken"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "6DBE5140BDDC069F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "02F2829B067D902E"
+					item: {
+						components: {
+							"minecraft:custom_model_data": 203
+						}
+						count: 1
+						id: "chickens:chicken"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -0.8d
+		}
+		{
+			dependencies: [
+				"4C32DCC68D14AD7B"
+			]
+			id: "42E2E61DC96F0E46"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.gold_chicken"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "079D6A1DF0845226"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "2E31FE793D9CE17E"
+					item: {
+						components: {
+							"minecraft:custom_model_data": 300
+						}
+						count: 1
+						id: "chickens:chicken"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 10.4d
+			y: 0.6d
+		}
+		{
+			dependencies: [
+				"42E2E61DC96F0E46"
+			]
+			id: "6FCF5DB88C05D377"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.diamond_chicken"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "14D1160B730AB6EA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "12F29100BA484D41"
+					item: {
+						components: {
+							"minecraft:custom_model_data": 301
+						}
+						count: 1
+						id: "chickens:chicken"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 10.6d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"4C01183E8773242E"
+			]
+			id: "519B0BE445D0FC9E"
+			rewards: [
+				{
+					count: 2
+					id: "4A0717E75F3A76EE"
+					item: {
+						count: 1
+						id: "minecraft:bee_spawn_egg"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.bees"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "5D79C3DF4160530E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach bees"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "4889079A295A80FD"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "52F308D29F2EB89B"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(productivebees:advanced_oak_beehive)item(productivebees:advanced_spruce_beehive)item(productivebees:advanced_birch_beehive)item(productivebees:advanced_jungle_beehive)item(productivebees:advanced_acacia_beehive)item(productivebees:advanced_dark_oak_beehive)item(productivebees:advanced_mangrove_beehive)item(productivebees:advanced_cherry_beehive)item(productivebees:advanced_bamboo_beehive)item(productivebees:advanced_crimson_beehive)item(productivebees:advanced_warped_beehive))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 15.6d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"519B0BE445D0FC9E"
+			]
+			id: "07E7411EA7166035"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.bee_cage"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "131E3E6A09BC9B5C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "7B2E33A362E49A05"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(productivebees:bee_cage)item(productivebees:sturdy_bee_cage))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"519B0BE445D0FC9E"
+			]
+			id: "5A90FBFCE37A4D2D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.centrifuge"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "4E76FD055C2911FC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "196BD34350E120CA"
+					item: {
+						count: 1
+						id: "productivebees:centrifuge"
+					}
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: 2.2d
+		}
+		{
+			dependencies: [
+				"07E7411EA7166035"
+				"5A90FBFCE37A4D2D"
+			]
+			id: "032C7DF9A960F086"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 3600 resource_animals.bee_breeding"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "276DC40454833FB1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					count: 8L
+					id: "2424635438897397"
+					item: {
+						components: {
+							"productivebees:bee_type": "productivebees:iron"
+						}
+						count: 1
+						id: "productivebees:configurable_honeycomb"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 15.8d
+			y: 0.4d
+		}
+		{
+			dependencies: [
+				"032C7DF9A960F086"
+			]
+			id: "38A9D2818280BD29"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.redstone_bee"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "63B55D296AFF411A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7CC5225768CE0300"
+					item: {
+						components: {
+							"productivebees:bee_type": "productivebees:redstone"
+						}
+						count: 1
+						id: "productivebees:configurable_honeycomb"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: -0.8d
+		}
+		{
+			dependencies: [
+				"38A9D2818280BD29"
+			]
+			id: "5A01CBEF127E0E1F"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.diamond_bee"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "2EC07630F8FB14BC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "2323394BA4087958"
+					item: {
+						components: {
+							"productivebees:bee_type": "productivebees:diamond"
+						}
+						count: 1
+						id: "productivebees:configurable_honeycomb"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 13.2d
+			y: 0.6d
+		}
+		{
+			dependencies: [
+				"6E7D0D0BE84036B7"
+			]
+			id: "73C38133B8A3CED7"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 3000 proofs.proof_resources_1"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "55CA2A76A389913E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					consume_items: true
+					count: 128L
+					id: "4933073345572D7F"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "5663E337EE710C87"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "791158A505E3D8D4"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"12563A5F7F1F052E"
+			]
+			id: "60AB3B0006A81D37"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 8000 proofs.proof_resources_2"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "55898B2AC2A3632F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					consume_items: true
+					count: 1024L
+					id: "481726D334CE0FA5"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "14C3B71C0F353667"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "17D6AA9ECF3FCE1E"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_crystal"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "2869EDAC6EE57F65"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 11.0d
+		}
+		{
+			id: "29686C598621F944"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 ores_from_dust.bulk_iron"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "10F7A3D2EB18CF35"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "052AC8A261ACB146"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -7.59d
+			y: 16.2d
+		}
+		{
+			id: "482A75BD350EC346"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 800 ores_from_dust.bulk_copper"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "284B28CD6BFB8356"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "2D966C3B5FEC737C"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -6.09d
+			y: 16.2d
+		}
+		{
+			dependencies: [
+				"29686C598621F944"
+				"482A75BD350EC346"
+			]
+			id: "6956D288926C6A3C"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2400 ores_from_dust.bulk_redstone"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "559C75A3F7C8C7E8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: true
+					count: 128L
+					id: "2C826CDF7424A680"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+			]
+			x: -6.84d
+			y: 17.7d
+		}
+		{
+			id: "64865F59BF32D5FE"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.tithe_inferium"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "65E696D43AE056A1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 256L
+					id: "1F6103B57396AF9F"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 0.62d
+			y: 16.2d
+		}
+		{
+			id: "581D131F5D2F1D56"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1000 mystical_breeding.tithe_prudentium"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "0AF16A214E689A75"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "5F055306D9234495"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prudentium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 2.12d
+			y: 16.2d
+		}
+		{
+			dependencies: [
+				"64865F59BF32D5FE"
+				"581D131F5D2F1D56"
+			]
+			id: "0AC688C788338AB5"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 3000 mystical_breeding.tithe_iron"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "41DF2FE677D9F9A2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 1 mystical_breeding.tithe_iron"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
+					id: "5CA4FD16D58D9F4F"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach tithe_iron"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "43B78A6CD0DCA12B"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "0F78C4C5C9438B68"
+					item: {
+						count: 1
+						id: "mysticalagriculture:iron_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 1.37d
+			y: 17.7d
+		}
+		{
+			id: "1D3CC2D7B030FD59"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.tally_eggs"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "4FAE0154C58A4295"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "24F4305A5E318927"
+					item: {
+						count: 1
+						id: "minecraft:egg"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 16.2d
+		}
+		{
+			id: "1373FE3B63E32A8C"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.tally_feathers"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "658008CBAF8AB0E1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "048F2360216C5568"
+					item: {
+						count: 1
+						id: "minecraft:feather"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 16.2d
+		}
+		{
+			id: "0109AD3480AF2D71"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 resource_animals.tally_honey"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "3BFFC6BD2DB99FA3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "29850226F94D7AE2"
+					item: {
+						count: 1
+						id: "minecraft:honey_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 16.2d
+		}
+		{
+			dependencies: [
+				"1D3CC2D7B030FD59"
+				"1373FE3B63E32A8C"
+				"0109AD3480AF2D71"
+			]
+			id: "4C677428FCBDC141"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 3600 resource_animals.tally_treats"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "749B785B2817D39E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach tally_treats"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "061A7EF0F4AFFD6F"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "2F4A8A2DA471ACFE"
+					item: {
+						count: 1
+						id: "productivebees:honey_treat"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 17.7d
+		}
+	]
+}

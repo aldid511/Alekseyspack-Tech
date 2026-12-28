@@ -9,39 +9,40 @@
 	id: "50BF388EADAD05A2"
 	images: [
 		{
-			height: 25.9d
+			height: 20.05d
 			image: "alekseyspack:textures/quests/beyond_the_wither_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 34.67d
-			x: 3.5415909090909086d
-			y: 0.85d
+			width: 26.83d
+			x: 9.5d
+			y: 0.35d
 		}
 		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/beyond_the_wither_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 10.8d
+			width: 8.77d
 			x: 8.2d
-			y: -4.9d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/beyond_the_wither_label0.png"
-			order: 1
-			rotation: 0.0d
-			width: 8.11d
-			x: -5.26d
-			y: -2.6d
+			y: -5.1d
 		}
 	]
-	order_index: 7
-	quest_links: [ ]
+	order_index: 6
+	quest_links: [
+		{
+			id: "009B6A61E82A73B6"
+			linked_quest: "13A54C78E1237535"
+			shape: "gear"
+			size: 2.0d
+			x: 19.0d
+			y: -2.8d
+		}
+	]
 	quests: [
 		{
 			dependencies: [
-				"4D1D4E206C50F7C4"
+				"12563A5F7F1F052E"
+				"60AB3B0006A81D37"
 			]
 			id: "088215DD3C16256C"
 			rewards: [
@@ -84,38 +85,6 @@
 			dependencies: [
 				"088215DD3C16256C"
 			]
-			id: "22CA0B1A6DFF3725"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 3000 beyond_the_wither.blaze"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "00E16D5E3A1581ED"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 8L
-					id: "4F57C3B382152637"
-					item: {
-						count: 1
-						id: "minecraft:blaze_rod"
-					}
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 4.8d
-		}
-		{
-			dependencies: [
-				"088215DD3C16256C"
-			]
 			id: "4CDD192F34DCE968"
 			rewards: [
 				{
@@ -141,13 +110,12 @@
 					type: "item"
 				}
 			]
-			x: 1.6d
-			y: 7.2d
+			x: 1.8d
+			y: 7.0d
 		}
 		{
 			dependencies: [
 				"4CDD192F34DCE968"
-				"22CA0B1A6DFF3725"
 			]
 			id: "774AB65FFC3B9B1B"
 			rewards: [
@@ -178,39 +146,8 @@
 					value: 1L
 				}
 			]
-			x: 3.2d
+			x: 3.8d
 			y: 6.0d
-		}
-		{
-			dependencies: [
-				"774AB65FFC3B9B1B"
-			]
-			id: "5FCAC87B81E8A18F"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 3000 beyond_the_wither.star_crop"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "18E87876D0B32C16"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "3DEDCAC4CA189DF5"
-					item: {
-						count: 1
-						id: "mysticalagradditions:nether_star_shard"
-					}
-					type: "item"
-				}
-			]
-			x: 4.2d
-			y: 7.8d
 		}
 		{
 			dependencies: [
@@ -254,8 +191,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: 4.6d
+			x: 5.2d
+			y: 4.2d
 		}
 		{
 			dependencies: [
@@ -294,8 +231,8 @@
 					type: "dimension"
 				}
 			]
-			x: 6.2d
-			y: 3.2d
+			x: 6.6d
+			y: 2.6d
 		}
 		{
 			dependencies: [
@@ -342,12 +279,12 @@
 					value: 1L
 				}
 			]
-			x: 6.2d
-			y: 1.0d
+			x: 8.8d
+			y: 1.4d
 		}
 		{
 			dependencies: [
-				"796511A11EE85F17"
+				"0F33ADE6B8C5ED5A"
 			]
 			id: "20A9985FCD542801"
 			rewards: [
@@ -374,8 +311,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 3.6d
+			x: 11.0d
+			y: 2.4d
 		}
 		{
 			dependencies: [
@@ -405,57 +342,12 @@
 					type: "item"
 				}
 			]
-			x: 9.8d
-			y: 3.0d
+			x: 12.8d
+			y: 1.2d
 		}
 		{
 			dependencies: [
 				"04AF2DEDCF10AD5B"
-			]
-			id: "2F6D276D36B4BF4E"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 3000 beyond_the_wither.draconium_core"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "7BADFC4FD201C136"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "enabled"
-					command: "/prestige reach draconium_core"
-					icon: {
-						id: "minecraft:enchanted_book"
-					}
-					id: "0ADF175352CEFCA5"
-					permission_level: 2
-					silent: true
-					team_reward: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 4L
-					id: "70CAE285E401FF78"
-					item: {
-						count: 1
-						id: "draconicevolution:draconium_core"
-					}
-					type: "item"
-				}
-			]
-			x: 11.0d
-			y: 1.4d
-		}
-		{
-			dependencies: [
-				"2F6D276D36B4BF4E"
-				"0F33ADE6B8C5ED5A"
 			]
 			id: "65F67254FB37FF12"
 			rewards: [
@@ -470,15 +362,6 @@
 					silent: true
 					type: "command"
 				}
-				{
-					count: 8
-					id: "234C742699D0AC72"
-					item: {
-						count: 1
-						id: "draconicevolution:infused_obsidian"
-					}
-					type: "item"
-				}
 			]
 			tasks: [
 				{
@@ -490,459 +373,46 @@
 					type: "item"
 				}
 			]
-			x: 11.0d
-			y: -0.6d
+			x: 14.6d
+			y: -0.2d
 		}
 		{
 			dependencies: [
 				"65F67254FB37FF12"
 			]
-			id: "5DDFADC84C2BCE64"
+			id: "16E2FD96D98E9CF7"
 			rewards: [
 				{
 					auto: "enabled"
-					command: "/prestige essence 3000 beyond_the_wither.wyvern_chest"
+					command: "/prestige essence 500 verdict.letter_founder"
 					icon: {
 						id: "minecraft:experience_bottle"
 					}
-					id: "0AFA63AB71C94718"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "12E1B6AB6972802F"
-					item: {
-						count: 1
-						id: "draconicevolution:wyvern_chestpiece"
-					}
-					type: "item"
-				}
-			]
-			x: 9.2d
-			y: -2.6d
-		}
-		{
-			dependencies: [
-				"65F67254FB37FF12"
-			]
-			id: "0BB0928736512CBE"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 3000 beyond_the_wither.energy_core"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "704E1A500D552451"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "039333806052FDAE"
-					item: {
-						count: 1
-						id: "draconicevolution:energy_core"
-					}
-					type: "item"
-				}
-				{
-					count: 2L
-					id: "573E0CF37EC1F448"
-					item: {
-						count: 1
-						id: "draconicevolution:energy_pylon"
-					}
-					type: "item"
-				}
-			]
-			x: 12.8d
-			y: -2.6d
-		}
-		{
-			dependencies: [
-				"65F67254FB37FF12"
-			]
-			id: "3025E0161DCE44A1"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 3000 beyond_the_wither.awakened"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "23B95ED88B3D387A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 4L
-					id: "627417E491978711"
-					item: {
-						count: 1
-						id: "draconicevolution:awakened_draconium_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: 13.0d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"3025E0161DCE44A1"
-			]
-			id: "78CFB78349AEA7B2"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 3000 beyond_the_wither.draconic_core"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "77ED929665A9D061"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "3E1F6FF02DEFCE3B"
-					item: {
-						count: 1
-						id: "draconicevolution:awakened_core"
-					}
-					type: "item"
-				}
-			]
-			x: 14.8d
-			y: 1.2d
-		}
-		{
-			dependencies: [
-				"78CFB78349AEA7B2"
-			]
-			id: "7C78618FDB6181BF"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 12000 beyond_the_wither.draconic_chest"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "70EAC3040C333135"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			shape: "gear"
-			size: 1.5d
-			tasks: [
-				{
-					id: "1A01C9422C1E22F7"
-					item: {
-						count: 1
-						id: "draconicevolution:draconic_chestpiece"
-					}
-					type: "item"
-				}
-			]
-			x: 14.8d
-			y: 3.2d
-		}
-		{
-			dependencies: [
-				"78CFB78349AEA7B2"
-			]
-			id: "156136EC279BD56C"
-			rewards: [
-				{
-					id: "6EB7D34B09A3877B"
-					type: "xp_levels"
-					xp_levels: 50
-				}
-				{
-					auto: "enabled"
-					command: "/prestige essence 12000 beyond_the_wither.chaos"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "1D69B934BFAB4605"
+					id: "7A6DEFC6283BA8B9"
 					permission_level: 2
 					silent: true
 					type: "command"
 				}
 				{
-					auto: "enabled"
-					command: "/prestige award 4 beyond_the_wither.chaos"
-					icon: {
-						id: "minecraft:amethyst_shard"
-					}
-					id: "6FED302FFC5E97AE"
-					permission_level: 2
-					silent: true
-					team_reward: true
-					type: "command"
-				}
-			]
-			shape: "diamond"
-			size: 2.0d
-			tasks: [
-				{
-					id: "3D57971640F04BC1"
+					count: 8
+					id: "7E8716A2D2238322"
 					item: {
 						count: 1
-						id: "draconicevolution:chaos_shard"
+						id: "draconicevolution:infused_obsidian"
 					}
 					type: "item"
-				}
-			]
-			x: 16.4d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"156136EC279BD56C"
-				"0BB0928736512CBE"
-			]
-			id: "5AA6D7750D177A7D"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 3000 beyond_the_wither.reactor"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "28B735368BA855F5"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 4L
-					id: "2E71AFF5F4A879E6"
-					item: {
-						count: 1
-						id: "draconicevolution:reactor_stabilizer"
-					}
-					type: "item"
-				}
-				{
-					id: "06FF983D139B9235"
-					item: {
-						count: 1
-						id: "draconicevolution:reactor_injector"
-					}
-					type: "item"
-				}
-			]
-			x: 16.4d
-			y: -2.4d
-		}
-		{
-			icon: {
-				id: "minecraft:tripwire_hook"
-			}
-			id: "69766C40A1DD998E"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 3000 beyond_the_wither.key_beyond_the_wither"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "52663C6267ABDB37"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			shape: "hexagon"
+			size: 1.5d
 			tasks: [
 				{
-					icon: {
-						id: "minecraft:tripwire_hook"
-					}
-					id: "0345ECC166843814"
-					stage: "prestige_key_beyond_the_wither"
-					team_stage: true
-					type: "gamestage"
+					id: "7BF766851DA20DE8"
+					type: "checkmark"
 				}
 			]
-			x: -5.26d
-			y: -1.4d
-		}
-		{
-			dependencies: [
-				"69766C40A1DD998E"
-			]
-			id: "140C10085D64876D"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 3000 beyond_the_wither.war_blaze"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "715CB1EBA96F3EE1"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 16L
-					id: "77ADE5C79AF37E6F"
-					item: {
-						count: 1
-						id: "alekseyspack:bale_blaze_rod"
-					}
-					type: "item"
-				}
-			]
-			x: -6.76d
-			y: 0.1d
-		}
-		{
-			dependencies: [
-				"69766C40A1DD998E"
-			]
-			id: "1674638470FBD7E3"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 3000 beyond_the_wither.war_stars"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "6B77B1CF86BE16B0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "3F3ADEFE22BAB430"
-					item: {
-						count: 1
-						id: "alekseyspack:bale_nether_star"
-					}
-					type: "item"
-				}
-			]
-			x: -5.26d
-			y: 0.1d
-		}
-		{
-			dependencies: [
-				"69766C40A1DD998E"
-			]
-			id: "4E1DA015F3C4A2E8"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 3000 beyond_the_wither.war_draconium"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "3BBDE14894D61654"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 16L
-					id: "1C78962653ED70DE"
-					item: {
-						count: 1
-						id: "alekseyspack:bale_draconium_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: -3.76d
-			y: 0.1d
-		}
-		{
-			dependencies: [
-				"140C10085D64876D"
-				"1674638470FBD7E3"
-				"4E1DA015F3C4A2E8"
-			]
-			id: "69116ED22D1B7B53"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 9000 beyond_the_wither.war_cores"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "45A0ECB021735BFB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "enabled"
-					command: "/prestige award 2 beyond_the_wither.war_cores"
-					icon: {
-						id: "minecraft:amethyst_shard"
-					}
-					id: "179B1AFD9B749969"
-					permission_level: 2
-					silent: true
-					team_reward: true
-					type: "command"
-				}
-				{
-					auto: "enabled"
-					command: "/prestige reach war_cores"
-					icon: {
-						id: "minecraft:enchanted_book"
-					}
-					id: "4281ED2E7EA417F4"
-					permission_level: 2
-					silent: true
-					team_reward: true
-					type: "command"
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					count: 4L
-					id: "687A50F877E94FAA"
-					item: {
-						count: 1
-						id: "alekseyspack:bale_draconium_core"
-					}
-					type: "item"
-				}
-			]
-			x: -5.26d
-			y: 1.6d
+			x: 16.4d
+			y: -1.8d
 		}
 	]
 }

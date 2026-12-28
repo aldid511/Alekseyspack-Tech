@@ -25,7 +25,7 @@ import net.neoforged.neoforge.network.PacketDistributor;
 
 /**
  * For players: /hub, /lab, /prestige, which opens the prestige window, and /prestige epilogue. For quests and operators:
- * /prestige award &lt;points&gt; [quest id], essence &lt;hub EMC&gt; [quest id], reach &lt;quest&gt;, finale, closeshop, reset, resetlab and
+ * /prestige award &lt;points&gt; [quest id], essence &lt;hub EMC&gt; [quest id], reach &lt;quest&gt;, finale &lt;returned|replaced&gt;, closeshop, reset, resetlab and
  * rebuildhub. /testkit &lt;tier&gt; is for trying out the dungeons, and /testkit bosses,
  * dragon and guardian for the three bosses outside them.
  */
@@ -96,10 +96,8 @@ public final class PrestigeCommands {
                             return done(ctx, "Your Quintessence and lab recipes are reset.");
                         }))
                 .then(Commands.literal("finale").requires(s -> s.hasPermission(2))
-                        .executes(ctx -> {
-                            Finale.play(ctx.getSource().getPlayerOrException());
-                            return 1;
-                        }))
+                        .then(Commands.literal(Finale.RETURNED).executes(ctx -> finale(ctx, Finale.RETURNED)))
+                        .then(Commands.literal(Finale.REPLACED).executes(ctx -> finale(ctx, Finale.REPLACED))))
                 .then(Commands.literal("epilogue").executes(ctx -> {
                     Finale.replay(ctx.getSource().getPlayerOrException());
                     return 1;
@@ -141,6 +139,11 @@ public final class PrestigeCommands {
                             }
                             return done(ctx, "Hub rebuilt.");
                         })));
+    }
+
+    private static int finale(CommandContext<CommandSourceStack> ctx, String ending) throws CommandSyntaxException {
+        Finale.play(ctx.getSource().getPlayerOrException(), ending);
+        return 1;
     }
 
     private static int award(CommandContext<CommandSourceStack> ctx, String quest) throws CommandSyntaxException {

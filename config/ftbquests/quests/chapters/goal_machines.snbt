@@ -1,0 +1,1316 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "goal_machines"
+	group: "301F07B308D7DE97"
+	icon: {
+		id: "create:mechanical_crafter"
+	}
+	id: "3AB3D82795A03350"
+	images: [
+		{
+			height: 29.05d
+			image: "alekseyspack:textures/quests/goal_machines_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 38.89d
+			x: 0.5986363636363636d
+			y: 0.45d
+		}
+		{
+			height: 2.4d
+			image: "alekseyspack:textures/quests/goal_machines_banner.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.28d
+			x: 0.5d
+			y: -9.3d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_machines_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.52d
+			x: -8.6d
+			y: 5.0d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_machines_label1.png"
+			order: 1
+			rotation: 0.0d
+			width: 7.98d
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_machines_label2.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.2d
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_machines_label3.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.93d
+			x: 11.4d
+			y: 5.0d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_machines_label4.png"
+			order: 1
+			rotation: 0.0d
+			width: 6.75d
+			x: 8.2d
+			y: 0.0d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_machines_label5.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.61d
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_machines_label6.png"
+			order: 1
+			rotation: 0.0d
+			width: 5.66d
+			x: -9.24d
+			y: 7.2d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_machines_label7.png"
+			order: 1
+			rotation: 0.0d
+			width: 7.57d
+			x: -0.63d
+			y: 7.2d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_machines_label8.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.11d
+			x: 9.21d
+			y: 7.2d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4A558E349A316F4E"
+			]
+			id: "41DDF6384AE8A872"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 create.goggles"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "0D29762D7BE507DD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "41969FD48CDDC726"
+					item: {
+						count: 1
+						id: "create:goggles"
+					}
+					type: "item"
+				}
+			]
+			x: -8.6d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"4A558E349A316F4E"
+			]
+			id: "73ABDD82B3B8728E"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 create.fan"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "77C700C2B9633E1B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "3AA0960D2C75BF46"
+					item: {
+						count: 1
+						id: "create:encased_fan"
+					}
+					type: "item"
+				}
+			]
+			x: -10.2d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"4A558E349A316F4E"
+			]
+			id: "58E475D1AD14792D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 create.millstone"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "09801B7B12F9AC64"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "2E8A0D1ED8950321"
+					item: {
+						count: 1
+						id: "create:millstone"
+					}
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"73ABDD82B3B8728E"
+				"43CDFE0D36955627"
+			]
+			id: "148D26D6A6418165"
+			rewards: [
+				{
+					id: "3DC647AE209A4F0F"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					auto: "enabled"
+					command: "/prestige essence 4800 create.auto_sieve"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "7EB1723B52DDBF30"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach auto_sieve"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "5FBD59091E657052"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "53766F11A98A30ED"
+					type: "checkmark"
+				}
+			]
+			x: -10.2d
+			y: -1.4d
+		}
+		{
+			dependencies: [
+				"504F80DB7D216741"
+			]
+			id: "702159AF05644A9F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 create.precision"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "60C64A88DB591036"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "3E63DB6C203D3484"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: -1.4d
+		}
+		{
+			dependencies: [
+				"702159AF05644A9F"
+			]
+			id: "611DBEFFFE7B7245"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 create.crafter"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "6ABAB5839BE71B19"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "742ED6E3DA916C63"
+					item: {
+						count: 1
+						id: "create:mechanical_crafter"
+					}
+					type: "item"
+				}
+			]
+			x: -8.6d
+			y: -3.4d
+		}
+		{
+			dependencies: [
+				"702159AF05644A9F"
+			]
+			id: "1E310B523930CF1F"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 create.steam"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "322148C988B82F23"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 1 create.steam"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
+					id: "27253F91F0713F9B"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach steam"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "11E70A73CB7E1859"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "5A4819E5522A68B8"
+					item: {
+						count: 1
+						id: "create:steam_engine"
+					}
+					type: "item"
+				}
+				{
+					id: "36E81AA8A8594F49"
+					item: {
+						count: 1
+						id: "create:blaze_burner"
+					}
+					type: "item"
+				}
+			]
+			x: -5.6d
+			y: -3.4d
+		}
+		{
+			dependencies: [
+				"348E1A34C8F66CED"
+			]
+			id: "38539B6734AE64E9"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.engineering"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "076DB4AF95244788"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "3936ACD8F698F5EE"
+					item: {
+						count: 1
+						id: "immersiveengineering:light_engineering"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0FD60BCA5D0B6FA9"
+					item: {
+						count: 1
+						id: "immersiveengineering:heavy_engineering"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"38539B6734AE64E9"
+			]
+			id: "4A69185969BDB2AE"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.crusher"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "0E2D0638CD88FAFE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "7CCD36E22C9DFDD2"
+					type: "checkmark"
+				}
+			]
+			x: -1.6d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"38539B6734AE64E9"
+			]
+			id: "014E2854DB5DD399"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.metal_press"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "2F76093F738EFEDB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "42FF12F61A9FD872"
+					type: "checkmark"
+				}
+			]
+			x: 1.6d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"4A69185969BDB2AE"
+				"014E2854DB5DD399"
+			]
+			id: "4B3357330892FEBF"
+			rewards: [
+				{
+					id: "51B864663492E6BF"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					auto: "enabled"
+					command: "/prestige essence 6000 immersive_engineering.arc_furnace"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "6C535CEE35B995CE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 2 immersive_engineering.arc_furnace"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
+					id: "4A3E10549AFB9295"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach arc_furnace"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "182D5C819F5AE2BA"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6242564016682947"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: [
+				"348E1A34C8F66CED"
+			]
+			id: "25E97BA07D473622"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.cloche"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "6C91448738457611"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "468B7F3E270FA04A"
+					item: {
+						count: 1
+						id: "immersiveengineering:cloche"
+					}
+					type: "item"
+				}
+			]
+			x: 2.6d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"2AED3FB9C4DAE8A5"
+			]
+			id: "2161E4BA59946777"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.purification"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "477FE32219B8DF0F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "54C4A541D0F975E0"
+					item: {
+						count: 1
+						id: "mekanism:purification_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"2161E4BA59946777"
+			]
+			id: "4A1D7E04A792CF08"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.injection"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "0065FD0E8523F50D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "73B990B9FB6F250C"
+					item: {
+						count: 1
+						id: "mekanism:chemical_injection_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 1.4d
+		}
+		{
+			dependencies: [
+				"0CB32B2444BD6B27"
+			]
+			id: "2DD790E495D5A273"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.machine_frame"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "545BB619C89CEFED"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "1F3343D1E17FE38A"
+					item: {
+						count: 1
+						id: "rftoolsbase:machine_frame"
+					}
+					type: "item"
+				}
+			]
+			x: 11.2d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"774AB65FFC3B9B1B"
+			]
+			id: "7D042E0B7C9757A1"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.ec_tables"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "653A9C434DEEF4D3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 8L
+					id: "58A080DA2949503A"
+					item: {
+						count: 1
+						id: "extendedcrafting:black_iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -1.4d
+		}
+		{
+			dependencies: [
+				"7D042E0B7C9757A1"
+			]
+			id: "458B4CED9E8A57DB"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.ec_components"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "11BAC6F0E2C7273F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5BA624962F948EF7"
+					item: {
+						count: 1
+						id: "extendedcrafting:enhanced_ender_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "78E0ACA53A8F78D1"
+					item: {
+						count: 1
+						id: "extendedcrafting:crystaltine_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 9.4d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"1AFADDB9968699DF"
+			]
+			id: "0BF73C65AB876C0A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 4000 proofs.proof_machines"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "6682E42DB814CD1F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "56EA3A3E43C500B4"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "6F1C9E381BD6297D"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -5.4d
+		}
+		{
+			id: "2290EFAF1F644A1A"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 create.shop_alloy"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "271AAC962BB5F9E1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 128L
+					id: "0CBA3991C5FE57C3"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			x: -10.74d
+			y: 8.4d
+		}
+		{
+			id: "2956E672E25DCF24"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 create.shop_cogs"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "3CEA93249DF3C945"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "6BCBCDD1ABA1D64A"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					type: "item"
+				}
+			]
+			x: -9.24d
+			y: 8.4d
+		}
+		{
+			id: "29639616398CB4F9"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1200 create.shop_brass"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "2FD08553C2071148"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "31D7B4D181ED6D98"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -7.74d
+			y: 8.4d
+		}
+		{
+			dependencies: [
+				"2290EFAF1F644A1A"
+				"2956E672E25DCF24"
+				"29639616398CB4F9"
+			]
+			id: "4979167A7D694096"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 3600 create.shop_precision"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "7441D6EBB8950AB7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 1 create.shop_precision"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
+					id: "198497BD3022B809"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach shop_precision"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "3A75D07AE6D3F14A"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "47F803181CB03814"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+			]
+			x: -9.24d
+			y: 9.9d
+		}
+		{
+			icon: {
+				id: "minecraft:tripwire_hook"
+			}
+			id: "79C0AF9309FBAA2C"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.key_immersive_engineering"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "5E07349DF105A353"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
+					id: "6465A84624E589DC"
+					stage: "prestige_key_immersive_engineering"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: -0.63d
+			y: 8.4d
+		}
+		{
+			dependencies: [
+				"79C0AF9309FBAA2C"
+			]
+			id: "18CB655A64483FE1"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.levy_coke"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "66E1AFF74A691A6A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "1D2191142D9AB662"
+					item: {
+						count: 1
+						id: "alekseyspack:bale_coal_coke"
+					}
+					type: "item"
+				}
+				{
+					amount: 32000L
+					fluid: "immersiveengineering:creosote"
+					id: "5BD599AEE34CD553"
+					type: "fluid"
+				}
+			]
+			x: -1.38d
+			y: 9.9d
+		}
+		{
+			dependencies: [
+				"79C0AF9309FBAA2C"
+			]
+			id: "4F6A7A8037696A2D"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.levy_steel"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "58D84A3680D42811"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "05E222B58E30B670"
+					item: {
+						count: 1
+						id: "alekseyspack:bale_ingot_steel"
+					}
+					type: "item"
+				}
+			]
+			x: 0.12d
+			y: 9.9d
+		}
+		{
+			dependencies: [
+				"18CB655A64483FE1"
+				"4F6A7A8037696A2D"
+			]
+			id: "07521CA5E055F7FB"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 4500 immersive_engineering.levy_blocks"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "193FD1C34F37D6C9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 1 immersive_engineering.levy_blocks"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
+					id: "3CB94862F2C8F597"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach levy_blocks"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "4D6937EE0F52D081"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "4E1D8A02DDC0EAE2"
+					item: {
+						count: 1
+						id: "alekseyspack:bale_light_engineering"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "4B0E3D1CB2F7CEEB"
+					item: {
+						count: 1
+						id: "alekseyspack:bale_heavy_engineering"
+					}
+					type: "item"
+				}
+			]
+			x: -0.63d
+			y: 11.4d
+		}
+		{
+			icon: {
+				id: "minecraft:tripwire_hook"
+			}
+			id: "460B4FA41F05869D"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.key_mekanism"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "76351F82ABDE3BDC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
+					id: "006460933389BEE9"
+					stage: "prestige_key_mekanism"
+					team_stage: true
+					type: "gamestage"
+				}
+			]
+			x: 9.21d
+			y: 8.4d
+		}
+		{
+			dependencies: [
+				"460B4FA41F05869D"
+			]
+			id: "14F9B1EC98A2895E"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.vat_osmium"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "295CB303B5E6076C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "7030D4CF0B390C1C"
+					item: {
+						count: 1
+						id: "alekseyspack:bale_ingot_osmium"
+					}
+					type: "item"
+				}
+				{
+					amount: 16000L
+					fluid: "mekanism:brine"
+					id: "2F1D9AF1611954C6"
+					type: "fluid"
+				}
+			]
+			x: 7.71d
+			y: 9.9d
+		}
+		{
+			dependencies: [
+				"460B4FA41F05869D"
+			]
+			id: "6F8079680B9A7080"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.vat_casings"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "5571B8E1AC460B19"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "0F8A1C40C06A2ACD"
+					item: {
+						count: 1
+						id: "alekseyspack:bale_steel_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 9.21d
+			y: 9.9d
+		}
+		{
+			dependencies: [
+				"460B4FA41F05869D"
+			]
+			id: "77AD48C7F50C235A"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.vat_circuits"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "5C1B3A5E39E2DFAE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "3487044090E55187"
+					item: {
+						count: 1
+						id: "alekseyspack:bale_basic_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			x: 10.71d
+			y: 9.9d
+		}
+		{
+			dependencies: [
+				"14F9B1EC98A2895E"
+				"6F8079680B9A7080"
+				"77AD48C7F50C235A"
+			]
+			id: "7EA61521DDA45455"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 6000 mekanism.vat_alloy"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "0EA67780EB6FC89D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige award 1 mekanism.vat_alloy"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
+					id: "264DF1DEAD51865B"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige reach vat_alloy"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "4138F9554E01D141"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "44F65E7B3FA56463"
+					item: {
+						count: 1
+						id: "alekseyspack:bale_alloy_infused"
+					}
+					type: "item"
+				}
+			]
+			x: 9.21d
+			y: 11.4d
+		}
+	]
+}
