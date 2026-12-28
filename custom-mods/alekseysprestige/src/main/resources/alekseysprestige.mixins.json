@@ -2,7 +2,7 @@
   "required": true,
   "package": "dev.aleksey.prestige.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["AbstractCookingRecipeMixin", "BlockItemMixin", "BlockStateBaseMixin", "GadgetBuildMixin",
+  "mixins": ["AbstractCookingRecipeMixin", "BlockItemMixin", "BlockStateBaseMixin", "CraftingTweaksCompressMixin", "GadgetBuildMixin",
     "GadgetItemsMixin", "LevelChunkMixin", "ShapedRecipeMixin", "ShapelessRecipeMixin", "WandExecutorMixin", "WandSourceMixin",
     "WandSupplyMixin"],
   "client": ["BaseScreenMixin"],
