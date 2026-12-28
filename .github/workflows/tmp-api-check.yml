@@ -1,0 +1,23 @@
+name: Temporary API check
+on: {push: {branches: [claude/project-thread-hgvf01]}}
+permissions: {contents: read}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          get(){ i=$(grep file-id mods/$1.pw.toml | grep -o '[0-9]*$'); u=$(grep -m1 '^url' mods/$1.pw.toml | cut -d'"' -f2); n=$(grep -m1 '^filename' mods/$1.pw.toml | cut -d'"' -f2)
+            [ -n "$u" ] || u="https://mediafilez.forgecdn.net/files/$((i/1000))/$((i%1000))/$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "$n")"; curl -sfL -o /tmp/$1.jar "$u"; mkdir -p /tmp/x/$1; unzip -qo /tmp/$1.jar -d /tmp/x/$1; }
+          get ftb-quests-forge; get toms-storage; get mekanism; get draconic-evolution
+          cd /tmp/x/ftb-quests-forge
+          echo "@@LINK"; javap -p -c dev/ftb/mods/ftbquests/quest/QuestLink.class | grep -A60 'void readData' | grep -E 'String|Method' | head -20
+          echo "@@SCREEN"; javap -p -c 'dev/ftb/mods/ftbquests/block/neoforge/NeoForgeTaskScreenBlockEntity$TaskEnergyHandler.class' | head -150
+          echo "@@QUEST"; javap -p -c dev/ftb/mods/ftbquests/quest/Quest.class | grep -A150 'void readData' | grep String | head -60
+          echo "@@STAGE"; javap -p -c dev/ftb/mods/ftbquests/quest/task/StageTask.class | grep -E 'String|public|InterfaceMethod' | head -40
+          echo "@@LANG"; grep -iE 'hide_details|max_completable|hide_until|hide_text|invisible' assets/ftbquests/lang/en_us.json
+          echo "@@HIDE"; grep -rl 'hideDetailsUntilStartable' dev | head
+          echo "@@TOMS"; ls /tmp/x/toms-storage/data/toms_storage/recipe | tr '\n' ' '
+          echo "@@DE"; grep -o '"item.draconicevolution.*chestpiece"' /tmp/x/draconic-evolution/assets/draconicevolution/lang/en_us.json
+          echo "@@END"
