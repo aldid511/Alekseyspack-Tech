@@ -11,6 +11,7 @@ ServerEvents.loaded(event => {
     const FakePlayers = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayerFactory')
     const Capabilities = Java.loadClass('net.neoforged.neoforge.capabilities.Capabilities$EnergyStorage')
     const BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
+    const Summary = Java.loadClass('dev.ftb.mods.ftbquests.util.PlayerInventorySummary')
     const Direction = Java.loadClass('net.minecraft.core.Direction')
 
     const file = File.INSTANCE
@@ -75,6 +76,8 @@ ServerEvents.loaded(event => {
         const size = one.getMaxStackSize()
         for (let left = stack.getCount(); left > 0; left -= size) inventory.add(one.copyWithCount(Math.min(left, size)))
       })
+      // Tasks that only look read a summary of the inventory, which FTB Quests builds when a real player's inventory changes.
+      Summary.build(player)
       quest.getTasksAsList().forEach(task => task.submitTask(team, player))
       if (key !== 'proof_storage' && key !== 'proof_gear') expect(inventory.isEmpty(), key + ' did not take what was handed in')
       else expect(!inventory.isEmpty(), key + ' took an item it should only look at')
