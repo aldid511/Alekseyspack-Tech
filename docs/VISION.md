@@ -11,6 +11,9 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The faction amasses EMC by creating and finding dimensions, in service of a larger goal.
 - The team's leader and officers decide when to prestige, what to buy and which island comes next. A team can make everyone an officer.
 - There are two endings: the Concordance takes you back, or you replace it. Which one you get depends entirely on how many prestige point quests the team completed, counted across all prestiges. Aleksey wants the endings fleshed out as much as possible.
+- Pardoned (2026-12-28): the team leaves the exiles' hub for the Concordance's home, the place it was exiled from, and does its endless runs from there. That place is a new hub.
+- Replacing the Concordance (2026-12-28): the team has gathered enough EMC to destroy the Concordance's reality. It stays in the exiles' hub, and its endless mode is a rise to power among the exiles.
+- Teams that reach an ending could get a rank of their own (Aleksey's idea, 2026-12-28).
 - The exile hit the whole faction, but the charges, the pardon offers and the judgement are about each team on its own (2026-12-28).
 - The mood is like FFXIV's Garleans and Ascians.
 
@@ -103,6 +106,9 @@ Build the suggestion until Aleksey says otherwise, and say so in the PR. The sug
 |---|---|---|
 | What is the faction's goal? | Finish the Magnum Opus, which the Concordance declared impossible | Last chapter |
 | How many quests does the better ending need? | 45 over all runs; one full run has 24 without any keys and 32 with all of them, plus one on an island with its own turn-ins. Built, and set in `prestige_shop.json` | Endings |
+| What is the Concordance's home called? | Meridian. Until it is settled, the letters don't name it | Letters, new hub |
+| Is replacing the Concordance a choice, or set by the prestige quest count? | The count, as built. Until it is settled, the letters don't say | Letters, endings |
+| How does a destroyed Concordance work with other teams on a server? | Open | Endings on servers |
 | What are the side clusters called? | Offerings (open), Dispensations (need a key), and Tithes for the turn-ins in The Sacrifice. Set in `layout.py` | Nothing |
 | What is hub EMC called? | Quintessence. Set in `lab.json` | Nothing |
 | Can island EMC become hub EMC? | No, or farms would make it unlimited | Nothing |
