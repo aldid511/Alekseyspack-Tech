@@ -10,10 +10,12 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - Names: the **Concordance** is the organization that exiled you, the **Ninth Athanor** is your faction, and the **Triumvirate** is its three leaders, who judge you.
 - The faction amasses EMC by creating and finding dimensions, in service of a larger goal.
 - The team's leader and officers decide when to prestige, what to buy and which island comes next. A team can make everyone an officer.
-- There are two endings: the Concordance takes you back, or you replace it. Which one you get depends entirely on how many prestige point quests the team completed, counted across all prestiges. Aleksey wants the endings fleshed out as much as possible.
-- Pardoned (2026-12-28): the team leaves the exiles' hub for the Concordance's home, the place it was exiled from, and does its endless runs from there. That place is a new hub.
+- There are two endings, and the team chooses (2026-12-28): the Concordance takes it back, or the team replaces it. Aleksey wants the endings fleshed out as much as possible.
+- To be pardoned, finish the pardon quest at the end of the story path. To replace the Concordance, leave that quest open and keep going. The replace quest shows only "????" until the pardon quest unlocks, then asks the team to reach a set amount of Quintessence. That should take extra prestige runs. This replaces the rule that counted prestige quests; the mod still counts them until the story path ships.
+- Endings are each team's own: a team that destroys Meridian does it in its own story, and other teams can still go there.
+- Pardoned (2026-12-28): the team leaves the exiles' hub for **Meridian**, the Concordance's home and the place it was exiled from. Meridian is a completely different hub, and endless mode there is about building: building blocks and very expensive showpieces sold for Quintessence, repeatable quests, and visits to each other's islands.
 - Replacing the Concordance (2026-12-28): the team has gathered enough EMC to destroy the Concordance's reality. It stays in the exiles' hub, and its endless mode is a rise to power among the exiles.
-- Teams that reach an ending could get a rank of their own (Aleksey's idea, 2026-12-28).
+- Teams that replaced the Concordance have a rank they can show off to players who join (2026-12-28).
 - The exile hit the whole faction, but the charges, the pardon offers and the judgement are about each team on its own (2026-12-28).
 - The mood is like FFXIV's Garleans and Ascians.
 
@@ -105,10 +107,7 @@ Build the suggestion until Aleksey says otherwise, and say so in the PR. The sug
 | Question | Suggestion | Holds up |
 |---|---|---|
 | What is the faction's goal? | Finish the Magnum Opus, which the Concordance declared impossible | Last chapter |
-| How many quests does the better ending need? | 45 over all runs; one full run has 24 without any keys and 32 with all of them, plus one on an island with its own turn-ins. Built, and set in `prestige_shop.json` | Endings |
-| What is the Concordance's home called? | Meridian. Until it is settled, the letters don't name it | Letters, new hub |
-| Is replacing the Concordance a choice, or set by the prestige quest count? | The count, as built. Until it is settled, the letters don't say | Letters, endings |
-| How does a destroyed Concordance work with other teams on a server? | Open | Endings on servers |
+| How much Quintessence does replacing the Concordance take? | 2,000,000 held by one team member, checked and not taken | Replace quest |
 | What are the side clusters called? | Offerings (open), Dispensations (need a key), and Tithes for the turn-ins in The Sacrifice. Set in `layout.py` | Nothing |
 | What is hub EMC called? | Quintessence. Set in `lab.json` | Nothing |
 | Can island EMC become hub EMC? | No, or farms would make it unlimited | Nothing |
