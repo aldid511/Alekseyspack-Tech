@@ -421,7 +421,14 @@
 			tasks: [
 				{
 					id: "6944A6425036CAB6"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(reconstructedwands:core_angel)item(reconstructedwands:core_destruction))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 5.2d

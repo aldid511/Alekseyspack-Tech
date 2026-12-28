@@ -11,6 +11,7 @@ import dev.aleksey.prestige.Teams;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.List;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
@@ -105,18 +106,38 @@ public final class DebugWorlds {
 
     private static void setUp(ServerPlayer player, Marker marker) {
         if (player.hasDisconnected()) return;
-        for (String command : marker.preset.commands()) {
+        run(player, marker.preset.commands(), true);
+        check(player, marker.preset);
+        marker.done = true;
+        write(player.server, marker);
+        player.sendSystemMessage(Component.literal("Debug world ready: " + marker.preset.name()));
+        player.sendSystemMessage(Component.literal("Press Esc and click \"Debug menu\" for what to try."));
+    }
+
+    /** Runs commands as the player, with cheats. Quiet keeps their replies out of chat. */
+    public static void run(ServerPlayer player, List<String> commands, boolean quiet) {
+        for (String command : commands) {
+            var source = player.createCommandSourceStack().withPermission(4);
             try {
-                player.server.getCommands().getDispatcher()
-                        .execute(command, player.createCommandSourceStack().withPermission(4).withSuppressedOutput());
+                player.server.getCommands().getDispatcher().execute(command, quiet ? source.withSuppressedOutput() : source);
             } catch (CommandSyntaxException | RuntimeException e) {
                 LOGGER.error("Debug world command failed: {}", command, e);
                 player.sendSystemMessage(Component.literal("Failed: /" + command));
             }
         }
-        marker.done = true;
-        write(player.server, marker);
-        player.sendSystemMessage(Component.literal("Debug world ready: " + marker.preset.name()));
-        marker.preset.notes().forEach(note -> player.sendSystemMessage(Component.literal("- " + note)));
+    }
+
+    /** A menu button with a mistyped command shows up in the log, where the game test looks, without being pressed. */
+    private static void check(ServerPlayer player, DebugPreset preset) {
+        var dispatcher = player.server.getCommands().getDispatcher();
+        var source = player.createCommandSourceStack().withPermission(4);
+        for (DebugPreset.Step step : preset.steps()) {
+            for (String command : step.commands()) {
+                var parsed = dispatcher.parse(command, source);
+                if (parsed.getReader().canRead() || parsed.getContext().getLastChild().getCommand() == null) {
+                    LOGGER.error("Debug menu command does not parse: {}", command);
+                }
+            }
+        }
     }
 }

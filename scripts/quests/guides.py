@@ -33,19 +33,19 @@ c += [
     page("com_recipes", "Ask the Book", "minecraft:knowledge_book", ["com_start"],
          "Point at any item and press R to see how it is made, or U to see what it is used in. "
          "Press A to pin it to your favorites.\n\nThe search box under the item list finds things by name."),
-    page("com_sort", "Tidy Up", "minecraft:chest", ["com_start"],
+    make("com_sort", "Tidy Up", [item("minecraft:chest")], ["com_start"],
          "Middle click in a chest or your inventory to sort it.\n\n"
-         "Hold shift and drag the mouse across items to move them all, or hold a stack and drag to spread it out."),
-    page("com_grid", "The Crafting Grid", "minecraft:crafting_table", ["com_start"],
+         "Hold shift and drag the mouse across items to move them all, or hold a stack and drag to spread it out.", icon="minecraft:chest"),
+    make("com_grid", "The Crafting Grid", [item("minecraft:crafting_table")], ["com_start"],
          "A crafting table has buttons to rotate, spread out and clear the grid, and it keeps your items when you close it.\n\n"
          "Point at a stack and press K to compress it, nine into one. Ctrl+K unpacks it, and Alt+K unpacks every stack of it.\n\n"
-         "If one pattern makes two different things, a small button lets you pick."),
+         "If one pattern makes two different things, a small button lets you pick.", icon="minecraft:crafting_table"),
     page("com_home", "Move Home", "minecraft:compass", ["com_start"],
          "Stand anywhere on your island and type /sethome, or press P and pick Set home here.\n\n"
          "In a party only the leader and officers can. No cheats needed."),
-    page("com_twerk", "Encourage the Trees", "minecraft:oak_sapling", ["com_start"],
+    make("com_twerk", "Encourage the Trees", [any_of("Any sapling", "minecraft:{}_sapling", trees=["oak", "spruce", "birch", "jungle", "acacia", "dark_oak", "cherry"])], ["com_start"],
          "Crouch, stand, crouch again beside a sapling. Each crouch has a chance to push it along.\n\n"
-         "It works on saplings only. Nobody is watching. Probably."),
+         "It works on saplings only. Nobody is watching. Probably.", icon="minecraft:oak_sapling"),
     page("com_map", "Know Your Way", "minecraft:map", ["com_start"],
          "The minimap in the corner is yours, and there is a full world map too. Both can hold waypoints.\n\n"
          "Their keys are under Options, Controls. You can search that screen; look for Xaero."),
@@ -63,9 +63,9 @@ c += [
          "The pickup upgrade puts what you walk over straight into the bag. Its filter decides what it takes. "
          "There are upgrades for magnets, feeding you and much more: look in EMI.",
          reward=[("minecraft:cooked_chicken", 8)]),
-    page("com_ultimine", "The Whole Vein", "minecraft:iron_pickaxe", ["cobble"],
+    make("com_ultimine", "The Whole Vein", [any_of("A stone pickaxe or better", "minecraft:{}_pickaxe", trees=["stone", "iron", "diamond", "netherite"])], ["cobble"],
          "Hold the ` key (left of 1) and break a block to take every connected block of the same kind.\n\n"
-         "Scroll while holding it to change the shape. It makes you hungrier, so pack a lunch."),
+         "Scroll while holding it to change the shape. It makes you hungrier, so pack a lunch.", icon="minecraft:iron_pickaxe"),
     make("com_compressed_sieve", "Nine at Once", [any_of("Any wooden compressed sieve", f"{ED}:{{}}_compressed_sieve")], ["iron_mesh"],
          "Pack nine cobblestone, dirt, gravel or sand into one compressed block in a crafting table.\n\n"
          "A compressed sieve takes those, and a compressed hammer crushes them. One go does the work of many.",

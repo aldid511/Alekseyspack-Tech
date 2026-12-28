@@ -82,6 +82,12 @@ ServerEvents.loaded(event => {
       if (key !== 'proof_storage' && key !== 'proof_gear') expect(inventory.isEmpty(), key + ' did not take what was handed in')
       else expect(!inventory.isEmpty(), key + ' took an item it should only look at')
     }
+    // Everything a task asks for has to exist, or nobody can finish it.
+    const Registries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+    const Id = Java.loadClass('net.minecraft.resources.ResourceLocation')
+    path.items.forEach(item => expect(Registries.ITEM.containsKey(Id.parse(item)), 'no such item: ' + item))
+    path.advancements.forEach(advancement =>
+      expect(server.getAdvancements().get(Id.parse(advancement)) !== null, 'no such advancement: ' + advancement))
     // Tasks that take any of several items must know each of them.
     path.any_of.forEach(entry => {
       const task = find(entry.quest).getTasksAsList().get(entry.task)

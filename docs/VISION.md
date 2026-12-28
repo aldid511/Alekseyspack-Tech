@@ -11,6 +11,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The faction amasses EMC by creating and finding dimensions, in service of a larger goal.
 - The team's leader and officers decide when to prestige, what to buy and which island comes next. A team can make everyone an officer.
 - There are two endings, and the team chooses (2026-12-28): the Concordance takes it back, or the team replaces it. Aleksey wants the endings fleshed out as much as possible.
+- Each of the two choices asks for a confirmation first (2026-12-28).
 - To be pardoned, finish the pardon quest at the end of the story path. To replace the Concordance, leave that quest open and keep going. The replace quest shows only "????" until the pardon quest unlocks, then asks the team to reach a set amount of Quintessence. That should take extra prestige runs. This replaces the rule that counted prestige quests.
 - Endings are each team's own: a team that destroys Meridian does it in its own story, and other teams can still go there.
 - Pardoned (2026-12-28): the team leaves the exiles' hub for **Meridian**, the Concordance's home and the place it was exiled from. Meridian is a completely different hub, and endless mode there is about building: building blocks and very expensive showpieces sold for Quintessence, repeatable quests, and visits to each other's islands.
@@ -60,6 +61,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 
 **Dungeons**
 - Dungeon Worldgates lead to dungeons in a world of their own, one gate per dungeon in tiers, with a quest for each. There is nothing to mine there: mithril comes from the dungeons.
+- The quest that gives a worldgate is about that gate: its dungeon, its guardian and how to fight it. A check mark quest explains worldgates before any gate is given (2026-12-28).
 - Kept after playing them (2026-12-24): Mangrove Hut, Pyromancer Tower, Evoker Fort, Ice Spider Den, Catacombs, Citadel. Taken out: Impaled Icebreaker, Mountain Tower, Ancient Battleground. No priest houses.
 - L_Ender's Cataclysm fills the open gates (2026-12-24): Ancient Factory, Frosted Prison, Acropolis. Its license is non-commercial, so its author has to agree before the server sells anything. See [WORLDGATES.md](WORLDGATES.md).
 - Every dungeon can be beaten solo and is easier in a group (2026-12-25). Gate I opens at the end of The Refinery, before the ME system and the Nether. Its fight is balanced for enchanted diamond, not iron, and no witches spawn around the Mangrove Hut.
@@ -90,6 +92,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The contents list has six sections, in this order (2026-12-25, The Proofs added with the plan of 2026-12-28): **The Judgement** (The Terms, The Sacrifice: Tithes, The Two Doors), **The Great Work** (the story path, I to IX), **The Proofs** (the goal chapters), **The Handbook** (the guide chapters Comforts and Engines), **The Lesser Works** (optional crafts) and **Beyond the Hub** (dungeons and islands). Section names sound like the story, chapter names say what is inside, and only the main path is numbered.
 - The letter that ends a story part also gives a few things from that part's mod (2026-12-25).
 - Turn-ins (2026-12-24): Tithes are items that must be crafted or processed and have no EMC. Dispensations only ever ask for items with no EMC. Turn-ins include fluids, which have no EMC either. Offerings are the only ones that ask for things with EMC. Tithes, Dispensations and Offerings are all turn-ins: the items are handed in and taken, never only held (2026-12-27).
+- Quests outside the story path ask for a machine, a part or something it makes, so there is an item to click for its recipe, and they say plainly what to make and what it's for. A story line is never the only text (2026-12-28).
 - Theurgy needs explaining in the book (2026-12-24).
 - Every chapter has its own layout and a full pixel-art scene behind it.
 - The style is Roman and alchemical, but futuristic and arcane, in purple.
@@ -104,6 +107,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 **Debug worlds** (2026-12-25)
 - A "New debug world" button on the title screen makes a fresh world on the player's PC, from general presets. No world is shipped with the pack; Tech Test is gone.
 - Every release also has its own debug world setup for what changed, written during the release work.
+- Every debug world has a short debug menu in the game (2026-12-28). The release world's menu follows that release's test steps.
 - Making one deletes older debug worlds and keeps the 2 newest. Other worlds, such as "Full playtest", are never touched.
 
 ## Not decided yet

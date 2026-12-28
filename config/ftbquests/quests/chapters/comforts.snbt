@@ -101,7 +101,11 @@
 			tasks: [
 				{
 					id: "49ED51573C4A6727"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "minecraft:chest"
+					}
+					type: "item"
 				}
 			]
 			x: -3.4d
@@ -118,7 +122,11 @@
 			tasks: [
 				{
 					id: "268ABF077C9A2EC4"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "minecraft:crafting_table"
+					}
+					type: "item"
 				}
 			]
 			x: -1.8d
@@ -152,7 +160,14 @@
 			tasks: [
 				{
 					id: "16AE471C35558ED3"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(minecraft:oak_sapling)item(minecraft:spruce_sapling)item(minecraft:birch_sapling)item(minecraft:jungle_sapling)item(minecraft:acacia_sapling)item(minecraft:dark_oak_sapling)item(minecraft:cherry_sapling))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: -3.4d
@@ -278,7 +293,14 @@
 			tasks: [
 				{
 					id: "03B4E40978C5E12F"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(minecraft:stone_pickaxe)item(minecraft:iron_pickaxe)item(minecraft:diamond_pickaxe)item(minecraft:netherite_pickaxe))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 1.8d

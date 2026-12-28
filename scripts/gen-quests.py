@@ -453,6 +453,10 @@ def build(known_ids):
                     lang[f"task.{task['id']}.title"] = next(v for k, v in STAGE_TITLES.items() if t["stage"].startswith(k))
                     task["icon"] = {"id": "alekseysprestige:island_tick" if t["stage"].startswith("prestige_island_")
                                     else "minecraft:tripwire_hook"}
+                elif t["type"] == "advancement":
+                    task["advancement"] = t["advancement"]
+                    task["criterion"] = ""
+                    lang[f"task.{task['id']}.title"] = "Form the multiblock"
                 elif t["type"] == "dimension":
                     task["dimension"] = t["dimension"]
                     lang[f"task.{task['id']}.title"] = DIMENSION_TITLES[t["dimension"]]
@@ -559,7 +563,7 @@ def build(known_ids):
     all_lang["file.0000000000000001.title"] = "Alekseyspack: Skyblock"
     (OUT / "lang/en_us.snbt").write_text(dump(all_lang) + "\n")
 
-    # For the server game test, which plays the story path through and tries every Proof.
+    # For the server game test, which plays the story path through, tries every Proof and looks up what tasks ask for.
     code = lambda key: qid(structure.HOME[key], key)
     shown = {f: [q for q in qs if q.line == 1 and not q.optional] for f, _, _, qs in structure.SHOWN}
     parts = []
@@ -571,8 +575,11 @@ def build(known_ids):
                       "key": proof or "", "proof": code(proof) if proof else "", "either": [code(k) for k in either]})
     any_of = [{"key": q.key, "quest": code(q.key), "task": n, "items": t["ids"]}
               for _, _, _, qs in structure.SHOWN for q in qs for n, t in enumerate(q.tasks) if t.get("filter")]
+    tasks = [t for _, _, _, qs in structure.SHOWN for q in qs for t in q.tasks]
     (ROOT / "scripts/gametest/quest_path.json").write_text(json.dumps({
-        "quests": n_quests(), "parts": parts, "any_of": any_of, "choices": [code("choose_pardon"), code("choose_replace")]}, indent=1) + "\n")
+        "quests": n_quests(), "parts": parts, "any_of": any_of, "choices": [code("choose_pardon"), code("choose_replace")],
+        "items": sorted({t["id"] for t in tasks if t["type"] == "item"}),
+        "advancements": sorted({t["advancement"] for t in tasks if t["type"] == "advancement"})}, indent=1) + "\n")
 
     if unknown:
         print("Unknown item ids:\n  " + "\n  ".join(sorted(unknown)))

@@ -38,6 +38,8 @@ The team chooses. Both quests sit at the end of Magnum Opus and open when its la
 
 The first one finished locks the other for this run. A team that is short leaves both open and prestiges: Quintessence stays, but the Magnum Opus has to be finished again. A later run can still have the other ending.
 
+Ticking either quest asks first, saying that it counts for the whole team and locks the other ending; Cancel ticks nothing. The box on "????" can't be ticked before the Quintessence is there.
+
 Everyone online sees the scene and wakes in the tribunal. Nothing is wiped. `/prestige epilogue` plays the scene again, for whoever missed it. The text is under `ending.alekseysprestige.*` in `en_us.json`. Later judgements open with a different line.
 
 Either ending opens endless mode for good:

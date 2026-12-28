@@ -4,10 +4,10 @@ Nine gates lead to nine dungeons: six from Iron's Spells 'n Spellbooks and three
 
 ## For players
 
-- The chapter The Worldgates opens after the quest Five in The Refinery, before the ME system and the Nether. Its first quest gives the tier I gate and the Island Recall.
+- The chapter The Worldgates opens after the quest Five in The Refinery, before the ME system and the Nether. Its first quest is a check mark that explains worldgates, and the second gives the tier I gate and the Island Recall.
 - Place a gate anywhere with two free blocks above it. Walk into the portal and you stand in front of its dungeon, or inside it for tiers V, VI, VIII and IX. Break the gate to take it along.
 - A gold gate where you land leads back to the gate you came through.
-- Killing a dungeon's guardian finishes its quest, which gives the next gate. A gate won't let you in before the guardian of the tier below has fallen in this run.
+- Killing a dungeon's guardian finishes a quest that gives the next gate. A quest's title and text are about the gate it gives. A gate won't let you in before the guardian of the tier below has fallen in this run.
 - Island Recall: right-click, survive 3 seconds, and you are on your island. Hits don't stop it.
 - `/hub` also takes 3 seconds, and doesn't work in a dungeon.
 - Until the guardian fight, the whole team can come and go. Clear the dungeon, bank the loot, come back.

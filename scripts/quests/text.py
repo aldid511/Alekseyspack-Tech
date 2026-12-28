@@ -40,7 +40,7 @@ DESC = {
     "lava_crucible": "A pot that turns rocks into lava. Totally safe.\n\n"
                      "Wood would catch fire, so you need something sturdier. It also wants a heat source underneath.",
     "cobblegen": "Infinite rocks. You're technically rich now.\n\n"
-                 "You've got water and you've got lava. You know what to do. Click the checkmark when the rocks keep coming.",
+                 "You've got water and you've got lava. You know what to do. Let it run until you hold 64 cobblestone.",
 
     # ------------------------------------------------------------ II. Ore from Dust
     "copper": "Orange iron. Still useful, mostly.\n\n"
@@ -102,7 +102,7 @@ DESC = {
     "millstone": "Grind it to powder. Grind everything to powder.\n\n"
                  "Give it a spin and feed it something crunchy.",
     "auto_sieve": "You've officially stopped doing manual labor.\n\n"
-                  "Rocks in one end, ore out the other, you nowhere near it. Click the checkmark when it works on its own.",
+                  "Rocks in one end, ore out the other, you nowhere near it. A Mechanical Sieve does the sifting. Belts and funnels do the carrying.",
     "precision": "Very precise. Very fiddly. Very worth it.\n\n"
                  "This one's built step by step on a belt. Look up Sequenced Assembly in Ponder.",
     "crafter": "A crafting table, but huge and slightly unhinged.\n\n"
@@ -128,11 +128,11 @@ DESC = {
     "engineering": "The building blocks of serious machines.\n\n"
                    "Most of the big multiblocks need both kinds. Make a pile. Your Create workshop is about to pay off.",
     "crusher": "Doubles your ore. Also crushes your spirit if you build it wrong.\n\n"
-               "Manual, layout, hammer, power. Click the checkmark when it runs.",
+               "The Engineer's Manual has the layout. Then give it power.",
     "metal_press": "Plates, rods, gears. Everything wants plates.\n\n"
-                   "It needs a mold to know what to make. The manual has the build. Click the checkmark when it runs.",
+                   "It needs a mold to know what to make. The Engineer's Manual has the layout.",
     "arc_furnace": "The big one. Your power bill will notice.\n\n"
-                   "Biggest build in the manual so far, and it eats electrodes. Click the checkmark when it makes something.",
+                   "Biggest build in the manual so far, and it eats electrodes. The Engineer's Manual has the layout.",
     "cloche": "A tiny garden in a jar.\n\n"
               "Your best bred crops, power, water, forever.",
 
@@ -176,7 +176,7 @@ DESC = {
     "copy_paste": "Ctrl C, Ctrl V. For houses.\n\n"
                   "Copy something you built. Paste it somewhere else.",
     "wands": "Simpler than gadgets. Still magic.\n\n"
-             "Click a wall, it gets longer. Click the checkmark when you have one.",
+             "One core builds behind blocks, another breaks them.",
     "meka": "Armour that runs on power. Classy.\n\n"
             "The suit is just the start. Some of its upgrades let you leave the ground.\n\n"
             "Wear all four pieces and keep them charged, and it takes most of the sting out of the Chaos Guardian too.",
@@ -488,61 +488,33 @@ DESC['intro_coins'] = 'Most quests pay Quintessence, the EMC of the hub. It is y
 DESC['intro_ending'] = 'When the Magnum Opus is done, your team chooses.\n\nOne door is a pardon, and it is open to everyone. The other shows only ???? until then. It asks for more than one run can give, so leave both doors open and prestige if you want it.\n\nEither ending opens endless mode.'
 DESC['intro_share'] = "Playing with friends? You can share your EMC and learned items. Skip this if you play alone.\n\n1. One teammate types /teamper invite and the friend's name.\n2. The friend clicks Accept in chat. They use the team's EMC and learned items while they stay in it.\n3. /teamper members lists the team. /teamper leave leaves it.\n\nThis team is separate from your FTB team, so keep it inside one FTB team: a prestige empties the whole shared pool. Invitations are lost if the server restarts."
 
-# The Worldgates
+# The Worldgates. Each text is about the gate its quest hands out, not the guardian it asks for.
 DESC.update({
-    "gate_begin": "A portal that fits in your pocket. The Concordance would like a word.\n\n"
-                  "Click the checkmark for your first Dungeon Worldgate. Set it down with two free blocks above it and walk into the light. "
-                  "Break it to take it along.\n\n"
-                  "You also get an Island Recall. Right-click it, survive three seconds, and you're home.\n\n"
-                  "Your gear is at stake. Until you fight a guardian you can come and go through the gold gate. The first hit shuts the gates: "
-                  "whoever dies or leaves stays out until the fight is over. If everyone inside dies, the dungeon is gone with all they dropped, "
-                  "and the gate leads to a new one.",
-    "gate_hut": "A nice little cottage. Something is boiling.\n\n"
-                "The apothecarist doesn't mind visitors until you start a fight. Start a fight.\n\n"
-                "There are no ores out here, so leave the pickaxe at home. What's worth having is in the chests. A gold gate where you land leads back.",
-    "gate_pyre": "The tower burned down. Its owner is fine with that.\n\n"
-                 "The ruin is the easy part. Look for the stairs, because the pyromancer is in the cellar.",
-    "gate_fort": "They have a flag, a wall and very poor manners.\n\n"
-                 "Pillagers and vindicators hold the yard. The archevoker is at the top of the tower, and will not come down for you.\n\n"
-                 "He keeps calling vexes that fly through walls. Kill each batch fast.",
-    "gate_den": "You know that feeling of something on your neck?\n\n"
-                "The fort leads down into the ice. The spiders sleep in frosted eggs, and breaking one wakes it.\n\n"
-                "The spider pounces and pins you, healing as it holds on. A raised shield stops the grab. If someone gets iced in, friends break them out with a weak hit.",
-    "gate_king": "He's only resting.\n\n"
-                 "You land in the far halls. Find the throne room, and touch the skeleton on the throne when you're ready. "
-                 "Not before. He gets up again when you think it's over.\n\n"
-                 "He has two forms: the second one flies and throws more skulls. Kill the small fry before you wake him.",
-    "gate_factory": "Everyone left. The machines were not told.\n\n"
-                    "Bring a nether star: the Harbinger stands asleep in the far hall until you right-click it with one. "
-                    "Watch the floor for shock plates on the way.\n\n"
-                    "The walls don't break in here, so keep the Island Recall at hand.\n\n"
-                    "Under half health arrows stop working, so bring a good sword. Dodge his charge and his big homing laser. His shots wither you: bring golden apples.",
-    "gate_prison": "A whole mountain, for one inmate.\n\n"
-                   "His cell is at the bottom, behind the Door of Seal. The Aptrgangr, the big ones, carry strange keys that open it. "
-                   "Touch the tombstone behind the door when you're ready.\n\n"
-                   "Every hit he lands makes him stronger, up to five. His grab and his floor blast go straight through shields, and the grab can kill from full health: carry a Totem of Undying.\n\nFast hits beat heavy ones, Smite works, and arrows from far away don't.",
-    "gate_acropolis": "Somebody dropped anchor from the sky.\n\n"
-                      "You land halfway up. Ride the bubble columns and take the stairs. Scylla waits in the round hall near the top. "
-                      "Mind the edges, because it's a long way down.\n\n"
-                      "Her lightning goes through shields, and every water hit makes it hurt more. Move out when the floor crackles. Hit her from the side or back. Smite does nothing.\n\nProtection, Feather Falling and a Totem of Undying help.",
-    "gate_tyros": "All those gates, and it ends with a bell.\n\n"
-                  "The gate opens at the edge of the arena, high up in the citadel. Walk to the middle and ring the Cinderous Soulcaller. Tyros answers.\n\n"
-                  "The bell breaks when it works. If he wins, make another from cinder essence, netherite scrap and mithril.\n\n"
-                  "At half health he charges a giant fireball: hit him hard to stop it, or get behind a wall. Kill his knights early, hit from the side, and don't bother with fire.",
-    "gate_mithril": "Lighter than steel, and harder to find than an honest alchemist.\n\n"
-                    "Only the dungeons have it, as scrap: in some of the chests, and always on the last five bosses.",
+    "intro_gates": "A Dungeon Worldgate is a portal that fits in your pocket. There are nine, each leading to its own dungeon. Kill a dungeon's guardian and you get the next gate. Each quest here is about the gate it gives you.\n\nSet a gate down with two free blocks above it and walk in. Break it to take it along. A gold gate where you land leads back. An Island Recall, which comes with the first gate, takes you home too.\n\nYour gear is at stake. Until you fight a guardian you can come and go. The first hit shuts the gates: whoever dies or leaves stays out until the fight is over. If everyone inside dies, the dungeon is gone with all they dropped, and the gate leads to a new one.\n\nThere are no ores out there, so leave the pickaxe at home. What's worth having is in the chests.\n\nClick the check mark to go on.",
+    "gate_begin": "Set the gate down with two free blocks above it and walk into the light. Bring enchanted diamond armor and weapons.\n\nThe apothecarist doesn't mind visitors until you start a fight. Start a fight.\n\nYou also get an Island Recall. Right-click it, survive three seconds, and you're home.",
+    "gate_hut": "The tower burned down. Its owner is fine with that.\n\nThe ruin is the easy part. Look for the stairs, because the pyromancer is in the cellar.",
+    "gate_pyre": "They have a flag, a wall and very poor manners.\n\nPillagers and vindicators hold the yard. The archevoker is at the top of the tower, and will not come down for you.\n\nHe keeps calling vexes that fly through walls. Kill each batch fast.",
+    "gate_fort": "You know that feeling of something on your neck?\n\nThe fort leads down into the ice. The spiders sleep in frosted eggs, and breaking one wakes it.\n\nThe spider pounces and pins you, healing as it holds on. A raised shield stops the grab. If someone gets iced in, friends break them out with a weak hit.",
+    "gate_den": "He's only resting.\n\nYou land in the far halls. Find the throne room, and touch the skeleton on the throne when you're ready. Not before. He gets up again when you think it's over.\n\nHe has two forms: the second one flies and throws more skulls. Kill the small fry before you wake him.",
+    "gate_king": "Everyone left. The machines were not told.\n\nBring a nether star: the Harbinger stands asleep in the far hall until you right-click it with one. Watch the floor for shock plates on the way.\n\nThe walls don't break in here, so keep the Island Recall at hand.\n\nUnder half health arrows stop working, so bring a good sword. Dodge his charge and his big homing laser. His shots wither you: bring golden apples.",
+    "gate_factory": "A whole mountain, for one inmate.\n\nHis cell is at the bottom, behind the Door of Seal. The Aptrgangr, the big ones, carry strange keys that open it. Touch the tombstone behind the door when you're ready.\n\nEvery hit he lands makes him stronger, up to five. His grab and his floor blast go straight through shields, and the grab can kill from full health: carry a Totem of Undying.\n\nFast hits beat heavy ones, Smite works, and arrows from far away don't.",
+    "gate_prison": "Somebody dropped anchor from the sky.\n\nYou land halfway up. Ride the bubble columns and take the stairs. Scylla waits in the round hall near the top. Mind the edges, because it's a long way down.\n\nHer lightning goes through shields, and every water hit makes it hurt more. Move out when the floor crackles. Hit her from the side or back. Smite does nothing.\n\nProtection, Feather Falling and a Totem of Undying help.",
+    "gate_acropolis": "All those gates, and it ends with a bell.\n\nThe gate opens at the edge of the arena, high up in the citadel. Walk to the middle and ring the Cinderous Soulcaller. Tyros answers.\n\nThe bell breaks when it works. If he wins, make another from cinder essence, netherite scrap and mithril.\n\nAt half health he charges a giant fireball: hit him hard to stop it, or get behind a wall. Kill his knights early, hit from the side, and don't bother with fire.",
+    "gate_tyros": "Kill Tyros in the Citadel. Gate IX, the quest before this one, says how.\n\nThere is no gate after this one.",
+    "gate_mithril": "Lighter than steel, and harder to find than an honest alchemist.\n\nOnly the dungeons have it, as scrap: in some of the chests, and always on the last five bosses.",
 })
 STORY.update({
-    "gate_begin": "The Athanor's scouts mapped nine ruins before the sentence, and folded a door to each into a brass dish. The Concordance never learned what the dishes were.",
-    "gate_hut": "The first name on the scouts' map. The note beside it says only: do not drink anything.",
-    "gate_pyre": "Two students left the colleges in one winter. One loved the cold. This is the other one.",
-    "gate_fort": "The Concordance hires them when it would rather not be seen. The invoices are all here.",
-    "gate_den": "The scouts drew this one very small, and very far from their camp.",
-    "gate_king": "He asked the Founder for a way not to die. The Founder refused. Someone else said yes.",
-    "gate_factory": "It made one thing, over and over, for a war that ended. The order was never cancelled.",
-    "gate_prison": "The Concordance did not invent exile. It only made it cheaper.",
-    "gate_acropolis": "The first alchemists built as high as they could, and the storm moved in. The Triumvirate still copies the columns.",
-    "gate_tyros": "The First Flamebearer. Nine flames on the Athanor's seal, and the first was lit from his.",
+    "intro_gates": "The Athanor's scouts mapped nine ruins before the sentence, and folded a door to each into a brass dish. The Concordance never learned what the dishes were.",
+    "gate_begin": "The first name on the scouts' map. The note beside it says only: do not drink anything.",
+    "gate_hut": "Two students left the colleges in one winter. One loved the cold. This is the other one.",
+    "gate_pyre": "The Concordance hires them when it would rather not be seen. The invoices are all here.",
+    "gate_fort": "The scouts drew this one very small, and very far from their camp.",
+    "gate_den": "He asked the Founder for a way not to die. The Founder refused. Someone else said yes.",
+    "gate_king": "It made one thing, over and over, for a war that ended. The order was never cancelled.",
+    "gate_factory": "The Concordance did not invent exile. It only made it cheaper.",
+    "gate_prison": "The first alchemists built as high as they could, and the storm moved in. The Triumvirate still copies the columns.",
+    "gate_acropolis": "The First Flamebearer. Nine flames on the Athanor's seal, and the first was lit from his.",
+    "gate_tyros": "Nine doors, and nothing left to open.",
     "gate_mithril": "The Concordance's crowns are made of it. So was the lock on your cell.",
 })
 

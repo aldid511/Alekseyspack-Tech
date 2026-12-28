@@ -907,8 +907,13 @@
 			]
 			tasks: [
 				{
+					count: 64L
 					id: "4B08FC310BAAC0C7"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "mysticalagriculture:iron_essence"
+					}
+					type: "item"
 				}
 			]
 			x: 2.8d

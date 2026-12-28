@@ -78,7 +78,7 @@ When splitting tasks across parallel workers (`/swarm`, `/teamwork`, or backgrou
 - Run "Sync mods" on a work branch, never on `main`.
 
 ### Debug world for the release
-No world is shipped. The "New debug world" button on the title screen makes one on the player's PC from `config/alekseysprestige/debug_worlds.json`. In every release, rewrite its `release` entry for what changed: `version` (must equal `mod_version`, the game tests check it), a one-line `description`, `mode`, `island`, the `commands` that set the test up, and `notes` saying what to try. The client game test builds that world and fails if a command doesn't run. A change with no new `mod_version` can update the entry too.
+No world is shipped. The "New debug world" button on the title screen makes one on the player's PC from `config/alekseysprestige/debug_worlds.json`. In every release, rewrite its `release` entry for what changed: `version` (must equal `mod_version`, the game tests check it), a one-line `description`, `mode`, `island`, the `commands` that set the test up, and `steps`, the in-game debug menu (Esc, then "Debug menu"): one short step per playtest item, in order, as `text`, plus `button` and `commands` where a command can set that step up. The presets have `steps` too; keep them working. The client game test builds that world, fails if a setup command doesn't run or if a menu command of the release doesn't parse. A change with no new `mod_version` can update the entry too.
 
 ### Before the PR
 ```bash

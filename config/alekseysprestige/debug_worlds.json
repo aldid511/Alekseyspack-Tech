@@ -1,8 +1,8 @@
 {
   "release": {
-    "version": "0.1.25",
+    "version": "0.1.26",
     "name": "This release",
-    "description": "The story path, its Proofs, and the choice between the two endings.",
+    "description": "Clearer quests, worldgate quests, and a confirm window on the endings.",
     "mode": "survival",
     "island": true,
     "commands": [
@@ -15,16 +15,40 @@
       "ftbquests change_progress @s complete 6F4D9D0DD9091149",
       "ftbquests change_progress @s complete 40E2EF55C70C7B7E"
     ],
-    "notes": [
-      "Hand in the Proof of Plenty, then see The Athanor open.",
-      "Proof of Fire: place the Task Screen, right click it, put the power cell beside it.",
-      "Magnum Opus: the ???? quest should now show its goal.",
-      "Then type /prestige essence 2000000 and wait five seconds.",
-      "Finish one ending. The other one should lock.",
-      "Your compress key (K, or Z) turns iron ingots into blocks. Planks stay.",
-      "In the quest book, your inventory key closes it, like Escape.",
-      "/testkit bosses gives the boss kit, with a charged chestpiece.",
-      "/gamemode creative to fly. /hub goes to the hub."
+    "steps": [
+      {
+        "text": "Open the quest book. Crusher, Metal Press and Arc Furnace ask for an item and the built machine, not a check mark.",
+        "button": "Quest book",
+        "commands": [
+          "give @s ftbquests:book"
+        ]
+      },
+      {
+        "text": "Each quest in the goal chapters starts with what to make and what for."
+      },
+      {
+        "text": "A new quest explains worldgates. Each gate quest names its own gate and boss."
+      },
+      {
+        "text": "Tick The Pardon: a window asks first. Cancel leaves it unticked."
+      },
+      {
+        "text": "Try to tick ???? with too little Quintessence: the box won't tick."
+      },
+      {
+        "text": "Then get the Quintessence, wait five seconds and tick ????. Confirm, and The Pardon locks.",
+        "button": "Get Quintessence",
+        "commands": [
+          "prestige essence 2000000"
+        ]
+      },
+      {
+        "text": "The boss kit, if you want to fight.",
+        "button": "Boss kit",
+        "commands": [
+          "testkit bosses"
+        ]
+      }
     ]
   },
   "presets": [
@@ -39,6 +63,25 @@
         "gamerule doWeatherCycle false",
         "gamerule doMobSpawning false",
         "time set noon"
+      ],
+      "steps": [
+        {
+          "text": "Nothing to test here. Build and try things."
+        },
+        {
+          "text": "A quest book.",
+          "button": "Quest book",
+          "commands": [
+            "give @s ftbquests:book"
+          ]
+        },
+        {
+          "text": "Back to noon.",
+          "button": "Set noon",
+          "commands": [
+            "time set noon"
+          ]
+        }
       ]
     },
     {
@@ -50,8 +93,24 @@
         "prestige essence 1000000",
         "prestige award 100"
       ],
-      "notes": [
-        "/lab opens the lab. P opens the prestige window."
+      "steps": [
+        {
+          "text": "Open the lab. P opens the prestige window."
+        },
+        {
+          "text": "More Quintessence.",
+          "button": "+1,000,000",
+          "commands": [
+            "prestige essence 1000000"
+          ]
+        },
+        {
+          "text": "More prestige points.",
+          "button": "+100 points",
+          "commands": [
+            "prestige award 100"
+          ]
+        }
       ]
     },
     {
@@ -63,6 +122,36 @@
       "tiers": true,
       "commands": [
         "testkit {tier}"
+      ],
+      "steps": [
+        {
+          "text": "Kit out again and return to this tier's dungeon.",
+          "button": "Gear up and go",
+          "commands": [
+            "testkit {tier}"
+          ]
+        },
+        {
+          "text": "The boss kit.",
+          "button": "Boss kit",
+          "commands": [
+            "testkit bosses"
+          ]
+        },
+        {
+          "text": "Fight the dragon.",
+          "button": "To the dragon",
+          "commands": [
+            "testkit dragon"
+          ]
+        },
+        {
+          "text": "Fight the guardian.",
+          "button": "To the guardian",
+          "commands": [
+            "testkit guardian"
+          ]
+        }
       ]
     },
     {
@@ -74,8 +163,35 @@
       "commands": [
         "prestige award 1000"
       ],
-      "notes": [
-        "Type /prestige finale returned, or replaced, to see an ending. /prestige epilogue plays it again."
+      "steps": [
+        {
+          "text": "See the ending where you go back.",
+          "button": "Returned",
+          "commands": [
+            "prestige finale returned"
+          ]
+        },
+        {
+          "text": "See the ending where you replace.",
+          "button": "Replaced",
+          "commands": [
+            "prestige finale replaced"
+          ]
+        },
+        {
+          "text": "Play the last ending again.",
+          "button": "Epilogue",
+          "commands": [
+            "prestige epilogue"
+          ]
+        },
+        {
+          "text": "More prestige points.",
+          "button": "+1000 points",
+          "commands": [
+            "prestige award 1000"
+          ]
+        }
       ]
     }
   ]
