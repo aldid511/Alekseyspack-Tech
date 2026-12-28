@@ -457,12 +457,12 @@
 					id: "7CCD36E22C9DFDD2"
 					item: {
 						count: 1
-						id: "immersiveengineering:redstone_engineering"
+						id: "immersiveengineering:rs_engineering"
 					}
 					type: "item"
 				}
 				{
-					advancement: "immersiveengineering:main/mb_crusher"
+					advancement: "immersiveengineering:multiblocks/mb_crusher"
 					criterion: ""
 					id: "01A73E2C57789FA1"
 					type: "advancement"
@@ -499,7 +499,7 @@
 					type: "item"
 				}
 				{
-					advancement: "immersiveengineering:main/mb_press"
+					advancement: "immersiveengineering:multiblocks/mb_metalpress"
 					criterion: ""
 					id: "7FF2B5BF8138561A"
 					type: "advancement"
@@ -569,7 +569,7 @@
 					type: "item"
 				}
 				{
-					advancement: "immersiveengineering:main/mb_arcfurnace"
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
 					criterion: ""
 					id: "67EE37AC29E0720C"
 					type: "advancement"

@@ -296,9 +296,9 @@ c += [
     Q("dynamo", "Spin to Power", [item(f"{IE}:dynamo")], ["steel"]),
     Q("wires", "Wiring It Up", [item(f"{IE}:connector_lv", 4), item(f"{IE}:capacitor_lv")], ["dynamo"]),
     Q("engineering", "Engineering Blocks", [item(f"{IE}:light_engineering", 8), item(f"{IE}:heavy_engineering", 8)], ["steel"]),
-    Q("crusher", "Crusher", [item(f"{IE}:redstone_engineering"), advancement(f"{IE}:main/mb_crusher")], ["engineering", "wires"]),
-    Q("metal_press", "Metal Press", [item(f"{IE}:mold_plate"), advancement(f"{IE}:main/mb_press")], ["engineering", "wires"]),
-    Q("arc_furnace", "Arc Furnace", [item(f"{IE}:graphite_electrode", 3), advancement(f"{IE}:main/mb_arcfurnace")], ["crusher", "metal_press"], shape="gear", size=1.5, rewards=[xp(15)]),
+    Q("crusher", "Crusher", [item(f"{IE}:rs_engineering"), advancement(f"{IE}:multiblocks/mb_crusher")], ["engineering", "wires"]),
+    Q("metal_press", "Metal Press", [item(f"{IE}:mold_plate"), advancement(f"{IE}:multiblocks/mb_metalpress")], ["engineering", "wires"]),
+    Q("arc_furnace", "Arc Furnace", [item(f"{IE}:graphite_electrode", 3), advancement(f"{IE}:multiblocks/mb_arcfurnace")], ["crusher", "metal_press"], shape="gear", size=1.5, rewards=[xp(15)]),
     Q("cloche", "Garden Cloche", [item(f"{IE}:cloche")], ["wires"], optional=True),
 ]
 

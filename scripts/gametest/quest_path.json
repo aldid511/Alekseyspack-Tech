@@ -811,7 +811,7 @@
   "immersiveengineering:light_engineering",
   "immersiveengineering:manual",
   "immersiveengineering:mold_plate",
-  "immersiveengineering:redstone_engineering",
+  "immersiveengineering:rs_engineering",
   "ironjetpacks:basic_coil",
   "ironjetpacks:strap",
   "irons_spellbooks:mithril_ingot",
@@ -963,8 +963,8 @@
   "woodenshears:wooden_shears"
  ],
  "advancements": [
-  "immersiveengineering:main/mb_arcfurnace",
-  "immersiveengineering:main/mb_crusher",
-  "immersiveengineering:main/mb_press"
+  "immersiveengineering:multiblocks/mb_arcfurnace",
+  "immersiveengineering:multiblocks/mb_crusher",
+  "immersiveengineering:multiblocks/mb_metalpress"
  ]
 }
