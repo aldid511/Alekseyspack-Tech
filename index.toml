@@ -59,7 +59,7 @@ hash = "813a16808dad501e46ab08c9c07b4eb9875c6c0967b5a1d535d1e5ef014c767e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/goal_machines.snbt"
-hash = "ac493d5a7850da9c7c83e6c14b1d879849c03dd3937abf42d3195ab74422ad44"
+hash = "1c779eb40b5d3614568b8b4ce4f7dc532db4a1810a2579defe394c495e00a50b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/goal_power.snbt"
