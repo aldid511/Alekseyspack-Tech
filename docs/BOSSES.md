@@ -25,6 +25,9 @@ Measured on a test server (2026-12-25): the 90% absorption, the boss health and 
 | Draconic chestpiece | Its shield modules, as before | 5 hearts |
 | Chaotic chestpiece | Its shield modules, as before | 10 hearts |
 
+- A Draconic chestpiece stores no power of its own. Without energy modules its shield never charges, so it needs shield modules, energy modules and a charge.
+- Both suits can be worn together, the chestpiece in the Curios body slot. Aleksey wants it that way (2026-12-26). The armor and boss numbers stay until players who reach that stage report problems.
+- On a test server the boss kit's shield (350 points) started empty and gained about half a point a second, so it takes about 12 minutes to fill. It has no recovery modules.
 - Shield modules use half the power to recharge, and the MekaSuit half the power for each hit. A freshly made, fully charged suit should last about six fireballs on normal; energy units add to that.
 - The Guardian's laser drains health directly once it is fully charged. No suit stops that: get behind something.
 - The hearts count only in the armor slot, not in a Curios slot.
