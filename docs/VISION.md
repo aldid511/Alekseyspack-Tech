@@ -11,6 +11,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The faction amasses EMC by creating and finding dimensions, in service of a larger goal.
 - The team's leader and officers decide when to prestige, what to buy and which island comes next. A team can make everyone an officer.
 - There are two endings, and the team chooses (2026-12-28): the Concordance takes it back, or the team replaces it. Aleksey wants the endings fleshed out as much as possible.
+- Each of the two choices asks for a confirmation first (2026-12-28).
 - To be pardoned, finish the pardon quest at the end of the story path. To replace the Concordance, leave that quest open and keep going. The replace quest shows only "????" until the pardon quest unlocks, then asks the team to reach a set amount of Quintessence. That should take extra prestige runs. This replaces the rule that counted prestige quests.
 - Endings are each team's own: a team that destroys Meridian does it in its own story, and other teams can still go there.
 - Pardoned (2026-12-28): the team leaves the exiles' hub for **Meridian**, the Concordance's home and the place it was exiled from. Meridian is a completely different hub, and endless mode there is about building: building blocks and very expensive showpieces sold for Quintessence, repeatable quests, and visits to each other's islands.
