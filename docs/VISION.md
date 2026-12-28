@@ -107,6 +107,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 **Debug worlds** (2026-12-25)
 - A "New debug world" button on the title screen makes a fresh world on the player's PC, from general presets. No world is shipped with the pack; Tech Test is gone.
 - Every release also has its own debug world setup for what changed, written during the release work.
+- Every debug world has a short debug menu in the game (2026-12-28). The release world's menu follows that release's test steps.
 - Making one deletes older debug worlds and keeps the 2 newest. Other worlds, such as "Full playtest", are never touched.
 
 ## Not decided yet
