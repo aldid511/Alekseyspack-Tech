@@ -131,7 +131,7 @@ hash = "e9bb4c6a616ef176f38df97cdc1cdab83218302b0570ca4b44cedffc207016d5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/worldgates.snbt"
-hash = "242c3da004bb35e831bcc39d9112f41ebba0391bf5c7bb6701ca7b8fd7b11cef"
+hash = "6511879dce0457141ffdd3e4655c3844d95d413625f083a3ee50c3a644970f3c"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -139,7 +139,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "b1b3bc13df309cbcf5349dc65a56fb12faf714d002065cfb044990330b6d9c3b"
+hash = "0cd437a90ebaf0e34b5e3cc84747a5170991128629f534b127200cfbc151f34c"
 
 [[files]]
 file = "config/iris.properties"

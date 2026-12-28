@@ -9,13 +9,13 @@
 	id: "1FD4041F4511584D"
 	images: [
 		{
-			height: 16.92d
+			height: 19.48d
 			image: "alekseyspack:textures/quests/worldgates_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 22.64d
+			width: 26.08d
 			x: -1.9000000000000004d
-			y: -0.35d
+			y: -1.45d
 		}
 		{
 			height: 2.4d
@@ -24,7 +24,7 @@
 			rotation: 0.0d
 			width: 8.95d
 			x: -1.9d
-			y: -4.9d
+			y: -7.1d
 		}
 		{
 			height: 0.75d
@@ -43,6 +43,25 @@
 			dependencies: [
 				"1395D414C52007AE"
 			]
+			id: "58D396BC80646A8F"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6DF8FAD66C3A3814"
+					type: "checkmark"
+				}
+			]
+			x: -6.2d
+			y: -4.8d
+		}
+		{
+			dependencies: [
+				"58D396BC80646A8F"
+			]
+			icon: {
+				id: "alekseysprestige:dungeon_worldgate_1"
+			}
 			id: "39EF1C6595DD0076"
 			rewards: [
 				{
@@ -88,6 +107,9 @@
 			dependencies: [
 				"39EF1C6595DD0076"
 			]
+			icon: {
+				id: "alekseysprestige:dungeon_worldgate_2"
+			}
 			id: "5BDD0C18DCA5ADCD"
 			rewards: [
 				{
@@ -125,6 +147,9 @@
 			dependencies: [
 				"5BDD0C18DCA5ADCD"
 			]
+			icon: {
+				id: "alekseysprestige:dungeon_worldgate_3"
+			}
 			id: "06DF0C6FC038D425"
 			rewards: [
 				{
@@ -162,6 +187,9 @@
 			dependencies: [
 				"06DF0C6FC038D425"
 			]
+			icon: {
+				id: "alekseysprestige:dungeon_worldgate_4"
+			}
 			id: "31CA2D20DFC4EA0A"
 			rewards: [
 				{
@@ -199,6 +227,9 @@
 			dependencies: [
 				"31CA2D20DFC4EA0A"
 			]
+			icon: {
+				id: "alekseysprestige:dungeon_worldgate_5"
+			}
 			id: "7B30668AE27BD9E9"
 			rewards: [
 				{
@@ -237,7 +268,7 @@
 				"7B30668AE27BD9E9"
 			]
 			icon: {
-				id: "alekseysprestige:dungeon_worldgate_5"
+				id: "alekseysprestige:dungeon_worldgate_6"
 			}
 			id: "477B84EDB249D814"
 			rewards: [
@@ -290,6 +321,9 @@
 			dependencies: [
 				"477B84EDB249D814"
 			]
+			icon: {
+				id: "alekseysprestige:dungeon_worldgate_7"
+			}
 			id: "140C8891E359B491"
 			rewards: [
 				{
@@ -339,6 +373,9 @@
 			dependencies: [
 				"140C8891E359B491"
 			]
+			icon: {
+				id: "alekseysprestige:dungeon_worldgate_8"
+			}
 			id: "7F2A3B22E65D85E2"
 			rewards: [
 				{
@@ -388,6 +425,9 @@
 			dependencies: [
 				"7F2A3B22E65D85E2"
 			]
+			icon: {
+				id: "alekseysprestige:dungeon_worldgate_9"
+			}
 			id: "374084C38CE4154D"
 			rewards: [
 				{
