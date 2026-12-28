@@ -111,6 +111,11 @@ def energy(fe):
     return {"type": "forge_energy", "value": fe}
 
 
+def advancement(id):
+    """Task that completes when a player on the team has earned an advancement, such as forming a multiblock."""
+    return {"type": "advancement", "advancement": id}
+
+
 def stage(name):
     """Task that completes when the team holds a game stage (the key shop grants these)."""
     return {"type": "gamestage", "stage": name}
@@ -196,7 +201,7 @@ c += [
     Q("sieve", "The Sieve", [any_of("Any wooden sieve", f"{ED}:{{}}_sieve"), any_of("Any mesh", f"{ED}:{{}}_mesh", trees=MESHES)], ["string", "dirt"], shape="hexagon", size=1.5),
     Q("porcelain", "Porcelain", [item(f"{ED}:porcelain_clay_ball", 7)], ["sieve", "gravel"]),
     Q("lava_crucible", "Hot Pot", [item(f"{ED}:porcelain_crucible")], ["porcelain"]),
-    Q("cobblegen", "Infinite Rocks", [check()], ["lava_crucible", "water_crucible"], shape="diamond", rewards=[xp(5)]),
+    Q("cobblegen", "Infinite Rocks", [item("minecraft:cobblestone", 64)], ["lava_crucible", "water_crucible"], shape="diamond", rewards=[xp(5)]),
 ]
 
 # ---------------------------------------------------------------- 2
@@ -234,7 +239,7 @@ c += [
       ["infusion_crystal", "farmland"]),
     Q("tier2", "Coal and Nature", [item(f"{MA}:coal_essence"), item(f"{MA}:nature_essence")], ["prudentium"]),
     Q("iron_crop", "Iron Grows on Trees Now", [item(f"{MA}:iron_essence", 8)], ["tier2"], shape="diamond", size=1.5, rewards=[xp(10)]),
-    Q("stats", "10/10/10", [check()], ["analyzer", "iron_crop"], optional=True),
+    Q("stats", "10/10/10", [item(f"{MA}:iron_essence", 64)], ["analyzer", "iron_crop"], optional=True),
     Q("gold_crop", "Gold", [item(f"{MA}:gold_essence", 8)], ["iron_crop"]),
     Q("diamond_crop", "Diamonds, Farmed", [item(f"{MA}:diamond_essence", 8)], ["gold_crop"], shape="diamond", size=1.5, rewards=[xp(20)]),
     Q("harvester", "Stop Clicking Crops", [item(f"{MA}:harvester")], ["iron_crop"], optional=True),
@@ -252,7 +257,7 @@ c += [
     Q("millstone", "Millstone", [item(f"{CR}:millstone")], ["water_wheel"]),
     Q("mixer", "Mixer", [item(f"{CR}:mechanical_mixer"), item(f"{CR}:basin")], ["press"], rewards=[give(f"{CR}:blaze_burner")]),
     Q("zinc", "Brass", [item(f"{CR}:zinc_ingot", 8), item(f"{CR}:brass_ingot", 8)], ["mixer"]),
-    Q("auto_sieve", "Hands Off", [check()], ["fan", "press"], shape="gear", size=1.5,
+    Q("auto_sieve", "Hands Off", [item(f"{CR}:belt_connector", 2), item(f"{CR}:andesite_funnel", 4)], ["fan", "press"], shape="gear", size=1.5,
       rewards=[xp(10)]),
     Q("precision", "Precision Mechanism", [item(f"{CR}:precision_mechanism")], ["zinc"]),
     Q("crafter", "Big Crafting", [item(f"{CR}:mechanical_crafter", 4)], ["precision"], optional=True),
@@ -291,9 +296,9 @@ c += [
     Q("dynamo", "Spin to Power", [item(f"{IE}:dynamo")], ["steel"]),
     Q("wires", "Wiring It Up", [item(f"{IE}:connector_lv", 4), item(f"{IE}:capacitor_lv")], ["dynamo"]),
     Q("engineering", "Engineering Blocks", [item(f"{IE}:light_engineering", 8), item(f"{IE}:heavy_engineering", 8)], ["steel"]),
-    Q("crusher", "Crusher", [check()], ["engineering", "wires"]),
-    Q("metal_press", "Metal Press", [check()], ["engineering", "wires"]),
-    Q("arc_furnace", "Arc Furnace", [check()], ["crusher", "metal_press"], shape="gear", size=1.5, rewards=[xp(15)]),
+    Q("crusher", "Crusher", [item(f"{IE}:redstone_engineering"), advancement(f"{IE}:main/mb_crusher")], ["engineering", "wires"]),
+    Q("metal_press", "Metal Press", [item(f"{IE}:mold_plate"), advancement(f"{IE}:main/mb_press")], ["engineering", "wires"]),
+    Q("arc_furnace", "Arc Furnace", [item(f"{IE}:graphite_electrode", 3), advancement(f"{IE}:main/mb_arcfurnace")], ["crusher", "metal_press"], shape="gear", size=1.5, rewards=[xp(15)]),
     Q("cloche", "Garden Cloche", [item(f"{IE}:cloche")], ["wires"], optional=True),
 ]
 
@@ -340,7 +345,7 @@ c += [
     Q("building_gadget", "Building Gadget", [item("buildinggadgets2:gadget_building")], ["diamond"], shape="hexagon"),
     Q("exchanger", "Exchanging Gadget", [item("buildinggadgets2:gadget_exchanging")], ["building_gadget"]),
     Q("copy_paste", "Copy Paste", [item("buildinggadgets2:gadget_copy_paste")], ["exchanger"]),
-    Q("wands", "Building Wands", [check()], ["building_gadget"], optional=True),
+    Q("wands", "Building Wands", [any_of("Any wand core", "reconstructedwands:core_{}", trees=["angel", "destruction"])], ["building_gadget"], optional=True),
     Q("meka", "MekaSuit", [item(f"{MEK}:mekasuit_bodyarmor")], ["angel_ring", "five_x"], shape="gear"),
 ]
 
@@ -764,6 +769,7 @@ import structure  # noqa: E402
 
 # ---------------------------------------------------------------- descriptions
 from text import DESC, STORY  # noqa: E402
+from plain import PLAIN  # noqa: E402
 
 import story  # noqa: E402
 
@@ -776,4 +782,4 @@ for _f, _t, _i, _qs in CHAPTERS:
     for _q in _qs:
         if _q.key not in DESC:
             raise SystemExit(f"quest '{_q.key}' has no description in scripts/quests/text.py")
-        _q.desc = "\n\n".join(filter(None, (STORY.get(_q.key), DESC[_q.key], tribute.how(_q.tasks))))
+        _q.desc = "\n\n".join(filter(None, (PLAIN.get(_q.key), STORY.get(_q.key), DESC[_q.key], tribute.how(_q.tasks))))

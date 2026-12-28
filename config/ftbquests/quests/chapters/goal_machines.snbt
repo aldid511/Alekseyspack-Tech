@@ -245,8 +245,22 @@
 			size: 1.5d
 			tasks: [
 				{
+					count: 2L
 					id: "53766F11A98A30ED"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "create:belt_connector"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "720B7F105E878C57"
+					item: {
+						count: 1
+						id: "create:andesite_funnel"
+					}
+					type: "item"
 				}
 			]
 			x: -10.2d
@@ -441,7 +455,17 @@
 			tasks: [
 				{
 					id: "7CCD36E22C9DFDD2"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "immersiveengineering:redstone_engineering"
+					}
+					type: "item"
+				}
+				{
+					advancement: "immersiveengineering:main/mb_crusher"
+					criterion: ""
+					id: "01A73E2C57789FA1"
+					type: "advancement"
 				}
 			]
 			x: -1.6d
@@ -468,7 +492,17 @@
 			tasks: [
 				{
 					id: "42FF12F61A9FD872"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "immersiveengineering:mold_plate"
+					}
+					type: "item"
+				}
+				{
+					advancement: "immersiveengineering:main/mb_press"
+					criterion: ""
+					id: "7FF2B5BF8138561A"
+					type: "advancement"
 				}
 			]
 			x: 1.6d
@@ -526,8 +560,19 @@
 			size: 1.5d
 			tasks: [
 				{
+					count: 3L
 					id: "6242564016682947"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "immersiveengineering:graphite_electrode"
+					}
+					type: "item"
+				}
+				{
+					advancement: "immersiveengineering:main/mb_arcfurnace"
+					criterion: ""
+					id: "67EE37AC29E0720C"
+					type: "advancement"
 				}
 			]
 			x: 0.0d

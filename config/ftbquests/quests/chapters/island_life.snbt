@@ -557,8 +557,13 @@
 			shape: "diamond"
 			tasks: [
 				{
+					count: 64L
 					id: "7994BD05061B60F3"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "minecraft:cobblestone"
+					}
+					type: "item"
 				}
 			]
 			x: 9.8d

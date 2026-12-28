@@ -40,7 +40,7 @@ DESC = {
     "lava_crucible": "A pot that turns rocks into lava. Totally safe.\n\n"
                      "Wood would catch fire, so you need something sturdier. It also wants a heat source underneath.",
     "cobblegen": "Infinite rocks. You're technically rich now.\n\n"
-                 "You've got water and you've got lava. You know what to do. Click the checkmark when the rocks keep coming.",
+                 "You've got water and you've got lava. You know what to do. Let it run until you hold 64 cobblestone.",
 
     # ------------------------------------------------------------ II. Ore from Dust
     "copper": "Orange iron. Still useful, mostly.\n\n"
@@ -102,7 +102,7 @@ DESC = {
     "millstone": "Grind it to powder. Grind everything to powder.\n\n"
                  "Give it a spin and feed it something crunchy.",
     "auto_sieve": "You've officially stopped doing manual labor.\n\n"
-                  "Rocks in one end, ore out the other, you nowhere near it. Click the checkmark when it works on its own.",
+                  "Rocks in one end, ore out the other, you nowhere near it. A Mechanical Sieve does the sifting. Belts and funnels do the carrying.",
     "precision": "Very precise. Very fiddly. Very worth it.\n\n"
                  "This one's built step by step on a belt. Look up Sequenced Assembly in Ponder.",
     "crafter": "A crafting table, but huge and slightly unhinged.\n\n"
@@ -128,11 +128,11 @@ DESC = {
     "engineering": "The building blocks of serious machines.\n\n"
                    "Most of the big multiblocks need both kinds. Make a pile. Your Create workshop is about to pay off.",
     "crusher": "Doubles your ore. Also crushes your spirit if you build it wrong.\n\n"
-               "Manual, layout, hammer, power. Click the checkmark when it runs.",
+               "The Engineer's Manual has the layout. Then give it power.",
     "metal_press": "Plates, rods, gears. Everything wants plates.\n\n"
-                   "It needs a mold to know what to make. The manual has the build. Click the checkmark when it runs.",
+                   "It needs a mold to know what to make. The Engineer's Manual has the layout.",
     "arc_furnace": "The big one. Your power bill will notice.\n\n"
-                   "Biggest build in the manual so far, and it eats electrodes. Click the checkmark when it makes something.",
+                   "Biggest build in the manual so far, and it eats electrodes. The Engineer's Manual has the layout.",
     "cloche": "A tiny garden in a jar.\n\n"
               "Your best bred crops, power, water, forever.",
 
@@ -176,7 +176,7 @@ DESC = {
     "copy_paste": "Ctrl C, Ctrl V. For houses.\n\n"
                   "Copy something you built. Paste it somewhere else.",
     "wands": "Simpler than gadgets. Still magic.\n\n"
-             "Click a wall, it gets longer. Click the checkmark when you have one.",
+             "One core builds behind blocks, another breaks them.",
     "meka": "Armour that runs on power. Classy.\n\n"
             "The suit is just the start. Some of its upgrades let you leave the ground.\n\n"
             "Wear all four pieces and keep them charged, and it takes most of the sting out of the Chaos Guardian too.",

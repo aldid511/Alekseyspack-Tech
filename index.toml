@@ -35,7 +35,7 @@ hash = "73c4434c3aecacdebb594ee0e2cea0634b88efe817941a82ad9972c63b3624e1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/atelier.snbt"
-hash = "d0990e011a1f9bfa3b9e04531a8a8fed10c656cbffcae7ecb2a32abafdc125b4"
+hash = "aff858bd1a39288f1ae65a1befab0cd4afcd6bff791815b915769ab7b0200dd6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/beyond_the_wither.snbt"
@@ -43,7 +43,7 @@ hash = "03676d92f3e190ed59e977812aabb9fa4e084a8295e0a950ceab6923a4ad65a4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/comforts.snbt"
-hash = "3e132f66a915da79b6364994fdeda9002a1419572c3a7ba903428f474bc1416c"
+hash = "b646b7cddec136e455c06e89aa1bf0736573d46c49530ab31db8f0c5ecd05296"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
@@ -59,7 +59,7 @@ hash = "813a16808dad501e46ab08c9c07b4eb9875c6c0967b5a1d535d1e5ef014c767e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/goal_machines.snbt"
-hash = "1bedfd1c900017745ffcd447bfdc8da20acd73beeea4afc57cf8f2781935b6b8"
+hash = "ac493d5a7850da9c7c83e6c14b1d879849c03dd3937abf42d3195ab74422ad44"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/goal_power.snbt"
@@ -67,7 +67,7 @@ hash = "e5667f3f0c3c00ff445351e47fa9d50ca3e5c217ddea2fc564b810995ab5e91b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/goal_resources.snbt"
-hash = "21b6ebe8d8619254eec00802827ed755e010dcf6b8904c974ea93ddc10e6f71b"
+hash = "8d013534e9a2b828559224919457266b5eff2c77223fa39ec0174fdaf3fa3ab0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/goal_storage.snbt"
@@ -87,7 +87,7 @@ hash = "a45c1fad536b99c74618c2349db463d46cd67c3129714cd5baacfd04f773d3ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/island_life.snbt"
-hash = "d7a192bbd63d22946d0105a76f3d93dcd3427b692d9e5e9dd56d6b74db1a2ec2"
+hash = "2ca5e4c35cea900b535d4996cadab4dc3e9993c9ab7ca55aa61d24a517148a60"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magnum_opus.snbt"
@@ -139,7 +139,7 @@ hash = "0db2a6cd0563819f78a52b384454626b134370b4e1e41a06bccca961a276118c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "3c2130aed91b537bdf0ed9f6cb1b91e282a95ecbfd5127af3fe56c9c16b49089"
+hash = "b1b3bc13df309cbcf5349dc65a56fb12faf714d002065cfb044990330b6d9c3b"
 
 [[files]]
 file = "config/iris.properties"

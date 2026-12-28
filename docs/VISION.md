@@ -90,6 +90,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The contents list has six sections, in this order (2026-12-25, The Proofs added with the plan of 2026-12-28): **The Judgement** (The Terms, The Sacrifice: Tithes, The Two Doors), **The Great Work** (the story path, I to IX), **The Proofs** (the goal chapters), **The Handbook** (the guide chapters Comforts and Engines), **The Lesser Works** (optional crafts) and **Beyond the Hub** (dungeons and islands). Section names sound like the story, chapter names say what is inside, and only the main path is numbered.
 - The letter that ends a story part also gives a few things from that part's mod (2026-12-25).
 - Turn-ins (2026-12-24): Tithes are items that must be crafted or processed and have no EMC. Dispensations only ever ask for items with no EMC. Turn-ins include fluids, which have no EMC either. Offerings are the only ones that ask for things with EMC. Tithes, Dispensations and Offerings are all turn-ins: the items are handed in and taken, never only held (2026-12-27).
+- Quests outside the story path ask for a machine, a part or something it makes, so there is an item to click for its recipe, and they say plainly what to make and what it's for. A story line is never the only text (2026-12-28).
 - Theurgy needs explaining in the book (2026-12-24).
 - Every chapter has its own layout and a full pixel-art scene behind it.
 - The style is Roman and alchemical, but futuristic and arcane, in purple.
