@@ -84,7 +84,7 @@
 		"Sea lanterns. Prismarine has to come from somewhere."
 		""
 		"8 x Bale of Sea Lanterns: 8 Sea Lanterns around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.038AF2DD37301DD9.title: "Light for a Hall"
 	quest.0396FEBDC50B20B3.quest_desc: [
@@ -157,7 +157,7 @@
 		"Smooth stone for the floors."
 		""
 		"64 x Bale of Smooth Stone: 8 Smooth Stone around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.06A306E4AD0D4159.title: "Floors for a Hall"
 	quest.06DF0C6FC038D425.quest_desc: [
@@ -182,7 +182,7 @@
 		""
 		"4 x Bale of Light Engineering Blocks: 8 Light Engineering Blocks around one string."
 		"4 x Bale of Heavy Engineering Blocks: 8 Heavy Engineering Blocks around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.07521CA5E055F7FB.title: "Frames of the Foundry"
 	quest.078495D9254D900B.quest_desc: [
@@ -202,9 +202,9 @@
 	quest.08731904A0A55B01.quest_desc: [
 		"Tithes: goods you hand over in The Sacrifice, second in this book. They are taken for good."
 		""
-		"Offerings: side quests in a corner of the early chapters, open to anyone. Only these ask for things that have EMC."
+		"Offerings: side quests in a corner of the early chapters, open to anyone. These are taken for good too, and only they ask for things that have EMC."
 		""
-		"Dispensations: corner quests you can only do after buying that chapter's key."
+		"Dispensations: corner quests you can only do after buying that chapter's key. They also take what you hand in."
 		""
 		"Tithes and Dispensations ask for things with no EMC, mostly Bales: 8 of an item around one string. A few also want liquids, piped into a Task Screen."
 	]
@@ -289,7 +289,7 @@
 		"8 x Bale of Logic Processors: 8 Logic Processors around one string."
 		"8 x Bale of Calculation Processors: 8 Calculation Processors around one string."
 		"8 x Bale of Engineering Processors: 8 Engineering Processors around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.0D0D09DAC51D939B.title: "Sixty Four Thoughts"
 	quest.0D59E880A5C57B83.quest_desc: [
@@ -349,7 +349,7 @@
 		""
 		"2 x Bale of Jetpack Coils: 8 Jetpack Coils around one string."
 		"2 x Bale of Jetpack Straps: 8 Jetpack Straps around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.1112BAA784608BBE.title: "Coils for the Company"
 	quest.1156971D2B229C43.quest_desc: [
@@ -403,7 +403,7 @@
 		"Fire, stored for later."
 		""
 		"16 x Bale of Blaze Rods: 8 Blaze Rods around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.140C10085D64876D.title: "Fire in Store"
 	quest.140C8891E359B491.quest_desc: [
@@ -442,14 +442,14 @@
 		"Sixteen machine frames."
 		""
 		"2 x Bale of Machine Frames: 8 Machine Frames around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.14E2CC93E18BA498.title: "Sixteen Frames"
 	quest.14F9B1EC98A2895E.quest_desc: [
 		"Osmium for the vaults."
 		""
 		"32 x Bale of Osmium: 8 Osmium around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 		""
 		"16 buckets of Brine."
 		"Liquids go in through a Task Screen (The Altar gives one): place it, right click it, pick this quest's liquid and pipe it in. It is taken for good."
@@ -485,7 +485,7 @@
 		"Eight nether stars. Farm the crop or farm the Wither."
 		""
 		"1 x Bale of Nether Stars: 8 Nether Stars around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.1674638470FBD7E3.title: "Eight Stars"
 	quest.16E2FD96D98E9CF7.quest_desc: [
@@ -498,7 +498,7 @@
 		"Coke for the levy. Build a second coke oven."
 		""
 		"32 x Bale of Coal Coke: 8 Coal Coke around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 		""
 		"32 buckets of Creosote Oil."
 		"Liquids go in through a Task Screen (The Altar gives one): place it, right click it, pick this quest's liquid and pipe it in. It is taken for good."
@@ -759,7 +759,7 @@
 		"Blank dimlets, waiting for worlds."
 		""
 		"8 x Bale of Empty Dimlets: 8 Empty Dimlets around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.29A03F26FD7977E6.title: "Blank Worlds"
 	quest.29FE83B489869BBE.quest_desc: [
@@ -797,7 +797,7 @@
 		""
 		"1 x Sealed MekaSuit Pants: one MekaSuit Pants and one string."
 		"1 x Sealed MekaSuit Boots: one MekaSuit Boots and one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.2B785F08124567C3.title: "Armoured Stride"
 	quest.2B7868D18A5DF9D0.quest_desc: [
@@ -940,7 +940,7 @@
 		"Brick blocks for the walls."
 		""
 		"32 x Bale of Bricks: 8 Bricks around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.3340D7DB0FB3F9F8.title: "Walls for a Hall"
 	quest.348E1A34C8F66CED.quest_desc: [
@@ -1003,7 +1003,7 @@
 		"The MekaSuit helmet."
 		""
 		"1 x Sealed MekaSuit Helmet: one MekaSuit Helmet and one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.37D87F62C16AFA0E.title: "A Sealed Helm"
 	quest.38539B6734AE64E9.quest_desc: [
@@ -1161,7 +1161,7 @@
 		"Glass for the windows."
 		""
 		"32 x Bale of Glass: 8 Glass around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.40A13064C9817928.title: "Windows for a Hall"
 	quest.40E2EF55C70C7B7E.quest_desc: [
@@ -1441,7 +1441,7 @@
 	]
 	quest.4D1D4E206C50F7C4.title: "The Lattice Wakes"
 	quest.4D84340C545B9000.quest_desc: [
-		"You have a cobble generator. Use it. Hold 256 at once to finish."
+		"You have a cobble generator. Use it, and hand over 256."
 	]
 	quest.4D84340C545B9000.title: "A Wall of Cobble"
 	quest.4DD825D6E5664BC4.quest_desc: [
@@ -1454,7 +1454,7 @@
 		"Draconium ingots for the hoard."
 		""
 		"16 x Bale of Draconium: 8 Draconium around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.4E1DA015F3C4A2E8.title: "The Dragon Hoard"
 	quest.4F3C75DD6E1D3124.quest_desc: [
@@ -1467,7 +1467,7 @@
 		"The arc furnace earns its keep here."
 		""
 		"16 x Bale of Steel: 8 Steel around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.4F6A7A8037696A2D.title: "A Steel Levy"
 	quest.4F9B565ACD5EF9A4.quest_desc: [
@@ -1824,14 +1824,14 @@
 		"Draconium cores for the war."
 		""
 		"4 x Bale of Draconium Cores: 8 Draconium Cores around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.69116ED22D1B7B53.title: "Cores for the War"
 	quest.6925DC95B43E7035.quest_desc: [
 		"Dimensional shards by the crate."
 		""
 		"32 x Bale of Dimensional Shards: 8 Dimensional Shards around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.6925DC95B43E7035.title: "Shards by the Crate"
 	quest.694812C926F4A409.quest_desc: [
@@ -1874,7 +1874,7 @@
 		"Fluix in bulk."
 		""
 		"16 x Bale of Fluix: 8 Fluix around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.6C675D16C6F50B68.title: "Fluix in Bulk"
 	quest.6CBD453C3486F3D1.quest_desc: [
@@ -1933,7 +1933,7 @@
 		"Casings, stacked in rows."
 		""
 		"4 x Bale of Steel Casings: 8 Steel Casings around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.6F8079680B9A7080.title: "Casings in Rows"
 	quest.6F95C3C7DA3BE043.quest_desc: [
@@ -2021,7 +2021,7 @@
 		"Grow the crystals, don't mine them."
 		""
 		"32 x Bale of Certus Quartz: 8 Certus Quartz around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.751FCFF7E1E61B67.title: "Crystal Archive"
 	quest.75657AA9D539F356.quest_desc: [
@@ -2061,7 +2061,7 @@
 		"Basic control circuits. An infuser line helps."
 		""
 		"8 x Bale of Control Circuits: 8 Control Circuits around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.77AD48C7F50C235A.title: "Thinking Metal"
 	quest.77FAE766448740E2.quest_desc: [
@@ -2200,7 +2200,7 @@
 		"Infused alloy, for whoever builds next."
 		""
 		"8 x Bale of Infused Alloy: 8 Infused Alloy around one string."
-		"These have no EMC, so the table can't make them. You keep them."
+		"These have no EMC, so the table can't make them. They are taken for good."
 	]
 	quest.7EA61521DDA45455.title: "Infused Alloy"
 	quest.7EB4D4FEFA26BAD1.quest_desc: [
