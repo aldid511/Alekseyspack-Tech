@@ -22,6 +22,8 @@ import net.minecraft.server.level.ServerPlayer;
 public final class Teams {
     /** Every stage this mod manages starts with this, so the others are left alone. */
     private static final String STAGE = "prestige_";
+    /** Set while a member holds enough Quintessence to replace the Concordance. */
+    private static final String QUINTESSENCE = STAGE + "quintessence";
 
     private Teams() {}
 
@@ -75,7 +77,10 @@ public final class Teams {
         });
     }
 
-    /** Makes the team's stages match its keys and every island it has started on, also in earlier runs. Returns true if anything changed. */
+    /**
+     * Makes the team's stages match its keys, its endings, every island it has started on, also in earlier runs, and
+     * whether one member alone holds enough Quintessence. Returns true if anything changed.
+     */
     public static boolean syncStages(Mine mine) {
         Set<String> wanted = new HashSet<>();
         for (String key : mine.data().keys) wanted.add(STAGE + "key_" + key);
@@ -83,6 +88,13 @@ public final class Teams {
         if (!mine.data().endings.isEmpty()) wanted.add(STAGE + "endless");
         if (!mine.data().island.isEmpty()) wanted.add(STAGE + "island_" + mine.data().island);
         for (String island : mine.data().finishedIslands) wanted.add(STAGE + "island_" + island);
+
+        // Every member counts, also those who are offline.
+        mine.online().stream().findFirst().ifPresent(someone -> {
+            long needed = Catalogue.load(someone.server).replaceQuintessence();
+            PrestigeData data = PrestigeData.get(someone.server);
+            if (mine.team().getMembers().stream().anyMatch(id -> data.lab(id).balance >= needed)) wanted.add(QUINTESSENCE);
+        });
 
         Set<String> stale = new HashSet<>();
         for (String stage : TeamStagesHelper.getStages(mine.team())) {

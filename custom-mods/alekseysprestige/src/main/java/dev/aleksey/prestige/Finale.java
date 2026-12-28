@@ -22,9 +22,9 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 /**
- * The end of the story. The last quest runs /prestige finale. Which ending a team gets depends only on how many
- * prestige quests it has finished over all its runs: with enough of them it replaces the Concordance, otherwise the
- * Concordance takes it back. A later run can still earn the other one. Either ending opens endless mode for good:
+ * The end of the story. The team chooses it: the pardon quest runs /prestige finale returned, and the quest to replace
+ * the Concordance runs /prestige finale replaced. That one also waits for the stage prestige_quintessence, see
+ * {@link Teams#syncStages}. A later run can still have the other ending. Either ending opens endless mode for good:
  * every member gets the Athanor Sigil, now and after each prestige, and the locked EMC recipes need that.
  * Nothing is wiped, and the scene can be watched again with /prestige epilogue.
  */
@@ -43,12 +43,11 @@ public final class Finale {
 
     private Finale() {}
 
-    /** Run by the last quest. */
-    public static void play(ServerPlayer player) {
+    /** Run by the quest the team chose: {@link #RETURNED} or {@link #REPLACED}. */
+    public static void play(ServerPlayer player, String ending) {
         Teams.Mine mine = Teams.of(player).orElse(null);
         if (mine == null) return;
         TeamPrestige team = mine.data();
-        String ending = team.questsTotal >= Catalogue.load(player.server).endingQuests() ? REPLACED : RETURNED;
         team.endings.add(ending);
         // Saved before the scene, so nobody loses it by dropping out.
         PrestigeActions.changed(mine);
