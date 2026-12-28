@@ -1,0 +1,547 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "goal_power"
+	group: "301F07B308D7DE97"
+	icon: {
+		id: "powah:energizing_orb"
+	}
+	id: "1611DCE08C0A4053"
+	images: [
+		{
+			height: 22.05d
+			image: "alekseyspack:textures/quests/goal_power_bg.png"
+			order: 0
+			rotation: 0.0d
+			width: 29.52d
+			x: -1.2613636363636362d
+			y: -3.35d
+		}
+		{
+			height: 2.4d
+			image: "alekseyspack:textures/quests/goal_power_banner.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.72d
+			x: 0.0d
+			y: -10.1d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_power_label0.png"
+			order: 1
+			rotation: 0.0d
+			width: 7.98d
+			x: -6.4d
+			y: 4.6d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_power_label1.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.2d
+			x: 0.0d
+			y: 4.6d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_power_label2.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.11d
+			x: 6.4d
+			y: 4.6d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_power_label3.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.61d
+			x: -6.4d
+			y: -2.6d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_power_label4.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.93d
+			x: 6.4d
+			y: -3.5d
+		}
+		{
+			height: 0.75d
+			image: "alekseyspack:textures/quests/goal_power_label5.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.02d
+			x: 0.0d
+			y: -7.8d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"348E1A34C8F66CED"
+			]
+			id: "1F9A5D3CBBC46229"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.dynamo"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "21D7823492CFDD23"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "2C7B9B07838590F6"
+					item: {
+						count: 1
+						id: "immersiveengineering:dynamo"
+					}
+					type: "item"
+				}
+			]
+			x: -6.4d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1F9A5D3CBBC46229"
+			]
+			id: "4A6C1B9CB0C4A205"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 1500 immersive_engineering.wires"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "1267014FDAA75151"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "58675C9304D09352"
+					item: {
+						count: 1
+						id: "immersiveengineering:connector_lv"
+					}
+					type: "item"
+				}
+				{
+					id: "5A081316F8954684"
+					item: {
+						count: 1
+						id: "immersiveengineering:capacitor_lv"
+					}
+					type: "item"
+				}
+			]
+			x: -6.4d
+			y: 0.6d
+		}
+		{
+			dependencies: [
+				"3054E52D93CA7854"
+			]
+			id: "5CFE979B8D29AEC3"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.energy_cube"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "043C1D5DC2637815"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "623566183D54DB54"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(mekanism:basic_energy_cube)item(mekanism:advanced_energy_cube)item(mekanism:elite_energy_cube)item(mekanism:ultimate_energy_cube))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"5CFE979B8D29AEC3"
+			]
+			id: "4B6536CECB611480"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.gas_gen"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "6B898FE4AEB2FAB2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "735087AD0B0DAE6A"
+					item: {
+						count: 1
+						id: "mekanismgenerators:gas_burning_generator"
+					}
+					type: "item"
+				}
+			]
+			x: -1.4d
+			y: 0.6d
+		}
+		{
+			dependencies: [
+				"1395D414C52007AE"
+			]
+			id: "450FD4F2B4192C24"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.fission"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "6EDB669BE2079282"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "3A175005F80EEF31"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 1.4d
+			y: 0.6d
+		}
+		{
+			dependencies: [
+				"3054E52D93CA7854"
+			]
+			id: "4D1AF2931BD6E782"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.powah_orb"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "64AE89E0F5E9135D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "7551D39B8DDFBA40"
+					item: {
+						count: 1
+						id: "powah:energizing_orb"
+					}
+					type: "item"
+				}
+				{
+					id: "4317826D73044F2A"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(powah:energizing_rod_basic)item(powah:energizing_rod_hardened)item(powah:energizing_rod_blazing)item(powah:energizing_rod_niotic)item(powah:energizing_rod_spirited)item(powah:energizing_rod_nitro)item(powah:energizing_rod_starter))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.4d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"4D1AF2931BD6E782"
+			]
+			id: "0D6C8704C4AA6E2D"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.powah_crystals"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "58F33DDD63167E73"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "326F182995A840EB"
+					item: {
+						count: 1
+						id: "powah:crystal_blazing"
+					}
+					type: "item"
+				}
+				{
+					id: "30E0710C73AA21E1"
+					item: {
+						count: 1
+						id: "powah:crystal_niotic"
+					}
+					type: "item"
+				}
+			]
+			x: 6.4d
+			y: 0.6d
+		}
+		{
+			dependencies: [
+				"0D6C8704C4AA6E2D"
+			]
+			id: "30638276005CB286"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 2000 mekanism.powah_reactor"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "21255FC948769AED"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 36L
+					id: "71962BEA1AC500B7"
+					item: {
+						count: 1
+						id: "powah:reactor_basic"
+					}
+					type: "item"
+				}
+			]
+			x: 6.4d
+			y: -1.8d
+		}
+		{
+			dependencies: [
+				"5FE477F1F1098F1D"
+			]
+			id: "6366965A242C88A5"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.power"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "5307C82868F1D964"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "46712CCF90A63345"
+					item: {
+						count: 1
+						id: "rftoolspower:dimensionalcell_advanced"
+					}
+					type: "item"
+				}
+			]
+			x: 6.4d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"65F67254FB37FF12"
+			]
+			id: "0BB0928736512CBE"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.energy_core"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "704E1A500D552451"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "039333806052FDAE"
+					item: {
+						count: 1
+						id: "draconicevolution:energy_core"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "573E0CF37EC1F448"
+					item: {
+						count: 1
+						id: "draconicevolution:energy_pylon"
+					}
+					type: "item"
+				}
+			]
+			x: -6.4d
+			y: -4.2d
+		}
+		{
+			dependencies: [
+				"156136EC279BD56C"
+				"0BB0928736512CBE"
+			]
+			id: "5AA6D7750D177A7D"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 3000 beyond_the_wither.reactor"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "28B735368BA855F5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2E71AFF5F4A879E6"
+					item: {
+						count: 1
+						id: "draconicevolution:reactor_stabilizer"
+					}
+					type: "item"
+				}
+				{
+					id: "06FF983D139B9235"
+					item: {
+						count: 1
+						id: "draconicevolution:reactor_injector"
+					}
+					type: "item"
+				}
+			]
+			x: -4.4d
+			y: -5.6d
+		}
+		{
+			dependencies: [
+				"6F4D9D0DD9091149"
+			]
+			id: "5F182B8FA2DB797A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 6000 proofs.proof_power_1"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "2166F4CC7D4B8EB5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "02A85685AF261B1B"
+					max_input: 2147483647L
+					type: "forge_energy"
+					value: 10000000L
+				}
+			]
+			x: 0.0d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"396A4EA79D489A55"
+			]
+			id: "018E20E25ADBB696"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 12000 proofs.proof_power_2"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "21E8FA51FD9D360E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "5F82ED368DD4B117"
+					max_input: 2147483647L
+					type: "forge_energy"
+					value: 1000000000L
+				}
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+	]
+}

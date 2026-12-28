@@ -9,48 +9,40 @@
 	id: "10138904D2605D92"
 	images: [
 		{
-			height: 20.2d
+			height: 16.22d
 			image: "alekseyspack:textures/quests/mekanism_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 27.04d
-			x: -2.9300000000000006d
-			y: -2.45d
+			width: 21.71d
+			x: -0.5d
+			y: -2.65d
 		}
 		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/mekanism_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 7.66d
-			x: 1.1d
-			y: -7.5d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/mekanism_label0.png"
-			order: 1
-			rotation: 0.0d
-			width: 2.11d
-			x: 5.6d
-			y: -4.4d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/mekanism_label1.png"
-			order: 1
-			rotation: 0.0d
-			width: 8.11d
-			x: -8.46d
-			y: -0.4d
+			width: 10.8d
+			x: -0.5d
+			y: -6.9d
 		}
 	]
-	order_index: 5
-	quest_links: [ ]
+	order_index: 4
+	quest_links: [
+		{
+			id: "44F32923318155CA"
+			linked_quest: "5F182B8FA2DB797A"
+			shape: "gear"
+			size: 2.0d
+			x: 4.6d
+			y: 2.8d
+		}
+	]
 	quests: [
 		{
 			dependencies: [
-				"4B3357330892FEBF"
+				"529D322843A83F02"
+				"63C08C817D71CC70"
 			]
 			id: "2FFB22C0A92AC872"
 			rewards: [
@@ -79,7 +71,7 @@
 				}
 			]
 			x: 0.0d
-			y: -5.2d
+			y: -4.6d
 		}
 		{
 			dependencies: [
@@ -122,7 +114,7 @@
 				}
 			]
 			x: 0.0d
-			y: -3.2d
+			y: -2.4d
 		}
 		{
 			dependencies: [
@@ -152,74 +144,12 @@
 					type: "item"
 				}
 			]
-			x: -1.8d
-			y: -1.4d
+			x: -2.6d
+			y: 0.0d
 		}
 		{
 			dependencies: [
 				"2AED3FB9C4DAE8A5"
-			]
-			id: "2161E4BA59946777"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 mekanism.purification"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "477FE32219B8DF0F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "54C4A541D0F975E0"
-					item: {
-						count: 1
-						id: "mekanism:purification_chamber"
-					}
-					type: "item"
-				}
-			]
-			x: -3.2d
-			y: 0.4d
-		}
-		{
-			dependencies: [
-				"2161E4BA59946777"
-			]
-			id: "4A1D7E04A792CF08"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 mekanism.injection"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "0065FD0E8523F50D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "73B990B9FB6F250C"
-					item: {
-						count: 1
-						id: "mekanism:chemical_injection_chamber"
-					}
-					type: "item"
-				}
-			]
-			x: -2.8d
-			y: 2.6d
-		}
-		{
-			dependencies: [
-				"4A1D7E04A792CF08"
 			]
 			id: "1395D414C52007AE"
 			rewards: [
@@ -263,15 +193,6 @@
 					team_reward: true
 					type: "command"
 				}
-				{
-					count: 32
-					id: "02D40FB385EF3DEC"
-					item: {
-						count: 1
-						id: "mekanism:structural_glass"
-					}
-					type: "item"
-				}
 			]
 			shape: "diamond"
 			size: 1.5d
@@ -301,424 +222,54 @@
 					type: "item"
 				}
 			]
-			x: -1.0d
-			y: 3.8d
-		}
-		{
-			dependencies: [
-				"3054E52D93CA7854"
-			]
-			id: "5CFE979B8D29AEC3"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 mekanism.energy_cube"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "043C1D5DC2637815"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "623566183D54DB54"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(mekanism:basic_energy_cube)item(mekanism:advanced_energy_cube)item(mekanism:elite_energy_cube)item(mekanism:ultimate_energy_cube))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 1.8d
-			y: -1.4d
-		}
-		{
-			dependencies: [
-				"5CFE979B8D29AEC3"
-			]
-			id: "4B6536CECB611480"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 mekanism.gas_gen"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "6B898FE4AEB2FAB2"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "735087AD0B0DAE6A"
-					item: {
-						count: 1
-						id: "mekanismgenerators:gas_burning_generator"
-					}
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 0.4d
-		}
-		{
-			dependencies: [
-				"3054E52D93CA7854"
-			]
-			id: "4D1AF2931BD6E782"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 mekanism.powah_orb"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "64AE89E0F5E9135D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "7551D39B8DDFBA40"
-					item: {
-						count: 1
-						id: "powah:energizing_orb"
-					}
-					type: "item"
-				}
-				{
-					id: "4317826D73044F2A"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(powah:energizing_rod_basic)item(powah:energizing_rod_hardened)item(powah:energizing_rod_blazing)item(powah:energizing_rod_niotic)item(powah:energizing_rod_spirited)item(powah:energizing_rod_nitro)item(powah:energizing_rod_starter))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 2.0d
-			y: -3.6d
-		}
-		{
-			dependencies: [
-				"4D1AF2931BD6E782"
-			]
-			id: "0D6C8704C4AA6E2D"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 mekanism.powah_crystals"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "58F33DDD63167E73"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "326F182995A840EB"
-					item: {
-						count: 1
-						id: "powah:crystal_blazing"
-					}
-					type: "item"
-				}
-				{
-					id: "30E0710C73AA21E1"
-					item: {
-						count: 1
-						id: "powah:crystal_niotic"
-					}
-					type: "item"
-				}
-			]
-			x: 3.9d
-			y: -3.4d
-		}
-		{
-			dependencies: [
-				"0D6C8704C4AA6E2D"
-			]
-			id: "30638276005CB286"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 mekanism.powah_reactor"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "21255FC948769AED"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 36L
-					id: "71962BEA1AC500B7"
-					item: {
-						count: 1
-						id: "powah:reactor_basic"
-					}
-					type: "item"
-				}
-			]
-			x: 5.4d
-			y: -2.2d
+			x: -1.6d
+			y: 2.8d
 		}
 		{
 			dependencies: [
 				"1395D414C52007AE"
 			]
-			id: "450FD4F2B4192C24"
-			optional: true
+			id: "6F4D9D0DD9091149"
 			rewards: [
 				{
 					auto: "enabled"
-					command: "/prestige essence 2000 mekanism.fission"
+					command: "/prestige essence 500 verdict.letter_charges"
 					icon: {
 						id: "minecraft:experience_bottle"
 					}
-					id: "6EDB669BE2079282"
+					id: "6064CA2C7436F8C2"
 					permission_level: 2
 					silent: true
 					type: "command"
 				}
-			]
-			tasks: [
 				{
-					count: 16L
-					id: "3A175005F80EEF31"
+					id: "021EE2AA5044D9CE"
 					item: {
 						count: 1
-						id: "mekanismgenerators:fission_reactor_casing"
+						id: "ftbquests:screen_1"
 					}
 					type: "item"
 				}
-			]
-			x: 1.2d
-			y: 3.8d
-		}
-		{
-			icon: {
-				id: "minecraft:tripwire_hook"
-			}
-			id: "460B4FA41F05869D"
-			optional: true
-			rewards: [
 				{
-					auto: "enabled"
-					command: "/prestige essence 2000 mekanism.key_mekanism"
-					icon: {
-						id: "minecraft:experience_bottle"
+					count: 32
+					id: "187CA6D1796F0FE6"
+					item: {
+						count: 1
+						id: "mekanism:structural_glass"
 					}
-					id: "76351F82ABDE3BDC"
-					permission_level: 2
-					silent: true
-					type: "command"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
+			size: 1.5d
 			tasks: [
 				{
-					icon: {
-						id: "minecraft:tripwire_hook"
-					}
-					id: "006460933389BEE9"
-					stage: "prestige_key_mekanism"
-					team_stage: true
-					type: "gamestage"
+					id: "70219F043B1BE318"
+					type: "checkmark"
 				}
 			]
-			x: -8.46d
-			y: 0.8d
-		}
-		{
-			dependencies: [
-				"460B4FA41F05869D"
-			]
-			id: "14F9B1EC98A2895E"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 mekanism.vat_osmium"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "295CB303B5E6076C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					consume_items: true
-					count: 32L
-					id: "7030D4CF0B390C1C"
-					item: {
-						count: 1
-						id: "alekseyspack:bale_ingot_osmium"
-					}
-					type: "item"
-				}
-				{
-					amount: 16000L
-					fluid: "mekanism:brine"
-					id: "2F1D9AF1611954C6"
-					type: "fluid"
-				}
-			]
-			x: -9.96d
-			y: 2.3d
-		}
-		{
-			dependencies: [
-				"460B4FA41F05869D"
-			]
-			id: "6F8079680B9A7080"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 mekanism.vat_casings"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "5571B8E1AC460B19"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					consume_items: true
-					count: 4L
-					id: "0F8A1C40C06A2ACD"
-					item: {
-						count: 1
-						id: "alekseyspack:bale_steel_casing"
-					}
-					type: "item"
-				}
-			]
-			x: -8.46d
-			y: 2.3d
-		}
-		{
-			dependencies: [
-				"460B4FA41F05869D"
-			]
-			id: "77AD48C7F50C235A"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2000 mekanism.vat_circuits"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "5C1B3A5E39E2DFAE"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					consume_items: true
-					count: 8L
-					id: "3487044090E55187"
-					item: {
-						count: 1
-						id: "alekseyspack:bale_basic_control_circuit"
-					}
-					type: "item"
-				}
-			]
-			x: -6.96d
-			y: 2.3d
-		}
-		{
-			dependencies: [
-				"14F9B1EC98A2895E"
-				"6F8079680B9A7080"
-				"77AD48C7F50C235A"
-			]
-			id: "7EA61521DDA45455"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 6000 mekanism.vat_alloy"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "0EA67780EB6FC89D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "enabled"
-					command: "/prestige award 1 mekanism.vat_alloy"
-					icon: {
-						id: "minecraft:amethyst_shard"
-					}
-					id: "264DF1DEAD51865B"
-					permission_level: 2
-					silent: true
-					team_reward: true
-					type: "command"
-				}
-				{
-					auto: "enabled"
-					command: "/prestige reach vat_alloy"
-					icon: {
-						id: "minecraft:enchanted_book"
-					}
-					id: "4138F9554E01D141"
-					permission_level: 2
-					silent: true
-					team_reward: true
-					type: "command"
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					consume_items: true
-					count: 8L
-					id: "44F65E7B3FA56463"
-					item: {
-						count: 1
-						id: "alekseyspack:bale_alloy_infused"
-					}
-					type: "item"
-				}
-			]
-			x: -8.46d
-			y: 3.8d
+			x: 1.6d
+			y: 2.8d
 		}
 	]
 }

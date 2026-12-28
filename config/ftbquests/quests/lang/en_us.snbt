@@ -1,30 +1,33 @@
 {
+	chapter.048AB767B600808D.title: "Gear"
 	chapter.06C17FAC00190D88.title: "The Hermetic Art"
-	chapter.092D47EA7BBF4EA1.title: "III. The Living Seed"
-	chapter.0E77E388D0A9F0D1.title: "VII. The Lattice"
-	chapter.10138904D2605D92.title: "VI. The Refinery"
-	chapter.140D6D56B9922BE6.title: "Living Stock"
+	chapter.0E77E388D0A9F0D1.title: "VI. The Lattice"
+	chapter.10138904D2605D92.title: "V. The Refinery"
+	chapter.1611DCE08C0A4053.title: "Power"
 	chapter.196FFD5A84A1E07E.title: "The Terms"
 	chapter.1D0E41FC5C3BECC1.title: "The Sacrifice: Tithes"
 	chapter.1E8B8B9F5C68C68A.title: "I. Exile"
 	chapter.1FD4041F4511584D.title: "The Worldgates"
 	chapter.2116E36648747DD2.title: "Transmutation"
 	chapter.2185B56913185F49.title: "Nine Small Flames"
-	chapter.22342087C3E31DF2.title: "IV. The Athanor"
+	chapter.22342087C3E31DF2.title: "III. The Athanor"
+	chapter.3AB3D82795A03350.title: "Machines"
 	chapter.416E1D1677E9D70F.title: "The Atelier"
-	chapter.459194B83D1E22FC.title: "Wings and Wands"
-	chapter.46241502AD047BC9.title: "V. The Foundry"
+	chapter.46241502AD047BC9.title: "IV. The Foundry"
+	chapter.46A88CC1D0C4F5D3.title: "Resources"
 	chapter.477B30163C9B4D26.title: "Engines"
 	chapter.4B8567D19524A457.title: "What the Fire Left"
-	chapter.50BF388EADAD05A2.title: "VIII. The Descent"
+	chapter.50BF388EADAD05A2.title: "VII. The Descent"
 	chapter.5578E8FC2040D2CB.title: "Comforts"
-	chapter.5870976EE347C702.title: "The Two Letters"
-	chapter.714FF253FC6E3556.title: "IX. Rifts"
-	chapter.725BF27F58EB4992.title: "X. Magnum Opus"
-	chapter.7A368C212343BD20.title: "II. Ore from Dust"
+	chapter.56A6C553D1C8CFD7.title: "Storage"
+	chapter.5870976EE347C702.title: "The Two Doors"
+	chapter.714FF253FC6E3556.title: "VIII. Rifts"
+	chapter.725BF27F58EB4992.title: "IX. Magnum Opus"
+	chapter.7A368C212343BD20.title: "II. First Metal"
 	chapter_group.075D184D76E55EEE.title: "The Great Work"
 	chapter_group.14CBC7AA17989EC4.title: "Beyond the Hub"
 	chapter_group.2F75CD5C263266A9.title: "The Judgement"
+	chapter_group.301F07B308D7DE97.title: "The Proofs"
 	chapter_group.433F6D494EE98F34.title: "The Lesser Works"
 	chapter_group.5D2E5A14929FF016.title: "The Handbook"
 	file.0000000000000001.title: "Alekseyspack: Skyblock"
@@ -54,6 +57,14 @@
 		"It needs a mold to know what to make. The manual has the build. Click the checkmark when it runs."
 	]
 	quest.014E2854DB5DD399.title: "Metal Press"
+	quest.018E20E25ADBB696.quest_desc: [
+		"A sun is only a fire that nobody could put out. Build one."
+		""
+		"Place a Task Screen, right click it and pick this quest's task, then run power into it. Any mod's power counts, and it adds up over time. At 20,000 FE per tick it takes about 42 minutes."
+		""
+		"&6Next: IX. Magnum Opus.&r"
+	]
+	quest.018E20E25ADBB696.title: "Proof of the Sun"
 	quest.020E76FA391A2F64.quest_desc: [
 		"The keeper wore one on a cord and never said why."
 		""
@@ -104,13 +115,11 @@
 	]
 	quest.03C2EA239C18DFB0.title: "Sifting the Ashes"
 	quest.03FE9795096BB208.quest_desc: [
-		"An alchemist stirs. An exiled alchemist builds something to stir for them."
+		"In the colleges, a first-year student stirs. Clockwise, for a year, until the master says stop. The master never says stop."
 		""
-		"A whisk the size of a car."
+		"You build something to stir for you. Somewhere, a master is furious without knowing why."
 		""
-		"It needs a bowl underneath. Ponder knows the rest."
-		""
-		"Here's a little friend for later. Keep it somewhere safe and warm. Well, it's already warm."
+		"&7It needs a basin two blocks below it. The blaze burner you get here is for the next step, so don't lose it.&r"
 	]
 	quest.03FE9795096BB208.title: "Mixer"
 	quest.046649C40020B348.quest_desc: [
@@ -118,11 +127,11 @@
 	]
 	quest.046649C40020B348.title: "The Red Shard"
 	quest.04AF2DEDCF10AD5B.quest_desc: [
-		"Items go in separately and come out as something that never existed. This is real alchemy."
+		"Set the pieces in a ring. None of them touch. Then the light jumps from one to the next and to the middle, and what is lying there has never existed before."
 		""
-		"A crafting ring. Very sci-fi."
+		"Everything up to now has been cooking. This is alchemy."
 		""
-		"A core in the middle, injectors around it. Draconic's Information Tablet explains the layout."
+		"&7A core in the middle, injectors around it, all pointing at it. Draconic's Information Tablet has the layout.&r"
 	]
 	quest.04AF2DEDCF10AD5B.title: "Fusion Crafting"
 	quest.04CABDCDF8372ACF.quest_desc: [
@@ -142,15 +151,19 @@
 	]
 	quest.0510F43F94016182.title: "Chisel"
 	quest.061EF93321298488.quest_desc: [
-		"Chaos, in a box."
+		"You asked the Guardian what it guarded. This was the answer."
 		""
-		"Bring back pieces of the Chaos Guardian. Fusion crafting takes it from there."
+		"It is a small thing. It is every shape at once. Don't look at it for too long, and don't look away."
+		""
+		"&7Fusion crafting, with shards of the Guardian.&r"
 	]
 	quest.061EF93321298488.title: "Chaotic Core"
 	quest.0693C6DC58589EB6.quest_desc: [
-		"Twelve blocks of the best your farm can grow."
+		"The first charge ever brought against the Ninth was gardening. It was true, too."
 		""
-		"A bigger field and better stats pay off now."
+		"Twelve blocks of the best harvest there has ever been. Whoever looked after the field gets to carry this one."
+		""
+		"&7This needs Mystical Agriculture crops, the one path everyone comes to in the end. Resources has the way there.&r"
 	]
 	quest.0693C6DC58589EB6.title: "Twelve Harvests"
 	quest.06A306E4AD0D4159.quest_desc: [
@@ -192,11 +205,11 @@
 	]
 	quest.07521CA5E055F7FB.title: "Frames of the Foundry"
 	quest.078495D9254D900B.quest_desc: [
-		"An athanor is a furnace that never goes out. Before you can keep one, you need things that turn."
+		"An athanor is a furnace that never goes out. Eight of them still burn in Meridian. The ninth was yours, and they put it out in front of you."
 		""
-		"The duct tape of Create. You'll need stacks."
+		"A new one won't be built by hand. Before you can keep a fire that never sleeps, you need things that turn while you do."
 		""
-		"Andesite hides in the sieve too. Mix it with a bit of iron. Hold W over almost any Create item to see a Ponder scene that shows how it works."
+		"&7Andesite can be sifted. Hold W over almost any Create item to see how it works.&r"
 	]
 	quest.078495D9254D900B.title: "Andesite Alloy"
 	quest.07E7411EA7166035.quest_desc: [
@@ -208,21 +221,19 @@
 	quest.08731904A0A55B01.quest_desc: [
 		"Tithes: goods you hand over in The Sacrifice, second in this book. They are taken for good."
 		""
-		"Offerings: side quests in a corner of the early chapters, open to anyone. These are taken for good too, and only they ask for things that have EMC."
+		"Offerings: side quests in Exile, Resources and Machines, open to anyone. These are taken for good too, and only they ask for things that have EMC."
 		""
-		"Dispensations: corner quests you can only do after buying that chapter's key. They also take what you hand in."
+		"Dispensations: side quests you can only do after buying their key. They also take what you hand in."
 		""
 		"Tithes and Dispensations ask for things with no EMC, mostly Bales: 8 of an item around one string. A few also want liquids, piped into a Task Screen."
 	]
 	quest.08731904A0A55B01.title: "Tithes, Offerings, Dispensations"
 	quest.088215DD3C16256C.quest_desc: [
-		"The Descent. The Athanor's records of what waits below are short, and the last page is scorched."
+		"The Ninth's records of the world below are four pages long. The first three are maps. The last is scorched black, apart from one line: 'It is not empty. Go together.'"
 		""
-		"Bring a bucket of water. Oh wait."
+		"So check each other's straps. Count heads. Then step through."
 		""
-		"You know how portals work. Obsidian isn't as hard to get as it used to be."
-		""
-		"The Nether here is mostly empty space, but fortresses still float out there somewhere."
+		"&7Mostly open air down there, with fortresses floating in it. Bring blocks.&r"
 	]
 	quest.088215DD3C16256C.title: "The First Descent"
 	quest.099AE462746B219C.quest_desc: [
@@ -230,7 +241,9 @@
 	]
 	quest.099AE462746B219C.title: "Under Seal"
 	quest.0A04D75F627861EE.quest_desc: [
-		"The last quest of Magnum Opus calls the envoy. The ending you get depends on how many prestige quests you have finished across all your runs."
+		"When the Magnum Opus is done, your team chooses."
+		""
+		"One door is a pardon, and it is open to everyone. The other shows only ???? until then. It asks for more than one run can give, so leave both doors open and prestige if you want it."
 		""
 		"Either ending opens endless mode."
 	]
@@ -264,9 +277,11 @@
 	]
 	quest.0AC688C788338AB5.title: "Harvested Iron"
 	quest.0B08E72CC3FB80A4.quest_desc: [
-		"The table is full. The envoy is on the way with a ledger. What you have given and built, all of it, in every run, is about to be counted."
+		"A knock. On an island in the middle of nothing, there is a knock."
 		""
-		"The envoy judges the Work by the prestige quests you have finished, across every run."
+		"'I'm early,' says the envoy of the Concordance, looking past you at the table. 'I was told you wouldn't be this far.' Then, quietly: 'May I watch?'"
+		""
+		"&7Read it, then tick it.&r"
 	]
 	quest.0B08E72CC3FB80A4.title: "An Envoy Is Coming"
 	quest.0B467A6F829CBBE6.quest_desc: [
@@ -281,12 +296,20 @@
 		"It's a multiblock, and it's picky about the layout. Check the Information Tablet."
 	]
 	quest.0BB0928736512CBE.title: "Energy Core"
+	quest.0BF73C65AB876C0A.quest_desc: [
+		"Things that turn, making things that turn. Show that your workshop runs without you."
+		""
+		"Hand in the mechanisms and the brass. Items are taken for good."
+		""
+		"&6Next: IV. The Foundry.&r"
+	]
+	quest.0BF73C65AB876C0A.title: "Proof of Motion"
 	quest.0CB32B2444BD6B27.quest_desc: [
-		"Shards of places that do not exist yet. This is what the Athanor was exiled for."
+		"Hold one up to the light and look through it. That isn't your island on the other side. It isn't anywhere."
 		""
-		"Shiny rocks from other worlds."
+		"This is the real charge. The one that isn't on the list of twelve, because the Concordance didn't dare write it down. The Ninth was exiled for finding out that there is room for more worlds."
 		""
-		"There's no ore for these out here. Crushed rocks from other dimensions on your best mesh might have some."
+		"&7Sift crushed netherrack or crushed end stone with a diamond mesh or better.&r"
 	]
 	quest.0CB32B2444BD6B27.title: "Dimensional Shards"
 	quest.0D0D09DAC51D939B.quest_desc: [
@@ -315,25 +338,25 @@
 	]
 	quest.0E59236DD1AE5B7F.title: "Longer Still"
 	quest.0E8A578A4A2907E9.quest_desc: [
-		"Milestones in the main chapters, the last quest of many side clusters, the Tithes in The Sacrifice and the island chapters pay points."
+		"Milestones in the story and goal chapters, the last quest of many side clusters, the Tithes in The Sacrifice and the island chapters pay points."
 		""
-		"The first one open to everyone is Stone in The Sacrifice, once you have a cobble generator. The main chapters start paying in chapter 3, Crop Sticks."
+		"The first one open to everyone is Stone in The Sacrifice, once you have a cobble generator. Proofs pay no points."
 	]
 	quest.0E8A578A4A2907E9.title: "Which Quests Pay"
 	quest.0F33ADE6B8C5ED5A.quest_desc: [
-		"The Dragon's price: its death powers everything that comes after."
+		"Break the crystals. Call out what you see. Pick each other up."
 		""
-		"Big lizard. Very rude."
+		"When it falls it does not fall down. It comes apart into light, and the light goes on for a long time, and nobody says anything until it's dark again. The Founder wrote that everything afterward would be paid for by this. You understand it now."
 		""
-		"Shoot the crystals on the pillars first, because they heal it. Some sit in cages. It has 400 health here. Arrows bounce off while it perches, so use a sword then."
-		""
-		"Its knock-up and the fall after it do the killing. Stay out of the purple breath, and don't forget your souvenirs."
+		"&7Crystals first, they heal it. Arrows bounce off while it perches. Stay out of the purple breath, and mind the fall when it knocks you up. It has 400 health here.&r"
 	]
 	quest.0F33ADE6B8C5ED5A.title: "The Dragon"
 	quest.0FC2BA32BBF3622B.quest_desc: [
-		"There is a tier past the last tier. Of course there is."
+		"There is one more grade above the best. The gardeners of the Ninth found it, wrote it down, and then wrote under it: 'We should stop now.'"
 		""
-		"Mystical Agradditions knows the way."
+		"They didn't stop. Neither will you."
+		""
+		"&7Supremium, taken one tier further.&r"
 	]
 	quest.0FC2BA32BBF3622B.title: "Past Supremium"
 	quest.107C09B4666E3D0B.quest_desc: [
@@ -343,11 +366,11 @@
 	]
 	quest.107C09B4666E3D0B.title: "Dark Matter"
 	quest.10B2BC598888778A.quest_desc: [
-		"The Triumvirate is watching. None of them is pretending not to."
+		"It's all here. Walk around the table once. Look at it. There is something here from every one of you, and from every place you have been."
 		""
-		"Everything on the list, in one place. Somebody check it twice."
+		"The Triumvirate has come to watch. None of the three is pretending not to be nervous."
 		""
-		"Now go to the table. The cell is waiting in Rifts."
+		"&7Check the list twice, then tick this.&r"
 	]
 	quest.10B2BC598888778A.title: "All Things Gathered"
 	quest.1112BAA784608BBE.quest_desc: [
@@ -363,15 +386,21 @@
 	]
 	quest.1156971D2B229C43.title: "Under Seal"
 	quest.12563A5F7F1F052E.quest_desc: [
-		"A friend inside the Concordance writes on thin paper: your names are still in their archive. Not struck out. Filed. 'They want the Lattice,' the friend says. 'They cannot build one. Think what that means before you answer anything.'"
+		"This one isn't from the Concordance. The paper is thin, folded small, and it smells of dust."
 		""
-		"Read it, then tick it."
+		"'I work in the archive,' it says. 'Your names are still here. Not struck out. Filed. All twelve charges are in one folder, and the folder is marked KEEP. They cannot build a Lattice. They have tried for two hundred years. They do not want you punished. They want you back. Think about what that means before you answer anything.'"
+		""
+		"It is signed only: a friend."
+		""
+		"&7Read it, then tick it.&r"
+		""
+		"&6Next: the Proof of Abundance, in Resources. It opens VII. The Descent.&r"
 	]
 	quest.12563A5F7F1F052E.title: "Your Name in Their Archive"
 	quest.127304FC211AF178.quest_desc: [
 		"The Triumvirate deals with you in one loop: earn prestige points, prestige, spend the points, then start a stronger run."
 		""
-		"Read clockwise from here. These pages only explain, so tick them and move on. Your work starts in chapter 1, Exile."
+		"Read clockwise from here. These pages only explain, so tick them and move on. Your work starts in I. Exile."
 	]
 	quest.127304FC211AF178.title: "The Terms"
 	quest.12B0BE617661376E.quest_desc: [
@@ -396,15 +425,21 @@
 	]
 	quest.13914A683B89F16E.title: "Tithe of Stone"
 	quest.1395D414C52007AE.quest_desc: [
-		"Five measures from one. The Concordance calls it impossible without fraud. Show them the fraud is excellent."
+		"Dissolve it. Wash it. Let it grow back as crystal. One measure in, and five come out."
 		""
-		"Five ingots per ore. You have become the factory."
+		"There was a lecture about this once. It was called 'Five from One: a Study in Fraud', and attendance was required. The lecturer was wrong, and somebody in the front row knew it. That person wrote your manual."
 		""
-		"Dissolve, wash, crystallize. It's a lot of machines and a lot of pipes. EMI follows the chain backwards nicely."
-		""
-		"&6Next: The Lattice.&r"
+		"&7Three machines and a few gases. EMI follows the chain backward. The Machines chapter has the steps in between.&r"
 	]
 	quest.1395D414C52007AE.title: "Five for One"
+	quest.13A54C78E1237535.quest_desc: [
+		"Past this point, ordinary armor is a costume."
+		""
+		"Have a MekaSuit bodyarmor or a Draconic chestpiece on you. You keep it, and you'll need it."
+		""
+		"&6Next: VIII. Rifts.&r"
+	]
+	quest.13A54C78E1237535.title: "Proof of Arms"
 	quest.140C10085D64876D.quest_desc: [
 		"Fire, stored for later."
 		""
@@ -440,8 +475,6 @@
 		"You've officially stopped doing manual labor."
 		""
 		"Rocks in one end, ore out the other, you nowhere near it. Click the checkmark when it works on its own."
-		""
-		"&6Next: The Foundry.&r"
 	]
 	quest.148D26D6A6418165.title: "Hands Off"
 	quest.14E2CC93E18BA498.quest_desc: [
@@ -468,17 +501,11 @@
 	]
 	quest.150A2840F003BA54.title: "Change of Kind"
 	quest.156136EC279BD56C.quest_desc: [
-		"What you took from the Guardian was never meant to be held. The Triumvirate wants it anyway."
+		"Something else was here before the worlds were. It is far out in the dark, it has a shape because it chose one, and it has noticed that you are making more."
 		""
-		"It lives on its own island in the End, very far out. Fly far. Then a bit further."
+		"The Founder's notes call it the Guardian. They do not say what it guards. Go and ask."
 		""
-		"Bring a full, charged MekaSuit, or a Wyvern or Draconic chestpiece with shield and energy modules. Without energy the shield never fills, and filling takes a while. Normal armor does nothing. Add flight, a bow or a strong weapon, and spare power."
-		""
-		"Crystals first. They heal and protect it. A crystal only cracks for 10 seconds after the Guardian's own fire hits it: stand by one, step aside, then hit it. Chaotic weapons skip the wait. It can bring crystals back, so keep going."
-		""
-		"The laser takes health directly and no suit stops it. When it charges, get behind something solid."
-		""
-		"Its shield is huge, so this takes a while. After it dies, break the chaos crystal for the shards and get away at once: the island blows up."
+		"&7It lives in the End, very far out. Wear a full, charged MekaSuit or a Draconic or Wyvern chestpiece with shield and energy modules, and let the shield fill first. Crystals first: one only cracks for 10 seconds after the Guardian's own fire hits it, so stand by it, step aside, then hit it. No suit stops the laser, so get behind something solid when it charges. When it dies, break the chaos crystal for the shards and leave at once: the island blows up.&r"
 	]
 	quest.156136EC279BD56C.title: "Chaos Guardian"
 	quest.156CDB4BC3C6BA80.quest_desc: [
@@ -487,6 +514,14 @@
 		"It builds from blocks in your inventory and runs on power."
 	]
 	quest.156CDB4BC3C6BA80.title: "Building Gadget"
+	quest.160B668CC82D54E3.quest_desc: [
+		"The Great Work is the story path, nine parts long. It is the only thing you have to play or read. The text in white is the story: read it out loud to your team. The gray line says what to do."
+		""
+		"Each part ends in a letter, and the next part also waits for a Proof. Proofs are at the end of the goal chapters: Resources, Machines, Power, Storage and Gear. In those, pick the mod you like and skip the rest."
+		""
+		"Everything else in this book is optional."
+	]
+	quest.160B668CC82D54E3.title: "The Path and the Proofs"
 	quest.1674638470FBD7E3.quest_desc: [
 		"Eight nether stars. Farm the crop or farm the Wither."
 		""
@@ -495,9 +530,13 @@
 	]
 	quest.1674638470FBD7E3.title: "Eight Stars"
 	quest.16E2FD96D98E9CF7.quest_desc: [
-		"Not from the Concordance. A page in the Founder's hand, kept by the Triumvirate until you could kill a Wither. 'If they call you back, they are afraid of you. If they do not call, make them. Either way you will have to choose what the fire is for.'"
+		"The Triumvirate hands you a sealed page. 'We were told to keep this,' the eldest says, 'until somebody came back from down there.' It is in the Founder's hand."
 		""
-		"Read it, then tick it."
+		"'You will have had letters by now. If they are kind to you, they are afraid of you. Sooner or later they will offer you the way home, and it will be a real offer, and you will want it. I will not tell you what to say. But decide what the fire is for before you decide who may stand beside it.'"
+		""
+		"&7Read it, then tick it.&r"
+		""
+		"&6Next: the Proof of Arms, in Gear. It opens VIII. Rifts.&r"
 	]
 	quest.16E2FD96D98E9CF7.title: "The Founder's Page"
 	quest.18CB655A64483FE1.quest_desc: [
@@ -519,11 +558,11 @@
 	]
 	quest.190F65F7F67CD23E.title: "Let It Build Itself"
 	quest.1919BE58AF5DC635.quest_desc: [
-		"Crystal that remembers what you put in it. The Lattice is grown, not built."
+		"In the sand there is a pale crystal that hums when you talk near it. Say something, wait, and hold it to your ear."
 		""
-		"Rocks that glow. Science says they're useful."
+		"It isn't an echo. Echoes fade. This one still has your words in the morning."
 		""
-		"It's a crop, of course. One parent comes from the Nether side of things, the other from the sand."
+		"&7Sift sand, or breed the crop.&r"
 	]
 	quest.1919BE58AF5DC635.title: "Certus Quartz"
 	quest.1A227C1B33D15C44.quest_desc: [
@@ -550,13 +589,19 @@
 	]
 	quest.1A8496088E00668B.title: "Fruit of One Tree"
 	quest.1AFADDB9968699DF.quest_desc: [
-		"The quartermaster's draft, never posted: 'We took hens, hives and what was in our own heads. Which of these would you like back?' The Triumvirate has crossed out the question and written: do not give them ideas."
+		"The quartermaster has drafted an answer to the white letter. It was never posted. Read it out properly."
 		""
-		"Read it, then tick it."
+		"'We took some hens, some hives, and what was in our own heads. Which of these would you like back?'"
+		""
+		"Under it, in the handwriting of the Triumvirate, the three who lead what is left of the Ninth: 'Do not send this. Do not give them ideas. Build faster.'"
+		""
+		"&7Read it, then tick it.&r"
+		""
+		"&6Next: the Proof of Motion, in Machines. It opens IV. The Foundry.&r"
 	]
 	quest.1AFADDB9968699DF.title: "An Answer Not Sent"
 	quest.1C876D05315E251B.quest_desc: [
-		"The envoy counts, stops, and counts again. Then offers three seats in the Concordance. The Triumvirate declines all three without looking at each other."
+		"Meridian offers three seats in the Concordance, then six, then all of them. The Triumvirate declines without looking at each other. The last lamp in the great hall is already flickering."
 		""
 		"The offer, and the answer. Tick it when you're ready."
 	]
@@ -616,11 +661,11 @@
 	]
 	quest.207368A731770CFB.title: "Hot Pot"
 	quest.20A9985FCD542801.quest_desc: [
-		"Matter that hums. Every theory the faction has about the Great Work starts with it."
+		"The dust it leaves behind is purple, and it is warm, and it stays warm. You keep a pinch of it in a jar, and in the night the jar lights up the room."
 		""
-		"Purple metal from the End."
+		"Every theory the Ninth ever had about the Great Work begins with a metal nobody had seen. Here it is."
 		""
-		"Mining it means going back to the End. Breeding it means not doing that."
+		"&7The dragon drops the dust. The crop grows more of it.&r"
 	]
 	quest.20A9985FCD542801.title: "Draconium"
 	quest.20F0ABE18B234885.quest_desc: [
@@ -628,17 +673,19 @@
 	]
 	quest.20F0ABE18B234885.title: "Gravel in Reserve"
 	quest.2130818BF3BCBF14.quest_desc: [
-		"Twelve eyes to open a door. The Athanor prefers not to say where the eyes look."
+		"There was a gate, long ago. The Concordance had it filled with stone and built a tax office on top."
 		""
-		"Twelve eyes, all staring at you. Creepy."
+		"But a gate is only an agreement between two places, and the book remembers the terms. Twelve eyes. Give them up, and it will open the way for you."
 		""
-		"There are no strongholds out here, so there's no portal to find. Give the eyes to the book and it'll open the way for you. Pearls come from endermen, and endermen love dark places."
+		"&7The book takes twelve Eyes of Ender. There is no portal to look for.&r"
 	]
 	quest.2130818BF3BCBF14.title: "Twelve Eyes"
 	quest.21471CCCBD157330.quest_desc: [
-		"Every world the faction makes leaves a little of itself on your boots. The Concordance never stayed anywhere long enough to notice."
+		"Every world you make leaves a little of itself on your boots. The Concordance never stayed anywhere long enough to notice."
 		""
-		"Worldsalt comes from time spent in a world you made with RFTools Dimensions: one for every 5 minutes, for each player there. Standing around counts. Nothing else makes it, and EMC cannot."
+		"Sweep it up. A world gave you that."
+		""
+		"&7One Worldsalt for every 5 minutes in a world you made, for each player there. Standing around counts. Nothing else makes it.&r"
 	]
 	quest.21471CCCBD157330.title: "Salt of Other Worlds"
 	quest.2161E4BA59946777.quest_desc: [
@@ -648,9 +695,11 @@
 	]
 	quest.2161E4BA59946777.title: "Purification Chamber"
 	quest.21925FF6DE9FB768.quest_desc: [
-		"Coal, but cooked. It's an upgrade, trust me."
+		"It takes a long time, and there is nothing to do but sit by it. So sit by it."
 		""
-		"Feed the oven and go do something else for a while. It also makes a gross byproduct you might want later."
+		"Someone tells the story of the night of the arrests. Someone else tells it differently. By the time the oven is done, you have agreed on which parts were true."
+		""
+		"&7Coal goes in the oven. Keep the creosote, a later turn-in wants it.&r"
 	]
 	quest.21925FF6DE9FB768.title: "Coal Coke"
 	quest.223452A0AD8DA2F3.quest_desc: [
@@ -660,7 +709,7 @@
 		""
 		"You've got water and you've got lava. You know what to do. Click the checkmark when the rocks keep coming."
 		""
-		"&6Next: Ore from Dust.&r"
+		"&6Next: II. First Metal.&r"
 	]
 	quest.223452A0AD8DA2F3.title: "Infinite Rocks"
 	quest.2290EFAF1F644A1A.quest_desc: [
@@ -736,11 +785,11 @@
 	]
 	quest.28DE9CBA973EBEDE.title: "Salt, the Body"
 	quest.29100D3A78AACD69.quest_desc: [
-		"The Athanor's sieves were famous once. This is how they were strung."
+		"The Ninth Athanor was famous for its sieves. The weavers were taken in the first night of the arrests, and the pattern went with them."
 		""
-		"Now the gravel starts coughing up the good stuff."
+		"You remember enough of it. The new mesh sings a little when you shake it, and red dust and blue stone start turning up in the tray."
 		""
-		"A better mesh means better loot. Keep an eye out for anything glittery."
+		"&7An iron mesh or better. Better meshes find better things.&r"
 	]
 	quest.29100D3A78AACD69.title: "Iron Mesh"
 	quest.2950EAD9D092F3D8.quest_desc: [
@@ -781,17 +830,19 @@
 	]
 	quest.2A2983E5EA06A014.title: "Smash"
 	quest.2A89661132E28CA4.quest_desc: [
-		"One Chaotic Core was an achievement. The recipe wants four."
+		"What the Guardian left behind won't hold a shape, unless four of you agree on one."
 		""
-		"The Guardian is not the only one of its kind."
+		"Agree on one."
+		""
+		"&7Four Chaotic Cores. There is more than one Guardian.&r"
 	]
 	quest.2A89661132E28CA4.title: "Four Hearts of Chaos"
 	quest.2AED3FB9C4DAE8A5.quest_desc: [
-		"The Refinery's first chamber. More from less is the whole argument with the Concordance."
+		"One measure of ore goes in. Two come out."
 		""
-		"Two ingots per ore. The first rung on the ladder."
+		"You check the scales. You check them again with somebody else reading the numbers. The first law they teach in Meridian is that you never get out more than you put in. It took you one afternoon to break it."
 		""
-		"Ore goes in, something better comes out. Put the result in a furnace."
+		"&7Ore in, dust out, then a furnace. It needs power.&r"
 	]
 	quest.2AED3FB9C4DAE8A5.title: "Enrichment Chamber"
 	quest.2B264995D8DA71A1.quest_desc: [
@@ -837,7 +888,7 @@
 	]
 	quest.2C678BDE14BDA99A.title: "Iron Grows on Trees Now"
 	quest.2C91470C4B3643F8.quest_desc: [
-		"A key opens one chapter's Dispensation for every later run. Keys cost 2 to 8 points."
+		"A key opens one Dispensation for every later run. Keys cost 2 to 8 points."
 	]
 	quest.2C91470C4B3643F8.title: "Chapter Keys"
 	quest.2CAC839704610473.quest_desc: [
@@ -875,11 +926,11 @@
 	]
 	quest.2F94B6609401A9F1.title: "Under Seal"
 	quest.2FFB22C0A92AC872.quest_desc: [
-		"In the Refinery nothing is wasted: one measure of ore goes in and five come out. The Triumvirate calls that the minimum."
+		"There is a metal that Meridian's maps leave out. Not by mistake. Where it should be, someone has scraped the ink off with a knife."
 		""
-		"A metal nobody had heard of before Mekanism."
+		"Below the bottom of the world the stone turns dark, and the blue-gray flecks are in it. You sift until your hands ache, and then you know what they were hiding."
 		""
-		"Rocks change the deeper you go. A cobble generator below the bottom of the world makes something darker, and that's worth sifting. Breeding it means you never have to again."
+		"&7Cobblestone made below Y 0 comes out as deepslate. Crush it and sift it.&r"
 	]
 	quest.2FFB22C0A92AC872.title: "Osmium"
 	quest.3025E0161DCE44A1.quest_desc: [
@@ -891,9 +942,11 @@
 	]
 	quest.3025E0161DCE44A1.title: "Awakened Draconium"
 	quest.3054E52D93CA7854.quest_desc: [
-		"The box every Mekanism machine lives in."
+		"Build the box first. Steel for the walls, glass for the window, and the metal that isn't on the map to hold it all together."
 		""
-		"Steel from your blast furnace, glass, your new favorite metal, and a chunk of serious engineering."
+		"It is empty, and it hums already. Whatever you put into it is going to work."
+		""
+		"&7Every Mekanism machine starts with one of these.&r"
 	]
 	quest.3054E52D93CA7854.title: "Steel Casing"
 	quest.30638276005CB286.quest_desc: [
@@ -908,6 +961,16 @@
 		"You will never be short of stone again."
 	]
 	quest.30CFC3CED892F1CA.title: "Too Many Rocks"
+	quest.30D2E542181FE99A.quest_desc: [
+		"Under the table, where the envoy can't see it, one of the Triumvirate slides you a second candle. This one burns violet."
+		""
+		"'They have a world of their own, you know. Meridian. It is held up by a measure of Quintessence, and it's not even a large one. If this team had more than that...'"
+		""
+		"The sentence is not finished. It doesn't need to be."
+		""
+		"&7One of you must hold 2,000,000 Quintessence. It is checked, not taken. Then tick the box to end the Concordance.&r"
+	]
+	quest.30D2E542181FE99A.title: "????"
 	quest.312C4D270A43FC73.quest_desc: [
 		"The Concordance's crowns are made of it. So was the lock on your cell."
 		""
@@ -927,9 +990,11 @@
 	]
 	quest.31CA2D20DFC4EA0A.title: "III. The Evoker Fort"
 	quest.31FE94E8F549FF81.quest_desc: [
-		"A star, packed in the dust of places that did not exist until you asked."
+		"A star, packed in the dust of places that did not exist until you asked for them. Four of these, one for each corner of the Work."
 		""
-		"Eight Worldsalt around a nether star make one Worldheart. The Creative Energy Cell takes four."
+		"Hold one long enough and you'll feel tides."
+		""
+		"&7Eight Worldsalt around a nether star. You need 32 Worldsalt in all.&r"
 	]
 	quest.31FE94E8F549FF81.title: "Four Worldhearts"
 	quest.322C27C0B5218967.quest_desc: [
@@ -950,11 +1015,11 @@
 	]
 	quest.3340D7DB0FB3F9F8.title: "Walls for a Hall"
 	quest.348E1A34C8F66CED.quest_desc: [
-		"Real steel. Somewhere, a very old alchemist almost approves."
+		"It comes out white, then orange, then the color of a storm. You hit it, and it rings, and it does not bend."
 		""
-		"Iron, coke, and a bit of patience."
+		"They built walls out of this so that people like you would stay on one side of them. Now you have some of your own."
 		""
-		"It's slow. Bring a book. Not that one, you've read that one."
+		"&7Iron and coal coke in the blast furnace.&r"
 	]
 	quest.348E1A34C8F66CED.title: "Steel"
 	quest.34A8829F69B40EFB.quest_desc: [
@@ -964,11 +1029,11 @@
 	]
 	quest.34A8829F69B40EFB.title: "No More Ladders"
 	quest.34D21B3F4CD59637.quest_desc: [
-		"The foundries of the Athanor went cold on the day of the sentence. Relight one."
+		"The foundries of the Ninth went cold on the day of the sentence. People say you could hear it across the city, a long tick, tick, tick, as the bricks shrank."
 		""
-		"A big brick cube. It does not make cookies."
+		"Lay new ones. Twenty-seven, square and tight. Then light a fire that no one in Meridian gave you permission to light."
 		""
-		"The manual has the layout. You'll need a lot of bricks."
+		"&7The manual has the layout.&r"
 	]
 	quest.34D21B3F4CD59637.title: "Coke Oven"
 	quest.34F5A843C1D23A0F.quest_desc: [
@@ -1027,11 +1092,11 @@
 	]
 	quest.38A9D2818280BD29.title: "Redstone"
 	quest.38ADD6B37A3594A7.quest_desc: [
-		"The last table the Athanor will ever need. Or so it has said about every table."
+		"Nine rows of nine. It takes all of you to carry it in, and when it's down, the floor settles a little."
 		""
-		"Nine by nine. Your desk was never going to cut it."
+		"Leave the middle empty. Everything else goes around it."
 		""
-		"Only the biggest Extended Crafting table will do."
+		"&7The biggest Extended Crafting table. The smaller ones, and their ingots, are in Machines.&r"
 	]
 	quest.38ADD6B37A3594A7.title: "A Table Big Enough"
 	quest.39633212D667D894.quest_desc: [
@@ -1043,15 +1108,23 @@
 	]
 	quest.39633212D667D894.title: "First Wand"
 	quest.396A4EA79D489A55.quest_desc: [
-		"The last white letter is short. 'You have made worlds. We cannot pretend you have not. An envoy will come when your Work is finished, and will count it. Be worth a pardon.' Underneath, in violet ink, a Triumvir has added: or worth more."
+		"The last white letter is short."
 		""
-		"Read it, then tick it."
+		"'You have made worlds. We cannot pretend that you have not. When your Work is finished, an envoy will come to this team and hear what you have to say. Meridian's doors can be opened. Be worth opening them for.'"
+		""
+		"Underneath, in violet ink, one of the Triumvirate has added two words. 'Or don't.'"
+		""
+		"&7Read it, then tick it.&r"
+		""
+		"&6Next: the Proof of the Sun, in Power. It opens IX. Magnum Opus.&r"
 	]
 	quest.396A4EA79D489A55.title: "The Last Offer"
 	quest.3972B483211082B8.quest_desc: [
-		"Sixteen blocks of very expensive glitter."
+		"It looks like frozen lightning, and it cuts like it too. Sixteen blocks, for the inner wall."
 		""
-		"Make the ingots while you're away doing something else."
+		"The glassmakers of Meridian spend a lifetime on one window of this. Try not to feel sorry for them."
+		""
+		"&7Extended Crafting. Leave it running while you do something else.&r"
 	]
 	quest.3972B483211082B8.title: "Sixteen Crystals"
 	quest.39A3B3F073B69613.quest_desc: [
@@ -1086,11 +1159,11 @@
 	]
 	quest.3A0369B879203EBB.title: "The Endless Tithe"
 	quest.3A1BFFDF85EB4FB7.quest_desc: [
-		"Steel built the Concordance's walls. Time the Athanor had some of its own."
+		"Wrapped in oilcloth, at the bottom of a crate nobody packed: an engineer's manual. Every margin is full of notes in a small, hurried hand."
 		""
-		"RTFM. Seriously."
+		"The last note says: 'If you are reading this, they got me and not the book. Good. Start with the ovens.'"
 		""
-		"Every machine in this chapter is in the Engineer's Manual, with pictures. It's a good book."
+		"&7Every machine in this part is in the manual, with pictures.&r"
 	]
 	quest.3A1BFFDF85EB4FB7.title: "Read the Manual"
 	quest.3A8B3647A52FB2F6.quest_desc: [
@@ -1110,9 +1183,11 @@
 	]
 	quest.3AF4E21E7A622029.title: "Stop Clicking Crops"
 	quest.3B7E9F0CBBFDC497.quest_desc: [
-		"Prints circuits. Very high tech."
+		"A crystal that remembers is only a curiosity. A crystal you can write on is a mind."
 		""
-		"It's built around a Mekanism casing, so no skipping ahead. Press the AE2 Guide key while hovering over anything AE2 and it'll tell you more than you wanted to know."
+		"The Concordance has scribes for this, four hundred of them, in a hall with no windows. You have a machine the size of a barrel. It does not get tired, and it does not report to anyone."
+		""
+		"&7Hover over anything from AE2 and press the guide key to read more.&r"
 	]
 	quest.3B7E9F0CBBFDC497.title: "Inscriber"
 	quest.3BED08094D020C6F.quest_desc: [
@@ -1127,8 +1202,6 @@
 		"Diamonds, farmed. Took a while, huh."
 		""
 		"Gold plus the hardest block you can make with a bucket. It wants the best dirt you can make."
-		""
-		"&6Next: The Athanor.&r"
 	]
 	quest.3DCBDB08B90C2321.title: "Diamonds, Farmed"
 	quest.3DCFE55AA1A2A325.quest_desc: [
@@ -1171,11 +1244,13 @@
 	]
 	quest.40A13064C9817928.title: "Windows for a Hall"
 	quest.40E2EF55C70C7B7E.quest_desc: [
-		"The work is done. Power without end, made by people they threw away."
+		"Everything goes in. For a moment there is no sound at all, on any world."
 		""
-		"That's the book. Infinite power, from one tree and some dirt."
+		"Then it is lying there, no bigger than a lantern. It is warm. It will be warm forever. You had one tree and some dirt, and they said it couldn't be done."
 		""
-		"One last recipe on the biggest table. It wants a little of everything. You did it. Nice work."
+		"The envoy puts down the pen. 'Then there's only one question left,' the envoy says."
+		""
+		"&7The last recipe, on the nine by nine table. After this you choose how it ends. The first of the two doors you finish closes the other for this run.&r"
 	]
 	quest.40E2EF55C70C7B7E.title: "Unlimited Power"
 	quest.40F42E79867B0CAF.quest_desc: [
@@ -1197,7 +1272,7 @@
 	]
 	quest.41DDF6384AE8A872.title: "Goggles"
 	quest.420182F2EE235F64.quest_desc: [
-		"Opens if the Work is more than a pardon can hold."
+		"Opens once your team ends the Concordance."
 	]
 	quest.420182F2EE235F64.title: "A Violet Door"
 	quest.42B04E1073B0CD74.quest_desc: [
@@ -1231,13 +1306,15 @@
 	quest.43BDEF5215EE2D70.quest_desc: [
 		"The Athanor goes dark, except for one flame in a jar on the quartermaster's shelf. It is against the rules. Nobody reports it."
 		""
-		"The end of the returned road. There is another, if you come back with more."
+		"The end of the returned road. There is another, in a later run."
 	]
 	quest.43BDEF5215EE2D70.title: "One Flame"
 	quest.43CDFE0D36955627.quest_desc: [
-		"Squish."
+		"The Concordance stamps its seal on every sheet of metal it makes, so that no one forgets who made it."
 		""
-		"Ingots go in, plates come out. It needs something underneath to press on."
+		"Your press comes down with a noise like a door closing. The sheet under it is blank. Leave it that way."
+		""
+		"&7It needs a depot or a basin two blocks below it.&r"
 	]
 	quest.43CDFE0D36955627.title: "Press"
 	quest.44A31B3BDD61205F.quest_desc: [
@@ -1311,11 +1388,11 @@
 	]
 	quest.4A1D7E04A792CF08.title: "Chemical Injection"
 	quest.4A558E349A316F4E.quest_desc: [
-		"The old aqueducts turned a thousand of these. Start with one."
+		"Water falls, the wheel groans, and then it goes round. That's all. It goes round, and nobody is pushing it."
 		""
-		"Spinny thing go round."
+		"One of you laughs. It is the first time since the sentence was read."
 		""
-		"Water makes it spin, shafts and cogs carry the spin. Ponder (hold W) shows you how."
+		"&7Water turns the wheel. Shafts and cogwheels carry the turning.&r"
 	]
 	quest.4A558E349A316F4E.title: "The Athanor Turns"
 	quest.4A69185969BDB2AE.quest_desc: [
@@ -1331,9 +1408,11 @@
 	]
 	quest.4A6C1B9CB0C4A205.title: "Wiring It Up"
 	quest.4A900E1AE879AECA.quest_desc: [
-		"Twenty blocks. The dragon sends its regards."
+		"The dragon's metal sleeps until it is given a reason to wake. You need twenty blocks of it wide awake."
 		""
-		"Fusion crafting, over and over. Automate what feeds it."
+		"Don't leave them stacked in the dark together. They talk."
+		""
+		"&7Fusion crafting, many times over. The first one is in Gear.&r"
 	]
 	quest.4A900E1AE879AECA.title: "The Dragon's Share"
 	quest.4B3357330892FEBF.quest_desc: [
@@ -1342,8 +1421,6 @@
 		"The big one. Your power bill will notice."
 		""
 		"Biggest build in the manual so far, and it eats electrodes. Click the checkmark when it makes something."
-		""
-		"&6Next: The Refinery.&r"
 	]
 	quest.4B3357330892FEBF.title: "Arc Furnace"
 	quest.4B6536CECB611480.quest_desc: [
@@ -1353,9 +1430,11 @@
 	]
 	quest.4B6536CECB611480.title: "Burning Gas"
 	quest.4C01183E8773242E.quest_desc: [
-		"Finally, buckets."
+		"The first ingot comes out crooked and gray. Nobody in the great hall would put it on a shelf."
 		""
-		"Ore pieces, ore chunks, ingots. Patience is a resource too."
+		"Pass it around anyway. Everyone should hold it once. An hour ago this was gravel, and the people who judged you said it would stay gravel."
+		""
+		"&7Four ore pieces make a chunk. Chunks go in a furnace.&r"
 	]
 	quest.4C01183E8773242E.title: "Iron"
 	quest.4C1665C837378868.quest_desc: [
@@ -1371,7 +1450,7 @@
 	]
 	quest.4C32DCC68D14AD7B.title: "A Hen That Lays Iron"
 	quest.4C34C5A9142F5228.quest_desc: [
-		"The white lights over the great hall turn violet one by one. There are four thrones now. The fourth is yours, and it is warm."
+		"Where Meridian was, there is a quiet place with no stars in it. In the hub of the exiles there are four thrones now. The fourth is yours, and it is warm."
 		""
 		"The end of the replaced road."
 	]
@@ -1411,15 +1490,19 @@
 	]
 	quest.4CC1DA094CB2683A.title: "Pockets With Opinions"
 	quest.4CC4DD705132BF8A.quest_desc: [
-		"Science time."
+		"What makes a world a world? The Ninth had been asking for three hundred years when the soldiers came up the stairs."
 		""
-		"Learn about the world, then turn what you learned into dimlets. The Technology Guide explains it."
+		"You set the last of its questions into a machine, and go to bed. In the morning the machine has an answer, and four new questions."
+		""
+		"&7The Researcher learns from items. The workbench turns what it learned into dimlets. The RFTools guide explains both. Its machine frame is in Machines.&r"
 	]
 	quest.4CC4DD705132BF8A.title: "Research"
 	quest.4CDD192F34DCE968.quest_desc: [
-		"Three spooky heads. Collect them all."
+		"The fortress was a prison once. The guards are still on duty. No one ever came to tell them it was over."
 		""
-		"Wither skeletons hang out in fortresses. Or, you know, there's probably a crop for that."
+		"You need three of them. Try not to think about what they did to be sent here. They may have made metal without a mine."
+		""
+		"&7Wither skeletons in the fortresses drop them, rarely. Looting helps.&r"
 	]
 	quest.4CDD192F34DCE968.title: "Three Skulls"
 	quest.4D09D8358DBFAAF1.quest_desc: [
@@ -1437,13 +1520,11 @@
 	]
 	quest.4D1AF2931BD6E782.title: "Energizing Orb"
 	quest.4D1D4E206C50F7C4.quest_desc: [
-		"The Lattice: every item you own, held as light in crystal. The Concordance has one. Yours is newer."
+		"The last cable clicks in, and the dark screen fills with everything you own. Every ingot, every seed, the crooked first piece of iron. All of it held as light."
 		""
-		"One terminal, everything you own. Feels good."
+		"They call it a Lattice. For two hundred years the Concordance has told the world that it has one. You have just built yours, and now you know what one looks like. And you know that the thing in Meridian's great hall is only a very large cupboard."
 		""
-		"A brain, a drive, a screen, and cables between them. The AE2 Guide walks through the first setup."
-		""
-		"&6Next: The Descent.&r"
+		"&7A controller, a drive with a cell in it, a terminal, and power.&r"
 	]
 	quest.4D1D4E206C50F7C4.title: "The Lattice Wakes"
 	quest.4D84340C545B9000.quest_desc: [
@@ -1464,9 +1545,11 @@
 	]
 	quest.4E1DA015F3C4A2E8.title: "The Dragon Hoard"
 	quest.4F3C75DD6E1D3124.quest_desc: [
-		"Little cards that make up a world."
+		"A card for the sky. A card for the ground. A card for the hour of the day at which it will always be. You write them the way other people write recipes."
 		""
-		"Start with blanks. You'll fill them in later."
+		"One of you holds up a blank one and asks what goes on it. Nobody has an answer. That is what is wonderful about it."
+		""
+		"&7Make the blanks first.&r"
 	]
 	quest.4F3C75DD6E1D3124.title: "Dimlets"
 	quest.4F6A7A8037696A2D.quest_desc: [
@@ -1483,9 +1566,11 @@
 	]
 	quest.4F9B565ACD5EF9A4.title: "10/10/10"
 	quest.504F80DB7D216741.quest_desc: [
-		"Zinc is the friend nobody asked for, but brass needs it."
+		"Brass is the metal of people who have time. Clocks, lenses, hinges that don't squeak. Exiles are not supposed to have any."
 		""
-		"Brass wants its mixing bowl hot. Not campfire hot. Blaze hot. Good thing you've got a roommate."
+		"When it pours, the whole island turns gold for a moment. You catch your own faces in it. You look less like prisoners than you did."
+		""
+		"&7Copper and zinc in a basin over a heated blaze burner.&r"
 	]
 	quest.504F80DB7D216741.title: "Brass"
 	quest.519B0BE445D0FC9E.quest_desc: [
@@ -1501,9 +1586,11 @@
 	]
 	quest.51A228CE36DF54ED.title: "One Door for Everything"
 	quest.51CF3A9745432676.quest_desc: [
-		"Please store it carefully."
+		"It weighs nothing, and nothing may touch it, and there must never be an argument in the same room as it."
 		""
-		"Mekanism's far end: waste in, the opposite of matter out."
+		"Put your calmest person in charge of this one."
+		""
+		"&7The far end of Mekanism: waste in, antimatter out.&r"
 	]
 	quest.51CF3A9745432676.title: "Antimatter"
 	quest.523788D4C64FAF8A.quest_desc: [
@@ -1513,9 +1600,15 @@
 	]
 	quest.523788D4C64FAF8A.title: "Gold"
 	quest.529D322843A83F02.quest_desc: [
-		"'We hear your furnaces are lit. There is room for a foundry inside our walls, and a title for whoever keeps it.' The Triumvirate passes the letter around twice. One of the three does not give it back for a long time."
+		"The second letter comes in heavier paper."
 		""
-		"Read it, then tick it."
+		"'We see the smoke of your furnace from our walls. It is good work. It should not be wasted on a rock. There is room for a foundry in Meridian, and a title for the team that keeps it. You need only say that you are sorry.'"
+		""
+		"The letter is addressed to you alone. Not to the faction. The Triumvirate reads it twice, and one of the three takes a long time to hand it back."
+		""
+		"&7Read it, then tick it.&r"
+		""
+		"&6Next: the Proof of Order, in Storage. It opens V. The Refinery.&r"
 	]
 	quest.529D322843A83F02.title: "A Kinder Letter"
 	quest.5451FFE32D279797.quest_desc: [
@@ -1543,11 +1636,11 @@
 	]
 	quest.5531A589C980629E.title: "Draw the Shape"
 	quest.554F44C18BDBF896.quest_desc: [
-		"Every discipline of the Athanor folded into one object. Don't drop it."
+		"Every craft of the Ninth in one object: the sieve, the wheel, the forge, the garden, the crystal, the dragon and the door."
 		""
-		"The last big ingredient."
+		"Everyone who made a part of it should put a hand on it. Then nobody drop it."
 		""
-		"It wants a little of everything you've done. The biggest table makes it."
+		"&7Made on the nine by nine table.&r"
 	]
 	quest.554F44C18BDBF896.title: "The Ultimate Catalyst"
 	quest.5589E42289DA6398.quest_desc: [
@@ -1570,6 +1663,16 @@
 		"Keep smashing. You'll be sifting all of it."
 	]
 	quest.5640B781181552D1.title: "A Pile of Rubble"
+	quest.565232A2D230E9A0.quest_desc: [
+		"The envoy lays a white candle on the table."
+		""
+		"'All twelve charges, struck out. Your names back on the wall. Meridian will open its gates to this team, and you can go home. You only have to put the fire down.'"
+		""
+		"It is a real offer. The Founder said it would be. Talk it over. Nobody else gets a say in this."
+		""
+		"&7Tick this to accept the pardon. Not ready? Leave both doors open and prestige: your Quintessence stays with you.&r"
+	]
+	quest.565232A2D230E9A0.title: "The Pardon"
 	quest.579F65F54F2215B3.quest_desc: [
 		"Either way round reaches the last shard and its chest."
 	]
@@ -1649,9 +1752,11 @@
 	]
 	quest.5BDD0C18DCA5ADCD.title: "I. The Mangrove Hut"
 	quest.5C70104A1C601A31.quest_desc: [
-		"Four stars, not the sky kind."
+		"Two stars, from two places nobody was meant to come back from."
 		""
-		"Extended Crafting again."
+		"You came back from both. Four times now."
+		""
+		"&7Extended Crafting.&r"
 	]
 	quest.5C70104A1C601A31.title: "Ender Stars"
 	quest.5C83CFB66FBDC49E.quest_desc: [
@@ -1672,8 +1777,6 @@
 		"Your first diamond came out of a pile of gravel. Don't think about it too hard."
 		""
 		"Keep sifting. It'll show up."
-		""
-		"&6Next: The Living Seed.&r"
 	]
 	quest.5D98E4F8A6EEA310.title: "Shiny"
 	quest.5DDFADC84C2BCE64.quest_desc: [
@@ -1687,11 +1790,21 @@
 	]
 	quest.5E243EDE8CBC9E8C.title: "Blackstone"
 	quest.5EBD18A2C5A0C832.quest_desc: [
-		"The coke oven's angrier cousin."
+		"This one is hotter. You can't look straight at it, and you can see it from the far end of the island."
 		""
-		"Hotter bricks, same idea. Check the manual."
+		"Which means that anyone who is watching can see it too. Let them."
+		""
+		"&7The manual has the layout.&r"
 	]
 	quest.5EBD18A2C5A0C832.title: "Blast Furnace"
+	quest.5F182B8FA2DB797A.quest_desc: [
+		"One charge says you lit a fire without a license. Light a bigger one."
+		""
+		"Place a Task Screen, right click it and pick this quest's task, then run a power cable into it. Any mod's power counts, and it adds up over time. At 200 FE per tick it takes about 42 minutes. At 2,000 it takes about 4."
+		""
+		"&6Next: VI. The Lattice.&r"
+	]
+	quest.5F182B8FA2DB797A.title: "Proof of Fire"
 	quest.5F75C4B9069ACCCB.quest_desc: [
 		"The art the Concordance teaches in year one, and forbade us on the way out."
 		""
@@ -1705,11 +1818,11 @@
 	]
 	quest.5FCAC87B81E8A18F.title: "Nether Star Crop"
 	quest.5FE477F1F1098F1D.quest_desc: [
-		"The forbidden instrument. It is the reason all of you are out here."
+		"They had one of these in the ninth tower. The Founder built it behind a bookcase and told four people. One of the four told Meridian."
 		""
-		"The machine that makes planets."
+		"This is the same machine. Same dials, same drawings. When you switch it on, it picks up counting where the old one stopped."
 		""
-		"Feed it dimlets and a lot of patience."
+		"&7It takes a wyvern core. Give it plenty of power before you start, more than you think.&r"
 	]
 	quest.5FE477F1F1098F1D.title: "A Door of Our Own"
 	quest.600BCFCF026C422D.quest_desc: [
@@ -1724,6 +1837,14 @@
 		"An upgrade item turns a placed generator into the next tier without breaking it."
 	]
 	quest.608919DD81246D9D.title: "Faster Rocks"
+	quest.60AB3B0006A81D37.quest_desc: [
+		"The way down is long and nothing grows there. Fill the stores before you go."
+		""
+		"Hand it in, from any source. Items are taken for good."
+		""
+		"&6Next: VII. The Descent.&r"
+	]
+	quest.60AB3B0006A81D37.title: "Proof of Abundance"
 	quest.611DBEFFFE7B7245.quest_desc: [
 		"A crafting table, but huge and slightly unhinged."
 		""
@@ -1749,15 +1870,19 @@
 	]
 	quest.626BCEE867A9BFB4.title: "The Only Seed You Can Craft"
 	quest.62B5B7CC58F091F7.quest_desc: [
-		"Hit things until they turn into machines. Engineering!"
+		"Steel is what Meridian's walls are made of. The Concordance never sold it, never taught it, and never once explained why."
 		""
-		"The handle's made of something you've been making a lot of lately. Build machines the way the manual shows, then give them a whack."
+		"You are about to find out how it's done. First you need something to hit it with."
+		""
+		"&7Build a machine the way the manual shows, then hit it with the hammer to finish it.&r"
 	]
 	quest.62B5B7CC58F091F7.title: "Engineer's Hammer"
 	quest.631CE268E45E65BC.quest_desc: [
-		"A block that is mostly other blocks."
+		"One metal from every craft you've learned, folded into each other until you can't tell them apart."
 		""
-		"EMI will show you the shopping list. Sit down first."
+		"In Meridian the orders don't even eat at the same table."
+		""
+		"&7Four Ultimate Blocks. EMI has the list. Sit down first.&r"
 	]
 	quest.631CE268E45E65BC.title: "The Ultimate Block"
 	quest.6366965A242C88A5.quest_desc: [
@@ -1766,6 +1891,14 @@
 		"Run out of power and the world goes with it. Plan ahead."
 	]
 	quest.6366965A242C88A5.title: "Feeding It"
+	quest.63C08C817D71CC70.quest_desc: [
+		"You can't build a refinery out of a pile. Show that you know where everything is."
+		""
+		"Finish either the Sophisticated Storage chain (Barrels) or the Tom's one, and have its controller or terminal on you. You keep it."
+		""
+		"&6Next: V. The Refinery.&r"
+	]
+	quest.63C08C817D71CC70.title: "Proof of Order"
 	quest.63C29F10AC65513F.quest_desc: [
 		"The same trick, further."
 		""
@@ -1773,11 +1906,11 @@
 	]
 	quest.63C29F10AC65513F.title: "Longer Reach"
 	quest.644E3F6318887088.quest_desc: [
-		"The Magnum Opus. The Concordance declared it impossible, which is usually how they describe things they didn't think of."
+		"The Magnum Opus. The Great Work. Power without end, in something you can carry. The Concordance has declared it impossible eleven times, which is a strange thing to do to something that can't be done."
 		""
-		"A dimension of your own and a dragon's chaos in your pocket. Good. Now the hard part."
+		"The Founder left a list. It is long. Read it out, all of it, and decide who takes what."
 		""
-		"Tick this when you're ready to start collecting."
+		"&7Tick this when you're ready to start collecting.&r"
 	]
 	quest.644E3F6318887088.title: "The Great Work"
 	quest.646ECEEB0B7B8EBC.quest_desc: [
@@ -1803,13 +1936,11 @@
 	]
 	quest.64D46A7C37F8CE98.title: "Begin Again"
 	quest.65F67254FB37FF12.quest_desc: [
-		"The first thing you've made that the Concordance couldn't copy."
+		"It beats. You wouldn't call it a heart if somebody asked you, but you hold it in both hands, and you put it down gently."
 		""
-		"Getting serious now."
+		"This is the first thing you have made that Meridian could not copy, even with the drawings."
 		""
-		"This one needs a souvenir from the dragon."
-		""
-		"&6Next: Rifts.&r"
+		"&7Fusion crafting. It takes a souvenir from the dragon.&r"
 	]
 	quest.65F67254FB37FF12.title: "Wyvern Core"
 	quest.661E313AF13F27D0.quest_desc: [
@@ -1825,11 +1956,11 @@
 	]
 	quest.67E33E004C977CF1.title: "Sulfur, the Soul"
 	quest.68EA18DAD19C4C69.quest_desc: [
-		"The Concordance kept the mines. The Athanor keeps sieves."
+		"The Concordance owns every mine there is. When it threw you out, it was sure that settled the matter: no mines, no metal, no more trouble from you."
 		""
-		"String was cute. Time to upgrade."
+		"It forgot what mountains are made of. You have been standing in crushed mountain for days. All you need is a finer net."
 		""
-		"A sharper mesh finds shinier things in gravel. Little pieces add up to something you can smelt."
+		"&7Any mesh from flint up. Sift gravel with it.&r"
 	]
 	quest.68EA18DAD19C4C69.title: "Flint Mesh"
 	quest.69116ED22D1B7B53.quest_desc: [
@@ -1877,9 +2008,11 @@
 	]
 	quest.6C32699C4DD6C4D3.title: "Mercury, the Spirit"
 	quest.6C6175AC0DB7A24C.quest_desc: [
-		"Tiny brains for your big computer."
+		"Three small plates. One knows what is true. One knows how much. One knows how things are built."
 		""
-		"The Inscriber needs presses, and no meteorites fall here. Craft them from Certus Quartz Essence: check EMI."
+		"Put them side by side on the table and the light in them starts to blink together. Nobody told them to do that."
+		""
+		"&7The four presses are crafted here, from steel plates and Certus Quartz. EMI has them.&r"
 	]
 	quest.6C6175AC0DB7A24C.title: "Processors"
 	quest.6C675D16C6F50B68.quest_desc: [
@@ -1900,15 +2033,21 @@
 	]
 	quest.6DD73FAFD1C2CF00.title: "Under Seal"
 	quest.6E7D0D0BE84036B7.quest_desc: [
-		"A white envelope, found on the island the first morning. 'To the apprentices of the Ninth Athanor. Your Founder misled you. Return what you took and the matter is closed. The Concordance is patient.' Nobody remembers taking anything."
+		"On the morning after the first iron, there is a white envelope on the grass. No footprints. No boat."
 		""
-		"The book keeps the faction's correspondence. A new letter appears as you progress. Click the checkmark once you've read it."
+		"'To the exiles on this island,' it says. 'You were misled by your Founder. Return what you took from Meridian, and the matter is closed. The Concordance is patient.'"
+		""
+		"You look at each other. Nobody remembers taking anything. But somebody over there has started counting your ingots."
+		""
+		"&7Read it, then tick it.&r"
+		""
+		"&6Next: the Proof of Plenty, in Resources. It opens III. The Athanor.&r"
 	]
 	quest.6E7D0D0BE84036B7.title: "The First Letter"
 	quest.6E95393715EF8330.quest_desc: [
 		"There was one rule nobody broke. Until now."
 		""
-		"Opens after the finale, when the envoy has given a verdict. The envoy leaves each of you an Athanor Sigil, which unlocks what makes something from nothing."
+		"Opens after the finale, once your team has chosen. The envoy leaves each of you an Athanor Sigil, which unlocks what makes something from nothing."
 	]
 	quest.6E95393715EF8330.title: "Behind the Sigil"
 	quest.6EA49059B20398E8.quest_desc: [
@@ -1926,9 +2065,11 @@
 	]
 	quest.6EFC1F8B234A8281.title: "Infusion Crystal"
 	quest.6F222BF5FBB523F5.quest_desc: [
-		"Four of the biggest batteries Powah sells."
+		"Light, squeezed until it's red, then squeezed some more. Set them down slowly."
 		""
-		"The Powah manual has the chain of crystals behind them."
+		"You started with a wheel in a stream."
+		""
+		"&7Four nitro energy cells from Powah.&r"
 	]
 	quest.6F222BF5FBB523F5.title: "Nitro"
 	quest.6F3B9384DE74D9E0.quest_desc: [
@@ -1936,9 +2077,15 @@
 	]
 	quest.6F3B9384DE74D9E0.title: "Gilded Rocks"
 	quest.6F4D9D0DD9091149.quest_desc: [
-		"A copy of the sentence, sent as a reminder. Twelve charges. The breeding of matter into living things. Five measures from one. The building of doors. 'Each may be forgiven,' says a note in the margin, 'if it is never done again.'"
+		"No envelope this time. A scroll, read aloud by whoever has the best voice for it."
 		""
-		"Read it, then tick it."
+		"'To this team, and to no other. Twelve charges. That you made metal without a mine. That you lit a fire without a license. That you made five of one. That you were told to stop, and did not.' It goes on. There are twelve, and you are proud of nine of them."
+		""
+		"At the bottom, in smaller letters: 'Each may be forgiven, if it is never done again.'"
+		""
+		"&7Read it, then tick it. It comes with a Task Screen: place it, right click it, pick the Proof of Fire's task, and run a power cable into it.&r"
+		""
+		"&6Next: the Proof of Fire, in Power. It opens VI. The Lattice.&r"
 	]
 	quest.6F4D9D0DD9091149.title: "The Twelve Charges"
 	quest.6F8079680B9A7080.quest_desc: [
@@ -2004,19 +2151,15 @@
 	]
 	quest.7282F25FB1CD05E3.title: "Tithe of Steel"
 	quest.729C578FA9A0A350.quest_desc: [
-		"A world the Concordance never charted and cannot tax. It is yours. The Triumvirate will say it is theirs."
+		"There is a door where there wasn't one. You go through it together, or not at all."
 		""
-		"You started on one tree. Now you're making planets."
+		"The ground is new. Nobody has ever stood on it, or named it, or taxed it. There are no footprints here except the ones behind you. Say something. It will be the first thing ever said in this world."
 		""
-		"Put the pieces together and build it. Step inside if you dare."
-		""
-		"Stay a while: every 5 minutes in a created world gives each player there one Worldsalt, which the finale needs."
-		""
-		"&6Next: Magnum Opus, once the Chaos Guardian falls.&r"
+		"&7A world costs power every second. If the power runs out, the world goes with it. Every 5 minutes here gives each of you one Worldsalt, and the finale needs a lot of it.&r"
 	]
 	quest.729C578FA9A0A350.title: "A World of Your Own"
 	quest.72E50EBB2603E6B7.quest_desc: [
-		"Opens if the envoy finds the Work worthy of pardon."
+		"Opens once your team accepts the pardon."
 	]
 	quest.72E50EBB2603E6B7.title: "A White Door"
 	quest.73ABDD82B3B8728E.quest_desc: [
@@ -2025,6 +2168,14 @@
 		"What it blows through changes what it does to items. Try water. Try lava. Try fire."
 	]
 	quest.73ABDD82B3B8728E.title: "Fans"
+	quest.73C38133B8A3CED7.quest_desc: [
+		"A fire needs feeding, and a faction needs proof that you can feed it. Bring the first real harvest, however you grew it."
+		""
+		"Hand it in: sieves, chickens or crops, it all counts. Items are taken for good."
+		""
+		"&6Next: III. The Athanor.&r"
+	]
+	quest.73C38133B8A3CED7.title: "Proof of Plenty"
 	quest.73C57459C195711E.quest_desc: [
 		"Sand and cactus."
 	]
@@ -2062,11 +2213,11 @@
 	]
 	quest.76280688BFEE270B.title: "Know Your Way"
 	quest.774AB65FFC3B9B1B.quest_desc: [
-		"They will tell you no exile has managed this. They are wrong, but not by much."
+		"Build it on the altar, step back, and don't run. That is all the advice there is."
 		""
-		"Don't fight it next to your base. Seriously."
+		"Every order in Meridian has a story of the team that tried this and didn't come home. The Concordance likes that story. Tonight you are going to ruin it."
 		""
-		"It blows up when it appears, so step back. It breaks blocks, and its skulls give you Wither: drink milk. Below half health arrows bounce off, so finish it with a sword. It has 450 health here."
+		"&7Fight it far from your base. It explodes when it appears. Milk cures its Wither effect. Under half health arrows bounce off, so finish it with a sword. It has 450 health here.&r"
 	]
 	quest.774AB65FFC3B9B1B.title: "The Wither"
 	quest.77AD48C7F50C235A.quest_desc: [
@@ -2097,13 +2248,11 @@
 	]
 	quest.78F893527D93FE5D.title: "Pipes"
 	quest.796511A11EE85F17.quest_desc: [
-		"An edge of the world the Concordance fenced off. Nobody sent you a key, so you made one."
+		"A pale island under a sky with nothing in it. No wind. No stars. This is the edge that Meridian fenced off, and there is no fence here. They lied about that too."
 		""
-		"Into the void. Fitting, really."
+		"Far away, on black wings, something turns its head."
 		""
-		"Twelve eyes opened the way. From now on, type /end in the Overworld. Every trip costs 4 ender pearls."
-		""
-		"There's a little shrine at the edge of the landing platform. Step into it to go home. Or you could just die. Your call."
+		"&7Type /end in the Overworld. Each trip costs 4 ender pearls. The shrine at the edge of the platform takes you home.&r"
 	]
 	quest.796511A11EE85F17.title: "The End"
 	quest.79C0AF9309FBAA2C.quest_desc: [
@@ -2143,9 +2292,11 @@
 	]
 	quest.7B30668AE27BD9E9.title: "IV. The Ice Spider Den"
 	quest.7B4173595DAD5D13.quest_desc: [
-		"Four cubes that hold a silly amount of power."
+		"Four cubes, and enough power in them to light Meridian for a year."
 		""
-		"Upgrade your way up from the basic one."
+		"You could just switch them on and look at them. Somebody always suggests that."
+		""
+		"&7Upgrade your way up from the basic one.&r"
 	]
 	quest.7B4173595DAD5D13.title: "The Ultimate Cube"
 	quest.7B881D7262B48D29.quest_desc: [
@@ -2350,9 +2501,11 @@
 	reward.20061C93286DF085.title: "The Transmutation Lab can teach: Beasts"
 	reward.20F56A98D366C7FA.title: "Prestige points: 3"
 	reward.21255FC948769AED.title: "2,000 Quintessence"
+	reward.2166F4CC7D4B8EB5.title: "6,000 Quintessence"
 	reward.21A762650F5E46EE.title: "4,000 Quintessence"
 	reward.21B643EC427E0D1D.title: "The Transmutation Lab can teach: Draconium"
 	reward.21D7823492CFDD23.title: "1,500 Quintessence"
+	reward.21E8FA51FD9D360E.title: "12,000 Quintessence"
 	reward.21FA3D7A15687D7D.title: "The Transmutation Lab can teach: The Hearth"
 	reward.223329EF627BC592.title: "12,000 Quintessence"
 	reward.224A1152207F0714.title: "4,000 Quintessence"
@@ -2433,15 +2586,17 @@
 	reward.3C72EBAEBD8DE42C.title: "4,000 Quintessence"
 	reward.3CB94862F2C8F597.title: "Prestige points: 1"
 	reward.3CEA93249DF3C945.title: "1,200 Quintessence"
+	reward.3DAC7BC5591A65CD.title: "10,000 Quintessence"
 	reward.3DB185ECC3B48DC2.title: "4,000 Quintessence"
 	reward.3DDB7457D2D1E987.title: "4,000 Quintessence"
 	reward.3DE9AA9552108F96.title: "6,000 Quintessence"
 	reward.3DF9936B486B0217.title: "3,000 Quintessence"
 	reward.3E0531AA601DFCF1.title: "4,000 Quintessence"
+	reward.3E4173CDD3F77378.title: "20,000 Quintessence"
 	reward.3E4D7B35A9DE8C63.title: "4,000 Quintessence"
 	reward.3E9DC453831AD8A8.title: "500 Quintessence"
 	reward.3EA8795A80CC519E.title: "Prestige points: 2"
-	reward.3F94FC908DD4E8C9.title: "20,000 Quintessence"
+	reward.3F55B00FC8264504.title: "The Concordance takes you back"
 	reward.3FCDE263ECFE489B.title: "4,000 Quintessence"
 	reward.403980DEDEFA3BCA.title: "Prestige points: 2"
 	reward.4138F9554E01D141.title: "The Transmutation Lab can teach: Circuits"
@@ -2456,7 +2611,7 @@
 	reward.44407646E9E0AA0D.title: "The Transmutation Lab can teach: The Forest"
 	reward.4445F395A2933A08.title: "4,000 Quintessence"
 	reward.44B6D55CA07F4356.title: "12,000 Quintessence"
-	reward.45443C6EF6F7F101.title: "Calls the envoy"
+	reward.45443C6EF6F7F101.title: "20,000 Quintessence"
 	reward.45A0ECB021735BFB.title: "9,000 Quintessence"
 	reward.464851B399E1A0B9.title: "Prestige points: 4"
 	reward.470EA9EAFC9A8E62.title: "1,200 Quintessence"
@@ -2471,6 +2626,7 @@
 	reward.4A3E10549AFB9295.title: "Prestige points: 2"
 	reward.4A3EBF2252FE823A.title: "2,500 Quintessence"
 	reward.4A6AF3C7FBD54E9C.title: "20,000 Quintessence"
+	reward.4B1B77C9692E0913.title: "You replace the Concordance"
 	reward.4D6937EE0F52D081.title: "The Transmutation Lab can teach: Steel"
 	reward.4DA2AAD317A2EDF4.title: "Prestige points: 2"
 	reward.4DBC4DC958C7032B.title: "12,000 Quintessence"
@@ -2482,6 +2638,7 @@
 	reward.4F9EDBE02ABE090B.title: "500 Quintessence"
 	reward.4FAE0154C58A4295.title: "1,200 Quintessence"
 	reward.503FDEE93CE06170.title: "4,000 Quintessence"
+	reward.51E91D4E06D0233F.title: "5,000 Quintessence"
 	reward.5224AB459E2E4281.title: "The Transmutation Lab can teach: Nether"
 	reward.52524160FA1E888A.title: "4,000 Quintessence"
 	reward.52663C6267ABDB37.title: "3,000 Quintessence"
@@ -2492,7 +2649,9 @@
 	reward.545E91B185FAFF71.title: "12,000 Quintessence"
 	reward.54BB9C00A08665C0.title: "1,200 Quintessence"
 	reward.5571B8E1AC460B19.title: "2,000 Quintessence"
+	reward.55898B2AC2A3632F.title: "8,000 Quintessence"
 	reward.559C75A3F7C8C7E8.title: "2,400 Quintessence"
+	reward.55CA2A76A389913E.title: "3,000 Quintessence"
 	reward.56567D3F9DB3F4ED.title: "4,000 Quintessence"
 	reward.577E37F0DA7D7D3C.title: "Lab recipes from this chapter work"
 	reward.58828499B73F600C.title: "500 Quintessence"
@@ -2550,6 +2709,7 @@
 	reward.663DEB623D391B23.title: "4,000 Quintessence"
 	reward.665DEF41B4DC0F51.title: "4,000 Quintessence"
 	reward.666AC54C4D038879.title: "800 Quintessence"
+	reward.6682E42DB814CD1F.title: "4,000 Quintessence"
 	reward.66E1AFF74A691A6A.title: "1,500 Quintessence"
 	reward.67CEC858A8DD24D4.title: "500 Quintessence"
 	reward.6834ED8E7B7FE142.title: "4,000 Quintessence"
@@ -2603,6 +2763,7 @@
 	reward.77ED929665A9D061.title: "3,000 Quintessence"
 	reward.7830EA643D040C7F.title: "800 Quintessence"
 	reward.78501475CC25213C.title: "The Transmutation Lab can teach: The End"
+	reward.7990D85E69334B99.title: "20,000 Quintessence"
 	reward.79FB2E9363B771A6.title: "Prestige points: 1"
 	reward.7A52A6D77BCAD237.title: "1,000 Quintessence"
 	reward.7A6DEFC6283BA8B9.title: "500 Quintessence"
@@ -2627,6 +2788,7 @@
 	reward.7FE64F4B4283E626.title: "500 Quintessence"
 	task.006460933389BEE9.title: "Buy this Dispensation's key from the Triumvirate"
 	task.00D8F47F433BC9C1.title: "Logs of any tree"
+	task.02A85685AF261B1B.title: "Deliver 10,000,000 FE"
 	task.02BC58488E99E3C0.title: "Buy this Dispensation's key from the Triumvirate"
 	task.0345ECC166843814.title: "Buy this Dispensation's key from the Triumvirate"
 	task.0481B7E19AF2D70C.title: "Click to start your run here"
@@ -2649,12 +2811,14 @@
 	task.2F138929B48FCF13.title: "A pattern provider, block or flat"
 	task.3282516E8F0218AD.title: "Any wooden compressed sieve"
 	task.37659172FFE90E9D.title: "An iron hammer or better"
+	task.398D8273641EC1C9.title: "A MekaSuit bodyarmor or a Draconic chestpiece"
 	task.39DE4E1263107761.title: "A diamond cobblestone generator or better"
 	task.3B18576FDF5A474A.title: "Finish the Great Work"
 	task.4317826D73044F2A.title: "Any energizing rod"
 	task.464DA4E282EFE8B3.title: "Any crop sticks"
 	task.4A80799A7F73C530.title: "An iron barrel or better"
 	task.4BEEBA8CC7692A08.title: "Buy this Dispensation's key from the Triumvirate"
+	task.4EB3E12D92504914.title: "Reach 2,000,000 Quintessence"
 	task.4FBC28D181F64886.title: "An iron mesh or better"
 	task.518B175CFE7D6A4C.title: "Logs of any Overworld tree"
 	task.523ABB9F95F70BEF.title: "An iron chest or better"
@@ -2662,6 +2826,8 @@
 	task.54D135AC47B68709.title: "Any wooden crucible"
 	task.583DD92CED5F250A.title: "A crimson or warped sieve"
 	task.5E02DC67E491C86D.title: "Any mesh"
+	task.5F82ED368DD4B117.title: "Deliver 1,000,000,000 FE"
+	task.606D3A6B49AD8CFF.title: "A storage controller or terminal"
 	task.6075C5132AA454CC.title: "Buy this Dispensation's key from the Triumvirate"
 	task.623566183D54DB54.title: "Any energy cube"
 	task.6465A84624E589DC.title: "Buy this Dispensation's key from the Triumvirate"

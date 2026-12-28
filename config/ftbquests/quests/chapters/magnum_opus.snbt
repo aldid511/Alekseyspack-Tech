@@ -9,22 +9,22 @@
 	id: "725BF27F58EB4992"
 	images: [
 		{
-			height: 26.25d
+			height: 33.95d
 			image: "alekseyspack:textures/quests/magnum_opus_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 35.14d
-			x: 4.162901069518717d
-			y: -1.75d
+			width: 45.44d
+			x: 4.451136363636364d
+			y: -4.45d
 		}
 		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/magnum_opus_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 11.15d
+			width: 8.22d
 			x: 0.0d
-			y: -10.3d
+			y: -16.3d
 		}
 		{
 			height: 0.75d
@@ -33,16 +33,16 @@
 			rotation: 0.0d
 			width: 7.7d
 			x: 10.05d
-			y: 3.8d
+			y: 4.4d
 		}
 	]
-	order_index: 9
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: [
-				"729C578FA9A0A350"
-				"156136EC279BD56C"
+				"396A4EA79D489A55"
+				"018E20E25ADBB696"
 			]
 			id: "644E3F6318887088"
 			rewards: [
@@ -67,7 +67,7 @@
 				}
 			]
 			x: 0.0d
-			y: 8.0d
+			y: 8.6d
 		}
 		{
 			dependencies: [
@@ -420,7 +420,7 @@
 				}
 			]
 			x: 5.0d
-			y: -0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -488,6 +488,70 @@
 		}
 		{
 			dependencies: [
+				"38ADD6B37A3594A7"
+			]
+			id: "061EF93321298488"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 4000 new_worlds.chaos_link"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "7258FF4F7430085F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "165F866DBFAFAE38"
+					item: {
+						count: 1
+						id: "draconicevolution:chaotic_core"
+					}
+					type: "item"
+				}
+			]
+			x: -1.6d
+			y: 0.9d
+		}
+		{
+			dependencies: [
+				"061EF93321298488"
+			]
+			id: "554F44C18BDBF896"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 16000 new_worlds.ultimate"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "76AB65500F4A5781"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6ADC0D7D7DC2A290"
+					item: {
+						count: 1
+						id: "extendedcrafting:the_ultimate_catalyst"
+					}
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 0.9d
+		}
+		{
+			dependencies: [
 				"4A900E1AE879AECA"
 				"3972B483211082B8"
 				"0693C6DC58589EB6"
@@ -499,6 +563,7 @@
 				"51CF3A9745432676"
 				"7B4173595DAD5D13"
 				"31FE94E8F549FF81"
+				"554F44C18BDBF896"
 			]
 			hide_dependency_lines: true
 			id: "10B2BC598888778A"
@@ -531,15 +596,6 @@
 					team_reward: true
 					type: "command"
 				}
-				{
-					count: 2
-					id: "4898D5061FE5C073"
-					item: {
-						count: 1
-						id: "minecraft:enchanted_golden_apple"
-					}
-					type: "item"
-				}
 			]
 			shape: "gear"
 			size: 2.0d
@@ -550,7 +606,182 @@
 				}
 			]
 			x: 0.0d
-			y: -8.0d
+			y: -7.4d
+		}
+		{
+			dependencies: [
+				"10B2BC598888778A"
+			]
+			id: "0B08E72CC3FB80A4"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige essence 500 verdict.letter_envoy"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "042B67AAC9E92C94"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					count: 2
+					id: "708564003791E209"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "384B06E33F98169C"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -9.6d
+		}
+		{
+			dependencies: [
+				"0B08E72CC3FB80A4"
+			]
+			id: "40E2EF55C70C7B7E"
+			max_completable_dependents: 1
+			rewards: [
+				{
+					id: "305AC38191481640"
+					type: "xp_levels"
+					xp_levels: 100
+				}
+				{
+					auto: "enabled"
+					command: "/prestige essence 20000 new_worlds.creative"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "45443C6EF6F7F101"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "39044849A054BB82"
+					item: {
+						count: 1
+						id: "powah:energy_cell_creative"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"40E2EF55C70C7B7E"
+			]
+			icon: {
+				id: "minecraft:white_candle"
+			}
+			id: "565232A2D230E9A0"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige finale returned"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
+					id: "3F55B00FC8264504"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige essence 20000 magnum_opus.choose_pardon"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "7990D85E69334B99"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "6908F7F684E52940"
+					type: "checkmark"
+				}
+			]
+			x: -3.6d
+			y: -14.0d
+		}
+		{
+			dependencies: [
+				"40E2EF55C70C7B7E"
+			]
+			hide_details_until_startable: true
+			icon: {
+				id: "minecraft:purple_candle"
+			}
+			id: "30D2E542181FE99A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/prestige finale replaced"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
+					id: "4B1B77C9692E0913"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/prestige essence 20000 magnum_opus.choose_replace"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "3E4173CDD3F77378"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					icon: {
+						id: "minecraft:tripwire_hook"
+					}
+					id: "4EB3E12D92504914"
+					stage: "prestige_quintessence"
+					team_stage: true
+					type: "gamestage"
+				}
+				{
+					id: "3EF86AFEA83F26A4"
+					type: "checkmark"
+				}
+			]
+			x: 3.6d
+			y: -14.0d
 		}
 		{
 			icon: {
@@ -584,7 +815,7 @@
 				}
 			]
 			x: 10.05d
-			y: 5.0d
+			y: 5.6d
 		}
 		{
 			dependencies: [
@@ -618,7 +849,7 @@
 				}
 			]
 			x: 8.55d
-			y: 6.5d
+			y: 7.1d
 		}
 		{
 			dependencies: [
@@ -652,7 +883,7 @@
 				}
 			]
 			x: 10.05d
-			y: 6.5d
+			y: 7.1d
 		}
 		{
 			dependencies: [
@@ -686,7 +917,7 @@
 				}
 			]
 			x: 11.55d
-			y: 6.5d
+			y: 7.1d
 		}
 		{
 			dependencies: [
@@ -735,7 +966,7 @@
 				}
 			]
 			x: 10.05d
-			y: 8.0d
+			y: 8.6d
 		}
 	]
 }

@@ -9,39 +9,39 @@
 	id: "7A368C212343BD20"
 	images: [
 		{
-			height: 18.29d
+			height: 15.05d
 			image: "alekseyspack:textures/quests/ores_from_dust_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 24.48d
-			x: 0.9099598930481285d
-			y: 2.15d
+			width: 20.15d
+			x: 0.0d
+			y: 1.45d
 		}
 		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/ores_from_dust_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 12.56d
-			x: -1.3d
+			width: 8.58d
+			x: 0.0d
 			y: -2.3d
-		}
-		{
-			height: 0.75d
-			image: "alekseyspack:textures/quests/ores_from_dust_label0.png"
-			order: 1
-			rotation: 0.0d
-			width: 6.2d
-			x: 6.3d
-			y: 5.1d
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "74591B1B93CAD9C0"
+			linked_quest: "73C38133B8A3CED7"
+			shape: "gear"
+			size: 2.0d
+			x: 0.0d
+			y: 6.4d
+		}
+	]
 	quests: [
 		{
 			dependencies: [
-				"0A146985289B8F56"
+				"223452A0AD8DA2F3"
 			]
 			id: "68EA18DAD19C4C69"
 			rewards: [
@@ -71,7 +71,7 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
+			x: -2.4d
 			y: 0.0d
 		}
 		{
@@ -129,89 +129,7 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: 1.6d
-		}
-		{
-			dependencies: [
-				"68EA18DAD19C4C69"
-			]
-			id: "7E30537FAEAF8492"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 800 ores_from_dust.copper"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "343CF296AE73FD6C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 4L
-					id: "3DA2D3854865B781"
-					item: {
-						count: 1
-						id: "exdeorum:copper_ore_chunk"
-					}
-					type: "item"
-				}
-				{
-					count: 8L
-					id: "1BB2C52E2737C98E"
-					item: {
-						count: 1
-						id: "minecraft:copper_ingot"
-					}
-					type: "item"
-				}
-			]
 			x: 0.0d
-			y: 2.0d
-		}
-		{
-			dependencies: [
-				"68EA18DAD19C4C69"
-			]
-			id: "523788D4C64FAF8A"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 800 ores_from_dust.gold"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "04EA5CC889D969D9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 4L
-					id: "75533526147720E3"
-					item: {
-						count: 1
-						id: "exdeorum:gold_ore_chunk"
-					}
-					type: "item"
-				}
-				{
-					count: 8L
-					id: "754BB4B3241286A7"
-					item: {
-						count: 1
-						id: "minecraft:gold_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: 2.0d
 			y: 1.6d
 		}
 		{
@@ -246,112 +164,29 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: 4.0d
-		}
-		{
-			dependencies: [
-				"4C01183E8773242E"
-			]
-			id: "43774C7332FA09A6"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 800 ores_from_dust.stone_hammer"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "2730CF3F5AED7979"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "37659172FFE90E9D"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(exdeorum:iron_hammer)item(exdeorum:diamond_hammer)item(exdeorum:netherite_hammer))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: -4.0d
-			y: 3.0d
+			x: 2.4d
+			y: 0.0d
 		}
 		{
 			dependencies: [
 				"29100D3A78AACD69"
 			]
-			id: "34F5A843C1D23A0F"
+			id: "6E7D0D0BE84036B7"
 			rewards: [
 				{
 					auto: "enabled"
-					command: "/prestige essence 800 ores_from_dust.redstone"
+					command: "/prestige essence 500 verdict.letter_first"
 					icon: {
 						id: "minecraft:experience_bottle"
 					}
-					id: "7439C6EFA51FC97D"
+					id: "3520EDEA316D2C67"
 					permission_level: 2
 					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 32L
-					id: "21C887AAEDB501DB"
-					item: {
-						count: 1
-						id: "minecraft:redstone"
-					}
-					type: "item"
-				}
-			]
-			x: -4.6d
-			y: 5.8d
-		}
-		{
-			dependencies: [
-				"29100D3A78AACD69"
-			]
-			id: "5D98E4F8A6EEA310"
-			rewards: [
-				{
-					id: "284307032E05EBC6"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					auto: "enabled"
-					command: "/prestige essence 800 ores_from_dust.diamond"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "5E55EA7A58DA4088"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "enabled"
-					command: "/prestige reach diamond"
-					icon: {
-						id: "minecraft:enchanted_book"
-					}
-					id: "077C4956008B1E06"
-					permission_level: 2
-					silent: true
-					team_reward: true
 					type: "command"
 				}
 				{
 					count: 4
-					id: "3C49C1F000BF1236"
+					id: "4DB3F8B5ACB9365C"
 					item: {
 						count: 1
 						id: "exdeorum:compressed_gravel"
@@ -360,7 +195,7 @@
 				}
 				{
 					count: 4
-					id: "5D840038C84F20D6"
+					id: "50C0E97F49B9B0CF"
 					item: {
 						count: 1
 						id: "exdeorum:compressed_dust"
@@ -368,215 +203,16 @@
 					type: "item"
 				}
 			]
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [
 				{
-					id: "05724EF369E14309"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
+					id: "326935B289D252F2"
+					type: "checkmark"
 				}
 			]
-			x: -2.9d
-			y: 6.6d
-		}
-		{
-			dependencies: [
-				"29100D3A78AACD69"
-			]
-			id: "46C7849D3C241F65"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 800 ores_from_dust.prosperity"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "00EB68E2DE63E181"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					count: 4L
-					id: "641502A0A28B246C"
-					item: {
-						count: 1
-						id: "mysticalagriculture:prosperity_shard"
-					}
-					type: "item"
-				}
-			]
-			x: -1.1d
-			y: 6.6d
-		}
-		{
-			dependencies: [
-				"29100D3A78AACD69"
-			]
-			id: "29FE83B489869BBE"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 800 ores_from_dust.compressed"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "333FB479440D58A9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "7AC68AB271E7EC09"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(exdeorum:oak_compressed_sieve)item(exdeorum:spruce_compressed_sieve)item(exdeorum:birch_compressed_sieve)item(exdeorum:jungle_compressed_sieve)item(exdeorum:acacia_compressed_sieve)item(exdeorum:dark_oak_compressed_sieve)item(exdeorum:mangrove_compressed_sieve)item(exdeorum:cherry_compressed_sieve)item(exdeorum:bamboo_compressed_sieve)item(exdeorum:crimson_compressed_sieve)item(exdeorum:warped_compressed_sieve))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 0.6d
-			y: 5.8d
-		}
-		{
-			dependencies: [
-				"34F5A843C1D23A0F"
-			]
-			id: "61C65D18BD7B9CA0"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 3200 ores_from_dust.mech_sieve"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "0ED8762639DCE668"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			shape: "gear"
-			tasks: [
-				{
-					id: "5F6BBDF3BD2C735C"
-					item: {
-						count: 1
-						id: "exdeorum:mechanical_sieve"
-					}
-					type: "item"
-				}
-			]
-			x: -4.6d
-			y: 7.8d
-		}
-		{
-			id: "29686C598621F944"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 800 ores_from_dust.bulk_iron"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "10F7A3D2EB18CF35"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					consume_items: true
-					count: 64L
-					id: "052AC8A261ACB146"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: 5.55d
-			y: 6.3d
-		}
-		{
-			id: "482A75BD350EC346"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 800 ores_from_dust.bulk_copper"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "284B28CD6BFB8356"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					consume_items: true
-					count: 64L
-					id: "2D966C3B5FEC737C"
-					item: {
-						count: 1
-						id: "minecraft:copper_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: 7.05d
-			y: 6.3d
-		}
-		{
-			dependencies: [
-				"29686C598621F944"
-				"482A75BD350EC346"
-			]
-			id: "6956D288926C6A3C"
-			optional: true
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 2400 ores_from_dust.bulk_redstone"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "559C75A3F7C8C7E8"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					consume_items: true
-					count: 128L
-					id: "2C826CDF7424A680"
-					item: {
-						count: 1
-						id: "minecraft:redstone"
-					}
-					type: "item"
-				}
-			]
-			x: 6.3d
-			y: 7.8d
+			x: 0.0d
+			y: 3.8d
 		}
 	]
 }

@@ -3,6 +3,8 @@
 POS: quest key -> (x, y) in quest-book units (one quest icon is about 1 unit; y grows downwards).
 LABELS: (text, x, y) section labels drawn as pixel-art images.
 Quests missing from POS fall back to the automatic column layout.
+A story part's last position is the link to the Proof it waits for (structure.LINKS).
+"art" names another chapter's painting to use, and "flip" mirrors it.
 """
 
 # What the kinds of turn-in are called (text.py, gen-quests.py and prestige_shop.json use them in sentences too).
@@ -15,7 +17,7 @@ CHAPTERS = {
             "com_recipes": (-5, 2.4), "com_sort": (-3.4, 2.4), "com_grid": (-1.8, 2.4),
             "com_home": (-5, 4), "com_twerk": (-3.4, 4), "com_map": (-1.8, 4),
             "com_shears": (1.8, 2.4), "com_backpack": (3.6, 2.4), "com_upgrades": (5.4, 2.4), "com_ultimine": (1.8, 4),
-            "com_compressed_sieve": (-3, 6.8), "com_wand": (-1, 6.8), "com_elevator": (1, 6.8), "com_terminal": (3.2, 6.8), "com_tiered": (5.4, 6.8), "com_controller": (7.2, 6.8),
+            "com_compressed_sieve": (-3, 6.8), "com_wand": (-1, 6.8), "com_elevator": (1, 6.8), 
         },
         "labels": [("From the start", -3.4, 1.2), ("Early on", 3.6, 1.2), ("After iron", 0, 5.6)],
     },
@@ -34,7 +36,7 @@ CHAPTERS = {
         # the loop, clockwise: earn, prestige, spend, begin again
         "subtitle": "how prestige works",
         "pos": {
-            "intro_terms": (-3.6, -3.4), "intro_share": (-6.4, -3.4),
+            "intro_terms": (-3.6, -3.4), "intro_share": (-6.4, -3.4), "intro_path": (-3.6, -5.6),
             "intro_points": (0, -3.4), "intro_sources": (-1.2, -1.6), "intro_names": (1.2, -1.6),
             "intro_prestige": (4.2, 0), "intro_lost": (6.4, -1.2), "intro_kept": (6.4, 1.2),
             "intro_spend": (0, 3.4), "intro_keys": (1.4, 5.2), "intro_islands": (-1.4, 5.2),
@@ -57,114 +59,143 @@ CHAPTERS = {
     },
     "ores_from_dust": {
         # dust falling through a funnel
+        "subtitle": "iron from dust",
         "pos": {
-            "flint_mesh": (0, 0), "iron": (-2, 1.6), "copper": (0, 2), "gold": (2, 1.6),
-            "stone_hammer": (-4, 3), "iron_mesh": (-2, 4), "redstone": (-4.6, 5.8), "diamond": (-2.9, 6.6),
-            "prosperity": (-1.1, 6.6), "compressed": (0.6, 5.8), "mech_sieve": (-4.6, 7.8),
-        },
-        "labels": [],
-    },
-    "mystical_breeding": {
-        # a tree, grown from the root up
-        "subtitle": "resource crops",
-        "pos": {
-            "inferium_essence": (0, 8), "inferium_seeds": (-1.4, 6.4), "crop_sticks": (1.4, 6.4), "analyzer": (2.4, 4.8),
-            "first_cross": (0, 4.6), "farmland": (-2.6, 2.4), "tier1": (0, 2.8), "infusion_crystal": (0, 1),
-            "prudentium": (-1.4, -0.4), "tier2": (0, -1.8), "iron_crop": (0, -3.6), "harvester": (-2.8, -4.4),
-            "stats": (2.8, -4.4), "gold_crop": (0, -5.6), "diamond_crop": (0, -7.4),
+            "flint_mesh": (-2.4, 0), "iron": (0, 1.6), "iron_mesh": (2.4, 0), "letter_first": (0, 3.8),
+            "proof_resources_1": (0, 6.4),
         },
         "labels": [],
     },
     "create": {
-        # two meshed gears
-        "subtitle": "create",
+        # a wheel, turning
+        "subtitle": "first machines",
         "pos": {
-            "water_wheel": (0, 0), "andesite_alloy": (0, 3.6), "goggles": (-3.1, 1.9), "millstone": (-3.6, -0.4),
-            "fan": (-2.4, -2.6), "auto_sieve": (0, -3.6), "press": (2.4, -2.6), "mixer": (3.6, -0.4),
-            "zinc": (3.2, 1.9), "precision": (5.2, 2.8), "crafter": (7, 1.6), "steam": (7, 4),
+            "andesite_alloy": (0, 3.6), "water_wheel": (-3.2, 1.8), "press": (-3.2, -1.4), "mixer": (0, -3),
+            "zinc": (3.2, -1.4), "letter_reply": (3.2, 1.8), "proof_machines": (6.2, 1.8),
         },
         "labels": [],
     },
-    "resource_animals": {
-        # two nests, each filling from the bottom up
-        "subtitle": "chickens and bees",
-        "pos": {
-            "chickens": (-3.6, 3), "catcher": (-5, 1.4), "chicken_breeder": (-4.6, -0.6), "iron_chicken": (-3, -1.8),
-            "gold_chicken": (-1.6, -0.4), "diamond_chicken": (-1.4, 1.4),
-            "bees": (3.6, 3), "bee_cage": (5, 1.4), "centrifuge": (2.4, 1.2), "bee_breeding": (3.8, -0.6),
-            "redstone_bee": (2.4, -1.8), "diamond_bee": (1.2, -0.4),
-        },
-        "labels": [("Chickens", -3.4, 4.6), ("Bees", 3.4, 4.6)],
-    },
     "immersive_engineering": {
         # the arches of an aqueduct
-        "subtitle": "immersive engineering",
+        "subtitle": "steel and power",
         "pos": {
-            "manual": (0, 3.4), "hammer_ie": (0.8, 1.2), "coke_oven": (2.6, 0), "coke": (4.4, 1.2),
-            "blast_furnace": (5.2, 3.4), "steel": (6, 1.2), "dynamo": (7.8, 0), "engineering": (7.6, 2.6),
-            "wires": (9.6, 1.2), "cloche": (10.4, 3.4), "crusher": (11.4, 0), "metal_press": (12.4, 2),
-            "arc_furnace": (13.4, 0),
+            "manual": (0, 2.4), "hammer_ie": (1.6, 0.4), "coke_oven": (3.6, -0.4), "coke": (5.6, 0.4),
+            "blast_furnace": (7.2, 2.4), "steel": (8.8, 0.4), "letter_second": (11, -0.4), "proof_storage": (13.8, 0.6),
         },
         "labels": [],
     },
     "mekanism": {
         # an alchemist's flask
-        "subtitle": "mekanism",
+        "subtitle": "more metal per ore",
         "pos": {
-            "osmium": (0, -5.2), "casing": (0, -3.2), "enrichment": (-1.8, -1.4), "purification": (-3.2, 0.4),
-            "injection": (-2.8, 2.6), "five_x": (-1, 3.8), "fission": (1.2, 3.8), "energy_cube": (1.8, -1.4),
-            "gas_gen": (3.2, 0.4), "powah_orb": (2, -3.6), "powah_crystals": (3.9, -3.4), "powah_reactor": (5.4, -2.2),
-        },
-        "labels": [("Powah", 5.6, -4.4)],
-    },
-    "storage": {
-        # the columns of a temple
-        "subtitle": "storage and ae2",
-        "pos": {
-            "backpack": (0, 6), "drawers": (-2.6, 6), "pipez": (2.6, 6), "certus": (2.6, 4),
-            "inscriber": (2.6, 2), "processors": (2.6, 0), "me_network": (0, -2), "autocraft": (-2.6, 0),
+            "osmium": (0, -4.6), "casing": (0, -2.4), "enrichment": (-2.6, 0), "five_x": (-1.6, 2.8),
+            "letter_charges": (1.6, 2.8), "proof_power_1": (4.6, 2.8),
         },
         "labels": [],
     },
-    "gear": {
-        # a pair of wings
-        "subtitle": "flight and tools",
+    "storage": {
+        # the columns of a temple
+        "subtitle": "a memory for everything",
         "pos": {
-            "jetpack": (-1, 0), "angel_ring": (-3, -1.2), "meka": (-5, -2.8), "building_gadget": (1, 0),
-            "exchanger": (3, -1.2), "copy_paste": (5, -2.8), "wands": (2.4, 1.8),
+            "certus": (-3.2, 5), "inscriber": (-3.2, 2.4), "processors": (-1.8, 0), "me_network": (1.8, 0),
+            "letter_archive": (3.2, 2.4), "proof_resources_2": (3.2, 5.2),
         },
-        "labels": [("Flight", -3.6, 1), ("Building", 4.4, 1)],
+        "labels": [],
     },
     "beyond_the_wither": {
         # a dragon, tail to wings
-        "subtitle": "nether to draconic",
+        "subtitle": "nether and end",
         "pos": {
-            "nether": (0, 6), "blaze": (1.6, 4.8), "wither_skulls": (1.6, 7.2), "wither": (3.2, 6),
-            "star_crop": (4.2, 7.8), "end_eyes": (4.8, 4.6), "end": (6.2, 3.2), "dragon": (6.2, 1),
-            "draconium": (8, 3.6), "fusion": (9.8, 3), "draconium_core": (11, 1.4), "wyvern_core": (11, -0.6),
-            "wyvern_chest": (9.2, -2.6), "energy_core": (12.8, -2.6), "awakened": (13, 0), "draconic_core": (14.8, 1.2),
-            "draconic_chest": (14.8, 3.2), "chaos": (16.4, 0), "reactor": (16.4, -2.4),
+            "nether": (0, 6), "wither_skulls": (1.8, 7), "wither": (3.8, 6), "end_eyes": (5.2, 4.2), "end": (6.6, 2.6),
+            "dragon": (8.8, 1.4), "draconium": (11, 2.4), "fusion": (12.8, 1.2), "wyvern_core": (14.6, -0.2),
+            "letter_founder": (16.4, -1.8), "proof_gear": (19, -2.8),
         },
         "labels": [],
     },
     "atelier": {
-        # a column with its capital and base
+        # a column with its capital and base, and a scaffold beside it
         "subtitle": "building",
         "pos": {
             "chisel": (0, 6), "stone_wand": (0, 4), "iron_wand": (0, 2), "diamond_wand": (-2, 0),
             "infinity_wand": (-3.6, -1.8), "quarry_builder": (2, 0), "shape_card": (3.6, -1.8),
+            "building_gadget": (6.4, 5.6), "exchanger": (7.6, 3.6), "copy_paste": (8.8, 1.6), "wands": (5.2, 3.6),
         },
-        "labels": [],
+        "labels": [("Wands", 0, 7.4), ("Gadgets", 7, 7.2)],
     },
     "new_worlds": {
         # a ring gate
-        "subtitle": "rftools dimensions",
+        "subtitle": "worlds of your own",
         "pos": {
-            "shards": (0, 4.6), "machine_frame": (-2.8, 3.6), "researcher": (-4.4, 1.4), "dimlets": (-4.4, -1.4),
-            "builder": (-2.8, -3.6), "power": (0, -4.6), "first_dim": (2.8, -3.6), "ec_tables": (2.8, 3.6),
-            "ec_components": (4.4, 1.4), "chaos_link": (4.4, -1.4), "ultimate": (0, 1.2), "creative": (0, -1.2),
+            "shards": (0, 4.6), "researcher": (-3.6, 3), "dimlets": (-4.6, 0), "builder": (-3.6, -3), "first_dim": (0, -4.6),
+            "chaos": (3.8, -2.8), "letter_third": (4.4, 0.4), "proof_power_2": (3.2, 3.4),
         },
         "labels": [],
+    },
+    "goal_resources": {
+        # three gardens side by side: a sieve, a tree and two nests
+        "subtitle": "sieves or crops or livestock",
+        "art": "mystical_breeding",
+        "pos": {
+            "copper": (-14.4, 0), "gold": (-12, 0), "stone_hammer": (-14.4, 2.2), "redstone": (-12, 2.2),
+            "diamond": (-9.6, 2.2), "mech_sieve": (-14.4, 4.4), "compressed": (-12, 4.4), "prosperity": (-9.6, 4.4),
+            "blaze": (-9.6, 0), "inferium_essence": (0, 8), "inferium_seeds": (-1.4, 6.4), "crop_sticks": (1.4, 6.4),
+            "analyzer": (2.4, 4.8), "first_cross": (0, 4.6), "farmland": (-2.6, 2.4), "tier1": (0, 2.8),
+            "infusion_crystal": (0, 1), "prudentium": (-1.4, -0.4), "tier2": (0, -1.8), "iron_crop": (0, -3.6),
+            "harvester": (-2.8, -4.4), "stats": (2.8, -4.4), "gold_crop": (0, -5.6), "diamond_crop": (0, -7.4),
+            "star_crop": (2.8, -6.8), "chickens": (8.4, 4), "catcher": (7, 2.4), "chicken_breeder": (7.4, 0.4),
+            "iron_chicken": (9, -0.8), "gold_chicken": (10.4, 0.6), "diamond_chicken": (10.6, 2.4), "bees": (15.6, 4),
+            "bee_cage": (17, 2.4), "centrifuge": (14.4, 2.2), "bee_breeding": (15.8, 0.4), "redstone_bee": (14.4, -0.8),
+            "diamond_bee": (13.2, 0.6), "proof_resources_1": (-4, 11), "proof_resources_2": (4, 11),
+        },
+        "labels": [("Sieves", -12, -1.6), ("Crops", 0, 9.4), ("Chickens", 8.6, 5.8), ("Bees", 15.4, 5.8), ("Pick any of these ways", 0, -9.2), ("The Proofs", 0, 12.8)],
+    },
+    "goal_machines": {
+        # three workshops under one roof
+        "subtitle": "create - ie - mekanism",
+        "art": "create",
+        "flip": True,
+        "pos": {
+            "goggles": (-8.6, 3.4), "fan": (-10.2, 1), "millstone": (-7, 1), "auto_sieve": (-10.2, -1.4),
+            "precision": (-7, -1.4), "crafter": (-8.6, -3.4), "steam": (-5.6, -3.4), "engineering": (0, 3.4),
+            "crusher": (-1.6, 1), "metal_press": (1.6, 1), "arc_furnace": (0, -1.4), "cloche": (2.6, -2.6),
+            "purification": (7, 3.4), "injection": (9, 1.4), "machine_frame": (11.2, 3.4), "ec_tables": (7, -1.4),
+            "ec_components": (9.4, -2.6), "proof_machines": (0, -5.4),
+        },
+        "labels": [("Create", -8.6, 5), ("Immersive Engineering", 0, 5), ("Mekanism", 8, 5), ("RFTools", 11.4, 5), ("Extended Crafting", 8.2, 0), ("The Proof", 0, -7)],
+    },
+    "goal_power": {
+        # three fires feeding one
+        "subtitle": "ie - mekanism - powah",
+        "art": "immersive_engineering",
+        "flip": True,
+        "pos": {
+            "dynamo": (-6.4, 3), "wires": (-6.4, 0.6), "energy_cube": (0, 3), "gas_gen": (-1.4, 0.6), "fission": (1.4, 0.6),
+            "powah_orb": (6.4, 3), "powah_crystals": (6.4, 0.6), "powah_reactor": (6.4, -1.8), "energy_core": (-6.4, -4.2),
+            "reactor": (-4.4, -5.6), "power": (6.4, -5), "proof_power_1": (0, -2.6), "proof_power_2": (0, -6),
+        },
+        "labels": [("Immersive Engineering", -6.4, 4.6), ("Mekanism", 0, 4.6), ("Powah", 6.4, 4.6), ("Late game", -6.4, -2.6), ("RFTools", 6.4, -3.5), ("The Proofs", 0, -7.8)],
+    },
+    "goal_storage": {
+        # shelves around an altar
+        "subtitle": "sophisticated - toms - ae2",
+        "art": "storage",
+        "flip": True,
+        "pos": {
+            "backpack": (-7, 3), "com_tiered": (-4.4, 3), "com_controller": (-4.4, 0.6), "drawers": (-7, 0.6),
+            "com_terminal": (0.6, 1.8), "autocraft": (5.4, 1.8), "pipez": (9, 1.8), "proof_storage": (0, -2.8),
+        },
+        "labels": [("Sophisticated Storage", -5.7, 4.6), ("Tom's", 0.6, 4.6), ("AE2", 5.4, 4.6), ("Pipes", 9, 4.6), ("The Proof", 0, -4.6)],
+    },
+    "goal_gear": {
+        # a pair of wings over a suit of armour
+        "subtitle": "mekasuit - draconic - flight",
+        "art": "gear",
+        "pos": {
+            "meka": (-6, 1.8), "draconium_core": (-2.6, 3), "wyvern_chest": (-1.4, 0.8), "awakened": (0.6, 3),
+            "draconic_core": (2.6, 3), "draconic_chest": (2.6, 0.8), "jetpack": (6.6, 3), "angel_ring": (6.6, 0.6),
+            "proof_gear": (-1.4, -3),
+        },
+        "labels": [("MekaSuit", -6, 4.6), ("Draconic", 0, 4.6), ("Flight", 6.6, 4.6), ("The Proof", -1.4, -4.8)],
     },
     "sacrifice": {
         # an altar with a long flight of steps
@@ -191,10 +222,13 @@ CHAPTERS = {
         "labels": [],
     },
     "verdict": {
-        # a correspondence climbing to two doors
-        "subtitle": "the ending",
-        "pos": {"letter_first": (-2.0, 6.0), "letter_reply": (2.0, 4.5), "letter_second": (-2.0, 3.0), "letter_charges": (2.0, 1.5), "letter_archive": (-2.0, 0.0), "letter_founder": (2.0, -1.5), "letter_third": (-2.0, -3.0), "letter_envoy": (2.0, -4.5), "end_returned": (-4.8, -7), "returned_terms": (-4.8, -8.8), "returned_flame": (-4.8, -10.6), "end_replaced": (4.8, -7), "replaced_seats": (4.8, -8.8), "replaced_thrones": (4.8, -10.6)},
-        "labels": [("Returned", -4.8, -5.6), ("Replaced", 4.8, -5.6)],
+        # two doors
+        "subtitle": "the endings",
+        "pos": {
+            "end_returned": (-4.8, 0), "returned_terms": (-4.8, -1.8), "returned_flame": (-4.8, -3.6),
+            "end_replaced": (4.8, 0), "replaced_seats": (4.8, -1.8), "replaced_thrones": (4.8, -3.6),
+        },
+        "labels": [("Returned", -4.8, 1.4), ("Replaced", 4.8, 1.4)],
     },
     "transmutation": {
         # a transmutation circle with a locked door above it
@@ -229,22 +263,15 @@ CHAPTERS = {
         "labels": [],
     },
     "magnum_opus": {
-        # the red stone at the centre of an alchemical circle
+        # the red stone at the centre of an alchemical circle, two doors above it
+        "subtitle": "the last work",
         "pos": {
-            "opus_begin": (0, 8),
-            "opus_table": (0, 0),
-            "opus_salt": (-1.9, -2.3), "opus_worldheart": (1.9, -2.3),
-            "opus_ready": (0, -8),
-            "opus_awakened": (-1.5, 4.8),
-            "opus_crystaltine": (-4.0, 2.9),
-            "opus_supremium": (-5.0, 0.0),
-            "opus_insanium": (-4.0, -2.9),
-            "opus_ultimate_block": (-1.5, -4.8),
-            "opus_ender_star": (1.5, -4.8),
-            "opus_chaotic": (4.0, -2.9),
-            "opus_nitro": (5.0, -0.0),
-            "opus_antimatter": (4.0, 2.9),
-            "opus_cube": (1.5, 4.8),
+            "opus_begin": (0, 8.6), "opus_table": (0, 0), "opus_salt": (-1.9, -2.3), "opus_worldheart": (1.9, -2.3),
+            "opus_ready": (0, -7.4), "opus_awakened": (-1.5, 4.8), "opus_crystaltine": (-4, 2.9), "opus_supremium": (-5, 0),
+            "opus_insanium": (-4, -2.9), "opus_ultimate_block": (-1.5, -4.8), "opus_ender_star": (1.5, -4.8),
+            "opus_chaotic": (4, -2.9), "opus_nitro": (5, -0), "opus_antimatter": (4, 2.9), "opus_cube": (1.5, 4.8),
+            "chaos_link": (-1.6, 0.9), "ultimate": (1.6, 0.9), "letter_envoy": (0, -9.6), "creative": (0, -12),
+            "choose_pardon": (-3.6, -14), "choose_replace": (3.6, -14),
         },
         "labels": [],
     },

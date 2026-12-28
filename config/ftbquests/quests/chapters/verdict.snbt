@@ -9,22 +9,22 @@
 	id: "5870976EE347C702"
 	images: [
 		{
-			height: 26.95d
+			height: 14.77d
 			image: "alekseyspack:textures/quests/verdict_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 36.07d
+			width: 19.76d
 			x: 0.0d
-			y: -4.05d
+			y: -2.85d
 		}
 		{
 			height: 2.4d
 			image: "alekseyspack:textures/quests/verdict_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 9.32d
+			width: 8.22d
 			x: 0.0d
-			y: -12.9d
+			y: -5.9d
 		}
 		{
 			height: 0.75d
@@ -33,7 +33,7 @@
 			rotation: 0.0d
 			width: 3.34d
 			x: -4.8d
-			y: -5.6d
+			y: 1.4d
 		}
 		{
 			height: 0.75d
@@ -42,243 +42,12 @@
 			rotation: 0.0d
 			width: 3.34d
 			x: 4.8d
-			y: -5.6d
+			y: 1.4d
 		}
 	]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
-		{
-			dependencies: [
-				"4C01183E8773242E"
-			]
-			id: "6E7D0D0BE84036B7"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 500 verdict.letter_first"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "3520EDEA316D2C67"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			shape: "hexagon"
-			tasks: [
-				{
-					id: "326935B289D252F2"
-					type: "checkmark"
-				}
-			]
-			x: -2.0d
-			y: 6.0d
-		}
-		{
-			dependencies: [
-				"1E310B523930CF1F"
-				"6E7D0D0BE84036B7"
-			]
-			hide_until_deps_complete: true
-			id: "1AFADDB9968699DF"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 500 verdict.letter_reply"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "2DD0C8F3652ECCBB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "2730E1A16F668BBA"
-					type: "checkmark"
-				}
-			]
-			x: 2.0d
-			y: 4.5d
-		}
-		{
-			dependencies: [
-				"4B3357330892FEBF"
-				"1AFADDB9968699DF"
-			]
-			hide_until_deps_complete: true
-			id: "529D322843A83F02"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 500 verdict.letter_second"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "3174028C8607F230"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "1E880536A2F46B3A"
-					type: "checkmark"
-				}
-			]
-			x: -2.0d
-			y: 3.0d
-		}
-		{
-			dependencies: [
-				"1395D414C52007AE"
-				"529D322843A83F02"
-			]
-			hide_until_deps_complete: true
-			id: "6F4D9D0DD9091149"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 500 verdict.letter_charges"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "6064CA2C7436F8C2"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "70219F043B1BE318"
-					type: "checkmark"
-				}
-			]
-			x: 2.0d
-			y: 1.5d
-		}
-		{
-			dependencies: [
-				"4D1D4E206C50F7C4"
-				"6F4D9D0DD9091149"
-			]
-			hide_until_deps_complete: true
-			id: "12563A5F7F1F052E"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 500 verdict.letter_archive"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "19FB695BE0A85F9C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "46FEF3D57109E9DD"
-					type: "checkmark"
-				}
-			]
-			x: -2.0d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"774AB65FFC3B9B1B"
-				"12563A5F7F1F052E"
-			]
-			hide_until_deps_complete: true
-			id: "16E2FD96D98E9CF7"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 500 verdict.letter_founder"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "7A6DEFC6283BA8B9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "7BF766851DA20DE8"
-					type: "checkmark"
-				}
-			]
-			x: 2.0d
-			y: -1.5d
-		}
-		{
-			dependencies: [
-				"729C578FA9A0A350"
-				"16E2FD96D98E9CF7"
-			]
-			hide_until_deps_complete: true
-			id: "396A4EA79D489A55"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 500 verdict.letter_third"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "5E53D269DCE424C9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "3FDD71FBFE00F29F"
-					type: "checkmark"
-				}
-			]
-			x: -2.0d
-			y: -3.0d
-		}
-		{
-			dependencies: [
-				"10B2BC598888778A"
-				"396A4EA79D489A55"
-			]
-			hide_until_deps_complete: true
-			id: "0B08E72CC3FB80A4"
-			rewards: [
-				{
-					auto: "enabled"
-					command: "/prestige essence 500 verdict.letter_envoy"
-					icon: {
-						id: "minecraft:experience_bottle"
-					}
-					id: "042B67AAC9E92C94"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "384B06E33F98169C"
-					type: "checkmark"
-				}
-			]
-			x: 2.0d
-			y: -4.5d
-		}
 		{
 			id: "72E50EBB2603E6B7"
 			optional: true
@@ -309,7 +78,7 @@
 				}
 			]
 			x: -4.8d
-			y: -7.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -338,7 +107,7 @@
 				}
 			]
 			x: -4.8d
-			y: -8.8d
+			y: -1.8d
 		}
 		{
 			dependencies: [
@@ -368,7 +137,7 @@
 				}
 			]
 			x: -4.8d
-			y: -10.6d
+			y: -3.6d
 		}
 		{
 			id: "420182F2EE235F64"
@@ -400,7 +169,7 @@
 				}
 			]
 			x: 4.8d
-			y: -7.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -429,7 +198,7 @@
 				}
 			]
 			x: 4.8d
-			y: -8.8d
+			y: -1.8d
 		}
 		{
 			dependencies: [
@@ -459,7 +228,7 @@
 				}
 			]
 			x: 4.8d
-			y: -10.6d
+			y: -3.6d
 		}
 	]
 }

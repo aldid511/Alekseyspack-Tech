@@ -1,14 +1,14 @@
 {
-  "ending_quests": 45,
+  "replace_quintessence": 2000000,
   "keys": [
-    {"id": "immersive_engineering", "name": "V. The Foundry", "desc": "Opens this chapter's Dispensation.", "price": 2},
-    {"id": "mekanism", "name": "VI. The Refinery", "desc": "Opens this chapter's Dispensation.", "price": 3},
-    {"id": "storage", "name": "VII. The Lattice", "desc": "Opens this chapter's Dispensation.", "price": 3},
-    {"id": "gear", "name": "Wings and Wands", "desc": "Opens this chapter's Dispensation.", "price": 3},
-    {"id": "atelier", "name": "The Atelier", "desc": "Opens this chapter's Dispensation.", "price": 3},
-    {"id": "beyond_the_wither", "name": "VIII. The Descent", "desc": "Opens this chapter's Dispensation.", "price": 5},
-    {"id": "new_worlds", "name": "IX. Rifts", "desc": "Opens this chapter's Dispensation.", "price": 6},
-    {"id": "magnum_opus", "name": "X. Magnum Opus", "desc": "Opens this chapter's Dispensation.", "price": 8}
+    {"id": "immersive_engineering", "name": "Dispensation of Fire", "desc": "In the Machines chapter.", "price": 2},
+    {"id": "mekanism", "name": "Dispensation of Water", "desc": "In the Machines chapter.", "price": 3},
+    {"id": "storage", "name": "Dispensation of Aether", "desc": "In the Storage chapter.", "price": 3},
+    {"id": "gear", "name": "Dispensation of Wind", "desc": "In the Gear chapter.", "price": 3},
+    {"id": "atelier", "name": "Dispensation of Stone", "desc": "In The Atelier.", "price": 3},
+    {"id": "beyond_the_wither", "name": "Dispensation of Blood", "desc": "In the Gear chapter.", "price": 5},
+    {"id": "new_worlds", "name": "Dispensation of the Void", "desc": "In VIII. Rifts.", "price": 6},
+    {"id": "magnum_opus", "name": "Dispensation of Gold", "desc": "In IX. Magnum Opus.", "price": 8}
   ],
   "islands": [
     {"id": "classic", "name": "Classic", "desc": "A tree on a patch of grass. The usual start.", "price": 0, "template": "Classic"},

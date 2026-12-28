@@ -8,6 +8,18 @@ ServerEvents.recipes(event => {
   // Nether Star Seeds also stay craftable (quest "Nether Star Crop"): they have no parents to breed from.
   event.remove({ output: /^mysticalagriculture:(?!(inferium|nether_star)_seeds$)[a-z_]+_seeds$/ })
 
+  // The four inscriber presses. No meteorites fall on a skyblock, and Mystical Agriculture's recipe would make
+  // crops a requirement, so steel and Certus Quartz make them too. The middle is what the press prints.
+  function press(name, middle) {
+    event.shaped('ae2:' + name, ['SCS', 'CMC', 'SCS'], {
+      S: 'immersiveengineering:plate_steel', C: 'ae2:certus_quartz_crystal', M: middle
+    }).id('alekseyspack:press/' + name)
+  }
+  press('silicon_press', 'ae2:silicon')
+  press('logic_processor_press', 'minecraft:gold_ingot')
+  press('calculation_processor_press', 'ae2:charged_certus_quartz_crystal')
+  press('engineering_processor_press', 'minecraft:diamond')
+
   // The Ultimate Ingot: Extended Crafting ships no recipe for it, and the Ultimate Catalyst, the
   // Ultimate Blocks and so the Creative Energy Cell (44 ingots in all) can't be made without one.
   // One metal from each discipline, three of each, makes nine.
