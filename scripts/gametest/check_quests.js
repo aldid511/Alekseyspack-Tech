@@ -71,20 +71,13 @@ ServerEvents.loaded(event => {
       goods.forEach(text => {
         const stack = Item.of(text)
         const one = stack.copyWithCount(1)
-        let left = stack.getCount()
-        while (left > 0) {
-          const now = Math.min(left, one.getMaxStackSize())
-          inventory.add(one.copyWithCount(now))
-          left -= now
-        }
+        const size = one.getMaxStackSize()
+        for (let left = stack.getCount(); left > 0; left -= size) inventory.add(one.copyWithCount(Math.min(left, size)))
       })
       quest.getTasksAsList().forEach(task => task.submitTask(team, player))
       if (key !== 'proof_storage' && key !== 'proof_gear') expect(inventory.isEmpty(), key + ' did not take what was handed in')
       else expect(!inventory.isEmpty(), key + ' took an item it should only look at')
     }
-    const keyOf = {}
-    Object.keys(path.turn_ins).forEach(key => { keyOf[String(path.turn_ins[key])] = String(key) })
-
     const parts = []
     path.parts.forEach(part => parts.push(part))
     parts.forEach((part, n) => {
@@ -93,23 +86,26 @@ ServerEvents.loaded(event => {
       const list = codes.map(find)
       const first = parts[n + 1] ? find(parts[n + 1].quests[0]) : null
       // Quests are listed in play order. Exile branches, so a later one may be open before an earlier one is done.
+      // KubeJS can't declare a const inside a while loop, so each step is a function.
       let waiting = list.slice()
-      while (waiting.length > 0) {
+      const step = () => {
         const open = waiting.filter(quest => team.canStartTasks(quest))
         if (open.length === 0) {
           expect(false, part.title + ' gets stuck at ' + waiting.map(name).join(', '))
-          return
+          return false
         }
         if (first) expect(!team.canStartTasks(first), name(first) + ' opens before ' + part.title + ' is done')
         force(open[0])
         waiting = waiting.filter(quest => !team.isCompleted(quest))
+        return waiting.length > 0
       }
-      if (!String(part.proof)) return
+      while (step()) {}
+      if (String(part.proof) === '') return
       const proof = find(part.proof)
-      const key = keyOf[String(part.proof)]
-      if (path.either[key]) {
+      const key = String(part.key)
+      if (part.either.length > 0) {
         expect(!team.canStartTasks(proof), key + ' is open without a finished chain')
-        force(find(path.either[key][1]))
+        force(find(part.either[part.either.length - 1]))
       }
       expect(team.canStartTasks(proof), key + ' is not open after ' + part.title)
       expect(!team.canStartTasks(first), name(first) + ' opens without ' + key)

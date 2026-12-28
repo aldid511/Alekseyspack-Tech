@@ -19,7 +19,9 @@
     "207368A731770CFB",
     "223452A0AD8DA2F3"
    ],
-   "proof": ""
+   "key": "",
+   "proof": "",
+   "either": []
   },
   {
    "title": "II. First Metal",
@@ -29,7 +31,9 @@
     "29100D3A78AACD69",
     "6E7D0D0BE84036B7"
    ],
-   "proof": "73C38133B8A3CED7"
+   "key": "proof_resources_1",
+   "proof": "73C38133B8A3CED7",
+   "either": []
   },
   {
    "title": "III. The Athanor",
@@ -41,7 +45,9 @@
     "504F80DB7D216741",
     "1AFADDB9968699DF"
    ],
-   "proof": "0BF73C65AB876C0A"
+   "key": "proof_machines",
+   "proof": "0BF73C65AB876C0A",
+   "either": []
   },
   {
    "title": "IV. The Foundry",
@@ -54,7 +60,12 @@
     "348E1A34C8F66CED",
     "529D322843A83F02"
    ],
-   "proof": "63C08C817D71CC70"
+   "key": "proof_storage",
+   "proof": "63C08C817D71CC70",
+   "either": [
+    "27E5A184C4AEE1DF",
+    "75EEB4245F8AF330"
+   ]
   },
   {
    "title": "V. The Refinery",
@@ -65,7 +76,9 @@
     "1395D414C52007AE",
     "6F4D9D0DD9091149"
    ],
-   "proof": "5F182B8FA2DB797A"
+   "key": "proof_power_1",
+   "proof": "5F182B8FA2DB797A",
+   "either": []
   },
   {
    "title": "VI. The Lattice",
@@ -76,7 +89,9 @@
     "4D1D4E206C50F7C4",
     "12563A5F7F1F052E"
    ],
-   "proof": "60AB3B0006A81D37"
+   "key": "proof_resources_2",
+   "proof": "60AB3B0006A81D37",
+   "either": []
   },
   {
    "title": "VII. The Descent",
@@ -92,7 +107,9 @@
     "65F67254FB37FF12",
     "16E2FD96D98E9CF7"
    ],
-   "proof": "13A54C78E1237535"
+   "key": "proof_gear",
+   "proof": "13A54C78E1237535",
+   "either": []
   },
   {
    "title": "VIII. Rifts",
@@ -105,7 +122,9 @@
     "156136EC279BD56C",
     "396A4EA79D489A55"
    ],
-   "proof": "018E20E25ADBB696"
+   "key": "proof_power_2",
+   "proof": "018E20E25ADBB696",
+   "either": []
   },
   {
    "title": "IX. Magnum Opus",
@@ -130,24 +149,11 @@
     "0B08E72CC3FB80A4",
     "40E2EF55C70C7B7E"
    ],
-   "proof": ""
+   "key": "",
+   "proof": "",
+   "either": []
   }
  ],
- "either": {
-  "proof_storage": [
-   "27E5A184C4AEE1DF",
-   "75EEB4245F8AF330"
-  ]
- },
- "turn_ins": {
-  "proof_resources_1": "73C38133B8A3CED7",
-  "proof_machines": "0BF73C65AB876C0A",
-  "proof_storage": "63C08C817D71CC70",
-  "proof_power_1": "5F182B8FA2DB797A",
-  "proof_resources_2": "60AB3B0006A81D37",
-  "proof_gear": "13A54C78E1237535",
-  "proof_power_2": "018E20E25ADBB696"
- },
  "choices": [
   "565232A2D230E9A0",
   "30D2E542181FE99A"

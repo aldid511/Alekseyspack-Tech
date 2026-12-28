@@ -562,13 +562,15 @@ def build(known_ids):
     # For the server game test, which plays the story path through and tries every Proof.
     code = lambda key: qid(structure.HOME[key], key)
     shown = {f: [q for q in qs if q.line == 1 and not q.optional] for f, _, _, qs in structure.SHOWN}
+    parts = []
+    for f in structure.STORY_PATH:
+        title = next(t for g, t, _, _ in structure.SHOWN if g == f)
+        proof = structure.LINKS.get(f)
+        either = structure.QUESTS[proof].deps if proof and structure.QUESTS[proof].any_dep else []
+        parts.append({"title": title, "quests": [code(q.key) for q in shown[f] if not q.key.startswith("choose_")],
+                      "key": proof or "", "proof": code(proof) if proof else "", "either": [code(k) for k in either]})
     (ROOT / "scripts/gametest/quest_path.json").write_text(json.dumps({
-        "quests": n_quests(), "parts": [{"title": t, "quests": [code(q.key) for q in shown[f] if not q.key.startswith("choose_")],
-                                        "proof": code(structure.LINKS[f]) if f in structure.LINKS else ""}
-                                       for part in structure.STORY_PATH for f, t, _, _ in structure.SHOWN if f == part],
-        "either": {"proof_storage": [code(k) for k in structure.QUESTS["proof_storage"].deps]},
-        "turn_ins": {k: code(k) for k in structure.QUESTS if k.startswith("proof_")},
-        "choices": [code("choose_pardon"), code("choose_replace")]}, indent=1) + "\n")
+        "quests": n_quests(), "parts": parts, "choices": [code("choose_pardon"), code("choose_replace")]}, indent=1) + "\n")
 
     if unknown:
         print("Unknown item ids:\n  " + "\n  ".join(sorted(unknown)))
