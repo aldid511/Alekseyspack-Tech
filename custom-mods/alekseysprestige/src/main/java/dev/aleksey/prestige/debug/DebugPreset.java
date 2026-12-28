@@ -17,8 +17,20 @@ import org.slf4j.LoggerFactory;
  * what changed in the current version, and is rewritten with every release.
  */
 public record DebugPreset(String id, String name, String description, String version, String mode, boolean island,
-        boolean tiers, List<String> commands, List<String> notes) {
+        boolean tiers, List<String> commands, List<Step> steps) {
     private static final Logger LOGGER = LoggerFactory.getLogger("alekseysprestige");
+
+    /** One line of the debug menu: what to try, with a button when commands can set it up. */
+    public record Step(String text, String button, List<String> commands) {
+        public Step {
+            if (commands == null) commands = List.of();
+        }
+    }
+
+    /** A world made before the menu existed has no steps in its marker. */
+    public DebugPreset {
+        if (steps == null) steps = List.of();
+    }
 
     private record File(DebugPreset release, List<DebugPreset> presets) {}
 
@@ -45,11 +57,15 @@ public record DebugPreset(String id, String name, String description, String ver
     private DebugPreset named(String id) {
         return new DebugPreset(id, name == null ? id : name, description == null ? "" : description, version,
                 mode == null ? "survival" : mode, island, tiers, commands == null ? List.of() : commands,
-                notes == null ? List.of() : notes);
+                steps);
     }
 
     public DebugPreset atTier(int tier) {
-        return new DebugPreset(id, name + " " + tier, description, version, mode, island, false,
-                commands.stream().map(c -> c.replace("{tier}", String.valueOf(tier))).toList(), notes);
+        return new DebugPreset(id, name + " " + tier, description, version, mode, island, false, filled(commands, tier),
+                steps.stream().map(s -> new Step(s.text(), s.button(), filled(s.commands(), tier))).toList());
+    }
+
+    private static List<String> filled(List<String> commands, int tier) {
+        return commands.stream().map(c -> c.replace("{tier}", String.valueOf(tier))).toList();
     }
 }
