@@ -88,6 +88,12 @@ ServerEvents.loaded(event => {
     path.items.forEach(item => expect(Registries.ITEM.containsKey(Id.parse(item)), 'no such item: ' + item))
     path.advancements.forEach(advancement =>
       expect(server.getAdvancements().get(Id.parse(advancement)) !== null, 'no such advancement: ' + advancement))
+    server.getAdvancements().getAllAdvancements().forEach(a => {
+      if (String(a.id()).startsWith('immersiveengineering:') && String(a.id()).indexOf('recipes/') < 0) console.info('gametest quests: TEMP ' + a.id())
+    })
+    Registries.ITEM.keySet().forEach(key => {
+      if (String(key).startsWith('immersiveengineering:') && /engineering|redstone|_rs|rs_/.test(String(key))) console.info('gametest quests: TEMP item ' + key)
+    })
     // Tasks that take any of several items must know each of them.
     path.any_of.forEach(entry => {
       const task = find(entry.quest).getTasksAsList().get(entry.task)
