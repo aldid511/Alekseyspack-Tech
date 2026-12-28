@@ -46,28 +46,29 @@ ServerEvents.loaded(event => {
       proof_resources_2: ['1024x minecraft:iron_ingot', '256x minecraft:gold_ingot', '256x ae2:certus_quartz_crystal', '64x minecraft:diamond'],
       proof_gear: ['mekanism:mekasuit_bodyarmor']
     }
+    // KubeJS can't declare a const twice inside an if or a loop, so these are functions of their own.
+    const power = (key, quest) => {
+      const pos = new BlockPos(0, 250, 0)
+      level.getChunk(pos)
+      level.getBlock(0, 250, 0).set('ftbquests:screen_1')
+      const screen = level.getBlockEntity(pos)
+      const task = quest.getTasksAsList().get(0)
+      screen.setTeamId(id)
+      screen.setTask(task)
+      const input = level.getCapability(Capabilities.BLOCK, pos, Direction.NORTH) || level.getCapability(Capabilities.BLOCK, pos, null)
+      expect(input, key + ': the Task Screen takes no power')
+      if (!input) return
+      const half = Number(task.getMaxProgress()) / 2
+      input.receiveEnergy(half, false)
+      expect(!team.isCompleted(quest), key + ' is done with half the power')
+      input.receiveEnergy(half, false)
+      level.getBlock(0, 250, 0).set('minecraft:air')
+    }
     const handIn = (key, quest) => {
       const inventory = player.getInventory()
       inventory.clearContent()
       const goods = have[key]
-      if (!goods) {
-        const pos = new BlockPos(0, 250, 0)
-        level.getChunk(pos)
-        level.getBlock(0, 250, 0).set('ftbquests:screen_1')
-        const screen = level.getBlockEntity(pos)
-        const task = quest.getTasksAsList().get(0)
-        screen.setTeamId(id)
-        screen.setTask(task)
-        const input = level.getCapability(Capabilities.BLOCK, pos, Direction.NORTH) || level.getCapability(Capabilities.BLOCK, pos, null)
-        expect(input, key + ': the Task Screen takes no power')
-        if (!input) return
-        const half = Number(task.getMaxProgress()) / 2
-        input.receiveEnergy(half, false)
-        expect(!team.isCompleted(quest), key + ' is done with half the power')
-        input.receiveEnergy(half, false)
-        level.getBlock(0, 250, 0).set('minecraft:air')
-        return
-      }
+      if (!goods) return power(key, quest)
       goods.forEach(text => {
         const stack = Item.of(text)
         const one = stack.copyWithCount(1)
@@ -110,7 +111,13 @@ ServerEvents.loaded(event => {
       expect(team.canStartTasks(proof), key + ' is not open after ' + part.title)
       expect(!team.canStartTasks(first), name(first) + ' opens without ' + key)
       handIn(key, proof)
-      expect(team.isCompleted(proof), key + ' is not done after handing everything in')
+      if (!team.isCompleted(proof)) {
+        if (have[key]) proof.getTasksAsList().forEach(task => console.info('gametest quests: ' + key + ' task ' + task.getItemStack() + ', progress '
+          + team.getProgress(task) + ' of ' + task.getMaxProgress() + ', accepts ' + have[key].map(text => text + ' ' + task.test(Item.of(text))).join(', ')
+          + ', items it knows: ' + task.getValidDisplayItems().size()))
+        expect(false, key + ' is not done after handing everything in')
+        force(proof)
+      }
       expect(team.canStartTasks(first), name(first) + ' stays shut after ' + key)
     })
     const pardon = find(path.choices[0])
