@@ -154,6 +154,481 @@
    "either": []
   }
  ],
+ "any_of": [
+  {
+   "key": "flint_mesh",
+   "quest": "68EA18DAD19C4C69",
+   "task": 0,
+   "items": [
+    "exdeorum:flint_mesh",
+    "exdeorum:iron_mesh",
+    "exdeorum:diamond_mesh",
+    "exdeorum:netherite_mesh"
+   ]
+  },
+  {
+   "key": "iron_mesh",
+   "quest": "29100D3A78AACD69",
+   "task": 0,
+   "items": [
+    "exdeorum:iron_mesh",
+    "exdeorum:diamond_mesh",
+    "exdeorum:netherite_mesh"
+   ]
+  },
+  {
+   "key": "me_network",
+   "quest": "4D1D4E206C50F7C4",
+   "task": 2,
+   "items": [
+    "ae2:terminal",
+    "ae2:crafting_terminal"
+   ]
+  },
+  {
+   "key": "stone_hammer",
+   "quest": "43774C7332FA09A6",
+   "task": 0,
+   "items": [
+    "exdeorum:iron_hammer",
+    "exdeorum:diamond_hammer",
+    "exdeorum:netherite_hammer"
+   ]
+  },
+  {
+   "key": "compressed",
+   "quest": "29FE83B489869BBE",
+   "task": 0,
+   "items": [
+    "exdeorum:oak_compressed_sieve",
+    "exdeorum:spruce_compressed_sieve",
+    "exdeorum:birch_compressed_sieve",
+    "exdeorum:jungle_compressed_sieve",
+    "exdeorum:acacia_compressed_sieve",
+    "exdeorum:dark_oak_compressed_sieve",
+    "exdeorum:mangrove_compressed_sieve",
+    "exdeorum:cherry_compressed_sieve",
+    "exdeorum:bamboo_compressed_sieve",
+    "exdeorum:crimson_compressed_sieve",
+    "exdeorum:warped_compressed_sieve"
+   ]
+  },
+  {
+   "key": "crop_sticks",
+   "quest": "04CABDCDF8372ACF",
+   "task": 0,
+   "items": [
+    "agricraft:wooden_crop_sticks",
+    "agricraft:iron_crop_sticks",
+    "agricraft:obsidian_crop_sticks"
+   ]
+  },
+  {
+   "key": "bees",
+   "quest": "519B0BE445D0FC9E",
+   "task": 0,
+   "items": [
+    "productivebees:advanced_oak_beehive",
+    "productivebees:advanced_spruce_beehive",
+    "productivebees:advanced_birch_beehive",
+    "productivebees:advanced_jungle_beehive",
+    "productivebees:advanced_acacia_beehive",
+    "productivebees:advanced_dark_oak_beehive",
+    "productivebees:advanced_mangrove_beehive",
+    "productivebees:advanced_cherry_beehive",
+    "productivebees:advanced_bamboo_beehive",
+    "productivebees:advanced_crimson_beehive",
+    "productivebees:advanced_warped_beehive"
+   ]
+  },
+  {
+   "key": "bee_cage",
+   "quest": "07E7411EA7166035",
+   "task": 0,
+   "items": [
+    "productivebees:bee_cage",
+    "productivebees:sturdy_bee_cage"
+   ]
+  },
+  {
+   "key": "energy_cube",
+   "quest": "5CFE979B8D29AEC3",
+   "task": 0,
+   "items": [
+    "mekanism:basic_energy_cube",
+    "mekanism:advanced_energy_cube",
+    "mekanism:elite_energy_cube",
+    "mekanism:ultimate_energy_cube"
+   ]
+  },
+  {
+   "key": "powah_orb",
+   "quest": "4D1AF2931BD6E782",
+   "task": 1,
+   "items": [
+    "powah:energizing_rod_basic",
+    "powah:energizing_rod_hardened",
+    "powah:energizing_rod_blazing",
+    "powah:energizing_rod_niotic",
+    "powah:energizing_rod_spirited",
+    "powah:energizing_rod_nitro",
+    "powah:energizing_rod_starter"
+   ]
+  },
+  {
+   "key": "backpack",
+   "quest": "54DE44FFAE0A9DDE",
+   "task": 0,
+   "items": [
+    "sophisticatedbackpacks:backpack",
+    "sophisticatedbackpacks:copper_backpack",
+    "sophisticatedbackpacks:iron_backpack",
+    "sophisticatedbackpacks:gold_backpack",
+    "sophisticatedbackpacks:diamond_backpack",
+    "sophisticatedbackpacks:netherite_backpack"
+   ]
+  },
+  {
+   "key": "com_tiered",
+   "quest": "0736C585093963CF",
+   "task": 0,
+   "items": [
+    "sophisticatedstorage:iron_chest",
+    "sophisticatedstorage:gold_chest",
+    "sophisticatedstorage:diamond_chest",
+    "sophisticatedstorage:netherite_chest"
+   ]
+  },
+  {
+   "key": "com_tiered",
+   "quest": "0736C585093963CF",
+   "task": 1,
+   "items": [
+    "sophisticatedstorage:iron_barrel",
+    "sophisticatedstorage:gold_barrel",
+    "sophisticatedstorage:diamond_barrel",
+    "sophisticatedstorage:netherite_barrel"
+   ]
+  },
+  {
+   "key": "drawers",
+   "quest": "27E5A184C4AEE1DF",
+   "task": 0,
+   "items": [
+    "sophisticatedstorage:limited_barrel_1",
+    "sophisticatedstorage:limited_barrel_2",
+    "sophisticatedstorage:limited_barrel_3",
+    "sophisticatedstorage:limited_barrel_4"
+   ]
+  },
+  {
+   "key": "autocraft",
+   "quest": "26BC43AC28354B3D",
+   "task": 0,
+   "items": [
+    "ae2:pattern_provider",
+    "ae2:cable_pattern_provider"
+   ]
+  },
+  {
+   "key": "proof_storage",
+   "quest": "63C08C817D71CC70",
+   "task": 0,
+   "items": [
+    "sophisticatedstorage:controller",
+    "toms_storage:storage_terminal",
+    "toms_storage:crafting_terminal"
+   ]
+  },
+  {
+   "key": "proof_gear",
+   "quest": "13A54C78E1237535",
+   "task": 0,
+   "items": [
+    "mekanism:mekasuit_bodyarmor",
+    "draconicevolution:draconic_chestpiece",
+    "draconicevolution:chaotic_chestpiece"
+   ]
+  },
+  {
+   "key": "crook",
+   "quest": "485846BE44FD5A44",
+   "task": 0,
+   "items": [
+    "exdeorum:crook",
+    "exdeorum:bone_crook"
+   ]
+  },
+  {
+   "key": "barrel",
+   "quest": "5589E42289DA6398",
+   "task": 0,
+   "items": [
+    "exdeorum:oak_barrel",
+    "exdeorum:spruce_barrel",
+    "exdeorum:birch_barrel",
+    "exdeorum:jungle_barrel",
+    "exdeorum:acacia_barrel",
+    "exdeorum:dark_oak_barrel",
+    "exdeorum:mangrove_barrel",
+    "exdeorum:cherry_barrel",
+    "exdeorum:bamboo_barrel",
+    "exdeorum:crimson_barrel",
+    "exdeorum:warped_barrel"
+   ]
+  },
+  {
+   "key": "water_crucible",
+   "quest": "1E4113010C791CC5",
+   "task": 0,
+   "items": [
+    "exdeorum:oak_crucible",
+    "exdeorum:spruce_crucible",
+    "exdeorum:birch_crucible",
+    "exdeorum:jungle_crucible",
+    "exdeorum:acacia_crucible",
+    "exdeorum:dark_oak_crucible",
+    "exdeorum:mangrove_crucible",
+    "exdeorum:cherry_crucible",
+    "exdeorum:bamboo_crucible",
+    "exdeorum:crimson_crucible",
+    "exdeorum:warped_crucible"
+   ]
+  },
+  {
+   "key": "hammer",
+   "quest": "2A2983E5EA06A014",
+   "task": 0,
+   "items": [
+    "exdeorum:wooden_hammer",
+    "exdeorum:stone_hammer",
+    "exdeorum:golden_hammer",
+    "exdeorum:iron_hammer",
+    "exdeorum:diamond_hammer",
+    "exdeorum:netherite_hammer"
+   ]
+  },
+  {
+   "key": "sieve",
+   "quest": "0A146985289B8F56",
+   "task": 0,
+   "items": [
+    "exdeorum:oak_sieve",
+    "exdeorum:spruce_sieve",
+    "exdeorum:birch_sieve",
+    "exdeorum:jungle_sieve",
+    "exdeorum:acacia_sieve",
+    "exdeorum:dark_oak_sieve",
+    "exdeorum:mangrove_sieve",
+    "exdeorum:cherry_sieve",
+    "exdeorum:bamboo_sieve",
+    "exdeorum:crimson_sieve",
+    "exdeorum:warped_sieve"
+   ]
+  },
+  {
+   "key": "sieve",
+   "quest": "0A146985289B8F56",
+   "task": 1,
+   "items": [
+    "exdeorum:string_mesh",
+    "exdeorum:flint_mesh",
+    "exdeorum:iron_mesh",
+    "exdeorum:golden_mesh",
+    "exdeorum:diamond_mesh",
+    "exdeorum:netherite_mesh"
+   ]
+  },
+  {
+   "key": "stock_logs",
+   "quest": "599554F6E2F4D241",
+   "task": 0,
+   "items": [
+    "minecraft:oak_log"
+   ]
+  },
+  {
+   "key": "cold_stems",
+   "quest": "3E1A3BBB9BF8BABD",
+   "task": 0,
+   "items": [
+    "minecraft:crimson_stem",
+    "minecraft:warped_stem"
+   ]
+  },
+  {
+   "key": "cold_tools",
+   "quest": "5E243EDE8CBC9E8C",
+   "task": 0,
+   "items": [
+    "minecraft:stone_pickaxe",
+    "minecraft:iron_pickaxe",
+    "minecraft:diamond_pickaxe",
+    "minecraft:netherite_pickaxe"
+   ]
+  },
+  {
+   "key": "cold_barrel",
+   "quest": "54952CC2E7CB33B6",
+   "task": 0,
+   "items": [
+    "exdeorum:crimson_barrel",
+    "exdeorum:warped_barrel"
+   ]
+  },
+  {
+   "key": "cold_green",
+   "quest": "2EC75D5DAD34F180",
+   "task": 0,
+   "items": [
+    "minecraft:oak_log"
+   ]
+  },
+  {
+   "key": "cold_sieve",
+   "quest": "03C2EA239C18DFB0",
+   "task": 0,
+   "items": [
+    "exdeorum:crimson_sieve",
+    "exdeorum:warped_sieve"
+   ]
+  },
+  {
+   "key": "com_backpack",
+   "quest": "36ABDE86F0B723C9",
+   "task": 0,
+   "items": [
+    "sophisticatedbackpacks:backpack",
+    "sophisticatedbackpacks:copper_backpack",
+    "sophisticatedbackpacks:iron_backpack",
+    "sophisticatedbackpacks:gold_backpack",
+    "sophisticatedbackpacks:diamond_backpack",
+    "sophisticatedbackpacks:netherite_backpack"
+   ]
+  },
+  {
+   "key": "com_compressed_sieve",
+   "quest": "12B0BE617661376E",
+   "task": 0,
+   "items": [
+    "exdeorum:oak_compressed_sieve",
+    "exdeorum:spruce_compressed_sieve",
+    "exdeorum:birch_compressed_sieve",
+    "exdeorum:jungle_compressed_sieve",
+    "exdeorum:acacia_compressed_sieve",
+    "exdeorum:dark_oak_compressed_sieve",
+    "exdeorum:mangrove_compressed_sieve",
+    "exdeorum:cherry_compressed_sieve",
+    "exdeorum:bamboo_compressed_sieve",
+    "exdeorum:crimson_compressed_sieve",
+    "exdeorum:warped_compressed_sieve"
+   ]
+  },
+  {
+   "key": "com_wand",
+   "quest": "584242A67BB0D285",
+   "task": 0,
+   "items": [
+    "reconstructedwands:stone_wand",
+    "reconstructedwands:iron_wand",
+    "reconstructedwands:diamond_wand",
+    "reconstructedwands:infinity_wand"
+   ]
+  },
+  {
+   "key": "com_elevator",
+   "quest": "34A8829F69B40EFB",
+   "task": 0,
+   "items": [
+    "elevatorid:elevator_white",
+    "elevatorid:elevator_orange",
+    "elevatorid:elevator_magenta",
+    "elevatorid:elevator_light_blue",
+    "elevatorid:elevator_yellow",
+    "elevatorid:elevator_lime",
+    "elevatorid:elevator_pink",
+    "elevatorid:elevator_gray",
+    "elevatorid:elevator_light_gray",
+    "elevatorid:elevator_cyan",
+    "elevatorid:elevator_purple",
+    "elevatorid:elevator_blue",
+    "elevatorid:elevator_brown",
+    "elevatorid:elevator_green",
+    "elevatorid:elevator_red",
+    "elevatorid:elevator_black"
+   ]
+  },
+  {
+   "key": "eng_cobble",
+   "quest": "027CC354EA97492A",
+   "task": 0,
+   "items": [
+    "havencobblegens:wooden_cobble_gen",
+    "havencobblegens:stone_cobble_gen",
+    "havencobblegens:iron_cobble_gen",
+    "havencobblegens:gold_cobble_gen",
+    "havencobblegens:diamond_cobble_gen",
+    "havencobblegens:emerald_cobble_gen",
+    "havencobblegens:netherite_cobble_gen"
+   ]
+  },
+  {
+   "key": "eng_cobble_better",
+   "quest": "608919DD81246D9D",
+   "task": 0,
+   "items": [
+    "havencobblegens:iron_cobble_gen",
+    "havencobblegens:gold_cobble_gen",
+    "havencobblegens:diamond_cobble_gen",
+    "havencobblegens:emerald_cobble_gen",
+    "havencobblegens:netherite_cobble_gen"
+   ]
+  },
+  {
+   "key": "eng_power",
+   "quest": "323443FD50B0BAC5",
+   "task": 0,
+   "items": [
+    "powah:furnator_starter",
+    "powah:furnator_basic",
+    "powah:furnator_hardened",
+    "powah:furnator_blazing",
+    "powah:furnator_niotic",
+    "powah:furnator_spirited",
+    "powah:furnator_nitro"
+   ]
+  },
+  {
+   "key": "eng_cobble_gold",
+   "quest": "6F3B9384DE74D9E0",
+   "task": 0,
+   "items": [
+    "havencobblegens:gold_cobble_gen",
+    "havencobblegens:diamond_cobble_gen",
+    "havencobblegens:emerald_cobble_gen",
+    "havencobblegens:netherite_cobble_gen"
+   ]
+  },
+  {
+   "key": "eng_cobble_diamond",
+   "quest": "361148A2EBCA4164",
+   "task": 0,
+   "items": [
+    "havencobblegens:diamond_cobble_gen",
+    "havencobblegens:emerald_cobble_gen",
+    "havencobblegens:netherite_cobble_gen"
+   ]
+  },
+  {
+   "key": "eng_cobble_emerald",
+   "quest": "7BBBF0D5FBBA37AB",
+   "task": 0,
+   "items": [
+    "havencobblegens:emerald_cobble_gen",
+    "havencobblegens:netherite_cobble_gen"
+   ]
+  }
+ ],
  "choices": [
   "565232A2D230E9A0",
   "30D2E542181FE99A"

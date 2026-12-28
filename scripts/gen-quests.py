@@ -569,8 +569,10 @@ def build(known_ids):
         either = structure.QUESTS[proof].deps if proof and structure.QUESTS[proof].any_dep else []
         parts.append({"title": title, "quests": [code(q.key) for q in shown[f] if not q.key.startswith("choose_")],
                       "key": proof or "", "proof": code(proof) if proof else "", "either": [code(k) for k in either]})
+    any_of = [{"key": q.key, "quest": code(q.key), "task": n, "items": t["ids"]}
+              for _, _, _, qs in structure.SHOWN for q in qs for n, t in enumerate(q.tasks) if t.get("filter")]
     (ROOT / "scripts/gametest/quest_path.json").write_text(json.dumps({
-        "quests": n_quests(), "parts": parts, "choices": [code("choose_pardon"), code("choose_replace")]}, indent=1) + "\n")
+        "quests": n_quests(), "parts": parts, "any_of": any_of, "choices": [code("choose_pardon"), code("choose_replace")]}, indent=1) + "\n")
 
     if unknown:
         print("Unknown item ids:\n  " + "\n  ".join(sorted(unknown)))

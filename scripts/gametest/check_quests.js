@@ -79,6 +79,12 @@ ServerEvents.loaded(event => {
       if (key !== 'proof_storage' && key !== 'proof_gear') expect(inventory.isEmpty(), key + ' did not take what was handed in')
       else expect(!inventory.isEmpty(), key + ' took an item it should only look at')
     }
+    // Tasks that take any of several items must know each of them.
+    path.any_of.forEach(entry => {
+      const task = find(entry.quest).getTasksAsList().get(entry.task)
+      entry.items.forEach(item => expect(task.test(Item.of(item)), entry.key + ' does not take ' + item))
+    })
+
     const parts = []
     path.parts.forEach(part => parts.push(part))
     parts.forEach((part, n) => {
@@ -112,9 +118,6 @@ ServerEvents.loaded(event => {
       expect(!team.canStartTasks(first), name(first) + ' opens without ' + key)
       handIn(key, proof)
       if (!team.isCompleted(proof)) {
-        if (have[key]) proof.getTasksAsList().forEach(task => console.info('gametest quests: ' + key + ' task ' + task.getItemStack() + ', progress '
-          + team.getProgress(task) + ' of ' + task.getMaxProgress() + ', accepts ' + have[key].map(text => text + ' ' + task.test(Item.of(text))).join(', ')
-          + ', items it knows: ' + task.getValidDisplayItems().size()))
         expect(false, key + ' is not done after handing everything in')
         force(proof)
       }
