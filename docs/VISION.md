@@ -84,6 +84,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 
 **Quest book and art**
 - New players start with the quest book (2026-12-24). It is given again at the start of each run, since a prestige takes the inventory.
+- Your inventory key closes the quest book as Escape does: an open quest first, then the book (2026-12-27).
 - The Handbook holds two guide chapters, Comforts (quality of life) and Engines (automation). Their quests explain how things work, open once the item can be made, pay no Quintessence or prestige points, and give only small rewards that suit the item (2026-12-25).
 - The Sacrifice, where the Tithes are, sits between The Terms and Exile (2026-12-24).
 - The contents list has six sections, in this order (2026-12-25, The Proofs added with the plan of 2026-12-28): **The Judgement** (The Terms, The Sacrifice: Tithes, The Two Doors), **The Great Work** (the story path, I to IX), **The Proofs** (the goal chapters), **The Handbook** (the guide chapters Comforts and Engines), **The Lesser Works** (optional crafts) and **Beyond the Hub** (dungeons and islands). Section names sound like the story, chapter names say what is inside, and only the main path is numbered.
