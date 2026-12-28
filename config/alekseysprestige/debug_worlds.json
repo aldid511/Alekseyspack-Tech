@@ -21,7 +21,7 @@
       "Magnum Opus: the ???? quest should now show its goal.",
       "Then type /prestige essence 2000000 and wait five seconds.",
       "Finish one ending. The other one should lock.",
-      "Press K over iron ingots to make blocks. Planks should stay as they are.",
+      "Your compress key (K, or Z) turns iron ingots into blocks. Planks stay.",
       "In the quest book, your inventory key closes it, like Escape.",
       "/testkit bosses gives the boss kit, with a charged chestpiece.",
       "/gamemode creative to fly. /hub goes to the hub."
