@@ -86,7 +86,7 @@ Subjects that fit the chapters that were painted first:
 | Sifting | great sieves over the void, ore dust falling like starlight |
 | Crop Sticks | a domed alchemical greenhouse with crystal crops in rows |
 | The Athanor | a Roman aqueduct turning great arcane cogwheels and water wheels |
-| Living Stock | a colonnaded menagerie with hives and roosts |
+| Living Stock (now a wing of Resources) | a colonnaded menagerie with hives and roosts |
 | The Foundry | a foundry hall with coke ovens, steel beams and hanging wires |
 | The Refinery | a clean sealed laboratory of pipes and violet reaction vessels |
 | The Lattice | a vaulted archive of stacked chests and floating crystals |

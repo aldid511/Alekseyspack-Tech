@@ -35,7 +35,7 @@ Aleksey has played the hub, the lab, prestiges, the judgement, the key shop, an 
 
 ## Left to do
 
-- **Balance and playtest.** The numbers are guesses: point rewards, key, island and lab prices, Quintessence payouts, judgement grades, EMC values and the 45 quests for the second ending. The [timing write-up](https://claude.ai/artifact/TvsrhqeFtibWZ5mQCzH6v4) suggests a first prestige at about 27 hours.
+- **Balance and playtest.** The numbers are guesses: point rewards, key, island and lab prices, Quintessence payouts, judgement grades, EMC values, the Proofs and the 2,000,000 Quintessence for the second ending. The [timing write-up](https://claude.ai/artifact/TvsrhqeFtibWZ5mQCzH6v4) suggests a first prestige at about 27 hours.
 - **The ending.** Aleksey wants to change it and will say how. Leave it alone until then.
 - **The unconfirmed suggestions** in [VISION.md](VISION.md#not-decided-yet).
 

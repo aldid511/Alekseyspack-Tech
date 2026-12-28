@@ -11,7 +11,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The faction amasses EMC by creating and finding dimensions, in service of a larger goal.
 - The team's leader and officers decide when to prestige, what to buy and which island comes next. A team can make everyone an officer.
 - There are two endings, and the team chooses (2026-12-28): the Concordance takes it back, or the team replaces it. Aleksey wants the endings fleshed out as much as possible.
-- To be pardoned, finish the pardon quest at the end of the story path. To replace the Concordance, leave that quest open and keep going. The replace quest shows only "????" until the pardon quest unlocks, then asks the team to reach a set amount of Quintessence. That should take extra prestige runs. This replaces the rule that counted prestige quests; the mod still counts them until the story path ships.
+- To be pardoned, finish the pardon quest at the end of the story path. To replace the Concordance, leave that quest open and keep going. The replace quest shows only "????" until the pardon quest unlocks, then asks the team to reach a set amount of Quintessence. That should take extra prestige runs. This replaces the rule that counted prestige quests.
 - Endings are each team's own: a team that destroys Meridian does it in its own story, and other teams can still go there.
 - Pardoned (2026-12-28): the team leaves the exiles' hub for **Meridian**, the Concordance's home and the place it was exiled from. Meridian is a completely different hub, and endless mode there is about building: building blocks and very expensive showpieces sold for Quintessence, repeatable quests, and visits to each other's islands.
 - Replacing the Concordance (2026-12-28): the team has gathered enough EMC to destroy the Concordance's reality. It stays in the exiles' hub, and its endless mode is a rise to power among the exiles.
@@ -21,7 +21,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 
 **Prestige**
 - Every prestige point comes from quest chains. Nothing else pays them.
-- There are two parallel quest lines. In the first few chapters both are open inside the chapter. In later chapters, the second line has to be unlocked with a chapter key, and needs nothing else. It sits as its own cluster in a corner of the painting.
+- There are two parallel quest lines. The second line (Offerings and Dispensations) is optional. Early ones are open. Later ones have to be unlocked with a chapter key, and need nothing else. Each sits as its own cluster in a corner of the painting.
 - The whole team shares one pool of prestige points.
 - New worlds start in the hub, and players pick their island at its gates.
 - Prestige points buy chapter keys, islands and lab recipes. Keys and islands are sold only at the moment of prestige; recipes are sold in the hub at any time.
@@ -72,20 +72,22 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The only way out of a boss fight is the recall item. It takes a few seconds, hits don't cancel it, and it leads to the player's island, not the hub (2026-12-25).
 - `/hub` takes a few seconds too, so it can't save someone falling into the void. It doesn't work in a dungeon, so nobody saves their items by dying in the hub (2026-12-25).
 
-**Quest structure** (2026-12-27, direction set by Aleksey, details still being planned)
+**Quest structure** (2026-12-27, plan approved by Aleksey 2026-12-28; the parts and amounts are in [QUESTS.md](QUESTS.md#chapters))
 - One linear story path, the MSQ. Every MSQ quest is tied to a part of the story, written so a team can do it together and its leaders can read it out loud. It is the only text anyone has to read.
 - The MSQ is trimmed, except the starter chapter, which stays as it is. The amount of quests in the book stays: the rest moves into optional chapters.
 - Optional chapters are about a goal, such as resource generation, power or storage, with 2 or 3 chains each, one per mod that reaches the goal.
 - The next MSQ part is locked behind the end quest of a goal chapter, which any of its chains can satisfy. These are the hard part. Some take what is handed in, some only check that the team has it, and power is measured in FE.
 - For resources, players choose between seeds, chickens and sieves until the end game.
+- The recipes still force Create, Immersive Engineering, Mekanism, then AE2 (2026-12-28).
+- Each story part ends in a letter, and the endings keep their own chapter (2026-12-28).
 - It ships in one release, together with the pull requests held for it.
 
 **Quest book and art**
 - New players start with the quest book (2026-12-24). It is given again at the start of each run, since a prestige takes the inventory.
 - The Handbook holds two guide chapters, Comforts (quality of life) and Engines (automation). Their quests explain how things work, open once the item can be made, pay no Quintessence or prestige points, and give only small rewards that suit the item (2026-12-25).
 - The Sacrifice, where the Tithes are, sits between The Terms and Exile (2026-12-24).
-- The contents list has five sections, in this order (2026-12-25): **The Judgement** (The Terms, The Sacrifice: Tithes, The Two Letters), **The Great Work** (the main path, I to X), **The Handbook** (the guide chapters Comforts and Engines), **The Lesser Works** (optional crafts) and **Beyond the Hub** (dungeons and islands). Section names sound like the story, chapter names say what is inside, and only the main path is numbered.
-- The last quest of each main chapter also gives a few things from that chapter's mod (2026-12-25).
+- The contents list has six sections, in this order (2026-12-25, The Proofs added with the plan of 2026-12-28): **The Judgement** (The Terms, The Sacrifice: Tithes, The Two Doors), **The Great Work** (the story path, I to IX), **The Proofs** (the goal chapters), **The Handbook** (the guide chapters Comforts and Engines), **The Lesser Works** (optional crafts) and **Beyond the Hub** (dungeons and islands). Section names sound like the story, chapter names say what is inside, and only the main path is numbered.
+- The letter that ends a story part also gives a few things from that part's mod (2026-12-25).
 - Turn-ins (2026-12-24): Tithes are items that must be crafted or processed and have no EMC. Dispensations only ever ask for items with no EMC. Turn-ins include fluids, which have no EMC either. Offerings are the only ones that ask for things with EMC. Tithes, Dispensations and Offerings are all turn-ins: the items are handed in and taken, never only held (2026-12-27).
 - Theurgy needs explaining in the book (2026-12-24).
 - Every chapter has its own layout and a full pixel-art scene behind it.
@@ -118,6 +120,7 @@ Build the suggestion until Aleksey says otherwise, and say so in the PR. The sug
 
 ## What this replaces
 
+- One long main path with crops, chickens, bees and every machine on it, and the ending decided by a count of 45 prestige quests.
 - Prestige XP, the bar that fills with it, and points paid per filled bar.
 - The perk shop, and its perks.
 - Coins, the coin shop and its shelves. The Transmutation Lab took their place.
