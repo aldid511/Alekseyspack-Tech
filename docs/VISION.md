@@ -11,6 +11,7 @@ Set by Aleksey from 2026-12-22 on and still being fleshed out. If another doc di
 - The faction amasses EMC by creating and finding dimensions, in service of a larger goal.
 - The team's leader and officers decide when to prestige, what to buy and which island comes next. A team can make everyone an officer.
 - There are two endings: the Concordance takes you back, or you replace it. Which one you get depends entirely on how many prestige point quests the team completed, counted across all prestiges. Aleksey wants the endings fleshed out as much as possible.
+- The exile hit the whole faction, but the charges, the pardon offers and the judgement are about each team on its own (2026-12-28).
 - The mood is like FFXIV's Garleans and Ascians.
 
 **Prestige**
