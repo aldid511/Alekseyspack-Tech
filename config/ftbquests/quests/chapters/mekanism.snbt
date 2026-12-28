@@ -9,12 +9,12 @@
 	id: "10138904D2605D92"
 	images: [
 		{
-			height: 20.7d
+			height: 20.2d
 			image: "alekseyspack:textures/quests/mekanism_bg.png"
 			order: 0
 			rotation: 0.0d
-			width: 27.71d
-			x: -2.6391783216783224d
+			width: 27.04d
+			x: -2.9300000000000006d
 			y: -2.45d
 		}
 		{
@@ -22,7 +22,7 @@
 			image: "alekseyspack:textures/quests/mekanism_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 12.28d
+			width: 7.66d
 			x: 1.1d
 			y: -7.5d
 		}

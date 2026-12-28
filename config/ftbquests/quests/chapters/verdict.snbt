@@ -22,7 +22,7 @@
 			image: "alekseyspack:textures/quests/verdict_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 10.62d
+			width: 9.32d
 			x: 0.0d
 			y: -12.9d
 		}

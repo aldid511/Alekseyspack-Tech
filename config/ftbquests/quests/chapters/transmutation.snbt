@@ -14,7 +14,7 @@
 			order: 0
 			rotation: 0.0d
 			width: 30.76d
-			x: -0.3055069930069929d
+			x: -0.16704545454545405d
 			y: -3.35d
 		}
 		{
@@ -22,7 +22,7 @@
 			image: "alekseyspack:textures/quests/transmutation_banner.png"
 			order: 1
 			rotation: 0.0d
-			width: 8.95d
+			width: 8.4d
 			x: -1.2d
 			y: -10.5d
 		}

@@ -10,7 +10,6 @@ NAMES = {"keyed": "Dispensation", "open": "Offering", "sacrifice": "Tithes"}
 
 CHAPTERS = {
     "comforts": {
-        "subtitle": "save your wrists",
         "pos": {
             "com_start": (0, 0),
             "com_recipes": (-5, 2.4), "com_sort": (-3.4, 2.4), "com_grid": (-1.8, 2.4),
@@ -21,7 +20,7 @@ CHAPTERS = {
         "labels": [("From the start", -3.4, 1.2), ("Early on", 3.6, 1.2), ("After iron", 0, 5.6)],
     },
     "engines": {
-        "subtitle": "machines that click for you",
+        "subtitle": "automation",
         "pos": {
             "eng_start": (0, 0),
             "eng_cobble": (-4, 2), "eng_cobble_better": (-4, 3.8), "eng_cobble_gold": (-4, 5.6),
@@ -45,7 +44,7 @@ CHAPTERS = {
     },
     "island_life": {
         # a broken Roman arch over the island choices
-        "subtitle": "don't drop the sapling",
+        "subtitle": "starting out",
         "pos": {
             "welcome": (0, 6), "crook": (0, 4), "silkworm": (0, 2), "string": (0.6, 0.2),
             "barrel": (1.8, 4.8), "dirt": (1.8, 2.8), "water_crucible": (7.4, 2.2), "sieve": (4.8, -1.6),
@@ -58,7 +57,6 @@ CHAPTERS = {
     },
     "ores_from_dust": {
         # dust falling through a funnel
-        "subtitle": "there's ore in that",
         "pos": {
             "flint_mesh": (0, 0), "iron": (-2, 1.6), "copper": (0, 2), "gold": (2, 1.6),
             "stone_hammer": (-4, 3), "iron_mesh": (-2, 4), "redstone": (-4.6, 5.8), "diamond": (-2.9, 6.6),
@@ -68,7 +66,7 @@ CHAPTERS = {
     },
     "mystical_breeding": {
         # a tree, grown from the root up
-        "subtitle": "no free seeds",
+        "subtitle": "resource crops",
         "pos": {
             "inferium_essence": (0, 8), "inferium_seeds": (-1.4, 6.4), "crop_sticks": (1.4, 6.4), "analyzer": (2.4, 4.8),
             "first_cross": (0, 4.6), "farmland": (-2.6, 2.4), "tier1": (0, 2.8), "infusion_crystal": (0, 1),
@@ -79,7 +77,7 @@ CHAPTERS = {
     },
     "create": {
         # two meshed gears
-        "subtitle": "create: make it spin",
+        "subtitle": "create",
         "pos": {
             "water_wheel": (0, 0), "andesite_alloy": (0, 3.6), "goggles": (-3.1, 1.9), "millstone": (-3.6, -0.4),
             "fan": (-2.4, -2.6), "auto_sieve": (0, -3.6), "press": (2.4, -2.6), "mixer": (3.6, -0.4),
@@ -111,7 +109,7 @@ CHAPTERS = {
     },
     "mekanism": {
         # an alchemist's flask
-        "subtitle": "mekanism: five for one",
+        "subtitle": "mekanism",
         "pos": {
             "osmium": (0, -5.2), "casing": (0, -3.2), "enrichment": (-1.8, -1.4), "purification": (-3.2, 0.4),
             "injection": (-2.8, 2.6), "five_x": (-1, 3.8), "fission": (1.2, 3.8), "energy_cube": (1.8, -1.4),
@@ -130,7 +128,7 @@ CHAPTERS = {
     },
     "gear": {
         # a pair of wings
-        "subtitle": "fly and fly further",
+        "subtitle": "flight and tools",
         "pos": {
             "jetpack": (-1, 0), "angel_ring": (-3, -1.2), "meka": (-5, -2.8), "building_gadget": (1, 0),
             "exchanger": (3, -1.2), "copy_paste": (5, -2.8), "wands": (2.4, 1.8),
@@ -151,7 +149,7 @@ CHAPTERS = {
     },
     "atelier": {
         # a column with its capital and base
-        "subtitle": "build something worth seeing",
+        "subtitle": "building",
         "pos": {
             "chisel": (0, 6), "stone_wand": (0, 4), "iron_wand": (0, 2), "diamond_wand": (-2, 0),
             "infinity_wand": (-3.6, -1.8), "quarry_builder": (2, 0), "shape_card": (3.6, -1.8),
@@ -170,7 +168,7 @@ CHAPTERS = {
     },
     "sacrifice": {
         # an altar with a long flight of steps
-        "subtitle": "what will you give",
+        "subtitle": "turn-ins for prestige",
         "pos": {
             "altar": (0, 3), "offer_stone": (-2.4, 1.8), "offer_steel": (-2.4, 0), "offer_circuits": (-1.2, -1.6),
             "offer_draconium": (1.2, -1.6), "offer_shards": (2.4, 0), "offer_endless": (2.4, 2),
@@ -179,7 +177,7 @@ CHAPTERS = {
     },
     "island_cold_athanor": {
         # a dead chimney
-        "subtitle": "nothing grows here yet",
+        "subtitle": "the cold athanor island",
         "pos": {
             "cold_seal": (0, 7), "cold_stems": (0, 5), "cold_tools": (-2.2, 3.4), "cold_barrel": (1.6, 3.6),
             "cold_soil": (1.6, 1.8), "cold_green": (1.6, 0), "cold_sieve": (0.6, -1.8), "cold_stores": (-1.2, -3.4),
@@ -188,19 +186,19 @@ CHAPTERS = {
     },
     "island_broken_ring": {
         # nine shards around a candle
-        "subtitle": "bridge them in any order",
+        "subtitle": "the broken ring island",
         "pos": {"ring_seal": (0.0, 4.5), "ring_one": (-2.9, 3.4), "ring_two": (-4.4, 0.8), "ring_three": (-3.9, -2.2), "ring_four": (-1.5, -4.2), "ring_five": (1.5, -4.2), "ring_six": (3.9, -2.3), "ring_seven": (4.4, 0.8), "ring_eight": (2.9, 3.4), "ring_whole": (0, 0)},
         "labels": [],
     },
     "verdict": {
         # a correspondence climbing to two doors
-        "subtitle": "read them in order",
+        "subtitle": "the ending",
         "pos": {"letter_first": (-2.0, 6.0), "letter_reply": (2.0, 4.5), "letter_second": (-2.0, 3.0), "letter_charges": (2.0, 1.5), "letter_archive": (-2.0, 0.0), "letter_founder": (2.0, -1.5), "letter_third": (-2.0, -3.0), "letter_envoy": (2.0, -4.5), "end_returned": (-4.8, -7), "returned_terms": (-4.8, -8.8), "returned_flame": (-4.8, -10.6), "end_replaced": (4.8, -7), "replaced_seats": (4.8, -8.8), "replaced_thrones": (4.8, -10.6)},
         "labels": [("Returned", -4.8, -5.6), ("Replaced", 4.8, -5.6)],
     },
     "transmutation": {
         # a transmutation circle with a locked door above it
-        "subtitle": "nothing is lost",
+        "subtitle": "emc",
         "pos": {
             "phil_stone": (0, 5), "trans_table": (-2.6, 3.4), "condenser": (-3.2, 0.8), "relay": (-5.2, -0.4),
             "klein": (0, 0), "dark_matter": (2.8, 2.6),
@@ -211,7 +209,7 @@ CHAPTERS = {
     },
     "worldgates": {
         # a spiral that winds down to the citadel
-        "subtitle": "nine doors and a bell",
+        "subtitle": "dungeons",
         "pos": {
             "gate_begin": (-7.6, -2.6), "gate_hut": (-7.4, 0.4), "gate_pyre": (-6.0, 3.0), "gate_fort": (-3.2, 4.8),
             "gate_den": (0, 5.4), "gate_king": (3.2, 4.8), "gate_factory": (5.4, 2.8), "gate_prison": (5.6, 0),
@@ -221,7 +219,7 @@ CHAPTERS = {
     },
     "theurgy": {
         # the three principles rise into one
-        "subtitle": "salt and sulfur and mercury",
+        "subtitle": "theurgy",
         "pos": {
             "th_book": (0, 6), "th_brazier": (0, 4), "th_flux": (2.2, 5.2),
             "th_solvent": (-3.6, 3), "th_sulfur": (-3.6, 1), "th_salt": (0, 1), "th_mercury": (3.6, 1),
@@ -232,7 +230,6 @@ CHAPTERS = {
     },
     "magnum_opus": {
         # the red stone at the centre of an alchemical circle
-        "subtitle": "the last recipe",
         "pos": {
             "opus_begin": (0, 8),
             "opus_table": (0, 0),
